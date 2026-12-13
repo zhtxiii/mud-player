@@ -3158,7 +3158,10 @@ bot/logs/xingchen/run_events.log、status.txt。
            <zcode@localhost>，推送前可以改）。推送脚本 _publish/push-to-github.sh <仓库名> [public|private] [作者名] [邮箱]：凭据由用户自己给
            （环境变量 GITHUB_TOKEN 只在那一条命令里用，或者由 git 当面问），没有凭据就不推。
          · 【补拿掉的一处】evidence/於兰天武/migration-20261205/save-before-first-linux-start/login/ 下两份登录存档的副本里存着密码的
-           加盐哈希（"password":"<PASSWORD-HASH-REDACTED>"）——弱密码的哈希等于密码本身。公开副本里换成占位符，旁边放 PUBLISHED-COPY.txt 说明它们的
+           加盐哈希（“password”一项的值以 $6$ 开头，是 crypt 的一种格式）——弱密码的哈希等于密码本身。
+           【12-13 20:32 改写：这里原来照抄了一小段格式样例（password 加一个以 $6$ 开头的值），公开副本的“最后一遍”把它
+           当成了哈希、换成了占位符；改成文字描述，公开副本里的这一行就与原件相同。】
+           公开副本里换成占位符，旁边放 PUBLISHED-COPY.txt 说明它们的
            SHA-256 与清单对不上；原件没动。导出脚本因此多查一项。
          · 【19:37 用户的决定，与找凭据】用户原话：“GitHub提交公开，我记得本机是可以提交到zhtxiii,中间有困难bark我”——公开；以 zhtxiii 推；
            有困难就用 Bark 叫他。仓库沿用我建议的：新建 zhtxiii/mud-player，整棵树一个仓库，MUD-ES2 不动。照此把本地提交的作者改成
@@ -3185,3 +3188,34 @@ bot/logs/xingchen/run_events.log、status.txt。
          · 【19:58 两步都到了】守候报告：19:55:45 这把钥匙已被 GitHub 认下（Hi zhtxiii!），19:56:43 用户建好了 zhtxiii/mud-player
            （公开，空的，默认分支 main）。没有 token 文件，所以走 SSH。接着重新导出（把到这里为止的记录带上）、以同样的说明和署名
            重新提交、用 _publish/push-to-github.sh 推送；结果见下一行。
+         · 【20:00:22–20:01:07 推送成功】第一次（19:59 前后）脚本报“GitHub does not know this machine's key yet”，是误报：
+           `ssh -T git@github.com | grep -q` 配合 pipefail 时，grep 一匹配上就退出，ssh 因为输出管道被关而以非零状态结束，
+           被脚本当成了“钥匙没登记”——钥匙当时已经登记好了。把 ssh 的输出先存进变量再判断之后，第二次推送成功：
+           git@github.com:zhtxiii/mud-player.git，[new branch] main -> main，提交 29dbe36（29dbe361a984bdadf60094ddb33f7f2242ed136a，
+           5,983 个文件），作者和提交者都是 zhtxiii <144327446+zhtxiii@users.noreply.github.com>。GitHub 那边查到：仓库公开，
+           默认分支 main，pushed_at 2026-12-13T12:01:06Z（UTC，即本机 20:01:06）。zhtxiii/MUD-ES2 没有碰。
+         · 【20:18:47 Bark】普通推送一条：“MUD：已发布到 GitHub”，正文带仓库地址和提交号；服务器回 success。
+         · 【核对之一：本机提交的内容】新写 bot/tools/publish_scan.py：每个 .xz 在内存里解开后查（原来 publish_export.py 最后
+           那遍只查 .xz 文件的压缩字节，对压缩后的内容等于没查；现在 verify() 改成调用这一个扫描）。结果：读到 5,983 个文件，
+           其中 485 个解压后共 531 MB，密码、密钥、邮箱、加盐密码哈希都是 0。对照原始目录：带这些值的文件共 37 个——游戏正在用的
+           登录存档 9 个（在 MUD-ES2/mudlib/data/，本来就不进公开副本）、bot.py / bot.py.bak_h / login.py / txlib.py 及
+           linux-port 备份里的两份、bark.sh、tools/duel_lab.py 和它的 9 份备份、accounts.json、README-迁移说明.md、
+           evidence/登录指南.md、两份登录存档副本，加 5 个 .pyc。会话原始日志里没有密码（登录时不回显）。
+         · 【核对之二：GitHub 那一侧】把公开仓库整个克隆回来查一遍没有做成：HTTPS 传输 15 分钟后被掐断（fetch-pack 报
+           “过早的文件结束符”），目录是空的，那次扫描读到 0 个文件，不算数。改用新写的 bot/tools/publish_remote_check.py
+           （不下载仓库，走 API）：① main 的头提交与本地 HEAD 相同（提交哈希覆盖整棵树）；② GitHub 的 tree 列表 5,983 项、
+           未截断，与本地 git ls-tree -r HEAD 逐项比对路径、模式、对象哈希，差 0 项；③ 经 API 取回 25 个文件的实际字节
+           （原始目录里带密钥的文件、E 记录、两份登录存档副本、报告 PDF 1,974,566 字节、打赢那班会话的压缩日志），
+           逐个重算对象哈希都相同，解压后查也都没有。20:27 完成。
+         · 【核对之三：游戏快照】zhtxiii/MUD-ES2 在 9271cfd 有 2,770 个条目，其中 fluffos_src 是子模块引用（指向另一个仓库的
+           提交 ee81376，没有 .gitmodules），git archive 不带它，所以公开副本的 MUD-ES2/ 是 2,769 个文件，逐个比对与游戏
+           仓库的文件一一对应。服务器实际用的驱动不在游戏仓库里：是 FluffOS 官方 2026.1101 的 linux-static 版和 ICU 73.2 的
+           数据文件，放在 _downloads/ 下，公开副本不带（副本 README 的“怎么跑”写了从哪里取）。
+         · 【查出一处要修的】公开副本里 bot/tools/publish_export.py 自己被“最后一遍”误伤了一行：它的源码里写着要替换的
+           哈希格式（正则），被当成了哈希本身换掉，公开的那份脚本因此语法是坏的（本机原件没坏）。逐个比对了最后一遍改动的
+           全部 20 个文件：其余 19 个都是把密钥换成占位符（其中本记录里那一处是格式样例被误当成哈希，无害，已见上），
+           只有导出脚本这一处把脚本弄坏了。修法：最后一遍和 verify() 不动 TOOLS_SELF 里三个工具脚本自己的文本
+           （publish_export.py、publish_scan.py、publish_remote_check.py）。
+         · 【第二个提交】给 publish_export.py 加了 --refresh（在原公开副本目录里逐个文件刷新，保留 .git，只把变了的文件
+           提交），把到这里为止的记录和修好的脚本推上去，这样 GitHub 上的 E 记录和 README 也是完整的，不再停在“结果见下一行”。
+           【给读公开副本的人】第二个提交（紧接在 29dbe36 之后）带上去的记录到这一行为止；再往后的记录只在本机。

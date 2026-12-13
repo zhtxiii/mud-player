@@ -2,6 +2,7 @@
 """publish_export.py - builds the copy of the project that goes onto GitHub (2026-12-13).
 
     python3 -X utf8 bot/tools/publish_export.py <new or empty directory> [--game-commit 9271cfd]
+    python3 -X utf8 bot/tools/publish_export.py <the copy made earlier> --refresh     # once the records changed
 
 What the copy holds, and what was done to it (the originals in this tree are not touched):
   * the game: MUD-ES2/ is `git archive` of zhtxiii/MUD-ES2 at the given commit - the very files the server ran
@@ -12,7 +13,14 @@ What the copy holds, and what was done to it (the originals in this tree are not
   * the secrets taken out (SCRUB below): the Bark device key, the game passwords, the duel lab's passwords, the
     e-mail address, and the salted password hash in the evidence copies of the game's login files.  The published code reads them from bot/secrets.json and bot/tools/bark.key, which are not
     published (the *.example files are).  A last pass replaces any occurrence the specific edits left, so that
-    the copy is clean whoever wrote the file.
+    the copy is clean whoever wrote the file - except in the texts of the tools named in TOOLS_SELF, which
+    name the hash's shape and would be spoiled by it (the first copy published had one line spoiled that way).
+  * --refresh: dest is the copy made earlier, with its .git.  The copy is made anew beside it and every file
+    that differs is put in place of the old one (what the tree does not have any more is deleted); .git stays,
+    so `git status` of the copy shows what changed and that alone is committed.
+The last check (verify) looks into the .xz logs decompressed.  publish_scan.py does the same for any directory
+(--list names the files that hold a value); publish_remote_check.py compares what GitHub holds with the copy
+without downloading it.  A full clone of the published repository did not get through here (HTTPS, 2026-12-13).
 """
 import argparse
 import json
@@ -28,6 +36,7 @@ BOT = os.path.dirname(HERE)
 ROOT = os.path.dirname(BOT)
 SKIP_TOP = {'_downloads', 'MUD-ES2', 'MUD-ES2-push', '.git'}
 SKIP_REPORT_BUILD = re.compile(r'^(fonts|pages|skel|fonttest|digest-|report-cover\.pdf$|report-body\.pdf$)')
+TOOLS_SELF = ('publish_export.py', 'publish_scan.py', 'publish_remote_check.py')     # in bot/tools: their text names the hash's shape
 
 
 def game_commit_files(dest, commit):
@@ -150,11 +159,13 @@ echo "$(find bot/logs -name '*.raw.log' | wc -l) raw logs restored"
             p = os.path.join(dp, fn)
             if fn.endswith('.xz'):
                 continue
+            own = os.path.relpath(dp, dest) == os.path.join('bot', 'tools') and fn in TOOLS_SELF
             data = open(p, 'rb').read()
             new = data
             for v, m in marks:
                 new = new.replace(v.encode('utf-8'), m.encode('utf-8'))
-            if b'"password":"<PASSWORD-HASH-REDACTED>"password":")[^"]+"', rb'\1<PASSWORD-HASH-REDACTED>"', new)
+            if not own and b'"password":"$' in new:   # the salted hash in copies of the game's login files
+                new = re.sub(rb'("password":")[^"]+"', rb'\1<PASSWORD-HASH-REDACTED>"', new)
                 hashed.append(os.path.relpath(p, dest))
             if new != data:
                 with open(p, 'wb') as f:
@@ -174,20 +185,12 @@ echo "$(find bot/logs -name '*.raw.log' | wc -l) raw logs restored"
     return files
 
 
-def verify(dest, sec):
-    """no secret value anywhere in the copy, the .xz files included"""
-    bad = 0
-    for dp, dns, fns in os.walk(dest):
-        dns[:] = [d for d in dns if d != '.git']
-        for fn in fns:
-            p = os.path.join(dp, fn)
-            data = open(p, 'rb').read()
-            for vs in sec.values():                         # a str is a value here too (lab shared)
-                for v in ((vs,) if isinstance(vs, str) else vs):
-                    bad += data.count(v.encode('utf-8'))
-            if os.path.relpath(p, dest) != os.path.join('bot', 'tools', 'publish_export.py'):   # not this script's own text
-                bad += data.count(b'"password":"$')        # a salted password hash that survived
-    return bad
+def verify(dest):
+    """no secret value anywhere in the copy, the .xz logs decompressed in memory (publish_scan does the looking):
+    how many were found, and how many files were read - none read is not a pass"""
+    from publish_scan import scan, values                 # it takes secrets() from this file: imported here, not above
+    found, hashed, _, files, _, _, errors = scan(dest, values())
+    return sum(found.values()) + hashed + errors, files
 
 
 README = '''# 东方故事Ⅱ（ES2 mudlib）：不作弊打败於兰天武的全过程
@@ -205,7 +208,7 @@ README = '''# 东方故事Ⅱ（ES2 mudlib）：不作弊打败於兰天武的�
 
 | 路径 | 是什么 |
 | --- | --- |
-| `MUD-ES2/` | 游戏：FluffOS 驱动的配置、ES2 mudlib（1,816 个 LPC 文件）、网页客户端。是 [zhtxiii/MUD-ES2](https://github.com/zhtxiii/MUD-ES2) 在提交 `9271cfd` 的完整快照，也就是训练期间服务器实际运行的那一份；游戏的提交历史在那个仓库里 |
+| `MUD-ES2/` | 游戏：FluffOS 驱动的配置、ES2 mudlib（1,816 个 LPC 文件）、网页客户端。是 [zhtxiii/MUD-ES2](https://github.com/zhtxiii/MUD-ES2) 在提交 `9271cfd` 的全部 2,769 个文件，也就是训练期间服务器实际运行的那一份（仓库里的 `fluffos_src` 只是另一个仓库的子模块引用，不在其中）；游戏的提交历史在那个仓库里 |
 | `bot/` | 机器人：调度器 `tx_run.py`、比武代码 `tx_duel.py`、补丁与演练 `tools/`、每个补丁之前的备份 `backups/` |
 | `bot/logs/` | 运行记录：每一班会话的原始日志（逐字节，含颜色码）、`long.out`、逐项活动 `run_events.log`、比武实验室六个替身角色的记录 |
 | `evidence/` | 证据：从 `INDEX.md` 进；`於兰天武/E-迁移Linux与调度器重写-20261205.txt` 是 12-05 起的工作日志（写报告时 3,126 行，更正都在原地用【】标出）；`duel/` 是打赢那一场的逐字记录与存档副本 |
@@ -292,25 +295,21 @@ def compress(dest):
 
 
 def sizes(dest):
+    """files and bytes of the copy, .git not counted"""
     total = n = 0
     for dp, dns, fns in os.walk(dest):
+        dns[:] = [d for d in dns if d != '.git']
         for f in fns:
             total += os.path.getsize(os.path.join(dp, f))
             n += 1
     return n, total
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument('dest')
-    ap.add_argument('--game-commit', default='9271cfd')
-    a = ap.parse_args()
-    dest = os.path.abspath(a.dest)
-    if os.path.exists(dest) and os.listdir(dest):
-        raise SystemExit('%s exists and is not empty' % dest)
+def build(dest, commit):
+    """the copy, made new in dest, which is empty"""
     os.makedirs(dest)
     sec = secrets()
-    game_commit_files(dest, a.game_commit)
+    game_commit_files(dest, commit)
     for name in sorted(os.listdir(ROOT)):
         if name in SKIP_TOP:
             continue
@@ -322,12 +321,93 @@ def main():
     changed = scrub(dest, sec)
     write_repo_files(dest)
     n, before, after = compress(dest)
-    left = verify(dest, sec)
-    files, total = sizes(dest)
+    return changed, n, before, after
+
+
+def same(a, b):
+    """two files - or two symbolic links - with the same content?"""
+    if os.path.islink(a) or os.path.islink(b):
+        return os.path.islink(a) and os.path.islink(b) and os.readlink(a) == os.readlink(b)
+    if os.path.getsize(a) != os.path.getsize(b):
+        return False
+    with open(a, 'rb') as fa, open(b, 'rb') as fb:
+        while True:
+            x, y = fa.read(1 << 20), fb.read(1 << 20)
+            if x != y:
+                return False
+            if not x:
+                return True
+
+
+def refresh(new, dest):
+    """the new copy put in place of the old one file by file; the old one's .git stays.
+    Returns the paths replaced and the paths the tree does not have any more (deleted)."""
+    def copy(src, dst):
+        shutil.copy2(src, dst, follow_symlinks=False)
+
+    replaced, deleted = [], []
+    for dp, dns, fns in os.walk(dest):
+        if dp == dest:
+            dns[:] = [d for d in dns if d != '.git']
+        for fn in fns:
+            p = os.path.join(dp, fn)
+            rel = os.path.relpath(p, dest)
+            q = os.path.join(new, rel)
+            if not os.path.lexists(q):
+                os.remove(p)
+                deleted.append(rel)
+            elif not same(p, q):
+                os.remove(p)                    # whatever it was - mode, link, file - the new one takes its place
+                copy(q, p)
+                replaced.append(rel)
+    for dp, dns, fns in os.walk(new):
+        for d in dns:
+            os.makedirs(os.path.join(dest, os.path.relpath(os.path.join(dp, d), new)), exist_ok=True)
+        for fn in fns:
+            rel = os.path.relpath(os.path.join(dp, fn), new)
+            if not os.path.lexists(os.path.join(dest, rel)):
+                copy(os.path.join(dp, fn), os.path.join(dest, rel))
+                replaced.append(rel)
+    for dp, dns, fns in os.walk(dest, topdown=False):   # directories only the old copy had
+        if dp != dest and not os.listdir(dp):
+            os.rmdir(dp)
+    return sorted(replaced), sorted(deleted)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('dest')
+    ap.add_argument('--game-commit', default='9271cfd')
+    ap.add_argument('--refresh', action='store_true',
+                    help='dest is the copy made earlier, with its .git: its files are replaced one by one, .git stays')
+    a = ap.parse_args()
+    dest = os.path.abspath(a.dest)
+    if a.refresh:
+        if not os.path.isdir(os.path.join(dest, '.git')):
+            raise SystemExit('%s is not an earlier copy with a .git' % dest)
+        out = dest + '.new'
+        if os.path.lexists(out):
+            raise SystemExit('%s is in the way' % out)
+    else:
+        out = dest
+        if os.path.exists(dest) and os.listdir(dest):
+            raise SystemExit('%s exists and is not empty' % dest)
+    try:
+        changed, n, before, after = build(out, a.game_commit)
+        replaced, deleted = refresh(out, dest) if a.refresh else ((), ())
+    finally:
+        if a.refresh and os.path.isdir(out):
+            shutil.rmtree(out)
+    left, files = verify(dest)
+    _, total = sizes(dest)
     print('game: MUD-ES2 at %s | raw logs: %d files, %.1f MB -> %.1f MB (.xz) | last pass changed %d file(s)' % (
         a.game_commit, n, before / 1048576, after / 1048576, changed))
-    print('secret values left in the copy: %d | files: %d, %.1f MB | %s' % (left, files, total / 1048576, dest))
-    return 0 if left == 0 else 1
+    if a.refresh:
+        print('refreshed %s: %d file(s) replaced, %d deleted' % (dest, len(replaced), len(deleted)))
+        for rel in replaced + ['(deleted) ' + r for r in deleted]:
+            print('   ' + rel)
+    print('secret values left in the copy: %d | files read: %d | %.1f MB' % (left, files, total / 1048576))
+    return 0 if left == 0 and files else 1
 
 
 if __name__ == '__main__':

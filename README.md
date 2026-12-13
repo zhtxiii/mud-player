@@ -13,7 +13,7 @@
 
 | 路径 | 是什么 |
 | --- | --- |
-| `MUD-ES2/` | 游戏：FluffOS 驱动的配置、ES2 mudlib（1,816 个 LPC 文件）、网页客户端。是 [zhtxiii/MUD-ES2](https://github.com/zhtxiii/MUD-ES2) 在提交 `9271cfd` 的完整快照，也就是训练期间服务器实际运行的那一份；游戏的提交历史在那个仓库里 |
+| `MUD-ES2/` | 游戏：FluffOS 驱动的配置、ES2 mudlib（1,816 个 LPC 文件）、网页客户端。是 [zhtxiii/MUD-ES2](https://github.com/zhtxiii/MUD-ES2) 在提交 `9271cfd` 的全部 2,769 个文件，也就是训练期间服务器实际运行的那一份（仓库里的 `fluffos_src` 只是另一个仓库的子模块引用，不在其中）；游戏的提交历史在那个仓库里 |
 | `bot/` | 机器人：调度器 `tx_run.py`、比武代码 `tx_duel.py`、补丁与演练 `tools/`、每个补丁之前的备份 `backups/` |
 | `bot/logs/` | 运行记录：每一班会话的原始日志（逐字节，含颜色码）、`long.out`、逐项活动 `run_events.log`、比武实验室六个替身角色的记录 |
 | `evidence/` | 证据：从 `INDEX.md` 进；`於兰天武/E-迁移Linux与调度器重写-20261205.txt` 是 12-05 起的工作日志（写报告时 3,126 行，更正都在原地用【】标出）；`duel/` 是打赢那一场的逐字记录与存档副本 |

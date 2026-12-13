@@ -439,8 +439,13 @@ MD5 `4611f981903a24f59287525ba1a4127c`）。`run/start-mud.sh` 会自动导出 `
      路线的演变、最终打法、十三张截图、困难与意外、实验室、反思、GLM-5.4 的能力、时间线）；生成脚本在同目录的 build/，截图由原始日志逐字节渲染。
      公开副本由 `python3 -X utf8 bot/tools/publish_export.py <空目录>` 生成（游戏取 MUD-ES2 在 9271cfd 的快照，原始日志 xz 压缩，
      密钥只从副本里拿掉：副本里的代码改读 `bot/secrets.json` 和 `bot/tools/bark.key`，这两个文件不发布）。本目录没有动。
-     用户 12-13 19:3x 定了：公开、以 zhtxiii 推、有困难 Bark。这台机器上没有留下任何 GitHub 凭据（核实过），两条路：用户把 token
-     放进 `_publish/github.token`，或把本机的 SSH 公钥（`~/.ssh/id_ed25519_github_zhtxiii.pub`）登记到 GitHub；结果记在 E 记录十八.qq (18) ai。
+     用户 12-13 19:3x 定了：公开、以 zhtxiii 推、有困难 Bark。这台机器上原先没有任何 GitHub 凭据（核实过）；为此生成了一把
+     专用的 SSH 钥匙 `~/.ssh/id_ed25519_github_zhtxiii`，公钥由用户登记到 GitHub，之后这台机器走 SSH 推送。
+     **结果：已推送。**公开仓库 <https://github.com/zhtxiii/mud-player>：第一个提交 `29dbe36`（12-13 20:01，整棵树 5,983 个文件），
+     第二个提交（紧接其后）只带收尾的记录和修好的导出脚本（第一个提交里那份 `publish_export.py` 被自己的“最后一遍”弄坏了一行）。
+     推送后核对过：GitHub 上的每个对象哈希与本地相同，取回的敏感文件里没有密码和密钥。细节在 E 记录十八.qq (18) ai。
+     以后记录有变再同步：`python3 -X utf8 bot/tools/publish_export.py /home/user/project/mud_player/_publish/mud-player --refresh`，
+     看那个目录的 `git status` 只剩该变的文件，提交后再跑一次 `bash _publish/push-to-github.sh mud-player public`（第一次和以后都是它）。
   吃的：包子只能用铜钱买（一个 15 文，不找零）；补给时先把客栈地上的铜钱捡起来（2026-12-06 用户裁定可以捡），
   买不到就十分钟内不再去（2026-12-06 傍晚出过一次“钱花光、每 30 秒进出一次”的事，见 E 记录第十七节）。
   对练（猎物不付经验时用）：持匕首与空手的 NPC 比试（只守不攻，涨经验、招架、轻功；伙伴按经验换：
