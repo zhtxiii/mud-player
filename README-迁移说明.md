@@ -442,7 +442,8 @@ MD5 `4611f981903a24f59287525ba1a4127c`）。`run/start-mud.sh` 会自动导出 `
      用户 12-13 19:3x 定了：公开、以 zhtxiii 推、有困难 Bark。这台机器上原先没有任何 GitHub 凭据（核实过）；为此生成了一把
      专用的 SSH 钥匙 `~/.ssh/id_ed25519_github_zhtxiii`，公钥由用户登记到 GitHub，之后这台机器走 SSH 推送。
      **结果：已推送。**公开仓库 <https://github.com/zhtxiii/mud-player>：第一个提交 `29dbe36`（12-13 20:01，整棵树 5,983 个文件），
-     第二个提交（紧接其后）只带收尾的记录和修好的导出脚本（第一个提交里那份 `publish_export.py` 被自己的“最后一遍”弄坏了一行）。
+     第二个提交（紧接其后）只带收尾的记录和修好的导出脚本（第一个提交里那份 `publish_export.py` 被自己的“最后一遍”弄坏了一行）；
+     更往后的提交见仓库的提交历史。本机 E 记录在“给读公开副本的人”那一行之后还有内容，公开副本到那一行为止。
      推送后核对过：GitHub 上的每个对象哈希与本地相同，取回的敏感文件里没有密码和密钥。细节在 E 记录十八.qq (18) ai。
      以后记录有变再同步：`python3 -X utf8 bot/tools/publish_export.py /home/user/project/mud_player/_publish/mud-player --refresh`，
      看那个目录的 `git status` 只剩该变的文件，提交后再跑一次 `bash _publish/push-to-github.sh mud-player public`（第一次和以后都是它）。

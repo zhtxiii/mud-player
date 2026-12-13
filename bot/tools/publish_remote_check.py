@@ -24,6 +24,7 @@ import urllib.parse
 import urllib.request
 
 sys.path.insert(0, __file__.rsplit('/', 1)[0])               # our own tools: -I leaves them out of the path
+from publish_export import TOOLS_SELF  # noqa: E402
 from publish_scan import count, values  # noqa: E402
 
 API = 'https://api.github.com'
@@ -91,7 +92,8 @@ def main():
         if p.endswith('.xz'):
             import lzma
             shown = lzma.decompress(data)
-        found, hashed = count(shown, vals)
+        own = p.startswith('bot/tools/') and p[len('bot/tools/'):] in TOOLS_SELF   # their text names the hash's shape
+        found, hashed = count(shown, vals, own)
         print('fetched %s: %d bytes | blob hash %s | secret values %d | salted hashes %d' % (
             p, len(data), 'the same' if sha == ours[p][2] and len(data) == blob['size'] else 'DIFFERENT', sum(found.values()), hashed))
         ok = ok and sha == ours[p][2] and not found and not hashed
