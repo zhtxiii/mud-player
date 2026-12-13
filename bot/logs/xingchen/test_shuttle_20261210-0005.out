@@ -1,0 +1,19 @@
+00:05:54 --- session start (test shuttle, 18 min): exp by save 113417
+00:06:03 gear: ['你身上带著下列这些东西(负重 42%)：', '□紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  一两黄金(Gold)', '  六十五两银子(Silver)', '  五十一文钱(Coin)']
+00:06:03 gear: armor 46
+00:06:04 start: exp 113417 pot 68 kee 235/235 gin 220/220 sword 54 F 47 parry 55 | powers (248417, 115017, 248417) | 二十岁, bellicosity 749, 751 kills
+00:06:04 model (tx_duel.py, his inner strength 3000): exp 113417, 剑法 54, 封山剑法 47, 招架 55, 有效气上限 235, 内力上限 62 -> 胜 0.095 一场, 死 0.288 一场, 分出胜负的场次中我方 0.247
+00:09:04 bag: 芙云: 39 bouts, 38 landed (763/h), 13 refused, 0 practices, +30 exp +30 pot in 3.0 min (pot)
+00:09:38 lesson: 13 lessons in 0.3 min (pot 85 left, gin 74) | sword 54 F 47 parry 55 force 25 fonxanforce 40
+00:13:01 bag: 芙云: 34 bouts, 33 landed (585/h), 11 refused, 0 practices, +20 exp +15 pot in 3.4 min (pot)
+00:13:29 lesson: 9 lessons in 0.2 min (pot 91 left, gin 81) | sword 54 F 48 parry 55 force 25 fonxanforce 40
+00:16:46 bag: 芙云: 28 bouts, 28 landed (513/h), 11 refused, 0 practices, +17 exp +9 pot in 3.3 min (pot)
+00:17:13 lesson: 9 lessons in 0.2 min (pot 91 left, gin 83) | sword 54 F 48 parry 55 force 25 fonxanforce 40
+00:20:31 bag: 芙云: 31 bouts, 30 landed (547/h), 4 refused, 0 practices, +21 exp +9 pot in 3.3 min (pot)
+00:21:00 lesson: 9 lessons in 0.2 min (pot 91 left, gin 80) | sword 54 F 48 parry 55 force 25 fonxanforce 40
+00:24:05 bag: 芙云: 30 bouts, 29 landed (563/h), 12 refused, 0 practices, +20 exp +9 pot in 3.1 min (time)
+00:24:34 lesson: 9 lessons in 0.2 min (pot 91 left, gin 87) | sword 54 F 48 parry 55 force 25 fonxanforce 40
+00:24:34 shuttle: bag: 5 legs, +108 exp, +23 pot, 49 lessons, 8 exercises (1 levels), inner strength 62 -> 63 in 18.5 min (time)
+00:24:41 snapshot R113525 训练暂停（在淳风武馆大厅）：经验 113525 exp=113525
+00:24:42 saved and quit (淳风武馆大厅)
+test rc=0

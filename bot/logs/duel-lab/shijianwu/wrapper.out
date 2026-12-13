@@ -1,0 +1,4 @@
+2026-12-10 20:43:20 session 1 rc=0 20:43:11 lab: 3 bouts, {'win': 2, 'hit': 1}
+2026-12-10 20:45:34 session 2 rc=0 20:45:26 lab: 3 bouts, {'win': 3}
+2026-12-10 20:55:20 session 3 rc=0 20:55:11 lab: 1 bouts, {'hit': 1}
+2026-12-10 20:55:20 STOP-ALL is there: session 4 not begun

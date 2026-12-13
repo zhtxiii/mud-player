@@ -1,0 +1,15 @@
+check-in after 55 minutes
+progress: (('F', '23'), ('base_force', '13'), ('exp', '1644'), ('farm', '627/639'), ('force', '86/54'), ('pot', '39'))
+ 伙计 x8: D 0.72, k 1, about 8/h, dagger; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (0, 54, 0), 'water': (71, 400), 'food': (0, 400), 'pot': (59,), 'exp': (1556,)}
+21:24:05 spar calibration: measured 34/h vs model 255/h -> calib 0.081
+21:24:05 brawl block in 棺材铺 vs 伙计 x8 (D 0.72, k 1, dagger): 0 hits, 6 blows taken, 0 refused, 0 strikes in 25 min; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (0, 54, 0), 'water': (111, 400), 'food': (0, 400), 'pot': (61,), 'exp': (1570,)}
+21:24:07 >> farm  (exp 1570 pot 61 kee 113 force 0/54 sword 5 F 23 parry 14 base_force 13 cel 0 attack 6770 punch 1570 | lesson ('unarmed', 20) | fist 玄真 0.16 | brawl 伙计 x8 D 0.72 k 1 21/h dagger)
+21:41:39 farm: the unspent potential is at its cap of 100 - off to the lessons
+21:41:39 farm block in 禁闭房 vs 芳绫 (chance 0.26): 44 hits in 212 strikes (12/min), 30 refused, 17 min; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (0, 54, 0), 'water': (69, 400), 'food': (0, 400), 'pot': (98,), 'exp': (1606,)}
+21:41:41 >> base  (exp 1606 pot 98 kee 113 force 0/54 sword 6 F 23 parry 14 base_force 13 cel 0 attack 7406 punch 1606 | lesson ('unarmed', 20) | fist 园工 0.07 | brawl 伙计 x8 D 0.72 k 1 21/h dagger)
+22:06:56 base block in 淳风武馆大厅: 19 kee turns (exercise/practice), 101 lessons; {'gin': (100, 100, 100, 100), 'kee': (10, 113, 8, 100), 'sen': (100, 100, 100, 100), 'force': (86, 54, 0), 'water': (71, 400), 'food': (0, 400), 'pot': (0,), 'exp': (1606,)}
+22:07:00 >> farm  (exp 1606 pot 0 kee 10 force 86/54 sword 6 F 23 parry 14 base_force 13 cel 0 attack 7406 punch 1706 | lesson ('unarmed', 20) | fist 园工 0.08 | brawl 伙计 x8 D 0.72 k 1 21/h dagger)
+22:27:14 farm block in 禁闭房 vs 芳绫 (chance 0.28): 59 hits in 220 strikes (10/min), 40 refused, 20 min; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (86, 54, 0), 'water': (72, 400), 'food': (0, 400), 'pot': (39,), 'exp': (1644,)}
+22:27:16 >> spar  (exp 1644 pot 39 kee 113 force 86/54 sword 6 F 23 parry 14 base_force 13 cel 0 attack 7444 punch 1744 | lesson ('unarmed', 20) | fist 园工 0.08 | brawl 伙计 x8 D 0.73 k 1 21/h dagger)
+22:27:24 brawl in 棺材铺 vs 伙计 x8: D 0.73, k 1, about 21/h, dagger; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (86, 54, 0), 'water': (72, 400), 'food': (0, 400), 'pot': (39,), 'exp': (1644,)}
+

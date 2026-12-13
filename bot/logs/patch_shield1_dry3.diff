@@ -1,0 +1,33 @@
+--- tx_run.py
++++ tx_run.py (patch_shield1)
+@@ -3927,3 +3927,3 @@
+ 
+-def salvage(p, where, carried_before, out):
++def salvage(p, where, carried_before, out, shield=None):
+     """After a death: everything we carried lies in the corpse in the room we fell in (feature/
+@@ -3939,3 +3939,5 @@
+     everything in SALVAGE.  Then the cloth, the boots, the helmet and the shield (patch_shield1) are put on again and
+-    R['armor'] read from the listing.  True when all of it is back.
++    R['armor'] read from the listing.  True when all of it is back.  `shield` (patch_shield1): the shield was worn
++    when we died - asked for too when the listing before the fight is not known (None: everything we ever carry,
++    but not a shield that was never had).
+     (patch_death1, 2026-12-10: the character has not died since the migration - run by
+@@ -3948,3 +3950,10 @@
+         return False
+-    need = [key for _cmd, key in SALVAGE if carried_before is None or key in carried_before]
++    need = []
++    for _cmd, key in SALVAGE:
++        if carried_before is None:                 # the listing before the fight is not known: everything we ever carry
++            if key == 'shield' and not shield:     # - the shield only when it was worn (after_death reads the armor
++                continue                           #   before it is put back to 1)
++        elif key not in carried_before:
++            continue
++        need.append(key)
+     for attempt in range(4):
+@@ -4063,4 +4072,5 @@
+     T.S['stance'] = T.S['sword_mapped'] = T.S['parry_mapped'] = T.S['fist_mapped'] = None
++    had_shield = R['armor'] >= SHIELD_ARMOR   # (patch_shield1) before the armor is put back to 1: the shield was worn
+     R['armor'] = 1                   # what was worn came off with the corpse: read afresh by salvage
+-    salvage(p, where[0], where[1], out)
++    salvage(p, where[0], where[1], out, shield=had_shield)
+     go_to(p, HALL)

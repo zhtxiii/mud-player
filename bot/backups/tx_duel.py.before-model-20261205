@@ -1,0 +1,217 @@
+"""tx_duel.py - a visit to the hall of 水烟阁: the bout against 於兰天武 (rewritten 2026-12-05).
+
+The arithmetic is that of evidence/於兰天武/model/duel_sim.py, read heartbeat by heartbeat
+from adm/daemons/combatd.c, feature/attack.c and d/skill/celestial/powerup.c:
+
+  * each heartbeat he attacks with (courage 30) / (3 x our composure 22) = 0.455.  A blow of
+    his that lands ends the bout at once (a non-lethal fight ends with the first damage) and
+    wounds us, for he holds a blade: 197 .. 677 less the armor, death when that is not below
+    the effective kee (std/char.c heart_beat), unconsciousness when only the kee goes below
+    zero - he then stops, for an unconscious body is left alone;
+  * while he is not powered up, 40 % a heartbeat he "运起天邪神功": busy for three
+    heartbeats, in which we strike every heartbeat for certain and his dodge and parry
+    powers count a third.  That window is where the bouts are won (besides our regular
+    strikes and the ripostes, which are fewer and answered when he is guarding);
+  * the power-up lasts 150 heartbeats; during it there is no second window and his attack
+    and dodge are 50 levels higher, so after a window without a hit the bout is surrendered
+    at once and he is left alone until the power-up is over (150 s);
+  * waiting for a window outside a bout gains nothing (every heartbeat is the same draw):
+    the bout is begun, and it is decided within a few heartbeats.
+
+So a visit is: bouts until one is won.  After a blow of his that we survive the wound is
+let heal first (heal_up closes one point a tick, so a big wound is half an hour): with a
+lower effective kee the next blow is the likelier to kill.  Death costs a tenth of the
+experience, a level of every skill and all the bellicosity (killer_reward,
+skill_death_penalty); the scheduler then trains on for a while before the next visit.
+
+Every bout is written to evidence/於兰天武/duel/, a win also to D-胜利.txt and into the STOP
+file ("won ..."), which ends the training for good (tx_keep.py).
+
+Called by tx_run.py when duel_ready() says so:  visit(p, sk, st, c, out) -> 'win' / 'died' /
+'nowin' / 'notready' / 'stop'.  `tx_run.py --test duel` walks there and back without a bout.
+The script of 2026-11-27 is kept in backups/tx_duel-20261127/.
+"""
+import os
+import sys
+import time
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import tx_boot
+import txlib
+from txlib import ANSI, MYLOG, go_to, hp, log, now, snapshot, write_record
+import tx_sched as T
+X = sys.modules.get('tx_run') or sys.modules['__main__']   # the scheduler that calls: its log, state and helpers
+
+HALL, HIM, HID = '水烟阁正厅', '於兰天武', 'champion'
+DUEL = os.path.join(txlib.EV, 'duel')
+POWER = '运起天邪神功'
+MY_BLOWS = ('峰回路转', '空山鸟语', '御风而行', '旭日东升', '金光泻地', '童子引路', '柳暗花明', '空谷秋虹')
+HIS_BLOWS = ('春风拂人醉', '远山伴人痴', '飞花逐人香', '柳叶随人笑', '倩影惹人怜', '芦雪碎人影', '彩蝶灼人衣')
+POWERED_FOR = 150                                    # heartbeats: the life of his power-up
+
+
+def counts(text):
+    """(our strikes, our strikes after his power-up, his strikes, his power-ups)."""
+    mine = mine_w = his = pow = 0
+    powered = False
+    for s in text:
+        if s.startswith('你') and any(w in s for w in MY_BLOWS):
+            mine += 1
+            mine_w += 1 if powered else 0
+        elif s.startswith(HIM) and POWER in s:
+            pow += 1
+            powered = True
+        elif s.startswith(HIM) and any(w in s for w in HIS_BLOWS):
+            his += 1
+    return mine, mine_w, his, pow
+
+
+def bout(p, lines):
+    """One bout: `fight champion`, then everything the game says until it is decided; the
+    lines go into `lines` (so that there is a record even when X.watch raises Dead here).
+    Returns the outcome: 'win', 'hit' (a blow of his landed: we lost, and perhaps more),
+    'window' (his power-up came, three sure strikes, none landed: surrendered), 'refused'
+    (he did not take the fight), or 'none' (nothing decided in 60 s: surrendered)."""
+    r = X.ask(p, 'fight %s' % HID, 0.3, 2.0)
+    lines += r.split('\n')
+    if not any(x in r for x in X.ACCEPT):
+        return 'hit' if any(x in r for x in X.END_WORDS) else 'refused'
+    t0, powered = time.time(), None
+    while time.time() - t0 < 60:
+        got = X.EV.drain(0.1, 0.4)
+        lines += got
+        w = X.watch(got)                              # raises Dead on 你死了
+        for s in got:
+            if s.startswith(HIM) and POWER in s:
+                powered = time.time()
+        if w and w[0] == 'end':
+            return 'win' if w[1] else 'hit'
+        if w == 'down':
+            return 'hit'
+        if powered and time.time() - powered > 4.0:   # three heartbeats over, nothing landed
+            p.cmd('surrender', 2.0)
+            p.c.consume()
+            return 'window'
+    p.cmd('surrender', 2.0)
+    p.c.consume()
+    return 'none'
+
+
+def wait_whole(p, until, c):
+    """Kee, sen and gin full and the wound healed to duel_eff_min percent (hp every 5 s);
+    None when the time ran out.  An unconscious body (kee < 0) revives by itself."""
+    while time.time() < until and not X.stopped():
+        st = hp(p)
+        if st['kee'][0] > 0 and st['kee'][3] >= c['duel_eff_min'] and st['kee'][2] >= 97 \
+                and st['sen'][2] >= 97 and st['gin'][2] >= 97:
+            return st
+        if st['water'][0] < 60 or st['food'][0] < 60:
+            st = X.upkeep(p, st, c, HALL)
+            if p.room() != HALL and not go_to(p, HALL):
+                return None
+        time.sleep(5)
+    return None
+
+
+def pause(p, seconds, c):
+    """Let time pass (his power-up, a wound), with water and food kept up."""
+    t_end = time.time() + seconds
+    while time.time() < t_end and not X.stopped() and p.alive():
+        st = hp(p)
+        if st['water'][0] < 60 or st['food'][0] < 60:
+            st = X.upkeep(p, st, c, p.room())
+        time.sleep(min(5.0, max(1.0, t_end - time.time())))
+
+
+def keep(out, n, outcome, st, lines):
+    """The bout in the evidence: one file per bout, a paragraph in the running record."""
+    mine, mine_w, his, pow = counts(lines)
+    head = '第 %d 场 %s：结果 %s；我方出招 %d（他运功后 %d），他出招 %d，他运功 %d 次；此前经验 %d，气 %d/%d（有效 %d%%）' % (
+        n, now(), outcome, mine, mine_w, his, pow, st['exp'][0], st['kee'][0], st['kee'][1], st['kee'][3])
+    os.makedirs(DUEL, exist_ok=True)
+    name = os.path.join(DUEL, 'bout_%03d_%s.txt' % (n, time.strftime('%Y%m%d-%H%M%S')))
+    with open(name, 'w', encoding='utf-8') as fh:
+        fh.write(head + '\n\n' + '\n'.join(lines) + '\n')
+    out.extend(['', head, ''] + lines[-40:])
+    X.event('duel', 'bout %d: %s (my strikes %d, after his power-up %d; his %d; power-ups %d; exp %d before)'
+            % (n, outcome, mine, mine_w, his, pow, st['exp'][0]))
+
+
+def visit(p, sk, st, c, out, dry=False):
+    """'win' / 'died' / 'nowin' / 'notready' / 'stop'."""
+    log('duel: visit - exp %d, sword %d F %d parry %d, kee %d/%d' % (
+        st['exp'][0], X.lv(sk, 'sword'), X.lv(sk, 'fonxansword'), X.lv(sk, 'parry'), st['kee'][0], st['kee'][1]))
+    if X.lv(sk, 'fonxansword') < 1 or X.lv(sk, 'sword') < 1:
+        return 'notready'
+    p.cmd('set wimpy 0', 2.0)                         # a blow ends the bout anyway: fleeing would only cost the walk
+    try:
+        if p.room() != HALL:
+            T.bare_stance(p)                          # the guards of 水烟阁正门 let nobody in who holds a
+            if not go_to(p, HALL):                    # weapon (valid_leave, d/waterfog/entrance.c)
+                log('duel: cannot reach %s (in %s)' % (HALL, p.room()))
+                return 'notready'
+        if not T.sword_stance(p, sk, force=True):     # the sword in hand only inside the hall
+            log('duel: the sword art cannot be readied in the hall')
+            return 'notready'
+        t = X.ask(p, 'look', 0.3, 2.0)
+        if HIM not in t:
+            log('duel: %s is not in the hall: %r' % (HIM, t.strip()[-100:]))
+            return 'notready'
+        if dry:
+            log('duel: dry run - the hall is reached (%s), he is there; no bout' % p.room())
+            return 'nowin'
+        n = deaths = 0
+        result = 'nowin'
+        t_end = time.time() + c['duel_minutes'] * 60
+        while time.time() < t_end and not X.stopped():
+            st = wait_whole(p, t_end, c)
+            if st is None:
+                break
+            if n == 0:
+                snapshot(p.c, 'D%d' % st['exp'][0], '挑战於兰天武之前：经验 %d' % st['exp'][0],
+                         extra_cmds=('i', 'enable', 'skills'), phase='duel')
+            lines = []
+            try:
+                outcome = bout(p, lines)
+            except X.Dead:
+                n += 1
+                deaths += 1
+                time.sleep(3)
+                lines += X.EV.drain(0.5, 3.0)         # what death says
+                keep(out, n, 'killed', st, lines)
+                write_record('D-阵亡-第%02d场.txt' % n, ['第 %d 场被於兰天武击中，角色死亡。%s' % (n, now()), '',
+                                                         '游戏输出见 duel/ 目录。'])
+                X.after_death(p, out)
+                log('duel: killed in bout %d - back from the dead with exp %d; the visit is over' % (n, hp(p)['exp'][0]))
+                return 'died'
+            n += 1
+            keep(out, n, outcome, st, lines)
+            if outcome == 'win':
+                result = 'win'
+                break
+            if outcome == 'window':
+                pause(p, POWERED_FOR, c)              # his power-up: no second window in it
+            elif outcome == 'refused':
+                pause(p, 20, c)
+            else:
+                time.sleep(2)                         # 'hit' / 'none': a wound is waited for above
+        if result == 'win':
+            st = hp(p)
+            snapshot(p.c, 'D-win', '切磋中一剑命中於兰天武，游戏判定我方获胜：经验 %d' % st['exp'][0],
+                     extra_cmds=('i', 'enable', 'skills', 'hp'), phase='duel')
+            write_record('D-胜利.txt', ['挑战成功：%s' % now(), '第 %d 场。完整游戏输出见 duel/ 目录与 R-训练阶段.txt。' % n])
+            with open(tx_boot.STOP_FILE, 'w', encoding='utf-8') as fh:
+                fh.write('won: 於兰天武 beaten in a non-lethal bout on %s (exp %d)\n' % (now(), st['exp'][0]))
+            log('duel: WON in bout %d (exp %d) - STOP file written' % (n, st['exp'][0]))
+        else:
+            log('duel: visit over without a win: %d bouts, %d deaths' % (n, deaths))
+        return result if result == 'win' else ('stop' if X.stopped() else result)
+    finally:
+        p.cmd('set wimpy %d' % c['wimpy'], 2.0)
+
+
+if __name__ == '__main__':
+    sys.stdout.reconfigure(encoding='utf-8', errors='replace')
+    print('tx_duel.py is called by tx_run.py (duel_enable in logs/xingchen/run_cfg.json); '
+          '`tx_run.py --test duel` walks to the hall without a bout.')

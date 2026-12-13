@@ -1,0 +1,27 @@
+2026-12-10 23:27:02 lab: the save of make put back before the login
+23:27:12 gear: ['你身上带著下列这些东西(负重 44%)：', '□紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  五百文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+23:27:12 gear: armor 46
+23:27:15 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.641 一场, 死 0.059 一场, 分出胜负的场次中我方 0.915
+23:33:36 lab: the hall was made anew (381.2 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+23:33:53 lab: read of me before the bout: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23373 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:33:58 lab: read of us while the bout was on: [(1.3, {'busy': 0, 'parry': 171}), (2.6, {'busy': 0, 'parry': 171}), (3.9, {'busy': 0, 'parry': 171}), (5.2, {'busy': 0, 'parry': 171})]
+23:33:58 duel: bout 1: win (my strikes 1, after his power-up 0; his 0; power-ups 0; exp 215000 before)
+23:33:59 lab: bout 1 win (the hall made anew, his inner strength 4000): 5.2 s in the bout, 398.4 s waiting for it; effective kee 307 -> 307 - {'win': 1}
+23:34:10 lab: the hall was made anew (3.4 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+23:34:23 lab: read of us while the bout was on: [(1.5, {'busy': 0, 'parry': 171}), (2.8, {'busy': 0, 'parry': 41}), (4.1, {'busy': 0, 'parry': 41})]
+23:34:27 duel: bout 2: killed (my strikes 0, after his power-up 0; his 1; power-ups 0; exp 215001 before)
+23:34:27 lab: killed in bout 2 - {'win': 1, 'killed': 1}
+23:34:27 lab: bout 2 killed (the hall made anew, his inner strength 4000): 4.1 s in the bout, 12.4 s waiting for it; effective kee 307 -> None - {'win': 1, 'killed': 1}
+23:34:27 lab: after_death() now - what it logs says 顾星尘, the text being fixed in tx_run.py; it is 试剑戊
+23:34:27 death: 顾星尘 died in 水烟阁正厅
+23:34:30 death: back to life by the 小店
+23:34:41 salvage: all of it back in 水烟阁正厅; armor 46
+23:34:41 salvage: 水烟阁正厅: all of it back; armor 46
+23:34:54 snapshot R-death2 死亡：经验 193502 exp=193502
+23:34:58 lab: the hall made anew over the emptied corpse: yes
+23:34:58 lab: dead - the session ends here
+23:34:59 lab: 2 bouts, {'win': 1, 'killed': 1}
+23:34:59 lab: 2 bouts: {'win': 1, 'killed': 1}
+23:34:59 lab: at the end model (tx_duel.py, his inner strength 4000): exp 193502, 剑法 55, 封山剑法 128, 招架 83, 有效气上限 307, 内力上限 350 -> 胜 0.622 一场, 死 0.062 一场, 分出胜负的场次中我方 0.909
+23:35:07 snapshot R193502 训练暂停（在城隍庙）：经验 193502 exp=193502
+23:35:09 saved and quit (城隍庙)

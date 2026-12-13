@@ -1,0 +1,33 @@
+OK   A  the usual case: everything out of the corpse, home, armor 46
+     in 淳风武馆大厅; carried ['Armor', 'Bamboo sword', 'Cloth', 'Coin', 'Dagger', 'Dumpling', 'Dumpling', 'Elephant boots', 'Gold', 'Silver', 'Wineskin']; worn ['armor', 'boots', 'cloth']; armor 46; deaths 1; 11 s
+OK      the room read first (城隍庙: nothing sent for a ghost), then hp before the body was read alive (then the look of the walk); `get all from corpse` once; cloth, boots, helmet worn again; the snapshot after the salvage
+     the first move is command 4 of 51; before it ['hp', 'look']; snapshot [(50, 'R-death1')]
+OK      the walk on the real map: 城隍庙 → 水烟阁正厅 (18 steps) → 淳风武馆大厅 (21); logged and in the events
+     moves 39; events [('death', '顾星尘 died in 水烟阁正厅'), ('salvage', '水烟阁正厅: all of it back; armor 46')]; log ['salvage: all of it back in 水烟阁正厅; armor 46']
+OK   A0 still a ghost (the corpse 20 s old), 白无常 there: the 小店 all the same - back in seconds, then the same
+     10 s; commands ['look', 'north', 'look', 'north', 'look', 'west', 'look', 'ask simlab about 回家', 'look']; the corpse 30 s old at the end
+OK   A1 a ghost and 白无常 away: the 小店 - back in seconds, everything out of the corpse, home, armor 46
+     10 s; moves 42 (3 of the dead, 39 of the way home); log ['salvage: all of it back in 水烟阁正厅; armor 46']
+OK   K  the 小店 does not send us back: east, south to 酆都城门, 黑无常 brings us back 25 s on - everything back
+     37 s; commands ['ask simlab about 回家', 'east', 'south', 'south', 'west', 'west']; log ["death: the 小店 did not send us back: '> \\n> ▲ 小店\\n这里是 小店。\\n\\n>'", 'death: back to life by 黑无常']
+OK   L  neither way and nobody to wait for: the old wait (two tries here), salvage cannot reach the room - logged, no exception
+     70 s; in 酆都城门; log ['go_to: no route from 酆都城门 to 水烟阁正厅', 'salvage: cannot reach 水烟阁正厅 (in 酆都城门)', 'go_to: no route from 酆都城门 to 淳风武馆大厅']
+OK   B  a rotten corpse (200 s): what was not worn comes back; the helmet, the boots and the cloth are lost and logged; armor 0; home
+     carried ['Bamboo sword', 'Coin', 'Dagger', 'Dumpling', 'Dumpling', 'Gold', 'Silver', 'Wineskin']; armor 0; log ["salvage: not to be had in 水烟阁正厅: ['布衣', '战靴', '战盔']", "salvage: missing ['布衣', '战靴', '战盔'] in 水烟阁正厅; armor 0"]
+OK   C  no corpse any more: `get all from corpse` and `from skeleton` find nothing, the floor by name - all back
+     by name ['get armor', 'get boots', 'get cloth', 'get coin', 'get dagger', 'get dumpling', 'get gold', 'get silver', 'get sword', 'get wineskin']
+OK   D  DIED_IN None: the room from p.cur (曲桥3), the whole list needed - all back, home
+     moves 63; log ['salvage: all of it back in 曲桥3; armor 46']
+OK   J  a stale DIED_IN (the hall) and a death elsewhere (p.cur): the room of the last walk, the whole list needed
+     log ['salvage: all of it back in 曲桥3; armor 46']
+OK   E  neither DIED_IN nor p.cur: logged, home without a walk
+     log ['salvage: the room of the death is not known - what we carried stays with the corpse']; armor 1; commands 10
+OK   F  no dagger and no coins before the fight: not needed, all back, home
+     log ['salvage: all of it back in 水烟阁正厅; armor 46']
+OK   G  the first `get all from corpse` refused as busy: asked again (a pause in between), all back
+     between the two asks ['i']; 14 s
+OK   H  a room that cannot be reached: logged, home all the same
+     log ['go_to: no route from 城隍庙 to 没有这个房间', 'salvage: cannot reach 没有这个房间 (in 城隍庙)']
+OK   I  salvage() where the corpse lies: no walk, `get all from corpse` right after the look; True
+     sent ['look', 'get all from corpse', 'i', 'wear cloth', 'wear boots', 'wear armor', 'i', 'look']
+ALL OK

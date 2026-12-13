@@ -1,0 +1,56 @@
+里程碑 R-death2：死亡：经验 174153
+记录时间（本机时钟）：2026-12-10 20:51:30
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：试剑甲（id: shiyana）
+
+> uptime
+东方故事Ⅱ已经执行了四天五小时四十八分三十一秒
+
+> 
+> hp
+▼ 【 鬼  魂 】封山剑派第十四代弟子 试剑甲(Shiyana)
+ 精：   3/   4 (  1%)  灵力：   0/   0 (+0)
+ 气：   3/   4 (  1%)  内力：  33/ 350 (+0)
+ 神：   3/   4 (  4%)  法力：   0/   0 (+0)
+ 食物：  10/  340      潜能： 75
+ 饮水：  81/  340      经验： 174153
+> 
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 出类拔萃 50/1
+  fonxanforce (fonxanforce)    - 马马虎虎 38/0
+  fonxansword (fonxansword)    - 深不可测 127/0
+  force (force)                - 半生不熟 23/0
+  liuh-ken (liuh-ken)          - 初学乍练 7/0
+  parry (parry)                - 登峰造极 82/0
+  spring-blade (spring-blade)  - 粗通皮毛 11/0
+  sword (sword)                - 出类拔萃 54/0
+  unarmed (unarmed)            - 半生不熟 27/0
+
+> 
+> save
+档案储存完毕。
+> 白无常搔了搔头，叹道：罢了罢了，你走吧。
+
+一股阴冷的浓雾突然出现，很快地包围了你。
+
+
+▲ 城隍庙
+  这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。
+  这里明显的出口是 west 和 south。
+  普通百姓 刷新员(Abc)
+  封山剑派第十四代弟子 试剑戊(Shijianwu)
+  封山剑派第十四代弟子 试剑乙(Shijianyi)
+  封山剑派第十四代弟子 试剑丁(Shijianding)
+  封山剑派第十四代弟子 试剑丙(Shijianbing)
+  功德箱(Denotation box)
+  一张桃符纸(Paper seal)
+  一张桃符纸(Paper seal)
+  庙祝(Keeper)
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：/home/user/project/mud_player/mud-migration-20261130/MUD-ES2/mudlib/data/user/s/shiyana.o
+副本：/home/user/project/mud_player/mud-migration-20261130/evidence/於兰天武/duel-lab/shiyana/train/save-snapshots/R-death2_20261210-205130_shiyana.o
+SHA-256：e6b2ca6b949061e30918878a92fc6bfb50f7c406128230be4a10edd4a591097a
+关键字段：{'combat_exp': 174153, 'potential': 75, 'learned_points': 0, 'bellicosity': 0, 'betrayer': 1, 'max_force': 350, 'force': 33, 'max_kee': 307, 'eff_kee': 4, 'kee': 3, 'sen': 3, 'gin': 3, 'water': 81, 'MKS': 751, 'score': 10, 'mud_age': 605374, 'age': 21, 'family': '(["enter_time":1795754550,"title":"弟子","privs":0,"master_id":"master swordsman","family_name":"封山剑派","master_name":"柳淳风","generation":14,])'}

@@ -1,0 +1,20 @@
+11:26:49 --- session start (test prey, 8 min): exp by save 96614
+11:27:01 gear: ['你身上带著下列这些东西(负重 42%)：', '  包子(Dumpling)', '  包子(Dumpling)', '□紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  六十五两银子(Silver)', '  一两黄金(Gold)', '  六十文钱(Coin)']
+11:27:01 gear: armor 46
+11:27:02 start: exp 96614 pot 80 kee 198/215 gin 200/200 sword 54 F 46 parry 52 | powers (226214, 97914, 221014) | 十九岁, bellicosity 749, 751 kills
+11:27:02 model (tx_duel.py, his inner strength 3000): exp 96614, 剑法 54, 封山剑法 46, 招架 52, 有效气上限 215, 内力上限 62 -> 胜 0.081 一场, 死 0.380 一场, 分出胜负的场次中我方 0.176
+11:27:41 prey: kee 129, food 37 - out to recover
+11:28:03 prey: kee 129, food 95 - out to recover
+11:28:43 prey: kee 132, food 92 - out to recover
+11:30:24 prey: kee 128, food 81 - out to recover
+11:30:37 prey: kee 133, food 79 - out to recover
+11:30:46 prey: kee 135, food 78 - out to recover
+11:31:36 prey: kee 132, food 74 - out to recover
+11:32:37 prey: kee 128, food 69 - out to recover
+11:32:56 prey: kee 139, food 67 - out to recover
+11:33:40 prey: kee 137, food 64 - out to recover
+11:34:46 prey: kee 111, food 57 - out to recover
+11:35:04 prey: 保镖: 12 fights, 4.8 min in the fight of 8.0, out 12 times, kee low 51 %, 0 practices, +90 exp (1125/h in the fight; time)
+11:35:04 prey test: 'time' (in 绮云镇街道2)
+11:35:19 snapshot R96704 训练暂停（在淳风武馆大厅）：经验 96704 exp=96704
+11:35:21 saved and quit (淳风武馆大厅)

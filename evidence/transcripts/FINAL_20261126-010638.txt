@@ -1,0 +1,59 @@
+里程碑 FINAL：目标达成：实战经验 10003（要求 10000）
+记录时间（本机时钟）：2026-11-26 01:06:38
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+> uptime
+东方故事Ⅱ已经执行了十七小时三十六分四十二秒
+
+> 
+> hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  61/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 7
+ 饮水：  63/  400      经验： 10003
+> 
+> skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 9/94
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 半生不熟 26/329
+□spring-blade (spring-blade)  - 马马虎虎 31/608
+  unarmed (unarmed)            - 初学乍练 7/48
+
+> 
+> i
+编译时段错误：/cmds/usr/inventory.c:32:1: warning: Unused local variable 'i'
+   32 | }
+      | ^
+
+你身上带著下列这些东西(负重 8%)：
+  牛皮酒袋(Wineskin)
+  单刀(Blade)
+  布衣(Cloth)
+  十两银子(Silver)
+  五文钱(Coin)
+  包子(Dumpling)
+  包子(Dumpling)
+□竹剑(Bamboo sword)
+  牛皮酒袋(Wineskin)
+□布衣(Cloth)
+> 
+> enable
+以下是你目前使用中的特殊技能。
+  刀法 (blade)        ： spring-blade          有效等级： 35
+  拳脚 (unarmed)      ： liuh-ken              有效等级：  8
+  招架 (parry)        ： spring-blade          有效等级： 44
+> 
+> save
+档案储存完毕。
+> 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\FINAL_20261126-010638_yunwuxin.o
+SHA-256：6b0ad2201045903c89cebdb2fc3deef5aee8b61793e1f5955ec5de4d22a72dcb
+关键字段：{'potential': 777, 'max_kee': 100, 'MKS': 1, 'combat_exp': 10003, 'score': 0, 'learned_points': 770, 'bellicosity': 1, 'age': 14, 'family': '(["enter_time":1795567802,"title":"弟子","privs":0,"master_id":"master guardman","family_name":"振远镖局","master_name":"陈剑秋","generation":2,])'}

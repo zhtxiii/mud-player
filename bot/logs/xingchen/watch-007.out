@@ -1,0 +1,8 @@
+RUN LOG SHOWS 'exit='
+19:15:42 snapshot F1119 训练暂停（在天井2）：经验 1119 exp=1119
+19:15:43 saved and quit (天井2)
+2026-11-27 19:15:43 supervisor: exit=0 after 771 s
+2026-11-27 19:15:43 supervisor: STOP file present - not relaunching
+2026-11-27 19:15:43 supervisor: exit=stopped
+2026-11-27 19:15:46 supervisor: launch 1
+

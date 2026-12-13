@@ -1,0 +1,89 @@
+--- tx_run.py
++++ tx_run.py (patch_shield1)
+@@ -3382,10 +3382,18 @@
+ 
++def shield_due(c, t_end):
++    """Whether the main loop asks for the shield trip at the start of a session (patch_shield1, 2026-12-11):
++    switched on (shield), the armor whole, the shield not on, more than half an hour of the session left,
++    and no trip that failed in the last six hours (R['shield_after'])."""
++    return bool(c['shield'] and PREY_ARMOR <= R['armor'] < SHIELD_ARMOR and t_end - time.time() > 1800
++                and time.time() >= R.get('shield_after', 0))
++
++
+ def shield_trip(p, sk, st, c, out, deadline):
+-    """The 牛皮盾 (patch_shield1, 2026-12-11): what is carried is only put on; otherwise it is bought at
+-    京师武器店 (340 wen: the shop of the helmet), put on, and we walk home.  A price is paid in the coins
+-    there are for its wen (feature/finance.c can_afford: the silver and the coins together for the part
+-    under a gold, the coins alone for the part under a silver) - when they are not enough, one silver is
+-    changed into coins at the bank (std/room/bank.c convert, any direction).  Returns 'worn', 'done',
+-    'poor' (the purse holds less than the price), 'lost' (no way), 'part' (not bought, or bought and not
+-    put on), 'stop'."""
++    """The 牛皮盾 (patch_shield1, 2026-12-11): worn already - nothing; carried and not on - put on; otherwise
++    bought at 京师武器店 (340 wen: the shop of the helmet), put on, and we walk home.  A price is paid in
++    the coins there are for its wen (feature/finance.c can_afford: the silver and the coins together for
++    the part under a gold, the coins alone for the part under a silver) - when they are not enough, one
++    silver is changed into coins at the bank (std/room/bank.c convert, any direction).  Returns 'worn',
++    'done', 'poor' (the purse holds less than the price), 'lost' (no way), 'part' (not bought, or not put
++    on), 'stop'."""
+     for a, d, b in CHAIN:
+@@ -3394,4 +3402,10 @@
+     room, seller, item, wear_id, name, price = SHIELD
+-    if any(name in l and l.strip().startswith('□') for l in ANSI.sub('', carried(p)).splitlines()):
++    have_text = ANSI.sub('', carried(p)).splitlines()
++    if any(name in l and l.strip().startswith('□') for l in have_text):
+         return 'worn'
++    if any(name in l for l in have_text):             # carried and not on: gear_up and salvage put it on - this is
++        r = ask(p, 'wear %s' % wear_id, 0.3, 1.5)      # for when that did not take
++        on = any(name in l and l.strip().startswith('□') for l in ANSI.sub('', carried(p)).splitlines())
++        log('shield trip: the %s carried put on again (%s)' % (name, ANSI.sub('', r).strip()[-40:]))
++        return 'worn' if on else 'part'
+     st = upkeep(p, st, c, HALL)
+@@ -3428,2 +3442,25 @@
+     return 'done' if on else 'part'
++
++
++def shield_at_start(p, sk, st, c, out, t_end):
++    """The main loop at the start of a session (patch_shield1): the shield trip when shield_due() says so.
++    A fault of this code does not end the session (it goes on without the shield), a trip that did not get
++    the shield is not asked for again for six hours, and what is worn is read anew whatever came of it.
++    The figures after it."""
++    if not shield_due(c, t_end):
++        return st, sk
++    try:
++        r = shield_trip(p, sk, st, c, out, time.time() + 1200)
++    except (ConnectionError, Dead):
++        raise
++    except Exception:
++        log('shield trip: %s' % traceback.format_exc().replace('\n', ' | '))
++        r = 'lost'
++    R['armor'] = 1 + sum(pts for name, pts in WORN if any(
++        name in l and l.strip().startswith('□') for l in carried(p).splitlines()))
++    if r not in ('done', 'worn'):
++        R['shield_after'] = time.time() + 6 * 3600
++    log('shield trip at the session start: %r; armor %d; in %s' % (r, R['armor'], p.room()))
++    save_state()
++    return T.sync(p), skills(p)
+ 
+@@ -4416,21 +4453,3 @@
+             sk = skills(p)
+-        # (patch_shield1, 2026-12-11) the 牛皮盾 once a session: when the armor is whole and the shield is not on.
+-        # A trip that did not get it is not asked for again for six hours (R['shield_after']).
+-        if c['shield'] and PREY_ARMOR <= R['armor'] < SHIELD_ARMOR and t_end - time.time() > 1800 \
+-                and time.time() >= R.get('shield_after', 0):
+-            try:
+-                r = shield_trip(p, sk, st, c, out, time.time() + 1200)
+-            except (ConnectionError, Dead):
+-                raise
+-            except Exception:                    # a fault of this code: the session goes on without the shield
+-                log('shield trip: %s' % traceback.format_exc().replace('\n', ' | '))
+-                r = 'lost'
+-            R['armor'] = 1 + sum(pts for name, pts in WORN if any(
+-                name in l and l.strip().startswith('□') for l in carried(p).splitlines()))
+-            if r not in ('done', 'worn'):
+-                R['shield_after'] = time.time() + 6 * 3600
+-            log('shield trip at the session start: %r; armor %d; in %s' % (r, R['armor'], p.room()))
+-            save_state()
+-            st = T.sync(p)
+-            sk = skills(p)
++        st, sk = shield_at_start(p, sk, st, c, out, t_end)   # the 牛皮盾 once a session (patch_shield1, 2026-12-11)
+         while time.time() < t_end and not stopped():

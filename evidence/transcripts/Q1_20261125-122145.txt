@@ -1,0 +1,54 @@
+里程碑 Q1：击杀福林酒楼汤掌柜取得银两，在兵器屋购得单刀（春风快意刀可用于攻击）
+记录时间（本机时钟）：2026-11-25 12:21:45
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+> uptime
+东方故事Ⅱ已经执行了四小时五十一分四十九秒
+
+> 兵器贩子突然间出了神，好象想起了他的往事
+> hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  80/  81 ( 81%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 5
+ 饮水：  73/  400      经验： 1478
+> 
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 1/2
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 14/19
+□spring-blade (spring-blade)  - 粗通皮毛 16/59
+  unarmed (unarmed)            - 初学乍练 7/47
+
+> 
+> i
+你身上带著下列这些东西(负重 8%)：
+  单刀(Blade)
+  布衣(Cloth)
+  十两银子(Silver)
+  五文钱(Coin)
+  牛皮酒袋(Wineskin)
+  包子(Dumpling)
+  包子(Dumpling)
+  竹剑(Bamboo sword)
+  牛皮酒袋(Wineskin)
+□布衣(Cloth)
+> 
+> enable
+以下是你目前使用中的特殊技能。
+  拳脚 (unarmed)      ： liuh-ken              有效等级：  8
+  招架 (parry)        ： spring-blade          有效等级： 23
+> 
+> save
+档案储存完毕。
+> 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\Q1_20261125-122145_yunwuxin.o
+SHA-256：66293a260e2fd680800965dcbf05859625c62af61a113b5ed2ca75a533738c24
+关键字段：{'potential': 165, 'max_kee': 100, 'MKS': 1, 'combat_exp': 1478, 'score': 0, 'learned_points': 160, 'bellicosity': 1, 'age': 14, 'family': '(["enter_time":1795567802,"title":"弟子","privs":0,"master_id":"master guardman","family_name":"振远镖局","master_name":"陈剑秋","generation":2,])'}

@@ -1,0 +1,71 @@
+def kill_bandits(p, sk, st, c, out, deadline, want=3):
+    """The bandits of 卧龙岗 with the sword in hand, the gold out of their corpses, and - while
+    fewer than `want` coins are had - a wait where they stand for the room's reset (every 400 ..
+    800 s: std/room.c reset makes two anew; they did not see us come in, so the fight is begun
+    again).  Returns the number of gold coins taken."""
+    v = BANDITS
+    living = re.compile(re.escape(v['name']) + r'\(')          # the listing names a living one 名字(Id)
+    if not go_to(p, v['room']):
+        return 0
+    was = p.rushing
+    p.rushing = True                      # they "attack" on sight (never a blow): no Danger
+    gold = 0
+    try:
+        t_look = 0.0
+        while gold < want and time.time() < deadline and not stopped():
+            if not p.alive():
+                raise ConnectionError('closed')
+            t = time.time()
+            if t - t_look < BANDIT_LOOK:
+                time.sleep(min(5.0, max(0.5, BANDIT_LOOK - (t - t_look))))
+                continue
+            t_look = time.time()
+            n = len(living.findall(ask(p, 'look', 0.3, 2.0)))
+            if n == 0:                    # none here just now: the room makes two anew at its reset
+                continue
+            log('armor: %d %s in %s' % (n, v['name'], v['room']))
+            if not T.sword_stance(p, sk, force=True):
+                break
+            st = hp(p)
+            T.kee_now(st)
+            eff = st['kee'][1]
+            ask(p, 'kill %s' % v['id'], 0.3, 2.0)
+            t0 = t_fight = time.time()
+            done = False
+            while time.time() < min(deadline, t0 + 240) and not stopped():
+                if not p.alive():
+                    raise ConnectionError('closed')
+                w = watch(EV.drain(0.2, 0.5))          # '你死了' raises in watch; a bandit's end is not ours
+                if w in ('down', 'fled', 'dead'):
+                    log('armor: %s while fighting the bandits' % w)
+                    break
+                t = time.time()
+                if t - t_fight >= 3:
+                    t_fight = t
+                    st = hp(p)
+                    T.kee_now(st)
+                    if st['kee'][0] < 0.45 * eff:
+                        log('armor: kee %d - leaving the bandits' % st['kee'][0])
+                        break
+                    if not living.search(ask(p, 'look', 0.2, 1.0)):     # none left on its feet
+                        done = True
+                        break
+                    if '加油' not in ask(p, 'fight %s' % v['id'], 0.1, 0.5):   # it is not fighting us
+                        ask(p, 'kill %s' % v['id'], 0.2, 1.0)               # (made anew: no greeting)
+            if not done:
+                break
+            time.sleep(1.0)
+            got = 0
+            for i in range(1, n + 1):     # the corpses are corpse, corpse 2 ..; with one alone it is "corpse"
+                r = ask(p, 'get gold from corpse %d' % i if n > 1 else 'get gold from corpse', 0.15, 0.8)
+                got += 1 if ('黄金' in r or 'Gold' in r) else 0
+            gold += got
+            log('armor: %d gold out of %d corpses' % (got, n))
+            if got == 0:
+                break
+    finally:
+        p.rushing = was
+        T.shield_stance(p, sk)
+    return gold
+
+

@@ -1,0 +1,6 @@
+#/obj/user.c
+dbase (["sen":100,"title":"振远镖局第二代弟子","gift_tag":1,"water":0,"channels":({"chat",}),"per":30,"birthday":1795742914,"default_actions":,"class":"guardman","race":"人类","env":(["wimpy":25,]),"kee":7,"startroom":"/u/cloud/biaoju","gender":"男性","con":30,"max_gin":100,"cor":30,"potential":129,"spi":30,"max_kee":100,"name":"顾星尘","mud_age":9342,"int":30,"eff_gin":100,"id":"xingchen","actions":,"combat_exp":763,"cps":30,"score":0,"food":0,"learned_points":115,"kar":30,"eff_sen":100,"age":14,"eff_kee":100,"str":30,"family":(["enter_time":1795742948,"title":"弟子","privs":0,"master_id":"master guardman","family_name":"振远镖局","master_name":"陈剑秋","generation":2,]),"max_sen":100,"gin":100,])
+skills (["spring-blade":12,"parry":14,])
+learned (["spring-blade":134,"parry":1,])
+skill_map (["parry":"spring-blade",])
+autoload ({"/obj/money/coin:4",})

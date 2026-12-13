@@ -1,0 +1,1387 @@
+人灵「区冥」     d/latemoon/upstar/npc/statue.c exp=50000000 cor=20  cps=20 str=20 A=51125000 dp=51125000 pp=25000000 lv=(150, 150, 0) att="friendly" wpn=-
+           skills=unarmed100,dodge100,tenderzhi100,iceforce100,stormdance100,force100 map=dodge>stormdance,force>iceforce,unarmed>tenderzhi own_accept=- combat_chat=0 rooms=佛堂 x1
+凤凰         d/latemoon/room/npc/fireangel.c exp=50000000 cor=20  cps=20 str=20 A=51125000 dp=51125000 pp=25000000 lv=(150, 150, 0) att="friendly" wpn=-
+           skills=unarmed100,dodge100,tenderzhi100,iceforce100,stormdance100,force100 map=dodge>stormdance,force>iceforce,unarmed>tenderzhi own_accept=- combat_chat=0 rooms=小花池 x1
+测试用的小孩 - 不准杀!!!! d/green/npc/kid5.c           exp=99999999 cor=20  cps=20 str=20 A=49999999 dp=49999999 pp=49999999 lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+安妮儿        d/latemoon/room/npc/annihi.c exp=5000000  cor=20  cps=20 str=20 A=6125000  dp=6125000  pp=6125000  lv=(150, 150, 150) att="peaceful" wpn=sword/27/紫玉宝剑
+           skills=unarmed100,dodge100,force100,parry100,pyrobat-steps100,snowshade-force100,snowshade-sword100,sword100 map=dodge>pyrobat-steps,force>snowshade-force,parry>snowshade-sword,sword>snowshade-sword own_accept=- combat_chat=0 rooms=西厢房 x1
+程不平        d/choyin/npc/judgeman.c      exp=5000000  cor=25  cps=20 str=22 A=5041666  dp=6125000  pp=5041666  lv=(50, 150, 50) att="friendly" wpn=-
+           skills=unarmed100,literate100,parry100,dodge100,pyrobat-steps100,force100,spells100,buddhism90 map=dodge>pyrobat-steps own_accept=y combat_chat=0 rooms=大堂 x1(未通)
+瑷伦         d/latemoon/room/npc/elon.c   exp=3000000  cor=20  cps=20 str=21 A=5871708  dp=5871708  pp=3072000  lv=(205, 205, 60) att="peaceful" wpn=whip/1/皮鞭
+           skills=unarmed150,dodge150,force150,whip150,throwing150,iceforce130,stormdance130,tenderzhi130,snowwhip130,sword120,parry120 map=dodge>stormdance,force>iceforce,unarmed>tenderzhi,whip>snowwhip own_accept=- combat_chat=0 rooms=东厢房 x1
+逍遥子        daemon/class/ninja/master.c  exp=2000000  cor=30  cps=20 str=27 A=4471625  dp=5796875  pp=2072000  lv=(195, 225, 60) att=-         wpn=-
+           skills=unarmed150,dodge150,force150,literate150,linbo-steps150,parry120,wu-shun120,ts-fist120,sword100 map=dodge>linbo-steps,force>wu-shun,unarmed>ts-fist own_accept=- combat_chat=60! rooms=
+媒婆         u/cloud/npc/mei_po.c         exp=10000    cor=20  cps=20 str=20 A=1135000  dp=5218333  pp=5000     lv=(150, 250, 0) att="friendly" wpn=-
+           skills=dodge500,unarmed300,literate70 map= own_accept=- combat_chat=0 rooms=红娘庄 x1
+芙云         d/latemoon/npc/fuyun.c       exp=5000000  cor=20  cps=20 str=20 A=5000333  dp=5041666  pp=2500000  lv=(10, 50, 0) att="friendly" wpn=-
+           skills=dodge100,spring-blade100,blade100,force100,unarmed20 map=blade>spring-blade own_accept=- combat_chat=0 rooms=
+阮欣郁        d/latemoon/npc/shinyu.c      exp=5000000  cor=20  cps=20 str=20 A=5000333  dp=5041666  pp=2500000  lv=(10, 50, 0) att="friendly" wpn=-
+           skills=dodge100,spring-blade100,blade100,force100,unarmed20 map=blade>spring-blade own_accept=- combat_chat=0 rooms=
+天龙         d/latemoon/room/npc/tenlon.c exp=5000000  cor=20  cps=20 str=20 A=5000333  dp=5041666  pp=2500000  lv=(10, 50, 0) att="friendly" wpn=-
+           skills=dodge100,spring-blade100,blade100,force100,unarmed20 map=blade>spring-blade own_accept=- combat_chat=0 rooms=
+凤姐         d/latemoon/room/npc/fong.c   exp=5000000  cor=20  cps=20 str=20 A=5041666  dp=5041666  pp=2500000  lv=(50, 50, 0) att="peaceful" wpn=-
+           skills=unarmed100,dodge100,force100 map= own_accept=- combat_chat=0 rooms=
+阮欣郁        d/latemoon/room/npc/shinyu.c exp=5000000  cor=20  cps=20 str=20 A=5000333  dp=5041666  pp=2500000  lv=(10, 50, 0) att="friendly" wpn=-
+           skills=dodge100,spring-blade100,blade100,force100,unarmed20 map=blade>spring-blade own_accept=- combat_chat=0 rooms=沐浴更衣室 x1
+娟姐         d/latemoon/room/npc/jane.c   exp=5000000  cor=20  cps=20 str=20 A=5041666  dp=5041666  pp=2500000  lv=(50, 50, 0) att="peaceful" wpn=-
+           skills=unarmed100,dodge100,force100 map= own_accept=- combat_chat=0 rooms=
+紫衣童子       d/choyin/npc/lboy.c          exp=1200000  cor=20  cps=20 str=20 A=1340625  dp=4996875  pp=600000   lv=(75, 225, 0) att="friendly" wpn=-
+           skills=dodge150,unarmed150,mysterrier150,force15 map=dodge>mysterrier own_accept=- combat_chat=10! rooms=云台 x2(未通)
+审判官        d/wiz/npc/judge.c            exp=9000000  cor=100 cps=20 str=100 A=4500000  dp=4500000  pp=4500000  lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=法院 x1(未通)
+龙若法王       d/green/npc/master.c         exp=3000000  cor=23  cps=30 str=21 A=3021333  dp=3041666  pp=3041666  lv=(40, 50, 50) att="peaceful" wpn=-
+           skills=spells150,magic150,literate120,jingang-staff120,wu-shun120,force100,parry100,dodge100,perception100,staff100,tao-mystery100,magic-array100,unarmed80 map=force>wu-shun,staff>jingang-staff own_accept=- combat_chat=0 rooms=
+带刀侍卫       d/choyin/npc/magistra.c      exp=1000000  cor=28  cps=18 str=45 A=4087000  dp=2944000  pp=1021333  lv=(210, 180, 40) att="heroism" wpn=blade/37/乌檀木刀
+           skills=shortsong-blade150,blade120,dodge120,fall-steps120,parry80 map=blade>shortsong-blade,dodge>fall-steps own_accept=- combat_chat=0 rooms=县府衙门 x2; 县衙内院 x4(未通); 大堂 x2(未通)
+骆云舟        daemon/class/scholar/master.c exp=1000000  cor=30  cps=30 str=26 A=2125000  dp=2637666  pp=2016208  lv=(150, 170, 145) att="peaceful" wpn=sword/75/?
+           skills=literate150,mysterrier120,dodge100,move100,music100,sword100,mystforce100,mystsword100,parry90,force80,perception80,instruments70,unarmed60 map=dodge>mysterrier,force>mystforce,move>mysterrier,parry>mystsword,sword>mystsword own_accept=- combat_chat=30! rooms=
+朱鸿雪        u/cloud/npc/god.c            exp=1000000  cor=30  cps=30 str=26000 A=2125000  dp=2125000  pp=500000   lv=(150, 150, 0) att="peaceful" wpn=sword/27/紫玉宝剑
+           skills=unarmed100,dodge100,force100,pyrobat-steps100,snowshade-force100,snowshade-sword100,sword100 map=dodge>pyrobat-steps,force>snowshade-force,sword>snowshade-sword own_accept=y combat_chat=0 rooms=场院前厅 x1
+朱鸿雪        u/cloud/npc/goddd.c          exp=1000000  cor=30  cps=30 str=26000 A=2125000  dp=2125000  pp=500000   lv=(150, 150, 0) att="peaceful" wpn=sword/27/紫玉宝剑
+           skills=unarmed100,dodge100,force100,pyrobat-steps100,snowshade-force100,snowshade-sword100,sword100 map=dodge>pyrobat-steps,force>snowshade-force,sword>snowshade-sword own_accept=y combat_chat=0 rooms=
+潘军禅        daemon/class/fighter/executioner.c exp=1000000  cor=30  cps=30 str=30 A=2125000  dp=2125000  pp=1041666  lv=(150, 150, 50) att="friendly" wpn=sword/80/?
+           skills=force100,unarmed100,sword100,parry100,dodge100,celestial100,celestrike100,pyrobat-steps100,six-chaos-sword100 map=dodge>pyrobat-steps,force>celestial,sword>six-chaos-sword,unarmed>celestrike own_accept=- combat_chat=90! rooms=水烟阁正厅 x1(未通)
+蓝止萍        daemon/class/dancer/master.c exp=1000000  cor=20  cps=30 str=21 A=1914666  dp=2125000  pp=1014291  lv=(140, 150, 35) att="peaceful" wpn=whip/53/?
+           skills=throwing100,dodge100,literate100,perception100,whip100,stormdance100,tenderzhi100,iceforce100,snowwhip90,sword70,parry70,unarmed40,force30 map=dodge>stormdance,force>iceforce,unarmed>tenderzhi,whip>snowwhip own_accept=- combat_chat=60! rooms=
+绝尘子        daemon/class/juechen/master.c exp=2000000  cor=24  cps=27 str=21 A=3125000  dp=2041666  pp=2072000  lv=(150, 50, 60) att=-         wpn=staff/78/?
+           skills=magic150,spells150,force120,parry120,literate120,tao-mystery120,juechen-force120,magic-array120,dodge100,sword100,staff100,perception100,jingang-staff100,unarmed80 map=force>juechen-force,spells>magic-array,staff>jingang-staff own_accept=- combat_chat=40! rooms=
+柳淳风        daemon/class/swordsman/master.c exp=1000000  cor=30  cps=27 str=27 A=4796875  dp=1914666  pp=4087000  lv=(225, 140, 210) att=-         wpn=sword/58/玄苏剑
+           skills=sword150,fonxansword150,parry120,chaos-steps100,spider-array85,dodge80,literate60,fonxanforce60,liuh-ken60,unarmed40,force40 map=dodge>chaos-steps,parry>fonxansword,sword>fonxansword,unarmed>liuh-ken own_accept=- combat_chat=60! rooms=
+於兰天武       d/latemoon/room/npc/aaa.c    exp=1000000  cor=30  cps=30 str=30 A=2125000  dp=1732333  pp=1041666  lv=(150, 130, 50) att="peaceful" wpn=-
+           skills=force100,unarmed100,parry100,celestial100,celestrike100,pyrobat-steps90,sword80,blade80,dodge80,spring-blade80,throwing50 map=blade>spring-blade,dodge>pyrobat-steps,force>celestial,unarmed>celestrike own_accept=- combat_chat=80! rooms=
+於兰天武       daemon/class/fighter/champion.c exp=1000000  cor=30  cps=30 str=30 A=1576000  dp=1732333  pp=1041666  lv=(120, 130, 50) att="peaceful" wpn=blade/96/?
+           skills=force100,unarmed100,parry100,celestial100,celestrike100,pyrobat-steps90,sword80,blade80,dodge80,spring-blade80,throwing50 map=blade>spring-blade,dodge>pyrobat-steps,force>celestial,unarmed>celestrike own_accept=- combat_chat=80! rooms=水烟阁正厅 x1(未通)
+老板娘        d/city/npc/clother.c         exp=300000   cor=20  cps=20 str=20 A=1665333  dp=1665333  pp=150000   lv=(160, 160, 0) att="friendly" wpn=sword/45/?
+           skills=dodge120,sword120,force120,fonxanforce100,fonxansword100,chaos-steps100 map=dodge>chaos-steps,force>fonxanforce,sword>fonxansword own_accept=- combat_chat=0 rooms=四喜绸缎庄 x1(未通)
+陈天星        d/city/npc/chen.c            exp=1000000  cor=27  cps=29 str=38 A=4796875  dp=1443666  pp=3666666  lv=(225, 110, 200) att="peaceful" wpn=blade/35/?
+           skills=blade150,spring-blade150,force100,unarmed100,parry100,dodge80,celestial80,celestrike80,pyrobat-steps70 map=blade>spring-blade,dodge>pyrobat-steps,force>celestial,parry>spring-blade,unarmed>celestrike own_accept=- combat_chat=0 rooms=振远总局 x1(未通)
+故事         d/wiz/npc/chpn.c             exp=200000   cor=30  cps=30 str=22 A=533333   dp=1325000  pp=241666   lv=(100, 150, 50) att="friendly" wpn=sword/25/长剑
+           skills=unarmed100,parry100,dodge100,force100,celestrike100,celestial100,fonxansword100,six-chaos-sword100,chaos-steps100,spells100,necromancy100 map=dodge>chaos-steps,force>celestial,spells>necromancy,sword>fonxansword,unarmed>celestrike own_accept=y combat_chat=40! rooms=巫师会客室 x1
+安惜迩        d/snow/npc/annihir.c         exp=200000   cor=30  cps=30 str=22 A=533333   dp=1325000  pp=241666   lv=(100, 150, 50) att="friendly" wpn=sword/25/长剑
+           skills=unarmed100,parry100,dodge100,force100,celestrike100,celestial100,fonxansword100,six-chaos-sword100,chaos-steps100,spells100,necromancy100 map=dodge>chaos-steps,force>celestial,spells>necromancy,sword>fonxansword,unarmed>celestrike own_accept=y combat_chat=40! rooms=安记钱庄 x1
+黑你没商量      d/city/npc/microsof.c        exp=100000   cor=25  cps=25 str=22 A=433333   dp=1225000  pp=141666   lv=(100, 150, 50) att="friendly" wpn=sword/25/长剑
+           skills=unarmed100,parry100,dodge100,force100,celestrike100,celestial100,fonxansword100,six-chaos-sword100,chaos-steps100,spells100,necromancy100 map=dodge>chaos-steps,force>celestial,spells>necromancy,sword>fonxansword,unarmed>celestrike own_accept=y combat_chat=40! rooms=旺金钱庄 x1(未通)
+萧辟尘        daemon/class/fighter/master.c exp=1000000  cor=30  cps=30 str=26 A=2125000  dp=1170666  pp=1443666  lv=(150, 80, 110) att="peaceful" wpn=-
+           skills=unarmed100,force100,celestial100,celestrike100,perception80,six-chaos-sword80,sword60,parry60,dodge60,literate60,stormdance50,pyrobat-steps50,blade40,throwing40 map=dodge>pyrobat-steps,force>celestial,move>pyrobat-steps,parry>six-chaos-sword,sword>six-chaos-sword,unarmed>celestrike own_accept=- combat_chat=80! rooms=水烟阁正厅 x1(未通)
+严廷殷        d/canyon/npc/general.c       exp=900000   cor=20  cps=20 str=29 A=1551041  dp=1143000  pp=1343666  lv=(125, 90, 110) att="peaceful" wpn=sword/65/?
+           skills=six-chaos-sword85,celestrike85,sword80,force80,celestial80,unarmed80,dodge60,pyrobat-steps60,parry50 map=dodge>pyrobat-steps,force>celestial,parry>six-chaos-sword,sword>six-chaos-sword,unarmed>celestrike own_accept=- combat_chat=80! rooms=将军营帐 x1(未通)
+仙鹤         d/choyin/npc/crane.c         exp=1000000  cor=20  cps=20 str=20 A=500000   dp=1140625  pp=1000041  lv=(0, 75, 5) att="peaceful" wpn=-
+           skills=dodge150,move150,parry10 map= own_accept=- combat_chat=0 rooms=树冠 x4(未通)
+店小二        d/snow/npc/waiter.c          exp=10000    cor=20  cps=20 str=20 A=5000     dp=1135000  pp=5000     lv=(0, 150, 0) att="friendly" wpn=-
+           skills=dodge300 map= own_accept=- combat_chat=0 rooms=饮风客栈 x1
+张百万        u/cloud/npc/millinare.c      exp=10000    cor=20  cps=20 str=20 A=343333   dp=1135000  pp=5000     lv=(100, 150, 0) att="friendly" wpn=-
+           skills=dodge300,unarmed200,literate70 map= own_accept=- combat_chat=0 rooms=张百万家 x1
+陆得财        daemon/class/beggar/master.c exp=1000000  cor=30  cps=30 str=30 A=1914666  dp=1041666  pp=1009000  lv=(140, 50, 30) att="peaceful" wpn=-
+           skills=force100,dodge100,spicyclaw100,serpentforce100,staff90,unarmed80,perception80,blade70,throwing60,parry60,stealing40 map=force>serpentforce,unarmed>spicyclaw own_accept=- combat_chat=0 rooms=
+金□         daemon/class/assassin/master.c exp=1000000  cor=20  cps=20 str=26 A=1914666  dp=1041666  pp=1009000  lv=(140, 50, 30) att="peaceful" wpn=-
+           skills=force100,dodge100,spicyclaw100,serpentforce100,staff90,unarmed80,perception80,blade70,throwing60,parry60,stealing40 map=force>serpentforce,unarmed>spicyclaw own_accept=- combat_chat=0 rooms=
+早川直义       daemon/class/ronin/master.c  exp=1000000  cor=20  cps=20 str=26 A=1001125  dp=1014291  pp=1041666  lv=(15, 35, 50) att="peaceful" wpn=-
+           skills=sword100,parry100,dodge70,throwing60,force60,staff50,unarmed30 map= own_accept=- combat_chat=0 rooms=
+陈剑秋        u/cloud/npc/b_header.c       exp=1000000  cor=27  cps=25 str=28 A=2637666  dp=1009000  pp=1041666  lv=(170, 30, 50) att=-         wpn=blade/40/霜月刀
+           skills=spring-blade120,parry100,blade100,unarmed60,dodge60,literate40,force20 map=blade>spring-blade own_accept=- combat_chat=0 rooms=镖局 x1
+林忌         daemon/class/taoist/taolord.c exp=1000000  cor=20  cps=30 str=20 A=1002666  dp=1002666  pp=1002666  lv=(20, 20, 20) att=-         wpn=sword/44/?
+           skills=spells100,scratching100,taoism100,necromancy100,literate70,gouyee60,magic40,sword40,parry40,dodge40,force30,unarmed30 map=spells>necromancy own_accept=- combat_chat=30! rooms=
+龙若法王       daemon/class/lama/master.c   exp=1000000  cor=20  cps=30 str=17 A=1021333  dp=1001125  pp=1651041  lv=(40, 15, 125) att="peaceful" wpn=-
+           skills=staff100,force100,chanting100,magic100,cloudstaff100,lotusforce100,buddhism100,essencemagic100,unarmed80,literate60,parry50,dodge30 map=force>lotusforce,magic>essencemagic,parry>cloudstaff,staff>cloudstaff own_accept=- combat_chat=0 rooms=
+玄智和尚       daemon/class/bonze/master.c  exp=1000000  cor=20  cps=30 str=17 A=2125000  dp=1001125  pp=1651041  lv=(150, 15, 125) att="peaceful" wpn=staff/93/?
+           skills=staff100,force100,chanting100,magic100,cloudstaff100,lotusforce100,buddhism100,essencemagic100,unarmed80,literate60,parry50,dodge30 map=force>lotusforce,magic>essencemagic,parry>cloudstaff,staff>cloudstaff own_accept=y combat_chat=0 rooms=
+刘老农        d/village/npc/oldliu.c       exp=10000    cor=20  cps=20 str=27 A=3806875  dp=924666   pp=82000    lv=(225, 140, 60) att="peaceful" wpn=sword/70/?
+           skills=sword150,six-chaos-sword150,dodge120,parry120,unarmed100,pyrobat-steps80,liuh-ken70 map=dodge>pyrobat-steps,sword>six-chaos-sword,unarmed>liuh-ken own_accept=y combat_chat=0! rooms=刘家小房2 x1(未通)
+刘老农        d/chuenyu/npc/oldliu.c       exp=10000    cor=20  cps=20 str=27 A=3806875  dp=924666   pp=82000    lv=(225, 140, 60) att="peaceful" wpn=sword/70/?
+           skills=sword150,six-chaos-sword150,dodge120,parry120,unarmed100,pyrobat-steps80,liuh-ken70 map=dodge>pyrobat-steps,sword>six-chaos-sword,unarmed>liuh-ken own_accept=y combat_chat=0! rooms=刘家小房 x1(未通)
+无名老妇       d/latemoon/room/npc/old.c    exp=500000   cor=26  cps=26 str=20 A=572000   dp=885875   pp=250000   lv=(60, 105, 0) att="peaceful" wpn=whip/23/拂柳鞭
+           skills=dodge70,stormdance70,tenderzhi70,snowwhip60 map=dodge>stormdance,unarmed>tenderzhi,whip>snowwhip own_accept=- combat_chat=0 rooms=内书房 x1
+南危水        d/waterfog/npc/elder5.c      exp=800000   cor=30  cps=30 str=25 A=1925000  dp=836864   pp=1714666  lv=(150, 48, 140) att="peaceful" wpn=sword/74/焦殇剑
+           skills=force100,sword100,celestial100,fonxansword100,unarmed95,dodge95,celestrike90,parry80 map=force>celestial,parry>fonxansword,sword>fonxansword,unarmed>celestrike own_accept=- combat_chat=90! rooms=聆啸厅 x1
+水烟阁红衣武士    d/waterfog/npc/elite_guard.c exp=100000   cor=27  cps=27 str=28 A=751041   dp=676000   pp=121333   lv=(125, 120, 40) att="peaceful" wpn=-
+           skills=unarmed90,force80,parry80,dodge80,celestial80,celestrike80,pyrobat-steps80 map=dodge>pyrobat-steps,force>celestial,unarmed>celestrike own_accept=y combat_chat=40! rooms=西侧厅 x2; 东侧厅2 x2
+信鸽         d/chuenyu/npc/pigeon.c       exp=0        cor=20  cps=20 str=20 A=0        dp=651041   pp=0        lv=(0, 125, 0) att=-         wpn=-
+           skills=dodge250 map= own_accept=- combat_chat=0 rooms=阳台 x2(未通)
+蝴蝶         d/chuenyu/npc/fly.c          exp=0        cor=20  cps=20 str=20 A=0        dp=651041   pp=0        lv=(0, 125, 0) att=-         wpn=-
+           skills=dodge250 map= own_accept=- combat_chat=0 rooms=翠绿的小草坪 x2(未通)
+李信         d/canyon/npc/vice_general.c  exp=400000   cor=20  cps=20 str=27 A=843666   dp=643000   pp=733333   lv=(110, 90, 100) att="peaceful" wpn=sword/25/长剑
+           skills=force80,celestial80,six-chaos-sword75,celestrike75,sword70,unarmed70,dodge60,pyrobat-steps60,parry50 map=dodge>pyrobat-steps,force>celestial,parry>six-chaos-sword,sword>six-chaos-sword,unarmed>celestrike own_accept=- combat_chat=80! rooms=副将营帐 x1(未通)
+庾子建        d/city/shangshu/npc/shangshu.c exp=400000   cor=20  cps=20 str=27 A=1314666  dp=643000   pp=1132333  lv=(140, 90, 130) att="peaceful" wpn=blade/25/单刀
+           skills=shortsong-blade105,force80,wu-shun80,blade70,dodge60,fall-steps60,parry50 map=blade>shortsong-blade,dodge>fall-steps,force>wu-shun,parry>shortsong-blade own_accept=- combat_chat=0 rooms=尚书府客厅 x1(未通)
+淳于怀太       d/chuenyu/npc/chuenyu.c      exp=10000    cor=20  cps=20 str=27 A=295791   dp=586000   pp=11125    lv=(95, 120, 15) att="killer"  wpn=whip/15/蛇鳞皮鞭
+           skills=pyrobat-steps100,snowwhip80,unarmed60,dodge40,whip30,parry30,liuh-ken20 map=dodge>pyrobat-steps,unarmed>liuh-ken,whip>snowwhip own_accept=- combat_chat=0 rooms=刑房3 x1(未通)
+衙役         d/choyin/npc/judge_gu.c      exp=8000     cor=18  cps=21 str=18 A=341333   dp=584000   pp=4000     lv=(100, 120, 0) att="heroism" wpn=-
+           skills=dodge80,liuh-ken80,fall-steps80,staff40,unarmed40 map=dodge>fall-steps,unarmed>liuh-ken own_accept=- combat_chat=15! rooms=县府衙门 x4
+花匠         d/city/shangshu/npc/gardener.c exp=500000   cor=23  cps=28 str=25 A=943666   dp=502666   pp=943666   lv=(110, 20, 110) att="peaceful" wpn=sword/25/长剑
+           skills=literate100,spells90,scratching90,taoism90,necromancy90,gouyee60,magic40,sword40,parry40,dodge40,force30,unarmed30 map=force>gouyee,parry>scratching,spells>necromancy,sword>scratching own_accept=- combat_chat=80! rooms=花园 x1(未通)
+天邪虎        d/waterfog/npc/celes_tiger.c exp=1000000  cor=40  cps=20 str=110 A=500000   dp=500000   pp=500000   lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=水烟阁半山亭 x1
+白鳞冰龙       d/village/npc/dragon.c       exp=1000000  cor=200 cps=30 str=40 A=500000   dp=500000   pp=500000   lv=(0, 0, 0) att="aggressive" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=水下岩洞 x6(未通)
+五爪金龙       obj/example/dragon.c         exp=1000000  cor=150 cps=100 str=170 A=500000   dp=500000   pp=500000   lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+邢千慧        d/latemoon/upstar/npc/huei.c exp=250000   cor=20  cps=20 str=20 A=535791   dp=454708   pp=125000   lv=(95, 85, 0) att=-         wpn=-
+           skills=dodge70,tenderzhi70,unarmed50,stormdance50,force50 map=dodge>stormdance,unarmed>tenderzhi own_accept=- combat_chat=0 rooms=缀芳阁 x1
+保镖         u/cloud/npc/room_gua.c       exp=10000    cor=56  cps=20 str=29 A=343333   dp=453666   pp=124333   lv=(100, 110, 70) att="heroism" wpn=-
+           skills=dodge220,unarmed200,parry140 map= own_accept=- combat_chat=0 rooms=张百万家2 x5
+蓝筱薇        d/latemoon/npc/shaowei.c     exp=200000   cor=20  cps=20 str=20 A=214291   dp=443000   pp=100000   lv=(35, 90, 0) att=-         wpn=sword/7/玉竹剑
+           skills=dodge80,unarmed70,force70,sword70,stormdance50 map=dodge>stormdance own_accept=- combat_chat=0 rooms=内厅3 x1
+昭蓉         d/latemoon/npc/zauron.c      exp=200000   cor=20  cps=20 str=20 A=214291   dp=443000   pp=100000   lv=(35, 90, 0) att=-         wpn=sword/7/玉竹剑
+           skills=dodge80,unarmed70,force70,sword70,stormdance50 map=dodge>stormdance own_accept=- combat_chat=0 rooms=内厅2 x1
+莫欣芳        d/latemoon/upstar/npc/shinfun.c exp=200000   cor=20  cps=20 str=20 A=485791   dp=404708   pp=100000   lv=(95, 85, 0) att=-         wpn=-
+           skills=dodge70,tenderzhi70,unarmed50,stormdance50,force50 map=dodge>stormdance,unarmed>tenderzhi own_accept=- combat_chat=0 rooms=翠湘阁 x1
+陈坚石        d/waterfog/npc/elder6.c      exp=360000   cor=23  cps=23 str=25 A=401666   dp=396864   pp=381333   lv=(50, 48, 40) att="peaceful" wpn=staff/54/黑铁杖
+           skills=force100,staff100,unarmed95,dodge95,celestial90,parry80,celestrike80 map=force>celestial,unarmed>celestrike own_accept=- combat_chat=90! rooms=聆啸厅 x1
+蚂蚁         d/chuenyu/npc/ant.c          exp=0        cor=20  cps=20 str=20 A=0        dp=333333   pp=0        lv=(0, 100, 0) att=-         wpn=-
+           skills=dodge200 map= own_accept=- combat_chat=0 rooms=翠绿的小草坪 x2(未通)
+庾清尘        d/city/shangshu/npc/qing_chen.c exp=70000    cor=20  cps=20 str=20 A=240666   dp=313000   pp=240666   lv=(80, 90, 80) att="peaceful" wpn=sword/25/长剑
+           skills=literate90,spells70,scratching60,dodge60,stormdance60,gouyee60,necromancy60,force50,sword40,parry40,magic30 map=dodge>stormdance,force>gouyee,parry>scratching,spells>necromancy,sword>scratching own_accept=- combat_chat=50! rooms=内宅 x1(未通)
+曲馥琪        d/latemoon/room/npc/fochin.c exp=99000    cor=20  cps=20 str=20 A=384791   dp=303708   pp=49500    lv=(95, 85, 0) att=-         wpn=-
+           skills=dodge70,tenderzhi70,unarmed50,stormdance50,force50 map=dodge>stormdance,unarmed>tenderzhi own_accept=- combat_chat=0 rooms=厨房5 x1
+赫造基        d/canyon/npc/adviser.c       exp=300000   cor=20  cps=20 str=20 A=302666   dp=302666   pp=301944   lv=(20, 20, 18) att="peaceful" wpn=sword/20/铁扇剑
+           skills=spells80,necromancy70,literate60,magic60,taoism60,gouyee50,sword40,dodge40,parry35,unarmed30,force25 map=force>gouyee,magic>taoism,spells>necromancy own_accept=- combat_chat=80! rooms=将军营帐 x1(未通)
+李掌柜        d/city/npc/shoer.c           exp=220000   cor=20  cps=20 str=20 A=292000   dp=292000   pp=110000   lv=(60, 60, 0) att="friendly" wpn=sword/45/?
+           skills=unarmed150,dodge120,sword120 map= own_accept=- combat_chat=0 rooms=李记鞋店 x1(未通)
+颜违         d/waterfog/npc/elder7.c      exp=270000   cor=23  cps=23 str=25 A=846000   dp=288290   pp=291333   lv=(120, 38, 40) att="peaceful" wpn=-
+           skills=force100,celestial90,unarmed80,parry80,celestrike80,dodge75 map=force>celestial,unarmed>celestrike own_accept=- combat_chat=60! rooms=聆啸厅 x1
+柳绘心        d/snow/npc/girl.c            exp=1000     cor=24  cps=11 str=16 A=56458    dp=286791   pp=73000    lv=(55, 95, 60) att="friendly" wpn=sword/16/细剑
+           skills=literate70,chaos-steps70,dodge50,parry40,fonxanforce40,fonxansword40,liuh-ken40,sword30,force30,unarmed20 map=dodge>chaos-steps,parry>fonxansword,sword>fonxansword,unarmed>liuh-ken own_accept=y combat_chat=25! rooms=书房 x1
+常老大        d/oldpine/npc/bandit_commander.c exp=260000   cor=20  cps=20 str=20 A=301666   dp=274291   pp=301666   lv=(50, 35, 50) att="aggressive" wpn=blade/45/鬼头刀
+           skills=blade100,parry100,dodge70,force60 map= own_accept=- combat_chat=0 rooms=老松寨 x1(未通)
+武官         d/choyin/npc/sergeant.c      exp=250000   cor=28  cps=28 str=28 A=268290   dp=264291   pp=264291   lv=(38, 35, 35) att=-         wpn=sword/25/长剑
+           skills=sword75,dodge70,parry70,unarmed60 map= own_accept=- combat_chat=0 rooms=福林酒楼 x1
+黑冠巨蟒       d/choyin/npc/serpent.c       exp=500000   cor=70  cps=20 str=40 A=250000   dp=250000   pp=250000   lv=(0, 0, 0) att="aggressive" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=云梦大泽 x4
+虞琼衣        d/latemoon/room/npc/yuchoun.c exp=40000    cor=20  cps=20 str=20 A=425875   dp=244708   pp=20000    lv=(105, 85, 0) att=-         wpn=-
+           skills=force100,unarmed70,dodge70,tenderzhi70,stormdance50 map=dodge>stormdance,unarmed>tenderzhi own_accept=- combat_chat=0 rooms=内厅4 x1
+银色岩蛭       d/goathill/npc/silver_worm.c exp=400000   cor=80  cps=80 str=80 A=200000   dp=200000   pp=200000   lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+采花少女       d/latemoon/park/npc/flwgirl.c exp=20000    cor=20  cps=20 str=20 A=160625   dp=190666   pp=21125    lv=(75, 80, 15) att="friendly" wpn=throwing/1/红桂花
+           skills=throwing150,unarmed120,dodge70,stormdance45,parry30,force15 map=dodge>stormdance own_accept=- combat_chat=10! rooms=桂花园 x4
+渔夫         d/village/npc/fisher.c       exp=20000    cor=20  cps=20 str=20 A=92000    dp=190666   pp=21125    lv=(60, 80, 15) att="friendly" wpn=-
+           skills=throwing150,unarmed120,dodge70,stormdance45,parry30,force15 map=dodge>stormdance own_accept=- combat_chat=10! rooms=玉螺湖畔 x3(未通)
+金仪彤        d/latemoon/room/npc/eton.c   exp=70000    cor=20  cps=20 str=20 A=210625   dp=184333   pp=35000    lv=(75, 70, 0) att=-         wpn=-
+           skills=unarmed50,stormdance50,tenderzhi50,force50,dodge40 map=dodge>stormdance,unarmed>tenderzhi own_accept=- combat_chat=0 rooms=小花池 x1
+黄霸         d/goathill/npc/bandit_hwang.c exp=150000   cor=26  cps=25 str=30 A=180375   dp=180375   pp=171333   lv=(45, 45, 40) att="friendly" wpn=hammer/45/大金槌
+           skills=hammer90,dodge90,parry80,serpentforce70,force60 map=force>serpentforce own_accept=- combat_chat=0 rooms=小土地庙 x1
+商人         d/city/npc/trader3.c         exp=5000     cor=20  cps=20 str=20 A=10208    dp=175666   pp=7666     lv=(25, 80, 20) att="friendly" wpn=blade/30/胡刀
+           skills=dodge100,blade30,fall-steps30,parry20,shortsong-blade10 map=blade>shortsong-blade,dodge>fall-steps,parry>shortsong-blade own_accept=- combat_chat=0 rooms=
+万晓生        d/city/npc/weaponor.c        exp=120000   cor=20  cps=20 str=20 A=161666   dp=161666   pp=60000    lv=(50, 50, 0) att="friendly" wpn=sword/25/长剑
+           skills=unarmed100,dodge100,sword100 map= own_accept=- combat_chat=0 rooms=京师武器店 x1(未通)
+龙韶吟        d/latemoon/room/npc/shaoin.c exp=20000    cor=20  cps=20 str=20 A=224708   dp=160625   pp=10000    lv=(85, 75, 0) att=-         wpn=-
+           skills=force100,unarmed70,dodge50,stormdance50,tenderzhi50 map=dodge>stormdance,unarmed>tenderzhi own_accept=- combat_chat=0 rooms=内厅穿堂2 x1
+蓝雨梅        d/latemoon/npc/yumay.c       exp=60000    cor=20  cps=20 str=20 A=69000    dp=151541   pp=30000    lv=(30, 65, 0) att=-         wpn=-
+           skills=throwing90,dodge70,unarmed60,force50,stormdance30 map=dodge>stormdance own_accept=- combat_chat=0 rooms=傍厅 x1
+厨子         d/chuenyu/npc/cook.c         exp=2500     cor=20  cps=20 str=29 A=44166    dp=143125   pp=44166    lv=(50, 75, 50) att="heroism" wpn=dagger/40/碧玉刀
+           skills=dodge150,dagger100,parry100 map= own_accept=- combat_chat=0 rooms=膳房 x1(未通)
+芙云         d/latemoon/room/npc/guest.c  exp=50000    cor=20  cps=20 str=20 A=91666    dp=141541   pp=25000    lv=(50, 65, 0) att="peaceful" wpn=sword/25/长剑
+           skills=sword100,force100,dodge70,unarmed50,stormdance30 map=dodge>stormdance own_accept=- combat_chat=0 rooms=客房6 x1
+卖花姑娘       d/chuenyu/npc/flower_seller.c exp=700      cor=20  cps=20 str=20 A=42366    dp=141325   pp=1432     lv=(50, 75, 13) att="friendly" wpn=throwing/2/紫花瓣儿
+           skills=dodge150,throwing100,unarmed40,parry25 map= own_accept=- combat_chat=0 rooms=山脚乡田 x1(未通)
+老者         d/choyin/npc/oldman.c        exp=0        cor=24  cps=18 str=44 A=0        dp=140625   pp=0        lv=(1, 75, 1) att=-         wpn=-
+           skills=dodge150,unarmed1,force1,parry1 map= own_accept=y combat_chat=0 rooms=青石峪 x1
+蛐蛐         d/chuenyu/npc/frog.c         exp=0        cor=20  cps=20 str=20 A=0        dp=140625   pp=0        lv=(0, 75, 0) att=-         wpn=-
+           skills=dodge150 map= own_accept=- combat_chat=0 rooms=翠绿的小草坪 x2(未通)
+大队长        d/canyon/npc/captain.c       exp=120000   cor=20  cps=20 str=27 A=134291   dp=134291   pp=134291   lv=(35, 35, 35) att="peaceful" wpn=sword/13/长剑
+           skills=dodge70,sword70,parry70,force70,unarmed65 map= own_accept=- combat_chat=0 rooms=小队长营帐2 x1(未通)
+京师守城兵      d/city/npc/guard.c           exp=100000   cor=26  cps=25 str=27 A=130375   dp=130375   pp=130375   lv=(45, 45, 45) att="peaceful" wpn=sword/25/长剑
+           skills=move100,unarmed90,sword90,parry90,dodge90 map= own_accept=- combat_chat=15! rooms=京师南门 x3(未通); 京师东一门 x3(未通); 京师西一门 x3(未通); 京师东二门 x3(未通)
+京师守城兵      d/city/npc/guardbak.c        exp=100000   cor=26  cps=25 str=27 A=130375   dp=130375   pp=130375   lv=(45, 45, 45) att="peaceful" wpn=sword/25/长剑
+           skills=move100,unarmed90,sword90,parry90,dodge90 map= own_accept=- combat_chat=15! rooms=
+苗郁淑        d/latemoon/room/npc/yushou.c exp=15000    cor=20  cps=20 str=20 A=185666   dp=129333   pp=7500     lv=(80, 70, 0) att=-         wpn=-
+           skills=tenderzhi60,stormdance50,force50,unarmed40,dodge40 map=dodge>stormdance,unarmed>tenderzhi own_accept=- combat_chat=0 rooms=后厅 x1
+黑冠巨蟒       d/oldpine/npc/serpent.c      exp=250000   cor=70  cps=20 str=40 A=125000   dp=125000   pp=125000   lv=(0, 0, 0) att="aggressive" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=水潭 x5(未通)
+飞贼         u/cloud/npc/thief.c          exp=3000     cor=20  cps=20 str=20 A=4125     dp=117333   pp=44666    lv=(15, 70, 50) att="heroism" wpn=-
+           skills=dodge140,parry100,move100,stealing70,unarmed30 map= own_accept=y combat_chat=20! rooms=张家花园 x1
+守城官兵       d/jail/cityguard.c           exp=100000   cor=26  cps=25 str=27 A=114291   dp=114291   pp=114291   lv=(35, 35, 35) att="peaceful" wpn=sword/25/长剑
+           skills=move100,unarmed70,sword70,parry70,dodge70 map= own_accept=- combat_chat=15! rooms=
+守城官兵       d/choyin/npc/cityguard.c     exp=100000   cor=26  cps=25 str=27 A=114291   dp=114291   pp=114291   lv=(35, 35, 35) att="peaceful" wpn=sword/25/长剑
+           skills=move100,unarmed70,sword70,parry70,dodge70 map= own_accept=- combat_chat=15! rooms=乔阴县城北门 x2; 乔阴县城南门 x2; 东城门 x2
+酒楼守卫       d/choyin/npc/guard.c         exp=100000   cor=20  cps=20 str=20 A=109000   dp=114291   pp=109000   lv=(30, 35, 30) att="peaceful" wpn=sword/25/长剑
+           skills=dodge70,force65,sword60,parry60 map= own_accept=y combat_chat=0 rooms=福林酒楼3 x3
+县城官兵       obj/npc/garrison.c           exp=100000   cor=26  cps=25 str=27 A=114291   dp=114291   pp=114291   lv=(35, 35, 35) att="heroism" wpn=sword/25/长剑
+           skills=move100,unarmed70,sword70,parry70,dodge70 map= own_accept=- combat_chat=15! rooms=乔阴县城北门 x2; 中市场 x2
+上官钰翎       d/latemoon/park/npc/girl_yu.c exp=80000    cor=20  cps=20 str=20 A=80333    dp=110375   pp=40000    lv=(10, 45, 0) att="peaceful" wpn=-
+           skills=force100,dodge90,stormdance50,unarmed20 map= own_accept=- combat_chat=0 rooms=紫翎小轩 x1
+颜慧如        d/latemoon/npc/sell.c        exp=70000    cor=20  cps=20 str=20 A=70041    dp=100375   pp=35000    lv=(5, 45, 0) att=-         wpn=-
+           skills=dodge30,stormdance30,force10,unarmed10 map=dodge>stormdance own_accept=- combat_chat=0 rooms=
+颜慧如        d/latemoon/npc/sell1.c       exp=70000    cor=20  cps=20 str=20 A=70041    dp=100375   pp=35000    lv=(5, 45, 0) att=-         wpn=-
+           skills=dodge30,stormdance30,force10,unarmed10 map=dodge>stormdance own_accept=- combat_chat=0 rooms=
+朦胧鬼影       d/choyin/npc/shadow.c        exp=200000   cor=37  cps=20 str=44 A=100000   dp=100000   pp=100000   lv=(0, 0, 0) att="aggressive" wpn=blade/37/乌檀木刀
+           skills= map= own_accept=- combat_chat=0 rooms=树王坟 x3(未通)
+僵尸护法       d/temple/npc/tfighter.c      exp=50000    cor=20  cps=30 str=20 A=91666    dp=91666    pp=91666    lv=(50, 50, 50) att=-         wpn=sword/25/长剑
+           skills=sword100,parry100,dodge100,taoism70,spells60,gouyee60,necromancy60,literate50,unarmed50,magic30,force30 map=force>gouyee,spells>necromancy own_accept=y combat_chat=40! rooms=灵心观大殿 x1
+老队长        d/canyon/npc/leader2.c       exp=80000    cor=20  cps=20 str=27 A=89000    dp=89000    pp=89000    lv=(30, 30, 30) att="peaceful" wpn=blade/14/军刀
+           skills=unarmed65,dodge60,blade60,parry60,force60 map= own_accept=- combat_chat=0 rooms=小队长营帐2 x1(未通)
+小队长        d/canyon/npc/leader1.c       exp=80000    cor=20  cps=20 str=27 A=89000    dp=89000    pp=89000    lv=(30, 30, 30) att="peaceful" wpn=sword/13/长剑
+           skills=unarmed65,dodge60,sword60,parry60,force60 map= own_accept=- combat_chat=0 rooms=小队长营帐 x2(未通)
+梦玉楼        d/latemoon/room/npc/tguest.c exp=70000    cor=20  cps=20 str=20 A=161541   dp=84291    pp=35000    lv=(65, 35, 0) att="peaceful" wpn=sword/25/长剑
+           skills=force100,dodge70,sword70,unarmed50,snowshade-sword30,stormdance10 map=sword>snowshade-sword own_accept=- combat_chat=0 rooms=上等厢房 x1
+独眼头陀       d/sanyen/npc/monk.c          exp=60000    cor=24  cps=12 str=26 A=81333    dp=81333    pp=30000    lv=(40, 40, 0) att="heroism" wpn=blade/18/戒刀
+           skills=force90,lotusforce90,unarmed80,dodge80,blade80,move60 map=force>lotusforce own_accept=- combat_chat=30! rooms=石板大道 x1
+彩衣少女       u/cloud/npc/lm_guard.c       exp=1000     cor=18  cps=21 str=18 A=42666    dp=73000    pp=1333     lv=(50, 60, 10) att="heroism" wpn=whip/23/拂柳鞭
+           skills=whip40,dodge40,stormdance40,snowwhip30,parry20 map=dodge>stormdance,whip>snowwhip own_accept=- combat_chat=15! rooms=碎石小径 x2
+老鼠         d/snow/npc/rat.c             exp=0        cor=20  cps=20 str=20 A=0        dp=72000    pp=0        lv=(0, 60, 0) att=-         wpn=-
+           skills=dodge120 map= own_accept=- combat_chat=0 rooms=饮风客栈二楼 x6
+水烟阁司事      d/waterfog/npc/watcher.c     exp=60000    cor=23  cps=23 str=25 A=345791   dp=71979    pp=69000    lv=(95, 33, 30) att="peaceful" wpn=-
+           skills=force70,unarmed70,celestial70,dodge65,parry60,celestrike60 map=force>celestial,unarmed>celestrike own_accept=- combat_chat=40! rooms=水烟阁半山亭 x1
+蓝小蝶        d/latemoon/npc/shaode.c      exp=60000    cor=20  cps=20 str=20 A=69000    dp=65208    pp=30000    lv=(30, 25, 0) att=-         wpn=-
+           skills=unarmed60,dodge50,force50 map= own_accept=- combat_chat=0 rooms=
+小兵         d/canyon/npc/door_guard.c    exp=60000    cor=20  cps=20 str=26 A=65208    dp=65208    pp=69000    lv=(25, 25, 30) att="peaceful" wpn=blade/14/军刀
+           skills=parry60,blade50,dodge50,unarmed40 map= own_accept=- combat_chat=0 rooms=军营入口 x2(未通)
+土匪首领       d/oldpine/npc/bandit_leader.c exp=50000    cor=20  cps=20 str=20 A=59000    dp=64291    pp=64291    lv=(30, 35, 35) att="aggressive" wpn=blade/25/单刀
+           skills=parry70,dodge70,blade60 map= own_accept=- combat_chat=20! rooms=老松寨2 x1(未通); 老松寨 x3(未通)
+瓜农         d/village/npc/meloner.c      exp=8000     cor=26  cps=29 str=29 A=29333    dp=63458    pp=63458    lv=(40, 55, 55) att="friendly" wpn=-
+           skills=unarmed80,force60,dodge50,parry50,chaos-steps30,fonxansword30,fonxanforce30 map=dodge>chaos-steps,force>fonxanforce,parry>fonxansword own_accept=- combat_chat=50! rooms=瓜棚 x3(未通)
+兵器贩子       u/cloud/npc/weaponor.c       exp=20000    cor=20  cps=20 str=20 A=29000    dp=61666    pp=10000    lv=(30, 50, 0) att="friendly" wpn=sword/25/长剑
+           skills=unarmed100,dodge100,sword60 map= own_accept=- combat_chat=0 rooms=兵器屋 x1
+疯老头子       d/oldpine/npc/maniac.c       exp=40000    cor=30  cps=20 str=30 A=45208    dp=54291    pp=20000    lv=(25, 35, 0) att=-         wpn=-
+           skills=force100,dodge70,necromancy70,unarmed50,spells50 map=spells>necromancy own_accept=- combat_chat=60! rooms=林间小路 x1
+家丁         u/cloud/npc/jiading.c        exp=40000    cor=20  cps=20 str=20 A=180625   dp=54291    pp=70375    lv=(75, 35, 45) att=-         wpn=blade/25/单刀
+           skills=parry90,dodge70,blade70,spring-blade40 map=blade>spring-blade own_accept=- combat_chat=0 rooms=张百万家 x2
+清音         d/temple/npc/taoist_guard2.c exp=52000    cor=25  cps=20 str=20 A=53125    dp=53944    pp=53944    lv=(15, 18, 18) att="peaceful" wpn=-
+           skills=taoism90,necromancy80,spells75,gouyee50,dodge35,parry35,magic35,unarmed30,force30 map=force>gouyee,magic>taoism,spells>necromancy own_accept=- combat_chat=50! rooms=
+清云         d/temple/npc/taoist_guard3.c exp=51000    cor=25  cps=20 str=20 A=52125    dp=52944    pp=52944    lv=(15, 18, 18) att="peaceful" wpn=-
+           skills=taoism90,necromancy80,spells75,gouyee50,dodge35,parry35,magic35,unarmed30,force30 map=force>gouyee,magic>taoism,spells>necromancy own_accept=- combat_chat=50! rooms=
+清玄         d/temple/npc/guard_taoist3.c exp=50000    cor=25  cps=20 str=20 A=51125    dp=51944    pp=51944    lv=(15, 18, 18) att="peaceful" wpn=-
+           skills=taoism90,necromancy80,spells75,gouyee50,dodge35,parry35,magic35,unarmed30,force30 map=force>gouyee,magic>taoism,spells>necromancy own_accept=- combat_chat=50! rooms=
+清灵         d/temple/npc/guard_taoist1.c exp=50000    cor=25  cps=20 str=20 A=51125    dp=51944    pp=51944    lv=(15, 18, 18) att="peaceful" wpn=-
+           skills=taoism90,necromancy80,spells75,gouyee50,dodge35,parry35,magic35,unarmed30,force30 map=force>gouyee,magic>taoism,spells>necromancy own_accept=- combat_chat=55! rooms=
+清平         d/temple/npc/guard_taoist2.c exp=49000    cor=25  cps=20 str=20 A=50125    dp=50944    pp=50944    lv=(15, 18, 18) att="peaceful" wpn=-
+           skills=taoism90,necromancy80,spells75,gouyee50,dodge35,parry35,magic35,unarmed30,force30 map=force>gouyee,magic>taoism,spells>necromancy own_accept=- combat_chat=50! rooms=
+老者         d/npc/oldman.c               exp=50000    cor=24  cps=18 str=44 A=50000    dp=50000    pp=50000    lv=(1, 1, 1) att="aggressive" wpn=-
+           skills=unarmed1,dodge1,force1,parry1 map= own_accept=y combat_chat=0! rooms=
+护草神兽       d/choyin/npc/lion.c          exp=100000   cor=70  cps=20 str=30 A=50000    dp=50000    pp=50000    lv=(0, 0, 0) att="aggressive" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=神秘洞穴 x1(未通)
+清风         d/temple/npc/taoist_guard1.c exp=48000    cor=25  cps=20 str=20 A=49125    dp=49944    pp=49944    lv=(15, 18, 18) att="peaceful" wpn=-
+           skills=taoism90,necromancy80,spells75,gouyee50,dodge35,parry35,magic35,unarmed30,force30 map=force>gouyee,magic>taoism,spells>necromancy own_accept=- combat_chat=50! rooms=
+大蟑螂        d/latemoon/npc/dodo.c        exp=7000     cor=20  cps=20 str=20 A=3500     dp=48666    pp=3500     lv=(0, 50, 0) att=-         wpn=-
+           skills=dodge100 map= own_accept=- combat_chat=0 rooms=
+大蟑螂        d/latemoon/npc/cockroach.c   exp=7000     cor=20  cps=20 str=20 A=3500     dp=48666    pp=3500     lv=(0, 50, 0) att=-         wpn=-
+           skills=dodge100 map= own_accept=- combat_chat=0 rooms=
+小兵         d/canyon/npc/guard1.c        exp=40000    cor=20  cps=20 str=26 A=42666    dp=45208    pp=49000    lv=(20, 25, 30) att="peaceful" wpn=-
+           skills=parry60,dodge50,unarmed40 map= own_accept=- combat_chat=0 rooms=小兵营帐2 x2(未通); 小兵营帐 x2(未通)
+老兵         d/canyon/npc/guard2.c        exp=40000    cor=20  cps=20 str=26 A=42666    dp=45208    pp=49000    lv=(20, 25, 30) att="peaceful" wpn=-
+           skills=parry60,dodge50,unarmed40 map= own_accept=- combat_chat=0 rooms=小兵营帐2 x1(未通)
+郑屠夫        u/cloud/npc/butcher.c        exp=2500     cor=20  cps=20 str=29 A=44166    dp=44166    pp=44166    lv=(50, 50, 50) att="heroism" wpn=-
+           skills=unarmed100,parry100,dodge100 map= own_accept=- combat_chat=0 rooms=镇北肉铺 x1
+采花妞        d/village/flowergirl.c       exp=700      cor=20  cps=20 str=20 A=741      dp=42366    pp=1432     lv=(5, 50, 13) att="friendly" wpn=-
+           skills=dodge100,throwing50,parry25,unarmed10 map= own_accept=- combat_chat=0 rooms=
+采花妞        d/village/npc/flowergirl.c   exp=700      cor=20  cps=20 str=20 A=5908     dp=42366    pp=1432     lv=(25, 50, 13) att="friendly" wpn=throwing/2/紫花瓣儿
+           skills=dodge100,throwing50,parry25,unarmed10 map= own_accept=- combat_chat=0 rooms=花园3 x5(未通)
+采花妞        d/chuenyu/npc/flowergirl.c   exp=700      cor=20  cps=20 str=20 A=5908     dp=42366    pp=1432     lv=(25, 50, 13) att="friendly" wpn=throwing/2/紫花瓣儿
+           skills=dodge100,throwing50,parry25,unarmed10 map= own_accept=- combat_chat=0 rooms=花园2 x5(未通)
+苍蝇         u/cloud/npc/fly.c            exp=0        cor=20  cps=20 str=20 A=0        dp=41666    pp=0        lv=(0, 50, 0) att=-         wpn=-
+           skills=dodge100 map= own_accept=- combat_chat=0 rooms=镇北肉铺 x6
+商人         d/village/npc/trader1.c      exp=80000    cor=20  cps=20 str=20 A=656000   dp=40000    pp=40000    lv=(120, 0, 0) att="friendly" wpn=-
+           skills=celestial80,celestrike80,unarmed80 map=force>celestial,unarmed>celestrike own_accept=- combat_chat=15! rooms=三叉路口3 x2(未通)
+游客         d/choyin/npc/visitor.c       exp=5000     cor=50  cps=20 str=20 A=23290    dp=35375    pp=2500     lv=(38, 45, 0) att="friendly" wpn=-
+           skills=dodge90,unarmed76 map= own_accept=- combat_chat=0 rooms=曲桥3 x4; 曲桥 x4
+僵尸侍者       d/temple/npc/trainer.c       exp=14000    cor=20  cps=30 str=20 A=55666    dp=35333    pp=35333    lv=(50, 40, 40) att=-         wpn=sword/25/长剑
+           skills=unarmed100,sword100,parry80,dodge80,magic60,spells60,gouyee60,taoism60,necromancy60,force50,scratching20,literate10 map=spells>necromancy own_accept=y combat_chat=100! rooms=灵心观大殿 x1
+北冥大鹏       d/choyin/npc/roc.c           exp=70000    cor=40  cps=20 str=80 A=35000    dp=35000    pp=35000    lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+北冥大鹏       obj/example/roc.c            exp=70000    cor=40  cps=20 str=80 A=35000    dp=35000    pp=35000    lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+门房         d/city/shangshu/npc/guard.c  exp=1000     cor=26  cps=25 str=27 A=31375    dp=31375    pp=10000    lv=(45, 45, 30) att="peaceful" wpn=-
+           skills=unarmed90,dodge90,parry60 map= own_accept=- combat_chat=0 rooms=尚书府大门 x1(未通)
+土匪首领       d/goathill/npc/bandit_leader.c exp=14000    cor=20  cps=20 str=20 A=28291    dp=28291    pp=23000    lv=(35, 35, 30) att="aggressive" wpn=axe/22/短斧
+           skills=axe70,dodge70,parry60 map= own_accept=- combat_chat=0 rooms=山路转角 x1
+狱卒         d/chuenyu/npc/guard2.c       exp=5000     cor=26  cps=25 str=27 A=6125     dp=26333    pp=26333    lv=(15, 40, 40) att="heroism" wpn=sword/25/长剑
+           skills=move100,parry80,dodge80,sword30,unarmed20 map= own_accept=- combat_chat=15! rooms=刑房 x2(未通); 刑房2 x2(未通)
+水烟阁武士      d/waterfog/npc/guard.c       exp=20000    cor=23  cps=23 str=25 A=190666   dp=25208    pp=25208    lv=(80, 25, 25) att="peaceful" wpn=-
+           skills=unarmed60,force50,parry50,dodge50,celestial50,celestrike50 map=force>celestial,unarmed>celestrike own_accept=- combat_chat=40! rooms=青石官道5 x2; 水烟阁正门 x2
+芙云         d/latemoon/npc/guest.c       exp=50000    cor=20  cps=20 str=20 A=50333    dp=25000    pp=25000    lv=(10, 0, 0) att="peaceful" wpn=-
+           skills=force100,unarmed20 map= own_accept=- combat_chat=0 rooms=
+后备兵        d/canyon/npc/seller.c        exp=50000    cor=20  cps=20 str=20 A=25000    dp=25000    pp=25000    lv=(0, 0, 0) att="friendly" wpn=blade/14/军刀
+           skills= map= own_accept=- combat_chat=0 rooms=兵器库 x1(未通)
+黑无常        d/death/npc/bgargoyle.c      exp=20000    cor=20  cps=20 str=20 A=22666    dp=22666    pp=10000    lv=(20, 20, 0) att="peaceful" wpn=-
+           skills=dodge40,unarmed40 map= own_accept=- combat_chat=0 rooms=酆都城门 x1(未通)
+白无常        d/death/npc/wgargoyle.c      exp=20000    cor=20  cps=20 str=20 A=22666    dp=22666    pp=10000    lv=(20, 20, 0) att="peaceful" wpn=-
+           skills=dodge40,unarmed40 map= own_accept=- combat_chat=0 rooms=[1;37m鬼门关[2;37;0m x1(未通)
+弈者         u/cloud/npc/chess_player.c   exp=500      cor=20  cps=20 str=12 A=1625     dp=21833    pp=250      lv=(15, 40, 0) att="friendly" wpn=throwing/2/棋子
+           skills=dodge80,throwing30,unarmed10 map= own_accept=- combat_chat=0 rooms=香茗坊二楼 x1
+大老鼠        d/village/npc/rat.c          exp=0        cor=20  cps=20 str=20 A=0        dp=21333    pp=0        lv=(0, 40, 0) att=-         wpn=-
+           skills=dodge80 map= own_accept=- combat_chat=0 rooms=厨房3 x6(未通)
+大老鼠        d/chuenyu/npc/rat.c          exp=0        cor=20  cps=20 str=20 A=0        dp=21333    pp=0        lv=(0, 40, 0) att=-         wpn=-
+           skills=dodge80 map= own_accept=- combat_chat=0 rooms=厨房2 x6(未通)
+杀手         d/latemoon/room/npc/killer.c exp=12000    cor=26  cps=15 str=27 A=46607    dp=21000    pp=14666    lv=(47, 30, 20) att=-         wpn=sword/16/细剑
+           skills=unarmed40,sword40,parry40,move30,six-chaos-sword27,dodge20,pyrobat-steps20 map=dodge>pyrobat-steps,sword>six-chaos-sword own_accept=- combat_chat=10! rooms=内书房 x1
+护院         d/chuenyu/npc/guard.c        exp=5000     cor=26  cps=25 str=27 A=6125     dp=19291    pp=19291    lv=(15, 35, 35) att="heroism" wpn=sword/25/长剑
+           skills=move100,parry70,dodge70,sword30,unarmed20 map= own_accept=- combat_chat=15! rooms=黑松阁西厅 x2(未通)
+芳绫         d/latemoon/npc/funlin.c      exp=2000     cor=20  cps=20 str=20 A=2333     dp=16291    pp=1000     lv=(10, 35, 0) att=-         wpn=whip/10/长鞭
+           skills=dodge30,move30,unarmed20,whip20,stormdance20,force15 map=dodge>stormdance own_accept=- combat_chat=0 rooms=禁闭房 x1
+林三爷        u/cloud/npc/box_boss.c       exp=2000     cor=20  cps=20 str=29 A=11000    dp=16291    pp=11000    lv=(30, 35, 30) att="heroism" wpn=-
+           skills=dodge70,unarmed60,parry60 map= own_accept=- combat_chat=0 rooms=棺材铺 x1
+伙计         u/cloud/npc/box_waiter.c     exp=1000     cor=35  cps=20 str=30 A=10000    dp=15291    pp=10000    lv=(30, 35, 30) att="heroism" wpn=-
+           skills=dodge70,unarmed60,parry60 map= own_accept=- combat_chat=0 rooms=棺材铺 x8
+婢女         d/latemoon/room/npc/servant.c exp=10000    cor=20  cps=20 str=20 A=12666    dp=15208    pp=5000     lv=(20, 25, 0) att=-         wpn=-
+           skills=dodge50,force50,unarmed40 map= own_accept=- combat_chat=0 rooms=西厢房 x1; 东厢房 x1
+僧人         d/sanyen/npc/bonze.c         exp=6000     cor=14  cps=29 str=26 A=11208    dp=15000    pp=3000     lv=(25, 30, 0) att="friendly" wpn=-
+           skills=force60,dodge60,unarmed50 map= own_accept=y combat_chat=0 rooms=石板小径 x1
+金银花蛇       d/oldpine/npc/venomsnake.c   exp=30000    cor=50  cps=20 str=10 A=15000    dp=15000    pp=15000    lv=(0, 0, 0) att="aggressive" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=大青石上 x1(未通)
+卖艺壮汉       d/city/npc/vendor.c          exp=30000    cor=20  cps=20 str=20 A=15000    dp=15000    pp=15000    lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=天桥 x1(未通)
+行人         d/city/npc/walker.c          exp=30000    cor=20  cps=20 str=20 A=51333    dp=15000    pp=32666    lv=(40, 0, 20) att="friendly" wpn=-
+           skills=unarmed40,parry40,spicyclaw20 map=unarmed>spicyclaw own_accept=- combat_chat=0 rooms=京师东街3 x2(未通); 京师西街 x1(未通)
+逄义         d/snow/npc/mercenary.c       exp=0        cor=20  cps=20 str=20 A=506958   dp=14291    pp=0        lv=(115, 35, 0) att=-         wpn=sword/25/长剑
+           skills=unarmed80,move80,fonxanforce80,fonxansword80,liuh-ken80,sword70,dodge70,chaos-steps70,force65,literate60 map=dodge>chaos-steos,force>fonxanforce,sword>fonxansword,unarmed>liuh-ken own_accept=- combat_chat=0 rooms=
+化缘和尚       u/cloud/npc/monk.c           exp=10000    cor=26  cps=29 str=29 A=31333    dp=12666    pp=51666    lv=(40, 20, 50) att="friendly" wpn=-
+           skills=unarmed80,staff60,force60,parry60,literate50,dodge40,chanting30,cloudstaff20,lotusforce20 map=force>lotusforce,parry>cloudstaff own_accept=y combat_chat=15! rooms=斋院 x1
+知客僧        u/cloud/npc/monk_waiter.c    exp=10000    cor=26  cps=29 str=29 A=31333    dp=12666    pp=51666    lv=(40, 20, 50) att="friendly" wpn=-
+           skills=unarmed80,staff60,force60,parry60,literate50,dodge40,chanting30,magic30,cloudstaff20,lotusforce20,buddhism20,essencemagic20 map=force>lotusforce,magic>essencemagic,parry>cloudstaff,staff>cloudstaff own_accept=y combat_chat=15! rooms=
+卧龙岗强盗      u/cloud/npc/gangster.c       exp=10000    cor=20  cps=20 str=27 A=12666    dp=12666    pp=15208    lv=(20, 20, 25) att="heroism" wpn=blade/25/鬼头刀
+           skills=unarmed100,parry50,blade40,dodge40 map= own_accept=y combat_chat=15! rooms=卧龙岗 x2
+土匪老大       d/oldpine/npc/bandit_chief.c exp=6000     cor=20  cps=20 str=20 A=15000    dp=11208    pp=11208    lv=(30, 25, 25) att="aggressive" wpn=blade/25/单刀
+           skills=blade60,parry50,dodge50 map= own_accept=- combat_chat=0! rooms=
+清虚         d/temple/npc/taoist.c        exp=10000    cor=22  cps=20 str=20 A=11125    dp=11125    pp=10732    lv=(15, 15, 13) att="peaceful" wpn=-
+           skills=gouyee40,taoism40,spells35,magic35,unarmed30,dodge30,force30,necromancy30,parry25 map=force>gouyee,magic>taoism,spells>necromancy own_accept=- combat_chat=0 rooms=练功房 x1
+趟子手        u/cloud/npc/bfighter.c       exp=10000    cor=27  cps=25 str=28 A=101541   dp=11125    pp=15208    lv=(65, 15, 25) att=-         wpn=blade/25/单刀
+           skills=unarmed60,parry50,blade50,spring-blade40,dodge30,force20,literate10 map=blade>spring-blade own_accept=- combat_chat=40! rooms=镖局 x1
+杨掌柜        d/snow/npc/herbalist.c       exp=1300     cor=20  cps=20 str=20 A=10300    dp=10300    pp=650      lv=(30, 30, 0) att="friendly" wpn=-
+           skills=literate70,dodge60,unarmed60 map= own_accept=- combat_chat=0 rooms=桑邻药铺 x1
+惜春         d/latemoon/room/npc/spring1.c exp=5000     cor=20  cps=20 str=20 A=14000    dp=10208    pp=2500     lv=(30, 25, 0) att=-         wpn=-
+           skills=force50,unarmed40,dodge40,tenderzhi10,stormdance5 map=dodge>stormdance,unarmed>tenderzhi own_accept=- combat_chat=0 rooms=内书房2 x1
+美珊         d/latemoon/park/npc/maysan.c exp=5000     cor=20  cps=20 str=20 A=14000    dp=10208    pp=2500     lv=(30, 25, 0) att=-         wpn=-
+           skills=force50,unarmed40,dodge40,tenderzhi10,stormdance5 map=dodge>stormdance,unarmed>tenderzhi own_accept=- combat_chat=0 rooms=暖香榭 x1
+潘若秋        u/cloud/npc/book_seller.c    exp=5000     cor=20  cps=20 str=20 A=19291    dp=10208    pp=2500     lv=(35, 25, 0) att="friendly" wpn=-
+           skills=unarmed70,dodge50 map= own_accept=- combat_chat=0 rooms=书局 x1
+刘安禄        d/snow/npc/guard.c           exp=20000    cor=30  cps=30 str=29 A=22666    dp=10000    pp=22666    lv=(20, 0, 20) att="heroism" wpn=blade/25/单刀
+           skills=blade40,parry40 map= own_accept=- combat_chat=15! rooms=淳风武馆大门 x1
+巨型犬        d/chuenyu/npc/wolfdog.c      exp=20000    cor=52  cps=22 str=48 A=10000    dp=10000    pp=10000    lv=(0, 0, 0) att="killer"  wpn=-
+           skills= map= own_accept=- combat_chat=0! rooms=东花园 x3(未通)
+袭人         d/latemoon/park/npc/shiren.c exp=7000     cor=20  cps=20 str=20 A=16000    dp=9666     pp=3500     lv=(30, 20, 0) att=-         wpn=-
+           skills=unarmed40,dodge40,force40,tenderzhi10 map=unarmed>tenderzhi own_accept=- combat_chat=0 rooms=沁芳亭 x1
+土匪爪牙       d/goathill/npc/bandit.c      exp=6000     cor=20  cps=20 str=20 A=8666     dp=8666     pp=8666     lv=(20, 20, 20) att="aggressive" wpn=blade/30/钢刀
+           skills=blade40,parry40,dodge40 map= own_accept=- combat_chat=0 rooms=山路转角 x3
+黑衣人        d/oldpine/npc/spy.c          exp=6000     cor=20  cps=20 str=20 A=6333     dp=8666     pp=6333     lv=(10, 20, 10) att=-         wpn=-
+           skills=dodge40,throwing20,unarmed20,sword20,parry20 map= own_accept=- combat_chat=0 rooms=大松树上2 x1(未通)
+护寺武僧       u/cloud/npc/monk_guard.c     exp=6000     cor=20  cps=22 str=30 A=11208    dp=8666     pp=11208    lv=(25, 20, 25) att="heroism" wpn=staff/13/僧棍
+           skills=unarmed100,staff50,parry50,force40,dodge40,chanting30,literate10 map= own_accept=y combat_chat=0 rooms=
+紫衣家丁       d/chuenyu/npc/jiading3.c     exp=2000     cor=27  cps=25 str=28 A=11000    dp=7208     pp=7208     lv=(30, 25, 25) att="heroism" wpn=hammer/20/八楞玄铁锤
+           skills=hammer60,dodge50,parry50 map= own_accept=- combat_chat=0 rooms=铁索桥 x2(未通)
+圆春         d/latemoon/room/npc/spring2.c exp=5000     cor=20  cps=20 str=20 A=6944     dp=6944     pp=2500     lv=(18, 18, 0) att=-         wpn=-
+           skills=force50,unarmed25,dodge25,stormdance5,tenderzhi5 map=dodge>stormdance,unarmed>tenderzhi own_accept=- combat_chat=0 rooms=后厅 x1
+土匪喽罗       d/oldpine/npc/bandit_guard.c exp=3600     cor=20  cps=20 str=20 A=8808     dp=6266     pp=6266     lv=(25, 20, 20) att="aggressive" wpn=sword/15/短剑
+           skills=sword50,parry40,dodge40 map= own_accept=- combat_chat=0 rooms=老松寨2 x2(未通); 老松寨秘密入口 x4(未通)
+杂货贩        u/cloud/npc/seller.c         exp=1000     cor=20  cps=20 str=20 A=2125     dp=6208     pp=500      lv=(15, 25, 0) att="friendly" wpn=throwing/20/飞镖
+           skills=unarmed60,dodge50,throwing30 map= own_accept=- combat_chat=0 rooms=杂货铺 x1
+杜宽         d/snow/npc/post_officer.c    exp=800      cor=20  cps=20 str=20 A=3466     dp=6008     pp=400      lv=(20, 25, 0) att="friendly" wpn=-
+           skills=literate70,dodge50,unarmed40 map= own_accept=- combat_chat=0 rooms=雪亭驿 x1
+药僧         d/sanyen/npc/drug_bonze.c    exp=1800     cor=20  cps=20 str=30 A=9117     dp=5855     pp=900      lv=(28, 23, 0) att="heroism" wpn=-
+           skills=buddhism60,lotusforce58,unarmed55,force50,dodge45 map=force>lotusforce own_accept=- combat_chat=0 rooms=流云轩 x1
+旅客         d/snow/npc/trav_blade.c      exp=600      cor=20  cps=20 str=20 A=1725     dp=5808     pp=300      lv=(15, 25, 0) att="friendly" wpn=throwing/20/飞刀
+           skills=dodge50,unarmed40,throwing30 map= own_accept=- combat_chat=0 rooms=广场 x3
+旅客         d/snow/npc/traveller.c       exp=600      cor=20  cps=20 str=20 A=3266     dp=5808     pp=300      lv=(20, 25, 0) att="friendly" wpn=-
+           skills=dodge50,unarmed40 map= own_accept=- combat_chat=0 rooms=饮风客栈 x2
+蜜蜂         d/chuenyu/npc/bee.c          exp=200      cor=20  cps=20 str=20 A=100      dp=5408     pp=100      lv=(0, 25, 0) att=-         wpn=-
+           skills=dodge50 map= own_accept=- combat_chat=0 rooms=西花园 x2(未通)
+明心         d/temple/npc/taoist2.c       exp=5000     cor=20  cps=20 str=30 A=5333     dp=5333     pp=5333     lv=(10, 10, 10) att="heroism" wpn=-
+           skills=gouyee30,taoism30,necromancy28,magic27,force25,spells25,unarmed20,dodge20,parry20 map=force>gouyee,magic>taoism,spells>necromancy own_accept=- combat_chat=0 rooms=练功房 x1
+大老鼠        d/chuenyu/npc/highrat.c      exp=0        cor=20  cps=20 str=20 A=0        dp=5208     pp=0        lv=(0, 25, 0) att=-         wpn=-
+           skills=dodge50 map= own_accept=- combat_chat=0 rooms=刑房 x2(未通); 刑房2 x2(未通); 地牢4 x1(未通)
+贵公子        d/choyin/npc/youngman.c      exp=2500     cor=26  cps=26 str=20 A=5166     dp=5166     pp=5166     lv=(20, 20, 20) att="peaceful" wpn=sword/25/长剑
+           skills=dodge40,unarmed40,parry40,sword40 map= own_accept=- combat_chat=0 rooms=福林酒楼2 x1
+昭仪         d/latemoon/npc/girl.c        exp=4000     cor=20  cps=20 str=20 A=4576     dp=5125     pp=2000     lv=(12, 15, 0) att=-         wpn=blade/27/柳玉刀
+           skills=force50,unarmed30,dodge30,blade10,spring-blade7 map=blade>spring-blade own_accept=- combat_chat=0 rooms=后院书房 x1
+跛僧人        d/sanyen/npc/cripple.c       exp=4000     cor=24  cps=12 str=26 A=5125     dp=5125     pp=2000     lv=(15, 15, 0) att="friendly" wpn=-
+           skills=force90,lotusforce90,buddhism60,unarmed30,dodge30 map=force>lotusforce own_accept=y combat_chat=20! rooms=庭园 x1
+巨岩蛭        d/goathill/npc/huge_worm.c   exp=10000    cor=80  cps=5  str=80 A=5000     dp=5000     pp=5000     lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=岩穴 x2
+狼狗         d/oldpine/npc/wolf_dog.c     exp=10000    cor=30  cps=20 str=26 A=5000     dp=5000     pp=5000     lv=(0, 0, 0) att="aggressive" wpn=-
+           skills= map= own_accept=- combat_chat=0! rooms=松树林3 x1(未通)
+袭人         d/latemoon/npc/shiren.c      exp=2000     cor=20  cps=20 str=20 A=2041     dp=4666     pp=1000     lv=(5, 20, 0) att=-         wpn=-
+           skills=dodge40,force40,unarmed10 map= own_accept=- combat_chat=0 rooms=
+知客僧        d/sanyen/npc/greeting.c      exp=2000     cor=22  cps=26 str=26 A=4666     dp=4666     pp=1000     lv=(20, 20, 0) att="friendly" wpn=-
+           skills=force40,unarmed40,dodge40 map= own_accept=y combat_chat=0 rooms=山烟寺山门 x2; 山烟寺前广场 x2
+蓝衣家丁       d/chuenyu/npc/jiading2.c     exp=2000     cor=27  cps=25 str=28 A=7208     dp=4666     pp=7208     lv=(25, 20, 25) att="heroism" wpn=hammer/15/七星锤
+           skills=hammer50,parry50,dodge40 map= own_accept=- combat_chat=0 rooms=
+青衣家丁       d/chuenyu/npc/jiading.c      exp=2000     cor=27  cps=25 str=28 A=4666     dp=4666     pp=7208     lv=(20, 20, 25) att="heroism" wpn=hammer/10/六角锤
+           skills=parry50,hammer40,dodge40 map= own_accept=- combat_chat=0 rooms=
+李火狮        d/snow/npc/fist_trainer.c    exp=3000     cor=20  cps=20 str=26 A=17291    dp=4125     pp=1500     lv=(35, 15, 0) att="heroism" wpn=-
+           skills=unarmed30,dodge30,liuh-ken20 map=unarmed>liuh-ken own_accept=y combat_chat=0 rooms=淳风武馆教练场 x1
+园工         d/chuenyu/npc/gardener.c     exp=2000     cor=20  cps=30 str=20 A=3125     dp=3125     pp=3125     lv=(15, 15, 15) att=-         wpn=sword/15/园工剪
+           skills=magic50,force50,spells50,scratching30,unarmed30,sword30,parry30,dodge30,gouyee30,taoism30,necromancy30,literate10 map=spells>necromancy own_accept=- combat_chat=50! rooms=西花园 x1(未通)
+烧饭僧        d/sanyen/npc/cook_bonze.c    exp=1100     cor=20  cps=20 str=20 A=5155     dp=3044     pp=550      lv=(23, 18, 0) att="friendly" wpn=blade/10/菜刀
+           skills=lotusforce50,blade45,force40,unarmed40,buddhism40,dodge35 map=force>lotusforce own_accept=y combat_chat=0 rooms=香积厨 x1
+女佣人        d/chuenyu/npc/cleangirl.c    exp=700      cor=20  cps=20 str=20 A=1033     dp=2644     pp=1432     lv=(10, 18, 13) att="friendly" wpn=throwing/1/鸡毛
+           skills=dodge35,parry25,throwing20,unarmed10 map= own_accept=- combat_chat=0 rooms=黑松阁东厅 x1(未通)
+船夫         u/cloud/npc/boater.c         exp=1500     cor=20  cps=20 str=27 A=43166    dp=2625     pp=6708     lv=(50, 15, 25) att="heroism" wpn=-
+           skills=unarmed100,parry50,dodge30 map= own_accept=- combat_chat=0 rooms=江北渡口 x1
+老道士        d/temple/npc/old_taoist.c    exp=2500     cor=20  cps=20 str=20 A=3232     dp=2541     pp=2670     lv=(13, 5, 8) att="peaceful" wpn=whip/10/拂尘
+           skills=whip25,parry15,dodge10 map= own_accept=y combat_chat=0 rooms=厢房 x1
+商人         d/city/npc/trader2.c         exp=5000     cor=20  cps=20 str=20 A=209708   dp=2500     pp=2500     lv=(85, 0, 0) att="friendly" wpn=-
+           skills=bloodystrike70,iron-cloth50,unarmed30 map=unarmed>bloodystrike own_accept=- combat_chat=15! rooms=
+商人         d/city/npc/trader.c          exp=5000     cor=20  cps=20 str=20 A=19291    dp=2500     pp=2500     lv=(35, 0, 0) att="friendly" wpn=-
+           skills=iron-cloth50,unarmed30,bloodystrike20 map=unarmed>bloodystrike own_accept=- combat_chat=15! rooms=京师西街 x1(未通)
+大岩蛭        d/goathill/npc/big_worm.c    exp=4000     cor=80  cps=5  str=80 A=2000     dp=2000     pp=2000     lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=岩穴 x2; 岩洞3 x1
+玄真         d/temple/npc/little_taoist1.c exp=1500     cor=20  cps=20 str=25 A=1833     dp=1670     pp=1743     lv=(10, 8, 9) att="heroism" wpn=staff/3/竹扫把
+           skills=force20,staff20,parry18,spells15,dodge15 map= own_accept=- combat_chat=0 rooms=石英岩石阶2 x1
+小园工        d/chuenyu/npc/smallgardener.c exp=500      cor=20  cps=20 str=12 A=1625     dp=1625     pp=1625     lv=(15, 15, 15) att="friendly" wpn=sword/15/园工剪
+           skills=sword30,parry30,dodge30 map= own_accept=- combat_chat=0 rooms=南花园 x2(未通); 北花园 x2(未通)
+裁缝         u/cloud/npc/tailor.c         exp=500      cor=20  cps=20 str=12 A=1625     dp=1625     pp=1625     lv=(15, 15, 15) att="friendly" wpn=sword/15/裁衣剪
+           skills=sword30,parry30,dodge30 map= own_accept=- combat_chat=0 rooms=布庄 x1
+小沙弥        d/sanyen/npc/little_bonze.c  exp=800      cor=20  cps=20 str=20 A=1133     dp=1532     pp=400      lv=(10, 13, 0) att="friendly" wpn=-
+           skills=buddhism50,force30,lotusforce30,dodge25,unarmed20 map=force>lotusforce own_accept=y combat_chat=0 rooms=后殿 x1
+肥岩蛭        d/goathill/npc/fat_worm.c    exp=3000     cor=80  cps=5  str=80 A=1500     dp=1500     pp=1500     lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=岩洞2 x1
+婢女         d/latemoon/npc/servant2.c    exp=1000     cor=20  cps=20 str=20 A=1009     dp=1333     pp=500      lv=(3, 10, 0) att=-         wpn=-
+           skills=force50,dodge20,unarmed5 map= own_accept=- combat_chat=0 rooms=内书房2 x1
+郑屠夫        u/cloud/npc/teacher.c        exp=2500     cor=20  cps=20 str=29 A=44166    dp=1250     pp=23833    lv=(50, 0, 40) att="heroism" wpn=-
+           skills=unarmed100,parry80 map= own_accept=- combat_chat=0 rooms=
+玄和         d/temple/npc/little_taoist2.c exp=1000     cor=20  cps=20 str=25 A=1333     dp=1170     pp=1243     lv=(10, 8, 9) att="heroism" wpn=-
+           skills=force20,unarmed20,parry18,spells15,dodge15 map= own_accept=- combat_chat=0 rooms=天井2 x1
+僵尸         obj/npc/zombie.c             exp=0        cor=40  cps=20 str=60 A=1125     dp=1125     pp=0        lv=(15, 15, 0) att=-         wpn=-
+           skills=unarmed30,dodge30 map= own_accept=- combat_chat=0! rooms=
+小天邪虎       d/waterfog/npc/little_tiger.c exp=2000     cor=20  cps=25 str=26 A=1000     dp=1000     pp=1000     lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+土匪         d/oldpine/npc/tall_bandit.c  exp=900      cor=20  cps=20 str=20 A=1070     dp=941      pp=1070     lv=(8, 5, 8) att="aggressive" wpn=sword/25/长剑
+           skills=sword15,parry15,dodge10 map= own_accept=- combat_chat=0 rooms=松树林6 x1(未通)
+茶工         u/cloud/npc/worker.c         exp=500      cor=20  cps=20 str=20 A=541      dp=833      pp=833      lv=(5, 10, 10) att="friendly" wpn=throwing/1/茶叶
+           skills=parry20,dodge20,unarmed10,throwing10 map= own_accept=- combat_chat=0 rooms=茶场 x6
+土匪探哨       d/oldpine/npc/bandit.c       exp=600      cor=20  cps=20 str=20 A=641      dp=641      pp=641      lv=(5, 5, 5) att="aggressive" wpn=sword/15/短剑
+           skills=sword10,parry10,dodge10 map= own_accept=- combat_chat=0 rooms=林间小路5 x3
+家丁         d/choyin/npc/servant.c       exp=500      cor=17  cps=22 str=23 A=541      dp=541      pp=541      lv=(5, 5, 5) att="peaceful" wpn=-
+           skills=dodge10,unarmed10,parry10 map= own_accept=- combat_chat=0 rooms=福林酒楼2 x3
+土匪         d/oldpine/npc/fat_bandit.c   exp=500      cor=20  cps=20 str=20 A=833      dp=541      pp=541      lv=(10, 5, 5) att="aggressive" wpn=sword/15/短剑
+           skills=sword20,parry10,dodge10 map= own_accept=- combat_chat=0! rooms=松树林6 x1(未通)
+金丝雀        d/latemoon/upstar/npc/bird.c exp=1000     cor=20  cps=20 str=20 A=500      dp=500      pp=500      lv=(0, 0, 0) att="peaceful" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=观景台 x2
+金丝雀        d/latemoon/npc/bird.c        exp=1000     cor=20  cps=20 str=20 A=500      dp=500      pp=500      lv=(0, 0, 0) att="peaceful" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+小金鼠        d/latemoon/park/npc/dodo1.c  exp=1000     cor=17  cps=20 str=20 A=500      dp=500      pp=500      lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=紫翎小轩 x1
+金丝雀        d/latemoon/park/npc/bird.c   exp=1000     cor=20  cps=20 str=20 A=500      dp=500      pp=500      lv=(0, 0, 0) att="peaceful" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=暖香榭 x2
+小白兔        d/latemoon/park/npc/rabbit.c exp=1000     cor=20  cps=20 str=20 A=500      dp=500      pp=500      lv=(0, 0, 0) att="peaceful" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=□香榭 x2
+岩蛭         d/goathill/npc/worm.c        exp=1000     cor=80  cps=5  str=80 A=500      dp=500      pp=500      lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=岩洞 x2; 岩洞2 x3; 岩洞3 x2
+汤掌柜        d/choyin/npc/boss.c          exp=1000     cor=20  cps=20 str=20 A=500      dp=500      pp=500      lv=(0, 0, 0) att="peaceful" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=福林酒楼 x1
+钱掌柜        d/city/npc/boss.c            exp=1000     cor=20  cps=20 str=20 A=500      dp=500      pp=500      lv=(0, 0, 0) att="peaceful" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=太白酒楼 x1(未通)
+丫鬟         d/city/shangshu/npc/maid.c   exp=1000     cor=20  cps=20 str=20 A=500      dp=500      pp=500      lv=(0, 0, 0) att="peaceful" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=厨房 x1(未通)
+进香客        d/temple/npc/guest.c         exp=600      cor=20  cps=20 str=20 A=300      dp=300      pp=300      lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=石英岩石阶3 x1
+村长         d/green/npc/oldman2.c        exp=500      cor=20  cps=20 str=20 A=250      dp=250      pp=250      lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=村长的家 x1
+宝官         u/cloud/npc/judge.c          exp=500      cor=20  cps=20 str=20 A=250      dp=250      pp=14791    lv=(0, 0, 35) att="friendly" wpn=dagger/4/匕首
+           skills=parry70,unarmed50 map= own_accept=- combat_chat=0 rooms=赌场2 x1
+扫地僧        d/sanyen/npc/work_bonze.c    exp=200      cor=24  cps=12 str=16 A=5408     dp=241      pp=100      lv=(25, 5, 0) att="friendly" wpn=staff/3/竹扫把
+           skills=unarmed25,force20,staff20,cloudstaff15,lotusforce15,dodge10 map=force>lotusforce,staff>cloudstaff own_accept=y combat_chat=0 rooms=塔林 x1
+王铁匠        d/snow/npc/smith.c           exp=400      cor=20  cps=20 str=20 A=200      dp=200      pp=200      lv=(0, 0, 0) att=-         wpn=hammer/15/铁锤
+           skills= map= own_accept=- combat_chat=0 rooms=打铁铺子 x1
+婢女         d/latemoon/npc/servant.c     exp=100      cor=20  cps=20 str=20 A=109      dp=141      pp=50       lv=(3, 5, 0) att=-         wpn=-
+           skills=force50,dodge10,unarmed5 map= own_accept=- combat_chat=0 rooms=晚月庄大厅 x2
+伙计         u/cloud/npc/doctor.c         exp=100      cor=20  cps=20 str=20 A=1225     dp=141      pp=141      lv=(15, 5, 5) att="heroism" wpn=-
+           skills=unarmed30,parry10,dodge10 map= own_accept=- combat_chat=0 rooms=药店 x1
+樵夫         d/snow/npc/woodcutter.c      exp=140      cor=20  cps=20 str=30 A=70       dp=70       pp=70       lv=(0, 0, 0) att=-         wpn=axe/11/铁斧
+           skills= map= own_accept=- combat_chat=0 rooms=桑邻药铺 x1
+仆役         d/waterfog/npc/servant.c     exp=100      cor=23  cps=23 str=25 A=50       dp=50       pp=50       lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=柴房 x2
+蝴蝶         d/latemoon/npc/butterfly.c   exp=100      cor=8   cps=20 str=6  A=50       dp=50       pp=50       lv=(0, 0, 0) att="peaceful" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=小径4 x1; 蜿蜒小径 x1
+武馆弟子       d/snow/npc/trainee.c         exp=100      cor=20  cps=20 str=20 A=50       dp=50       pp=50       lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=淳风武馆教练场 x6
+疯狗         d/snow/npc/crazy_dog.c       exp=100      cor=30  cps=20 str=26 A=50       dp=50       pp=50       lv=(0, 0, 0) att="aggressive" wpn=-
+           skills= map= own_accept=- combat_chat=0! rooms=青石官道 x1
+醉汉         d/snow/npc/drunk.c           exp=100      cor=20  cps=20 str=30 A=50       dp=50       pp=50       lv=(0, 0, 0) att="heroism" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=雪亭镇街道 x1
+修炼傀儡       d/snow/npc/dummy.c           exp=100      cor=200 cps=1  str=1  A=50       dp=50       pp=50       lv=(0, 0, 0) att="heroism" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+乞丐         d/snow/npc/beggar.c          exp=100      cor=20  cps=20 str=27 A=50       dp=50       pp=50       lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=y combat_chat=0 rooms=斋院 x2
+工匠         d/green/npc/worker1.c        exp=100      cor=20  cps=20 str=30 A=50       dp=50       pp=50       lv=(0, 0, 0) att=-         wpn=hammer/10/铁锤
+           skills= map= own_accept=- combat_chat=0 rooms=工匠的家 x1
+蝴蝶         d/oldpine/npc/butterfly.c    exp=100      cor=8   cps=20 str=6  A=50       dp=50       pp=50       lv=(0, 0, 0) att="peaceful" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=大松树上 x6(未通)
+乞丐         u/cloud/npc/beggar.c         exp=100      cor=20  cps=20 str=27 A=50       dp=50       pp=50       lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=y combat_chat=0 rooms=
+老公公        d/green/npc/oldman.c         exp=70       cor=20  cps=20 str=20 A=35       dp=35       pp=35       lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=50! rooms=民宅3 x1
+老婆婆        d/green/npc/oldwoman.c       exp=55       cor=20  cps=20 str=20 A=27       dp=27       pp=27       lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=55! rooms=民宅3 x1
+妇人         d/green/npc/woman2.c         exp=50       cor=20  cps=20 str=20 A=25       dp=25       pp=25       lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=民宅2 x1
+沈万年        d/green/npc/shen1.c          exp=30       cor=20  cps=20 str=20 A=15       dp=15       pp=15       lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+沈万年        d/green/npc/shen.c           exp=30       cor=20  cps=20 str=20 A=15       dp=15       pp=15       lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=沈记商行 x1
+沈万年        d/green/npc/s.c              exp=30       cor=20  cps=20 str=20 A=15       dp=15       pp=15       lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+卖糖葫芦的      d/choyin/npc/cucurbit_seller.c exp=30       cor=20  cps=20 str=20 A=15       dp=15       pp=15       lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=南门广场 x1
+卖包子的       d/choyin/npc/dumpling_seller.c exp=30       cor=20  cps=20 str=20 A=15       dp=15       pp=15       lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=福林大街5 x1; 南门广场 x1
+卖饼大叔       d/choyin/npc/cake_vendor.c   exp=30       cor=20  cps=20 str=20 A=15       dp=15       pp=15       lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=福林大街 x1
+卖包子的       d/city/npc/dumpling_seller.c exp=30       cor=20  cps=20 str=20 A=15       dp=15       pp=15       lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=天桥 x1(未通)
+卖饼大叔       d/city/npc/caker.c           exp=30       cor=20  cps=20 str=20 A=15       dp=15       pp=15       lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=天桥 x1(未通)
+老农夫        d/snow/npc/old_farmer.c      exp=20       cor=20  cps=20 str=20 A=10       dp=10       pp=10       lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=50! rooms=
+农夫         d/snow/npc/farmer.c          exp=20       cor=20  cps=20 str=20 A=10       dp=10       pp=10       lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=50! rooms=雪亭镇街道4 x2
+收破烂的       d/snow/npc/scavenger.c       exp=10       cor=20  cps=20 str=27 A=5        dp=5        pp=5        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=y combat_chat=0 rooms=雪亭镇街道 x1; 京师街道6 x1(未通); 京师街道8 x1(未通); 京师街道2 x1(未通)
+工匠的小孩      d/green/npc/kid1.c           exp=10       cor=20  cps=20 str=25 A=5        dp=5        pp=5        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=采石场的空地 x1
+官家小姐       d/choyin/npc/girl.c          exp=10       cor=20  cps=20 str=20 A=5        dp=5        pp=5        lv=(0, 0, 0) att="peaceful" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=曲桥2 x1
+妇人         d/choyin/npc/lady.c          exp=10       cor=20  cps=20 str=20 A=5        dp=5        pp=5        lv=(0, 0, 0) att="peaceful" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=火龙将军庙2 x1
+丫鬟         d/choyin/npc/maid.c          exp=10       cor=20  cps=20 str=20 A=5        dp=5        pp=5        lv=(0, 0, 0) att="peaceful" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=曲桥2 x2
+书生         d/choyin/npc/scholar.c       exp=10       cor=20  cps=20 str=20 A=5        dp=5        pp=5        lv=(0, 0, 0) att="peaceful" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=曲桥5 x2
+李师师        u/cloud/npc/girl.c           exp=10       cor=20  cps=20 str=10 A=5        dp=5        pp=5        lv=(0, 0, 0) att="friendly" wpn=-
+           skills=literate100 map= own_accept=y combat_chat=25! rooms=怡红院二楼 x1
+鸨母         u/cloud/npc/mother.c         exp=10       cor=20  cps=20 str=10 A=41676    dp=5        pp=5218     lv=(50, 0, 25) att="friendly" wpn=-
+           skills=unarmed100,parry50 map= own_accept=- combat_chat=15! rooms=怡红院 x1
+店小二        d/city/npc/waiter.c          exp=5        cor=20  cps=20 str=20 A=2        dp=2        pp=2        lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=太白酒楼 x1(未通)
+茶博士        u/cloud/npc/tea_waiter.c     exp=5        cor=20  cps=20 str=20 A=2        dp=2        pp=2        lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=香茗坊 x1
+竹扫把        d/temple/npc/obj/broom.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+魔法入门       d/temple/npc/obj/magic_book.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+旧道袍        d/temple/npc/obj/old_robe.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+青布道袍       d/temple/npc/obj/robe.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+青铜道冠       d/temple/npc/obj/hat.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+八卦道袍       d/temple/npc/obj/robe1.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+碧玉冠        d/temple/npc/obj/jade_hat.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+拂尘         d/temple/npc/obj/whip.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+符咒简介       d/temple/npc/obj/spells_book.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+黑布鞋        d/temple/npc/obj/boots.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+竹扫把        d/temple/obj/broom.c         exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+魔法入门       d/temple/obj/magic_book.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+旧道袍        d/temple/obj/old_robe.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+青布道袍       d/temple/obj/robe.c          exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+青铜道冠       d/temple/obj/hat.c           exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+拂尘         d/temple/obj/whip.c          exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+符咒简介       d/temple/obj/spells_book.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+黑布鞋        d/temple/obj/boots.c         exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+牛皮靴        d/waterfog/npc/obj/leather_boot.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+焦殇剑        d/waterfog/npc/obj/sorrowfire.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+鲜红金乌冠      d/waterfog/npc/obj/red_hat.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+水烟阁司事帽     d/waterfog/npc/obj/watcher_hat.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+黑铁杖        d/waterfog/npc/obj/iron_staff.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+水烟阁司事褂     d/waterfog/npc/obj/watcher_suit.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+鲜红锦衣       d/waterfog/npc/obj/red_suit.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+水烟阁武士氅     d/waterfog/npc/obj/guard_suit.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+牛皮靴        d/waterfog/obj/leather_boot.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+焦殇剑        d/waterfog/obj/sorrowfire.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+鲜红金乌冠      d/waterfog/obj/red_hat.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+水烟阁司事帽     d/waterfog/obj/watcher_hat.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+黑铁杖        d/waterfog/obj/iron_staff.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+水烟阁司事褂     d/waterfog/obj/watcher_suit.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+鲜红锦衣       d/waterfog/obj/red_suit.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+水烟阁武士氅     d/waterfog/obj/guard_suit.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+女儿红        d/latemoon/sell/wine.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+仙豆         d/latemoon/sell/bean.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+紫玉宝剑       d/latemoon/npc/obj/sword.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+白布裙        d/latemoon/npc/obj/skirt6.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+青纱裙        d/latemoon/npc/obj/skirt4.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+女儿红        d/latemoon/npc/obj/wine.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+柳玉刀        d/latemoon/npc/obj/yu_blade.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+绵裙         d/latemoon/npc/obj/skirt5.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+玉竹剑        d/latemoon/npc/obj/bamboo_sword.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+布裙         d/latemoon/npc/obj/skirt.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+绣花鞋        d/latemoon/npc/obj/flower_boot.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+竹子         d/latemoon/npc/obj/bamboo.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+长鞭         d/latemoon/npc/obj/whip.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+水饺         d/latemoon/npc/obj/food3.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+玉瓷茶杯       d/latemoon/npc/obj/teacup.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+宫保鸡丁       d/latemoon/npc/obj/food2.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+雪花糕        d/latemoon/npc/obj/cake.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+脆皮烤鸭       d/latemoon/npc/obj/food.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+鹿皮小靴       d/latemoon/npc/obj/deer_boot.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+竹蜻蜓        d/latemoon/npc/obj/dragonfly.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+腰带         d/latemoon/npc/obj/belt.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+密函         d/latemoon/npc/obj/letter.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+银翅金簪       d/latemoon/npc/obj/clasp.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+火摺         d/latemoon/room/npc/obj/fire.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=厨房5 x1
+杀手令牌       d/latemoon/room/npc/obj/token.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+寒雪鞭法       d/latemoon/room/npc/obj/whip_book.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+花针         d/latemoon/room/npc/obj/needle.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+长剑         d/latemoon/room/npc/obj/longsword.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+钻石胸针       d/latemoon/room/npc/obj/brooch.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+耳环         d/latemoon/room/npc/obj/earring.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+黄金令牌       d/latemoon/room/npc/obj/gold_token.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+密函         d/latemoon/room/npc/obj/letter.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+紫玉宝剑       d/latemoon/obj/sword.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+白布裙        d/latemoon/obj/skirt6.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+青纱裙        d/latemoon/obj/skirt4.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+女儿红        d/latemoon/obj/wine.c        exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=膳房2 x1
+柳玉刀        d/latemoon/obj/yu_blade.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+绵裙         d/latemoon/obj/skirt5.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+玉竹剑        d/latemoon/obj/bamboo_sword.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+布裙         d/latemoon/obj/skirt.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+绣花鞋        d/latemoon/obj/flower_boot.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+竹子         d/latemoon/obj/bamboo.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=竹林4 x1(未通)
+长鞭         d/latemoon/obj/whip.c        exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+水饺         d/latemoon/obj/food3.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=大饭厅 x2
+玉瓷茶杯       d/latemoon/obj/teacup.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+宫保鸡丁       d/latemoon/obj/food2.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=大饭厅 x1
+雪花糕        d/latemoon/obj/cake.c        exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=缀芳阁 x1
+脆皮烤鸭       d/latemoon/obj/food.c        exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=膳房2 x1
+鹿皮小靴       d/latemoon/obj/deer_boot.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+竹蜻蜓        d/latemoon/obj/dragonfly.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+腰带         d/latemoon/obj/belt.c        exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+密函         d/latemoon/obj/letter.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+银翅金簪       d/latemoon/obj/clasp.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+仙豆         d/latemoon/park/npc/obj/bean.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+护身符        d/latemoon/park/npc/obj/amulet.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+小花蕊        d/latemoon/park/npc/obj/flower.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+红桂花        d/latemoon/park/npc/obj/guihua.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+冰玉戒指       d/latemoon/park/npc/obj/ring.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+银翅金簪       d/latemoon/park/npc/obj/clasp.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+野狗         d/snow/npc/dog.c             exp=0        cor=26  cps=20 str=24 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=黄土小径2 x2
+苦力         d/snow/npc/worker.c          exp=0        cor=20  cps=20 str=27 A=0        dp=0        pp=0        lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+庙祝         d/snow/npc/keeper.c          exp=1        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=城隍庙 x1
+魏无极        d/snow/npc/teacher1.c        exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att="peaceful" wpn=-
+           skills=literate60 map= own_accept=- combat_chat=0 rooms=
+魏无极        d/snow/npc/teacher.c         exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att="peaceful" wpn=-
+           skills=literate60 map= own_accept=- combat_chat=0 rooms=书院 x1
+媒婆         d/snow/npc/proposer.c        exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+灵芝         d/snow/npc/obj/agaric.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+艳红绸衫       d/snow/npc/obj/color_cloth.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+绣花小鞋       d/snow/npc/obj/shoe.c        exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+粉红绸衫       d/snow/npc/obj/pink_cloth.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+蓑衣         d/snow/npc/obj/raincoat.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+铁斧         d/snow/npc/obj/lumber_axe.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+飞刀         d/snow/npc/obj/throwing_knife.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+残破刀谱       d/snow/npc/obj/blade_book.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+人参         d/snow/npc/obj/ginseng.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+铁锤         d/snow/npc/obj/hammer.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+单刀         d/snow/npc/obj/blade.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+苍绒剑        d/snow/npc/obj/whitethorn.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+功德箱        d/snow/npc/obj/denotation.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+乌雪莲        d/snow/npc/obj/ebony_lotus.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+竹剑         d/snow/npc/obj/bamboo_sword.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=兵器储藏室 x1
+草鞋         d/snow/npc/obj/sandals.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+旧书         d/snow/npc/obj/old_book.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+细剑         d/snow/npc/obj/thin_sword.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+牛皮盾        d/snow/npc/obj/shield.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+粗布衣        d/snow/npc/obj/linen.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+旧书         d/snow/npc/obj/old_book_r.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+雪莲         d/snow/npc/obj/ice_lotus.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+灵芝         d/snow/obj/agaric.c          exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+艳红绸衫       d/snow/obj/color_cloth.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+绣花小鞋       d/snow/obj/shoe.c            exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+粉红绸衫       d/snow/obj/pink_cloth.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+蓑衣         d/snow/obj/raincoat.c        exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+铁斧         d/snow/obj/lumber_axe.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+残破刀谱       d/snow/obj/blade_book.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+人参         d/snow/obj/ginseng.c         exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+铁锤         d/snow/obj/hammer.c          exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+单刀         d/snow/obj/blade.c           exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+苍绒剑        d/snow/obj/whitethorn.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+功德箱        d/snow/obj/denotation.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=城隍庙 x1
+乌雪莲        d/snow/obj/ebony_lotus.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+竹剑         d/snow/obj/bamboo_sword.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+草鞋         d/snow/obj/sandals.c         exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+旧书         d/snow/obj/old_book.c        exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+细剑         d/snow/obj/thin_sword.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+牛皮盾        d/snow/obj/shield.c          exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=地下密室2 x1(未通)
+粗布衣        d/snow/obj/linen.c           exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+旧书         d/snow/obj/old_book_r.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+雪莲         d/snow/obj/ice_lotus.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+妇人         d/green/npc/woman1.c         exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=50! rooms=沈记商行 x1; 民宅2 x1
+小孩         d/green/npc/kid3.c           exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=小巷子 x2
+蜘蛛         d/green/npc/spider.c         exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+采石工        d/green/npc/worker2.c        exp=0        cor=20  cps=20 str=30 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=hammer/10/铁锤
+           skills= map= own_accept=- combat_chat=0 rooms=工作站 x2; 工作站2 x3
+小孩         d/green/npc/kid4.c           exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=洞口 x2
+小孩         d/green/npc/kid2.c           exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=(: (random(50)<25)? "peaceful" : "friendly" :) wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=三叉路口 x2
+菜刀         d/green/npc/obj/knife.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+陶壶         d/green/npc/obj/ricewine.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+玉佩         d/green/obj/jade.c           exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+铁锤         d/green/obj/hammer.c         exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+绳子         d/green/obj/rope.c           exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+长剑         d/canyon/npc/obj/sword.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+[1;33m印鉴[0m d/canyon/npc/obj/seal.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+青铜战盔       d/canyon/npc/obj/armor.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+军刀         d/canyon/npc/obj/blade.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+悟疾风劲竹书     d/canyon/npc/obj/parry_book.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+烤鸡腿        d/canyon/npc/obj/chicken_leg.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+青铜道冠       d/canyon/npc/obj/hat2.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+铁扇剑        d/canyon/npc/obj/fan_sword.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+牛皮酒袋       d/canyon/npc/obj/wineskin.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+印鉴         d/canyon/npc/obj/fake_seal.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+书匣         d/canyon/bamboo/obj/slipcase.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+悟疾风劲竹书     d/canyon/bamboo/obj/parry_book.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+孙悟空        d/npc/sungoku.c              exp=0        cor=24  cps=18 str=44 A=0        dp=0        pp=0        lv=(1, 1, 1) att=-         wpn=-
+           skills=unarmed1,dodge1,force1,parry1 map= own_accept=y combat_chat=0 rooms=
+龟仙派武道服     d/npc/obj/kame_suit.c        exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+护心镜        d/goathill/npc/obj/breast_mirror.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+大金槌        d/goathill/npc/obj/sledge_hammer.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+钢刀         d/goathill/npc/obj/steel_blade.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+熊皮短靴       d/goathill/npc/obj/boots.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+死岩蛭        d/goathill/npc/obj/dead_leech.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+短斧         d/goathill/npc/obj/hand_axe.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+护心镜        d/goathill/obj/breast_mirror.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+大金槌        d/goathill/obj/sledge_hammer.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+钢刀         d/goathill/obj/steel_blade.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+熊皮短靴       d/goathill/obj/boots.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+死岩蛭        d/goathill/obj/dead_leech.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+短斧         d/goathill/obj/hand_axe.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+冥府战甲       d/death/npc/obj/hell_armor.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+七股钢叉       d/death/npc/obj/fork.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+冥府战甲       d/death/obj/hell_armor.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+七股钢叉       d/death/obj/fork.c           exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+乾瘪老太婆      d/choyin/npc/crone.c         exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=火龙将军庙 x1
+孤魂野鬼       d/choyin/npc/ghost.c         exp=0        cor=26  cps=20 str=24 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=乔阴县城北门 x1; 东城门 x1
+从寿衣撕下的布条   d/choyin/npc/obj/cloth_piece.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+「白杨经」      d/choyin/npc/obj/magic_book.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+山药蛋        d/choyin/npc/obj/tomatoo.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+平安符        d/choyin/npc/obj/amulet.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+女子亵衣       d/choyin/npc/obj/underwear.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+银簪         d/choyin/npc/obj/silver_clasp.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+布衣         d/choyin/npc/obj/cloth.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+玉带冠        d/choyin/npc/obj/hat.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+乌檀木刀       d/choyin/npc/obj/blade.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+功德箱        d/choyin/npc/obj/denotation.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+桃木箱        d/choyin/npc/obj/chest.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+红龟         d/choyin/npc/obj/red_guay.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+轻罗绸衫       d/choyin/npc/obj/lady_dress.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+大饼         d/choyin/npc/obj/cake.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+紫罗鸳鸯荷包     d/choyin/npc/obj/silk_bag.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+糖葫芦        d/choyin/npc/obj/cucurbit.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+从寿衣撕下的布条   d/choyin/obj/cloth_piece.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+「白杨经」      d/choyin/obj/magic_book.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+寒谷幽兰       d/choyin/obj/orchid.c        exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=寒谷尽头 x1(未通)
+平安符        d/choyin/obj/amulet.c        exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+女子亵衣       d/choyin/obj/underwear.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+银簪         d/choyin/obj/silver_clasp.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+仙丹         d/choyin/obj/tablet.c        exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=丹炉 x5(未通)
+布衣         d/choyin/obj/cloth.c         exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+玉带冠        d/choyin/obj/hat.c           exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+乌檀木刀       d/choyin/obj/blade.c         exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+功德箱        d/choyin/obj/denotation.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=火龙将军庙2 x1
+桃木箱        d/choyin/obj/chest.c         exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=树王坟内部2 x1(未通)
+忘忧草        d/choyin/obj/grass.c         exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+红龟□        d/choyin/obj/red_guay.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+轻罗绸衫       d/choyin/obj/lady_dress.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+大饼         d/choyin/obj/cake.c          exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+紫罗鸳鸯荷包     d/choyin/obj/silk_bag.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-693 of 693 NPCs; 338 rooms reachable from /d/snow/schoolhall (graph has 546)
+
+           skills= map= own_accept=- combat_chat=0 rooms=
+糖葫芦        d/choyin/obj/cucurbit.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+竹扫把        d/sanyen/npc/obj/broom.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+僧鞋         d/sanyen/npc/obj/shoe.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+黄铜禅杖       d/sanyen/npc/obj/brass_staff.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+青布僧衣       d/sanyen/npc/obj/cloth.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+戒刀         d/sanyen/npc/obj/blade.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+灰布僧衣       d/sanyen/npc/obj/monk_cloth.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+馒头         d/sanyen/npc/obj/maintal.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+黑眼罩        d/sanyen/npc/obj/eye_patch.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+菜刀         d/sanyen/npc/obj/carver.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+竹扫把        d/sanyen/obj/broom.c         exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+僧鞋         d/sanyen/obj/shoe.c          exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+黄铜禅杖       d/sanyen/obj/brass_staff.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+青布僧衣       d/sanyen/obj/cloth.c         exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+戒刀         d/sanyen/obj/blade.c         exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+灰布僧衣       d/sanyen/obj/monk_cloth.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+馒头         d/sanyen/obj/maintal.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+黑眼罩        d/sanyen/obj/eye_patch.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+菜刀         d/sanyen/obj/carver.c        exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+一具已经腐朽的骸骨  d/oldpine/npc/skeleton.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=山洞4 x1(未通)
+夜行衣        d/oldpine/npc/obj/black_cloth.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+域摩经        d/oldpine/npc/obj/book.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+皮衣         d/oldpine/npc/obj/leather.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+鬼头刀        d/oldpine/npc/obj/glaive.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+飞刀         d/oldpine/npc/obj/throwing_knife.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+太阴八卦袍      d/oldpine/npc/obj/robe.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+狼皮披风       d/oldpine/npc/obj/fur_coat.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+蒙面头罩       d/oldpine/npc/obj/mask.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+单刀         d/oldpine/npc/obj/blade.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+竹管         d/oldpine/npc/obj/bamboo_pipe.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+过招要旨       d/oldpine/npc/obj/parrybook.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+长剑         d/oldpine/npc/obj/long_sword.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+短剑         d/oldpine/npc/obj/short_sword.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+夜行衣        d/oldpine/npc/obj/black_suit.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+域摩经        d/oldpine/obj/book.c         exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+皮衣         d/oldpine/obj/leather.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+鬼头刀        d/oldpine/obj/glaive.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+飞刀         d/oldpine/obj/throwing_knife.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+太阴八卦袍      d/oldpine/obj/robe.c         exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+狼皮披风       d/oldpine/obj/fur_coat.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+单刀         d/oldpine/obj/blade.c        exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+竹管         d/oldpine/obj/bamboo_pipe.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+长剑         d/oldpine/obj/long_sword.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+短剑         d/oldpine/obj/short_sword.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+夜行衣        d/oldpine/obj/black_suit.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+艳红绸衫       d/city/npc/obj/color_cloth.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+状元红        d/city/npc/obj/wine.c        exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+胡刀         d/city/npc/obj/hu-blade.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+单刀         d/city/npc/obj/blade.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+西湖醋鱼       d/city/npc/obj/fish.c        exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+绣花鞋        d/city/npc/obj/flower_boot.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+官府通令       d/city/npc/obj/passport.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+象皮战靴       d/city/npc/obj/xiang_boot.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+轻罗绸衫       d/city/npc/obj/lady_dress.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+雪花糕        d/city/npc/obj/cake.c        exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+鹿皮小靴       d/city/npc/obj/deer_boot.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+淡青长袍       d/city/npc/obj/green_cloth.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+长剑         d/city/shangshu/npc/obj/sword.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+粉红绸衫       d/city/shangshu/npc/obj/pink_cloth.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+单刀         d/city/shangshu/npc/obj/blade.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+月白色长裙      d/city/shangshu/npc/obj/white_cloth.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+出城令牌       d/city/obj/token.c           exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+农妇         d/village/npc/woman1.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=50! rooms=农舍后院 x1(未通)
+菜刀         d/village/npc/obj/knife.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+紫花瓣儿       d/village/npc/obj/flower.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+过招要旨       d/village/npc/obj/parrybook.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+西瓜         d/village/obj/melon.c        exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+小娟         d/chuenyu/xiaojuan2.c        exp=1        cor=20  cps=20 str=1  A=0        dp=0        pp=0        lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=y combat_chat=50! rooms=刑房3 x1(未通)
+小娟         d/chuenyu/npc/xiaojuan.c     exp=1        cor=20  cps=20 str=1  A=0        dp=0        pp=0        lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=y combat_chat=50! rooms=
+六角锤        d/chuenyu/npc/obj/6hammer.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+八楞玄铁锤      d/chuenyu/npc/obj/8hammer.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+烤山猪肉       d/chuenyu/npc/obj/pigmeat.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+鸡毛         d/chuenyu/npc/obj/feather.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+粉红布衫       d/chuenyu/npc/obj/pink_clo.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+蛇鳞皮鞭       d/chuenyu/npc/obj/chwhip.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+人皮酒袋       d/chuenyu/npc/obj/qiwine.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+白茶花        d/chuenyu/npc/obj/white_flower.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+紫花瓣儿       d/chuenyu/npc/obj/flower.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+破烂的粉红布衫    d/chuenyu/npc/obj/torn_pink_cloth.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+碧玉刀        d/chuenyu/npc/obj/bknife.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+过招要旨       d/chuenyu/npc/obj/parrybook.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+园工剪        d/chuenyu/npc/obj/scissors.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+七星锤        d/chuenyu/npc/obj/7hammer.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+蓝天鹅        d/chuenyu/obj/blue_flo.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+六角锤        d/chuenyu/obj/6hammer.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+八楞玄铁锤      d/chuenyu/obj/8hammer.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+烤山猪肉       d/chuenyu/obj/pigmeat.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=膳房 x3(未通)
+鸡毛         d/chuenyu/obj/feather.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+白茶花        d/chuenyu/obj/white_fl.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+粉红布衫       d/chuenyu/obj/pink_clo.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+过招要旨       d/chuenyu/obj/parryboo.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+紫罗兰        d/chuenyu/obj/purple_f.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+蛇鳞皮鞭       d/chuenyu/obj/chwhip.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+人皮酒袋       d/chuenyu/obj/qiwine.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=膳房 x3(未通)
+黄玫瑰        d/chuenyu/obj/yellow_f.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+黑牡丹        d/chuenyu/obj/black_fl.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+紫花瓣儿       d/chuenyu/obj/flower.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+破烂的粉红布衫    d/chuenyu/obj/torn_pink_cloth.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+碧玉刀        d/chuenyu/obj/bknife.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+园工剪        d/chuenyu/obj/scissors.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+红枚瑰        d/chuenyu/obj/red_flow.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+七星锤        d/chuenyu/obj/7hammer.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+信件         u/cloud/npc/obj/letter.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+沐花镜屏       u/cloud/board/dancer_b.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+缘法轮        u/cloud/board/bonze_b.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+一般用途留言板    u/cloud/board/common_b.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+说文解字       u/cloud/obj/literate_book.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+残破剑谱       u/cloud/obj/sword_book.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+舞蝶彩衫       u/cloud/obj/npc/lm_guard/color_cloth.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+拂柳鞭        u/cloud/obj/npc/lm_guard/whip.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+棋子         u/cloud/obj/npc/chess_player/chess.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+红桂花        u/cloud/obj/npc/flower_girl/guihua.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+鬼头刀        u/cloud/obj/npc/gangster/blade.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+解牛刀        u/cloud/obj/npc/butcher/knife.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+牛皮束带       u/cloud/obj/npc/butcher/skin_belt.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+粉红绸衫       u/cloud/obj/npc/girl/pink_cloth.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+茶叶         u/cloud/obj/npc/worker/tea_leaf.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+僧棍         u/cloud/obj/npc/monk/stick.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+青布袈裟       u/cloud/obj/npc/monk/jiasha.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+霜月刀        u/cloud/obj/npc/b_header/moon_blade.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+量衣尺        u/cloud/obj/npc/tailor/ruler.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+裁衣剪        u/cloud/obj/npc/tailor/scissors.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+夜行衣        u/cloud/obj/cloth/black_cloth.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+布衣         u/cloud/obj/cloth/cloth.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+魔法入门       u/cloud/obj/book/magic_book.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+旧书         u/cloud/obj/book/old_book.c  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+符咒简介       u/cloud/obj/book/spells_book.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+麻绳         u/cloud/obj/etc/rope.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+牛尾         u/cloud/obj/meat/tail.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+牛腿         u/cloud/obj/meat/hind.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+杂碎         u/cloud/obj/meat/b_zasui.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+生牛肉        u/cloud/obj/meat/b_beef.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+狗肉         u/cloud/obj/meat/dog_m.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+熟牛肉        u/cloud/obj/meat/beef.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+熟杂碎        u/cloud/obj/meat/zasui.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+战斗力探测器     obj/glass.c                  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+领袖信物       obj/token.c                  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+使用者物件      obj/user.c                   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+布衣         obj/cloth.c                  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+长剑         obj/longsword.c              exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=储藏室 x5(未通)
+化尸粉        obj/dust.c                   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+旧书         obj/old_book.c               exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+符咒         obj/magic_seal.c             exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+玫瑰花        obj/flower.c                 exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+杏仁糖        obj/sugar.c                  exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+蒙汗药        obj/slumber_drug.c           exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+信箱         obj/mailbox.c                exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+旧书         obj/old_book_r.c             exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+布条         obj/bandage.c                exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+婚约         obj/marry_card.c             exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+桃符纸        obj/paper_seal.c             exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=城隍庙 x2
+无名尸体       obj/corpse.c                 exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+长剑         obj/weapon/sword.c           exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+八角锤        obj/weapon/sixhammer.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+匕首         obj/weapon/dagger.c          exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+飞镖         obj/weapon/dart.c            exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+铁锤         obj/weapon/hammer.c          exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+单刀         obj/weapon/blade.c           exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+长剑         obj/weapon/longsword.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+细剑         obj/weapon/thin_sword.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+皮鞭         obj/weapon/whip.c            exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+牛皮盾        obj/weapon/shield.c          exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+长剑         obj/example/sword.c          exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+柳家拳法要旨     obj/example/book.c           exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+布袋         obj/example/bag.c            exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+匕首         obj/example/dagger.c         exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+野狗         obj/example/dog.c            exp=0        cor=26  cps=20 str=24 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+飞镖         obj/example/dart.c           exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+孤魂野鬼       obj/example/ghost.c          exp=0        cor=26  cps=20 str=24 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+包子         obj/example/dumpling.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=斋院 x3
+烤鸡腿        obj/example/chicken_leg.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+牛皮酒袋       obj/example/wineskin.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+黑丝背心       obj/prize/black_vest.c       exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+一千两银票      obj/money/thousand-cash.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+黄金         obj/money/gold.c             exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+钱          obj/money/coin.c             exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=饮风客栈 x99
+银子         obj/money/silver.c           exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+观想虫        obj/npc/mind_bug.c           exp=0        cor=26  cps=20 str=24 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+观想兽        obj/npc/mind_beast.c         exp=0        cor=52  cps=22 str=48 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+五股钢叉       obj/npc/obj/steel_fork.c     exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+重钢战甲       obj/npc/obj/steel_armor.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+金锋剑        obj/npc/obj/golden_sword.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+可程式战斗装甲    obj/npc/obj/battle_armor.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+天兵战甲       obj/npc/obj/golden_armor.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+极乐逍遥散      obj/toy/poison_dust.c        exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+青葫芦        obj/toy/calabash.c           exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+沐花镜屏       obj/board/dancer_b.c         exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+缘法轮        obj/board/bonze_b.c          exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+一般用途留言板    obj/board/common_b.c         exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+巫师留言板      obj/board/wizard_b.c         exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+巫师工作进度报告   obj/board/wizard_j.c         exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+茅山派留言板     obj/board/taoist_b.c         exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+武者留言板      obj/board/fighter_b.c        exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+剑士留言板      obj/board/swordsman_b.c      exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+意见反应留言板    obj/board/query_b.c          exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+蛇药         obj/drug/snake_drug.c        exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+金疮药        obj/drug/hurt_drug.c         exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+七星翻云靴      daemon/class/taoist/shoe.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+天师道袍       daemon/class/taoist/robe.c   exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+三清神冠       daemon/class/taoist/hat.c    exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+玄苏剑        daemon/class/swordsman/blackthorn.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=
+丝绸马褂       daemon/class/swordsman/silk_cloth.c exp=0        cor=20  cps=20 str=20 A=0        dp=0        pp=0        lv=(0, 0, 0) att=-         wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=

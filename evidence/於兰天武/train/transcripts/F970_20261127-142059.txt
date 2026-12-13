@@ -1,0 +1,64 @@
+里程碑 F970：训练暂停（在淳风武馆大厅）：经验 970
+记录时间（本机时钟）：2026-11-27 14:20:59
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：顾星尘（id: xingchen）
+
+> uptime
+东方故事Ⅱ已经执行了二小时十二分一秒
+
+> 
+> hp
+▼ 【 剑  士 】封山剑派第十四代弟子 顾星尘(Xingchen)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：   8/ 104 (100%)  内力：  25/  18 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 0
+ 饮水：  73/  400      经验： 970
+> 
+> skills
+你目前所学过的技能：
+
+□fonxanforce (fonxanforce)    - 初学乍练 5/0
+  force (force)                - 初学乍练 9/61
+  parry (parry)                - 粗通皮毛 14/90
+□spring-blade (spring-blade)  - 粗通皮毛 13/106
+  unarmed (unarmed)            - 初学乍练 3/5
+
+> 
+> i
+你身上带著下列这些东西(负重 4%)：
+  竹剑(Bamboo sword)
+□匕首(Dagger)
+  匕首(Dagger)
+  包子(Dumpling)
+  包子(Dumpling)
+  牛皮酒袋(Wineskin)
+□布衣(Cloth)
+  四文钱(Coin)
+> 
+> enable
+以下是你目前使用中的特殊技能。
+  内功 (force)        ： fonxanforce           有效等级：  9
+  拳脚 (unarmed)      ： 无                    有效等级：  1
+  招架 (parry)        ： spring-blade          有效等级： 20
+> 
+> skills
+你目前所学过的技能：
+
+□fonxanforce (fonxanforce)    - 初学乍练 5/0
+  force (force)                - 初学乍练 9/61
+  parry (parry)                - 粗通皮毛 14/90
+□spring-blade (spring-blade)  - 粗通皮毛 13/106
+  unarmed (unarmed)            - 初学乍练 3/5
+
+> 
+> save
+当你下次连线进来时，会从这里开始。
+档案储存完毕。
+> 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\x\xingchen.o
+副本：C:\Users\project\mud\evidence\於兰天武\train\save-snapshots\F970_20261127-142059_xingchen.o
+SHA-256：a6817f79f8e20c01af5ef89cfc418242be0fbdefa4ef5c55402224e3f9659aa2
+关键字段：{'combat_exp': 970, 'potential': 156, 'learned_points': 156, 'bellicosity': 1, 'betrayer': 1, 'max_force': 18, 'force': 25, 'max_kee': 104, 'eff_kee': 104, 'kee': 8, 'sen': 100, 'gin': 100, 'water': 73, 'MKS': 1, 'score': 0, 'mud_age': 14622, 'age': 14, 'family': '(["enter_time":1795754550,"privs":0,"title":"弟子","master_id":"master swordsman","family_name":"封山剑派","master_name":"柳淳风","generation":14,])'}

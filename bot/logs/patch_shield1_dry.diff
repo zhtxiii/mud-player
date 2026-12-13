@@ -1,0 +1,137 @@
+--- tx_run.py
++++ tx_run.py (patch_shield1)
+@@ -245,2 +245,6 @@
+     duel_pause_hours=6,      # training again after a death in the hall before the next visit
++    shield=False,            # hot (patch_shield1, 2026-12-11): the 牛皮盾 (leather shield, 340 wen at 京师武器店;
++                             # armor 5, apply/defense 3, apply/dodge -2) - bought and put on once at the start of a
++                             # session (shield_trip), taken up and put on again by gear_up and salvage like the boots
++                             # and the helmet.  The duel model keeps counting duel_armor (46): the shield is not in it
+     literate_goal=0,         # hot (patch_cycle10, 2026-12-10): 读书识字 up to this level from 魏无极 of 雪亭镇书院 (five
+@@ -291,3 +295,4 @@
+          mix_t={}, pot_end_t=0.0, pot_spent_t=0.0, pot_bouts=0, pot_landed=0, regens=0,
+-         bag_bouts=0, bag_landed=0, bag_lost={}, armor=1, prey_fights=0, prey_left=0, prey_lost={})
++         bag_bouts=0, bag_landed=0, bag_lost={}, armor=1, prey_fights=0, prey_left=0, prey_lost={},
++         shield_after=0.0)     # (patch_shield1) when a shield trip may be asked for again
+ EV = None                     # the Events log of the current connection
+@@ -317,3 +322,4 @@
+         R[k] = int(d.get(k, 0))
+-    for k in ('duel_after', 'duel_progress_t', 'exercise_end', 'pot_end_t', 'pot_spent_t'):   # moments of the book-keeping
++    for k in ('duel_after', 'duel_progress_t', 'exercise_end', 'pot_end_t', 'pot_spent_t',   # moments of the book-keeping
++              'shield_after'):
+         R[k] = float(d.get(k, 0))
+@@ -3223,3 +3229,8 @@
+          ('京师武器店', 'weaponor', '紫铜战盔', 'armor', '战盔', 10000)]
+-WORN = (('战靴', 15), ('战盔', 30))        # armor_prop/armor of each, as the duel model counts it (R['armor'])
++WORN = (('战靴', 15), ('战盔', 30), ('牛皮盾', 5))   # armor_prop/armor of each, as the duel model counts it (R['armor']);
++                                                     # the 牛皮盾 since patch_shield1 (2026-12-11)
++SHIELD = ('京师武器店', 'weaponor', 'leather shield', 'shield', '牛皮盾', 340)   # as a line of ARMOR: the shop, the
++                                                     # seller, what `buy` is given, the id `wear` is given, the name
++                                                     # the inventory lists, the price in wen
++SHIELD_ARMOR = 51                                     # R['armor'] with the shield on (PREY_ARMOR and its 5)
+ 
+@@ -3371,2 +3382,50 @@
+ 
++def shield_trip(p, sk, st, c, out, deadline):
++    """The 牛皮盾 (patch_shield1, 2026-12-11): what is carried is only put on; otherwise it is bought at
++    京师武器店 (340 wen: the shop of the helmet), put on, and we walk home.  A price is paid in the coins
++    there are for its wen (feature/finance.c can_afford: the silver and the coins together for the part
++    under a gold, the coins alone for the part under a silver) - when they are not enough, one silver is
++    changed into coins at the bank (std/room/bank.c convert, any direction).  Returns 'worn', 'done',
++    'poor' (the purse holds less than the price), 'lost' (no way), 'part' (not bought, or bought and not
++    put on), 'stop'."""
++    for a, d, b in CHAIN:
++        p.world.setdefault(a, {})[d] = b
++        p.world.setdefault(b, {})[d] = a
++    room, seller, item, wear_id, name, price = SHIELD
++    if any(name in l and l.strip().startswith('□') for l in ANSI.sub('', carried(p)).splitlines()):
++        return 'worn'
++    st = upkeep(p, st, c, HALL)
++    have = money(p)
++    log('shield trip: money %s' % have)
++    if have['gold'] * 10000 + have['silver'] * 100 + have['coin'] < price:
++        event('gear', 'shield trip: not enough money (%s)' % have)
++        return 'poor'
++    if have['coin'] < price % 100 or have['silver'] * 100 + have['coin'] < price:
++        if not go_to(p, BANK):
++            log('shield trip: no way to %s (in %s)' % (BANK, p.room()))
++            return 'lost'
++        if have['silver'] < 1:
++            ask(p, 'convert 1 gold to silver', 0.3, 1.5)
++        ask(p, 'convert 1 silver to coin', 0.3, 1.5)
++        log('shield trip: coins changed at the bank; now %s' % money(p))
++    if stopped() or time.time() > deadline:
++        return 'stop'
++    if not go_to(p, room, allow=GATES):
++        log('shield trip: no way to %s (in %s)' % (room, p.room()))
++        return 'lost'
++    r = ask(p, 'buy %s from %s' % (item, seller), 0.4, 2.0)
++    out.extend(['> buy %s from %s' % (item, seller), ANSI.sub('', r).strip()])
++    if '买下' not in r:
++        log('shield trip: %s -> %r' % (item, r.strip()[-70:]))
++        go_to(p, HALL, allow=GATES)
++        return 'part'
++    r = ask(p, 'wear %s' % wear_id, 0.3, 1.5)
++    on = any(name in l and l.strip().startswith('□') for l in ANSI.sub('', carried(p)).splitlines())
++    log('shield trip: bought and put on the %s (%s)' % (name, ANSI.sub('', r).strip()[-40:]))
++    go_to(p, HALL, allow=GATES)
++    have = money(p)
++    event('gear', 'shield trip: bought and put on the %s; money left %s; in %s' % (name, have, p.room()))
++    return 'done' if on else 'part'
++
++
+ # ---- quests ------------------------------------------------------------------------------------------
+@@ -3744,2 +3803,3 @@
+                      ('get dumpling', '包子'), ('get boots', '战靴'), ('get armor', '战盔'),
++                     ('get shield', '牛皮盾'),          # the shield since the last logout (patch_shield1)
+                      ('get jade', '玉佩')):            # the jade since the last logout (patch_cycle10)
+@@ -3748,3 +3808,3 @@
+     have = carried(p)
+-    for name, cmd in (('战靴', 'wear boots'), ('战盔', 'wear armor')):     # the armor lies here since the last logout
++    for name, cmd in (('战靴', 'wear boots'), ('战盔', 'wear armor'), ('牛皮盾', 'wear shield')):   # the armor lies here since the last logout
+         if any(name in l and not l.strip().startswith('□') for l in have.splitlines()):
+@@ -3772,4 +3832,5 @@
+     log('gear: %s' % [l for l in have.split('\n') if l.strip() and l.strip() != '>'])
+-    # what the duel model may count on: the cloth (armor 1) and what is worn of the boots (15)
+-    # and the helmet (30) - read here, where the listing is at hand; death sets it back to 1
++    # what the duel model may count on: the cloth (armor 1) and what is worn of the boots (15),
++    # the helmet (30) and the shield (5, patch_shield1) - read here, where the listing is at hand; death
++    # sets it back to 1
+     R['armor'] = 1 + sum(pts for name, pts in WORN
+@@ -3824,3 +3885,4 @@
+ SALVAGE = (('sword', 'Bamboo sword'), ('dagger', 'Dagger'), ('wineskin', 'Wineskin'), ('cloth', '布衣'),
+-            ('boots', '战靴'), ('armor', '战盔'), ('gold', 'Gold'), ('silver', 'Silver'), ('coin', 'Coin'),
++            ('boots', '战靴'), ('armor', '战盔'), ('shield', '牛皮盾'),     # the shield since patch_shield1
++            ('gold', 'Gold'), ('silver', 'Silver'), ('coin', 'Coin'),
+             ('dumpling', '包子'))   # (the id it is got by, what the inventory lists): what has to come back from a corpse
+@@ -3839,3 +3901,3 @@
+     there.  `carried_before` (the listing before the fight) says what has to come back; None:
+-    everything in SALVAGE.  Then the cloth, the boots and the helmet are put on again and
++    everything in SALVAGE.  Then the cloth, the boots, the helmet and the shield (patch_shield1) are put on again and
+     R['armor'] read from the listing.  True when all of it is back.
+@@ -3871,3 +3933,3 @@
+             log('salvage: not to be had in %s: %s' % (where, miss))
+-    for name, cmd in (('布衣', 'wear cloth'), ('战靴', 'wear boots'), ('战盔', 'wear armor')):
++    for name, cmd in (('布衣', 'wear cloth'), ('战靴', 'wear boots'), ('战盔', 'wear armor'), ('牛皮盾', 'wear shield')):
+         if any(name in l and not l.strip().startswith('□') for l in have.splitlines()):
+@@ -4354,2 +4416,21 @@
+             sk = skills(p)
++        # (patch_shield1, 2026-12-11) the 牛皮盾 once a session: when the armor is whole and the shield is not on.
++        # A trip that did not get it is not asked for again for six hours (R['shield_after']).
++        if c['shield'] and PREY_ARMOR <= R['armor'] < SHIELD_ARMOR and t_end - time.time() > 1800 \
++                and time.time() >= R.get('shield_after', 0):
++            try:
++                r = shield_trip(p, sk, st, c, out, time.time() + 1200)
++            except (ConnectionError, Dead):
++                raise
++            except Exception:                    # a fault of this code: the session goes on without the shield
++                log('shield trip: %s' % traceback.format_exc().replace('\n', ' | '))
++                r = 'lost'
++            R['armor'] = 1 + sum(pts for name, pts in WORN if any(
++                name in l and l.strip().startswith('□') for l in carried(p).splitlines()))
++            if r not in ('done', 'worn'):
++                R['shield_after'] = time.time() + 6 * 3600
++            log('shield trip at the session start: %r; armor %d; in %s' % (r, R['armor'], p.room()))
++            save_state()
++            st = T.sync(p)
++            sk = skills(p)
+         while time.time() < t_end and not stopped():

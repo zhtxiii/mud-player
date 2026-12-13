@@ -1,0 +1,12 @@
+the model: 郑屠夫 529/h, 船夫 532/h (cor 20 both)
+         郑屠夫 at cor 13: 351/h; 船夫 at cor 30: 776/h
+OK   nothing counted yet: the model decides
+OK   the counted composure is used
+OK   a slow body is left for one not counted yet
+OK   the fast one is taken
+OK   ... until the other is found faster
+OK   half a minute of bouts is no count yet
+OK   a count older than twenty minutes is dropped
+OK   standing in the room of the slow one does not keep us there (its bonus is a quarter, the difference is half)
+OK   the counts are saved and read back
+ALL OK

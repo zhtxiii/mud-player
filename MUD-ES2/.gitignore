@@ -1,0 +1,16 @@
+# ignore following files
+.DS_Store
+.settings
+.idea
+*.iml
+*.log
+node_modules
+mudlib/data/user
+mudlib/data/login
+mudlib/log/log
+mudlib/log/USAGE
+mudlib/log/author_stats
+mudlib/log/domain_stats
+mudlib/log/static/CRASHES
+*.pid
+mudlib/data/

@@ -1,0 +1,30 @@
+里程碑 M0：角色创建完成，经验值 0
+记录时间（本机时钟）：2026-11-25 07:47:17
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+> uptime
+东方故事Ⅱ已经执行了十七分二十一秒
+
+> 
+> hp
+▼ 【 平  民 】普通百姓 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 100
+ 饮水：   0/  400      经验： 0
+> 
+> skills
+你目前并没有学会任何技能。
+> 
+> save
+当你下次连线进来时，会从这里开始。
+档案储存完毕。
+> 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\M0_20261125-074717_yunwuxin.o
+SHA-256：c3377a57dc44e66f40c7fcf10ecb04a41afdf1851aee09e5a9820309523d058e
+关键字段：{'age': 14, 'potential': 100, 'max_kee': 100}

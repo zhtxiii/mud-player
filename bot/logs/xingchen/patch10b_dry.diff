@@ -1,0 +1,55 @@
+--- /home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py
++++ /home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py (patched)
+@@ -251,2 +251,6 @@
+                              # tried again after this many minutes
++    exercise_gin=72,         # hot (patch_cycle10b, 2026-12-10): the share of the gin (percent) an exercise round between two
++                             # bouts with a bag, or in a refusal gap, asks for - exercise.c asks for 70; the round where a
++                             # shuttle leg ends keeps 75.  The gin is below it for the first two thirds of a leg (the lessons
++                             # took it): from here on the kee that healed since goes into the inner strength as well
+     exercise_exp_min=340000, # from this experience on the bouts pay little (保镖 and 水烟阁司事 need our
+@@ -1821,2 +1825,3 @@
+     active, t_probe, t_maint, t_practice = False, 0.0, 0.0, 0.0
++    ex_fail = [0]                                   # rounds between two bouts that were not exercises: three end them for this leg
+ 
+@@ -1881,2 +1886,15 @@
+             continue
++        if ex_fail[0] < 3 and exercise_wanted(sk, st, c) and len(st.get('gin') or ()) >= 3 \
++                and st['gin'][2] >= c.get('exercise_gin', 72) and t - t_maint <= 12 \
++                and T.kee_now() - max(45, 0.40 * (st['kee'][1] or 1)) >= 60:
++            # between two bouts, wherever the gin allows an exercise (patch_cycle10b): the kee heals the whole leg and
++            # one round a leg left most of it unused.  The reading is at most ten seconds old and the gin only grows
++            # between two lessons; the kee is what has been tracked since.  The body has just left a bout: a heartbeat
++            # is waited for the bag's enemy list to be cleaned; an answer that is not an exercise is counted
++            d = dict(st)
++            d['kee'] = (int(T.kee_now()),) + tuple(st['kee'][1:])
++            time.sleep(1.0)
++            done = R.get('shuttle_ex', 0)
++            exercise_round(p, sk, d, c, gin=c.get('exercise_gin', 72))
++            ex_fail[0] = 0 if R.get('shuttle_ex', 0) > done else ex_fail[0] + 1
+         r = ask(p, 'fight %s' % v['id'], 0.1, 0.5)
+@@ -1902,3 +1920,3 @@
+             refused += 1
+-            may = exercise_wanted(sk, st, c) and len(st.get('gin') or ()) >= 3 and st['gin'][2] >= 75
++            may = exercise_wanted(sk, st, c) and len(st.get('gin') or ()) >= 3 and st['gin'][2] >= c.get('exercise_gin', 72)
+             if may:
+@@ -1909,3 +1927,3 @@
+                 d['kee'] = (int(T.kee_now()),) + tuple(st['kee'][1:])
+-                if exercise_round(p, sk, d, c):
++                if exercise_round(p, sk, d, c, gin=c.get('exercise_gin', 72)):
+                     continue
+@@ -1938,3 +1956,3 @@
+ 
+-def exercise_round(p, sk, st, c):
++def exercise_round(p, sk, st, c, gin=75):
+     """One `exercise` with the kee that is spare - for the shuttle (patch_cycle9, 2026-12-09): where a
+@@ -1947,3 +1965,4 @@
+     spare kee - or the gin was too low.  The stance does not matter: the inner art stays mapped under
+-    every stance (tx_sched.map_force)."""
++    every stance (tx_sched.map_force).  `gin`: the share of the gin the caller allows (75; 72 between two bouts
++    with a bag, patch_cycle10b - exercise.c asks for 70)."""
+     if not exercise_wanted(sk, st, c) or not st.get('kee') \
+@@ -1952,3 +1971,3 @@
+     spare = T.kee_now(st) - max(45, 0.40 * (st['kee'][1] or 1))
+-    if spare < 60 or st['sen'][2] < 75 or st['gin'][2] < 75:
++    if spare < 60 or st['sen'][2] < 75 or st['gin'][2] < gin:
+         return False

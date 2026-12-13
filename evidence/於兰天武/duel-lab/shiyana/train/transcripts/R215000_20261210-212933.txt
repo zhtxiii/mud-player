@@ -1,0 +1,29 @@
+里程碑 R215000：训练暂停（在None）：经验 215000
+记录时间（本机时钟）：2026-12-10 21:29:33
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：试剑甲（id: shiyana）
+
+> uptime
+什么？
+> hp
+什么？
+> skills
+什么？
+> i
+什么？
+> enable
+什么？
+> skills
+什么？
+
+慢慢地你终於又有了知觉....
+> save
+当你下次连线进来时，会从这里开始。
+档案储存完毕。
+> 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：/home/user/project/mud_player/mud-migration-20261130/MUD-ES2/mudlib/data/user/s/shiyana.o
+副本：/home/user/project/mud_player/mud-migration-20261130/evidence/於兰天武/duel-lab/shiyana/train/save-snapshots/R215000_20261210-212933_shiyana.o
+SHA-256：3134af8872e978e4145850f8415e8c15d4d301fa76a5b9477c1a25f6a193d788
+关键字段：{'combat_exp': 215002, 'potential': 300, 'learned_points': 0, 'bellicosity': 749, 'betrayer': 1, 'max_force': 350, 'force': 350, 'max_kee': 307, 'eff_kee': 6, 'kee': 5, 'sen': 30, 'gin': 30, 'water': 61, 'MKS': 751, 'score': 10, 'mud_age': 604663, 'age': 20, 'family': '(["enter_time":1795754550,"title":"弟子","privs":0,"master_id":"master swordsman","family_name":"封山剑派","master_name":"柳淳风","generation":14,])'}

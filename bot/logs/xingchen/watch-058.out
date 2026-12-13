@@ -1,0 +1,5 @@
+watch: stalled: exp 24957 -> 24974 in 85 min at 03:47:27 (started 02:21:26)
+events by kind: {'prey': 3, 'lesson': 2}
+lessons: 25 in 2 visits, pot left after a visit: avg 72; last: 14 lessons in 0.3 min (pot 71 left, gin 57) | sword 45 F 38 parry 32 force 21 fonxanforce 20
+prey: 3 blocks, 268 fights, 43 min in the fight of 64 min of blocks (67 %), +16 exp -> 22/h in the fight, 15/h per block
+status: 03:47:24 prey 游客 x4 | exp=24974 pot=75 kee=116/175 gin=100% water=84 force=48/61 sword=45 F=38 parry=32 base_force=21 celestial=0 attack_level=60 attack_power=96974 cap=62 farm=1672/1684 online=83.3h room=曲桥3

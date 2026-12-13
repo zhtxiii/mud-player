@@ -1,0 +1,29 @@
+C-修复-score 指令运行时错误（2026-11-28 16:55，用户报告并要求修复）
+
+角色：任意角色输入 `score` 时触发（用户在游戏中以云无心触发，输出为空，仅有一条运行时错误）。
+
+一、现象
+  输入 score 无输出。驱动日志（run\driver.out.log）记录：
+    执行时段错误：*Value being indexed is zero.
+    程式：/adm/daemons/chinesed.c 第 121 行
+    呼叫来自：/cmds/usr/score.c 的 main() 第 50 行 -> chinesed.c 的 chinese_date()
+
+二、原因（全部来自源码）
+  1. adm/daemons/logind.c 第 344 行：新角色建立时 `user->set("birthday", time())` —— 单位是"秒"。
+  2. cmds/usr/score.c 第 50 行：`chinese_date(((int)ob->query("birthday") - 14*365*24*60) * 60)`
+     却把 birthday 当作"分钟"处理：减去 14 年（7,358,400 分钟）后整体 ×60。
+     以云无心的 birthday=1,795,563,061 秒计算，得到 107,292,279,660 秒 ≈ 公元 5378 年。
+  3. FluffOS 的 localtime() 在 Windows CRT 上支持的年份上限是 3000 年，超范围返回 0。
+  4. adm/daemons/chinesed.c 的 chinese_date() 对返回值取下标（sym_tien[local[LT_YEAR]%10] 等），
+     local 为 0 → "Value being indexed is zero"。
+
+三、修改（仅一处，mudlib/cmds/usr/score.c 第 50 行）
+  - 改前：CHINESE_D->chinese_date(((int)ob->query("birthday") - 14*365*24*60) * 60)
+  - 改后：CHINESE_D->chinese_date((int)ob->query("birthday"))
+  即按 logind.c 的实际存储单位（秒）直接传入，显示角色的建立时间作为出生日期。
+  原文件与修复后文件分别存为 bugfix-score/score.c.orig 与 bugfix-score/score.c.fixed。
+
+四、影响范围
+  - 全库检索：chinese_date 只有两处调用（natured.c 传 TIME_TICK 当前秒数，写法正确；score.c 本处）。
+  - 该修改只影响 score 的显示，与战斗、训练、挑战完全无关；对打败於兰天武的目标没有任何帮助。
+  - 生效方式：改源文件后需重启驱动（本机 FluffOS 不自动重载已加载的对象）。2026-11-28 16:56 重启。

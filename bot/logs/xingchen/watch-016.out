@@ -1,0 +1,22 @@
+check-in after 55 minutes
+progress: (('F', '20'), ('base_force', '13'), ('exp', '1505'), ('farm', '450/462'), ('force', '0/54'), ('pot', '86'))
+ee 113 force 54/54 sword 2 F 20 parry 14 base_force 13 cel 0 attack 4491 punch 1491 | lesson ('fonxansword', 24) | fist 玄真 0.15 | brawl 伙计 x8 D 0.67 k 1 209/h dagger)
+19:33:38 inner art mapped: fonxanforce (Ok)
+19:35:41 base block in 淳风武馆大厅: 0 kee turns (exercise/practice), 18 lessons; {'gin': (2, 100, 2, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (0, 54, 0), 'water': (78, 400), 'food': (0, 400), 'pot': (69,), 'exp': (1491,)}
+19:35:50 snapshot F1491 训练暂停（在淳风武馆大厅）：经验 1491 exp=1491
+19:35:52 saved and quit (淳风武馆大厅)
+2026-11-28 19:35:52 supervisor: exit=0 after 4088 s
+2026-11-28 19:35:52 supervisor: STOP file present ('hold: spar calibration 19:35:40'): waiting up to 45 minutes
+2026-11-28 19:35:52 supervisor: STOP is final ('hold: spar calibrati') - not relaunching
+2026-11-28 19:35:52 supervisor: exit=stopped
+2026-11-28 19:36:22 supervisor: launch 1
+19:36:28 >> farm  (exp 1491 pot 69 kee 113 force 0/54 sword 2 F 20 parry 14 base_force 13 cel 0 attack 4491 punch 1491 | lesson ('fonxansword', 24) | fist 玄真 0.15 | brawl 伙计 x8 D 0.67 k 1 10/h dagger)
+19:37:06 farm: knocked out or fled in 石英岩石阶2: kee (113, 113, 100, 100), in 石英岩石阶3
+19:56:36 farm block in 石英岩石阶2 vs 玄真 (chance 0.15): 44 hits in 244 strikes (12/min), 10 refused, 20 min; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (0, 54, 0), 'water': (79, 400), 'food': (0, 400), 'pot': (83,), 'exp': (1504,)}
+19:56:38 >> spar  (exp 1504 pot 83 kee 113 force 0/54 sword 2 F 20 parry 14 base_force 13 cel 0 attack 4504 punch 1504 | lesson ('fonxansword', 24) | fist 玄真 0.15 | brawl 伙计 x8 D 0.67 k 1 10/h dagger)
+19:56:48 brawl in 棺材铺 vs 伙计 x8: D 0.67, k 1, about 10/h, dagger; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (0, 54, 0), 'water': (78, 400), 'food': (0, 400), 'pot': (83,), 'exp': (1504,)}
+20:21:49 spar calibration: measured 2/h vs model 209/h -> calib 0.031
+20:21:49 brawl block in 棺材铺 vs 伙计 x8 (D 0.67, k 1, dagger): 0 hits, 2 blows taken, 0 refused, 0 strikes in 25 min; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (0, 54, 0), 'water': (87, 400), 'food': (0, 400), 'pot': (86,), 'exp': (1505,)}
+20:21:51 >> base  (exp 1505 pot 86 kee 113 force 0/54 sword 2 F 20 parry 14 base_force 13 cel 0 attack 4505 punch 1505 | lesson ('fonxansword', 24) | fist 玄真 0.15 | brawl 伙计 x8 D 0.67 k 1 6/h dagger)
+20:22:00 inner art mapped: fonxanforce (Ok)
+

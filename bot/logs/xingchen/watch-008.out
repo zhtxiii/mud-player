@@ -1,0 +1,9 @@
+RUN LOG SHOWS 'exit='
+19:17:43 brawl block in 天井2 vs 玄和 x1 (D 0.92, k 1, dagger): 0 hits, 1 blows taken, 0 refused, 0 strikes in 1 min; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (108, 54, 0), 'water': (70, 400), 'food': (0, 400), 'pot': (44,), 'exp': (1122,)}
+19:17:50 snapshot F1122 训练暂停（在天井2）：经验 1122 exp=1122
+19:17:52 saved and quit (天井2)
+2026-11-27 19:17:52 supervisor: exit=0 after 125 s
+2026-11-27 19:17:52 supervisor: STOP file present - not relaunching
+2026-11-27 19:17:52 supervisor: exit=stopped
+2026-11-27 19:17:56 supervisor: launch 1
+

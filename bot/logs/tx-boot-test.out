@@ -1,0 +1,110 @@
+10:06:19 phase 1 start: {'gin': 41, 'kee': 100, 'eff_kee': 100, 'sen': 100, 'water': 74, 'pot': 91, 'exp': 15}
+10:06:21 early: moving to 淳风武馆教练场 (exp 15)
+10:06:21 early exp=15 淳风武馆教练场 lp=7 def=0.84 k=1 pot=91 gin=41 kee=100/100
+10:06:27 early exp=16 淳风武馆教练场 lp=7 def=0.85 k=1 pot=91 gin=41 kee=100/100
+10:06:33 early exp=17 淳风武馆教练场 lp=7 def=0.85 k=1 pot=91 gin=51 kee=100/100
+10:06:43 early exp=20 淳风武馆教练场 lp=7 def=0.86 k=1 pot=91 gin=61 kee=100/100
+10:06:49 early exp=20 淳风武馆教练场 lp=7 def=0.86 k=1 pot=91 gin=61 kee=100/100
+10:06:55 early exp=21 淳风武馆教练场 lp=7 def=0.86 k=1 pot=91 gin=71 kee=100/100
+10:07:01 early exp=22 淳风武馆教练场 lp=7 def=0.86 k=1 pot=91 gin=71 kee=100/100
+10:07:08 early exp=22 淳风武馆教练场 lp=7 def=0.86 k=1 pot=91 gin=81 kee=100/100
+10:07:14 early exp=24 淳风武馆教练场 lp=7 def=0.86 k=1 pot=91 gin=81 kee=100/100
+10:07:20 early exp=26 淳风武馆教练场 lp=7 def=0.87 k=1 pot=91 gin=91 kee=100/100
+10:07:31 learned x6; skills={'parry': (6, 0), 'spring-blade': (6, 0), 'dodge': (0, 1)} {'gin': 34, 'kee': 100, 'eff_kee': 100, 'sen': 100, 'water': 68, 'pot': 85, 'exp': 26}
+10:07:49 early exp=28 淳风武馆教练场 lp=9 def=0.92 k=1 pot=85 gin=44 kee=64/100
+10:07:59 early exp=28 淳风武馆教练场 lp=9 def=0.92 k=1 pot=85 gin=54 kee=74/100
+10:08:09 early exp=28 淳风武馆教练场 lp=9 def=0.92 k=1 pot=85 gin=54 kee=49/100
+10:08:19 early exp=28 淳风武馆教练场 lp=9 def=0.92 k=1 pot=85 gin=74 kee=69/100
+10:08:25 early exp=28 淳风武馆教练场 lp=9 def=0.92 k=1 pot=85 gin=74 kee=69/100
+10:08:31 early exp=28 淳风武馆教练场 lp=9 def=0.92 k=1 pot=85 gin=84 kee=79/100
+10:08:37 early exp=31 淳风武馆教练场 lp=9 def=0.92 k=1 pot=85 gin=84 kee=79/100
+10:08:44 early exp=33 淳风武馆教练场 lp=9 def=0.93 k=1 pot=85 gin=84 kee=79/100
+10:08:53 early exp=36 淳风武馆教练场 lp=9 def=0.93 k=1 pot=85 gin=100 kee=86/100
+10:09:05 learned x8; skills={'parry': (7, 0), 'spring-blade': (7, 0), 'dodge': (0, 1)} {'gin': 12, 'kee': 96, 'eff_kee': 100, 'sen': 100, 'water': 60, 'pot': 77, 'exp': 36}
+10:09:24 not in 淳风武馆教练场 (淳风武馆大门) -> walking back
+10:09:28 early exp=36 淳风武馆教练场 lp=10 def=0.95 k=2 pot=77 gin=32 kee=100/100
+10:09:38 early exp=36 淳风武馆教练场 lp=10 def=0.95 k=2 pot=77 gin=32 kee=100/100
+10:09:49 early exp=39 淳风武馆教练场 lp=10 def=0.95 k=2 pot=77 gin=42 kee=100/100
+10:10:00 early exp=42 淳风武馆教练场 lp=10 def=0.95 k=2 pot=77 gin=52 kee=79/100
+10:10:06 early exp=44 淳风武馆教练场 lp=10 def=0.95 k=2 pot=78 gin=62 kee=78/100
+10:10:12 early exp=48 淳风武馆教练场 lp=10 def=0.95 k=2 pot=78 gin=62 kee=78/100
+10:10:18 early exp=51 淳风武馆教练场 lp=10 def=0.96 k=2 pot=78 gin=62 kee=78/100
+10:10:27 early exp=54 淳风武馆教练场 lp=10 def=0.96 k=2 pot=78 gin=72 kee=88/100
+10:10:37 early exp=56 淳风武馆教练场 lp=10 def=0.96 k=2 pot=78 gin=82 kee=98/100
+10:10:47 early exp=59 淳风武馆教练场 lp=10 def=0.96 k=2 pot=78 gin=92 kee=100/100
+10:11:00 learned x8; skills={'parry': (8, 0), 'spring-blade': (8, 0), 'dodge': (0, 1)} {'gin': 12, 'kee': 95, 'eff_kee': 100, 'sen': 100, 'water': 81, 'pot': 70, 'exp': 60}
+10:11:19 early exp=60 淳风武馆教练场 lp=12 def=0.97 k=4 pot=70 gin=32 kee=100/100
+10:11:30 early exp=63 淳风武馆教练场 lp=12 def=0.97 k=4 pot=70 gin=42 kee=100/100
+10:11:40 early exp=68 淳风武馆教练场 lp=12 def=0.97 k=4 pot=70 gin=52 kee=100/100
+10:11:50 early exp=72 淳风武馆教练场 lp=12 def=0.98 k=4 pot=70 gin=62 kee=100/100
+10:12:00 early exp=75 淳风武馆教练场 lp=12 def=0.98 k=4 pot=70 gin=72 kee=100/100
+10:12:09 early exp=83 淳风武馆教练场 lp=12 def=0.98 k=4 pot=70 gin=82 kee=100/100
+10:12:20 early exp=90 淳风武馆教练场 lp=12 def=0.98 k=5 pot=70 gin=92 kee=100/100
+10:12:32 learned x9; skills={'parry': (8, 13), 'spring-blade': (9, 0), 'dodge': (1, 2)} {'gin': 1, 'kee': 100, 'eff_kee': 100, 'sen': 100, 'water': 72, 'pot': 61, 'exp': 91}
+10:12:49 not in 淳风武馆教练场 (淳风武馆大厅) -> walking back
+10:12:54 early exp=91 淳风武馆教练场 lp=13 def=0.98 k=6 pot=61 gin=21 kee=100/100
+10:13:05 early exp=91 淳风武馆教练场 lp=13 def=0.98 k=6 pot=61 gin=31 kee=100/100
+10:13:16 early exp=94 淳风武馆教练场 lp=13 def=0.98 k=6 pot=61 gin=41 kee=100/100
+10:13:26 early exp=100 淳风武馆教练场 lp=13 def=0.98 k=6 pot=61 gin=51 kee=100/100
+10:13:27 early: moving to 福林酒楼2 (exp 100)
+10:13:50 early exp=101 福林酒楼2 lp=13 def=0.78 k=1 pot=61 gin=71 kee=78/100
+10:13:57 early exp=105 福林酒楼2 lp=13 def=0.79 k=1 pot=61 gin=81 kee=67/100
+10:14:07 early exp=105 福林酒楼2 lp=13 def=0.79 k=1 pot=61 gin=81 kee=45/100
+10:14:19 early exp=105 福林酒楼2 lp=13 def=0.79 k=1 pot=61 gin=100 kee=65/100
+10:14:25 early exp=105 福林酒楼2 lp=13 def=0.79 k=1 pot=61 gin=100 kee=65/100
+10:14:31 early exp=106 福林酒楼2 lp=13 def=0.79 k=1 pot=61 gin=100 kee=65/100
+10:14:37 early exp=106 福林酒楼2 lp=13 def=0.79 k=1 pot=61 gin=100 kee=75/100
+10:14:43 early exp=106 福林酒楼2 lp=13 def=0.79 k=1 pot=61 gin=100 kee=75/100
+10:14:52 early exp=107 福林酒楼2 lp=13 def=0.79 k=1 pot=61 gin=100 kee=85/100
+10:15:05 learned x9; skills={'parry': (8, 46), 'spring-blade': (10, 0), 'dodge': (1, 0)} {'gin': 11, 'kee': 100, 'eff_kee': 100, 'sen': 100, 'water': 58, 'pot': 53, 'exp': 107}
+10:15:20 not in 福林酒楼2 (福林酒楼) -> walking back
+10:15:27 early exp=107 福林酒楼2 lp=14 def=0.82 k=1 pot=53 gin=21 kee=100/100
+10:15:38 early exp=107 福林酒楼2 lp=14 def=0.82 k=1 pot=53 gin=41 kee=100/100
+10:15:48 early exp=107 福林酒楼2 lp=14 def=0.82 k=1 pot=53 gin=51 kee=100/100
+10:15:58 early exp=110 福林酒楼2 lp=14 def=0.82 k=1 pot=53 gin=61 kee=100/100
+10:16:07 early exp=114 福林酒楼2 lp=14 def=0.82 k=1 pot=53 gin=71 kee=100/100
+10:16:14 early exp=116 福林酒楼2 lp=14 def=0.82 k=1 pot=53 gin=81 kee=79/100
+10:16:20 early exp=118 福林酒楼2 lp=14 def=0.82 k=1 pot=53 gin=91 kee=77/100
+10:16:26 early exp=119 福林酒楼2 lp=14 def=0.82 k=1 pot=54 gin=91 kee=57/100
+10:16:32 early exp=119 福林酒楼2 lp=14 def=0.82 k=1 pot=54 gin=100 kee=67/100
+10:16:38 early exp=119 福林酒楼2 lp=14 def=0.82 k=1 pot=54 gin=100 kee=67/100
+10:16:45 early exp=120 福林酒楼2 lp=14 def=0.82 k=1 pot=54 gin=100 kee=77/100
+10:16:51 early exp=120 福林酒楼2 lp=14 def=0.82 k=1 pot=54 gin=100 kee=87/100
+10:17:04 learned x9; skills={'parry': (9, 64), 'spring-blade': (10, 0), 'dodge': (0, 1)} {'gin': 1, 'kee': 97, 'eff_kee': 100, 'sen': 100, 'water': 76, 'pot': 45, 'exp': 120}
+10:17:17 not in 福林酒楼2 (福林酒楼3) -> walking back
+10:17:25 early exp=120 福林酒楼2 lp=14 def=0.82 k=1 pot=45 gin=21 kee=100/100
+10:17:36 early exp=120 福林酒楼2 lp=14 def=0.82 k=1 pot=45 gin=31 kee=100/100
+10:17:47 early exp=120 福林酒楼2 lp=14 def=0.82 k=1 pot=45 gin=41 kee=100/100
+10:17:57 early exp=122 福林酒楼2 lp=14 def=0.82 k=1 pot=45 gin=51 kee=78/100
+10:18:06 early exp=123 福林酒楼2 lp=14 def=0.82 k=1 pot=46 gin=61 kee=58/100
+10:18:13 early exp=124 福林酒楼2 lp=14 def=0.83 k=1 pot=46 gin=71 kee=68/100
+10:18:19 early exp=125 福林酒楼2 lp=14 def=0.83 k=1 pot=46 gin=71 kee=68/100
+10:18:25 early exp=126 福林酒楼2 lp=14 def=0.83 k=1 pot=46 gin=81 kee=78/100
+10:18:31 early exp=128 福林酒楼2 lp=14 def=0.83 k=1 pot=46 gin=91 kee=71/100
+10:18:37 early exp=130 福林酒楼2 lp=14 def=0.83 k=1 pot=46 gin=91 kee=71/100
+10:18:46 early exp=130 福林酒楼2 lp=14 def=0.83 k=1 pot=46 gin=100 kee=91/100
+10:18:57 learned x4; skills={'parry': (10, 0), 'spring-blade': (10, 0), 'dodge': (0, 1)} {'gin': 56, 'kee': 91, 'eff_kee': 100, 'sen': 100, 'water': 65, 'pot': 42, 'exp': 130}
+10:19:17 early exp=134 福林酒楼2 lp=15 def=0.85 k=1 pot=42 gin=76 kee=73/100
+10:19:26 early exp=135 福林酒楼2 lp=15 def=0.85 k=1 pot=42 gin=86 kee=83/100
+10:19:33 early exp=136 福林酒楼2 lp=15 def=0.85 k=1 pot=42 gin=86 kee=67/100
+10:19:39 early exp=138 福林酒楼2 lp=15 def=0.85 k=1 pot=42 gin=96 kee=64/100
+10:19:46 early exp=139 福林酒楼2 lp=15 def=0.85 k=1 pot=42 gin=100 kee=41/100
+10:19:58 early exp=140 福林酒楼2 lp=15 def=0.85 k=1 pot=42 gin=100 kee=51/100
+10:20:09 early exp=141 福林酒楼2 lp=15 def=0.85 k=1 pot=42 gin=100 kee=34/100
+10:20:20 early exp=141 福林酒楼2 lp=15 def=0.85 k=1 pot=42 gin=100 kee=44/100
+10:20:22 starting: 福林酒楼2(servant x3) exp=141 lp=15 sb=10: rate~0.220/hb pot~0.006 sword k=3 def=0.85 dmg=17.3 thr=0.57 skills={'parry': (10, 9), 'spring-blade': (10, 0), 'dodge': (0, 1)}
+10:20:34 learned x9; skills={'parry': (10, 31), 'spring-blade': (11, 0), 'dodge': (0, 1)} {'gin': 11, 'kee': 64, 'eff_kee': 100, 'sen': 100, 'water': 86, 'pot': 33, 'exp': 141}
+10:20:46 plan 福林酒楼2(servant x3) exp=141 lp=16 sb=11: rate~0.253/hb pot~0.006 sword k=3 def=0.87 dmg=17.3 thr=0.57  [福林酒楼2:0.275 内书房2:0.122 后厅:0.036 内书房2:0.031 棺材铺:0.036 天井2:0.108 后院书房:0.053] skills={'parry': (10, 31), 'spring-blade': (11, 0), 'dodge': (0, 1)} pot=33 gin=21
+10:20:58 plan 福林酒楼2(servant x3) exp=141 lp=16 sb=11: rate~0.253/hb pot~0.006 sword k=3 def=0.87 dmg=17.3 thr=0.57  [福林酒楼2:0.275 内书房2:0.122 后厅:0.036 内书房2:0.031 棺材铺:0.036 天井2:0.108 后院书房:0.053] skills={'parry': (10, 31), 'spring-blade': (11, 0), 'dodge': (0, 1)} pot=33 gin=31
+10:21:10 plan 福林酒楼2(servant x3) exp=142 lp=16 sb=11: rate~0.254/hb pot~0.006 sword k=3 def=0.87 dmg=17.3 thr=0.57  [福林酒楼2:0.276 内书房2:0.122 后厅:0.036 内书房2:0.032 棺材铺:0.036 天井2:0.108 后院书房:0.053] skills={'parry': (10, 32), 'spring-blade': (11, 0), 'dodge': (0, 1)} pot=33 gin=41
+10:21:21 plan 福林酒楼2(servant x3) exp=143 lp=16 sb=11: rate~0.254/hb pot~0.006 sword k=3 def=0.87 dmg=17.3 thr=0.57  [福林酒楼2:0.276 内书房2:0.122 后厅:0.036 内书房2:0.032 棺材铺:0.036 天井2:0.108 后院书房:0.053] skills={'parry': (10, 33), 'spring-blade': (11, 0), 'dodge': (0, 1)} pot=33 gin=51
+10:21:28 plan 福林酒楼2(servant x3) exp=143 lp=16 sb=11: rate~0.254/hb pot~0.006 sword k=3 def=0.87 dmg=17.3 thr=0.57  [福林酒楼2:0.276 内书房2:0.122 后厅:0.036 内书房2:0.032 棺材铺:0.036 天井2:0.108 后院书房:0.053] skills={'parry': (10, 33), 'spring-blade': (11, 0), 'dodge': (0, 1)} pot=33 gin=51
+10:21:37 plan 福林酒楼2(servant x3) exp=145 lp=16 sb=11: rate~0.255/hb pot~0.006 sword k=3 def=0.87 dmg=17.3 thr=0.57  [福林酒楼2:0.277 内书房2:0.123 后厅:0.036 内书房2:0.032 棺材铺:0.036 天井2:0.108 后院书房:0.053] skills={'parry': (10, 34), 'spring-blade': (11, 0), 'dodge': (0, 1)} pot=33 gin=61
+10:21:48 plan 福林酒楼2(servant x3) exp=146 lp=16 sb=11: rate~0.256/hb pot~0.006 sword k=3 def=0.87 dmg=17.3 thr=0.57  [福林酒楼2:0.278 内书房2:0.123 后厅:0.036 内书房2:0.032 棺材铺:0.036 天井2:0.108 后院书房:0.053] skills={'parry': (10, 35), 'spring-blade': (11, 0), 'dodge': (0, 1)} pot=33 gin=71
+10:21:55 plan 福林酒楼2(servant x3) exp=149 lp=16 sb=11: rate~0.257/hb pot~0.006 sword k=3 def=0.87 dmg=17.3 thr=0.57  [福林酒楼2:0.279 内书房2:0.123 后厅:0.036 内书房2:0.032 棺材铺:0.036 天井2:0.109 后院书房:0.053] skills={'parry': (10, 37), 'spring-blade': (11, 0), 'dodge': (0, 1)} pot=33 gin=71
+10:22:02 plan 福林酒楼2(servant x3) exp=151 lp=16 sb=11: rate~0.257/hb pot~0.006 sword k=3 def=0.87 dmg=17.3 thr=0.57  [福林酒楼2:0.279 内书房2:0.123 后厅:0.036 内书房2:0.032 棺材铺:0.036 天井2:0.109 后院书房:0.053] skills={'parry': (10, 39), 'spring-blade': (11, 0), 'dodge': (0, 1)} pot=33 gin=81
+10:22:09 plan 福林酒楼2(servant x3) exp=151 lp=16 sb=11: rate~0.257/hb pot~0.006 sword k=3 def=0.87 dmg=17.3 thr=0.57  [福林酒楼2:0.279 内书房2:0.123 后厅:0.036 内书房2:0.032 棺材铺:0.036 天井2:0.109 后院书房:0.053] skills={'parry': (10, 40), 'spring-blade': (11, 0), 'dodge': (0, 1)} pot=33 gin=91
+10:22:16 plan 福林酒楼2(servant x3) exp=153 lp=16 sb=11: rate~0.258/hb pot~0.006 sword k=3 def=0.87 dmg=17.3 thr=0.57  [福林酒楼2:0.280 内书房2:0.123 后厅:0.036 内书房2:0.032 棺材铺:0.036 天井2:0.109 后院书房:0.053] skills={'parry': (10, 40), 'spring-blade': (11, 0), 'dodge': (0, 1)} pot=33 gin=91
+10:22:23 plan 福林酒楼2(servant x3) exp=156 lp=16 sb=11: rate~0.260/hb pot~0.006 sword k=3 def=0.87 dmg=17.3 thr=0.57  [福林酒楼2:0.282 内书房2:0.123 后厅:0.036 内书房2:0.032 棺材铺:0.036 天井2:0.109 后院书房:0.053] skills={'parry': (10, 42), 'spring-blade': (11, 0), 'dodge': (0, 1)} pot=33 gin=100
+10:22:33 plan 福林酒楼2(servant x3) exp=158 lp=16 sb=11: rate~0.261/hb pot~0.006 sword k=3 def=0.87 dmg=17.3 thr=0.57  [福林酒楼2:0.283 内书房2:0.123 后厅:0.036 内书房2:0.032 棺材铺:0.036 天井2:0.110 后院书房:0.053] skills={'parry': (10, 44), 'spring-blade': (11, 0), 'dodge': (0, 1)} pot=33 gin=100
+10:22:33 learning (pot=33 gin=100)

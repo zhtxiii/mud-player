@@ -1,0 +1,695 @@
+09:19:45 connected; in room: 福林酒楼2
+09:19:47 starting: band 福林酒楼2 (servant x3) exp=178 skills={'dodge': (6, 30), 'liuh-ken': (5, 0), 'parry': (9, 11), 'spring-blade': (8, 73), 'unarmed': (7, 0)}
+09:19:47 MILESTONE exp>=1 {'gin': 100, 'kee': 51, 'eff_kee': 100, 'sen': 100, 'water': 67, 'pot': 4, 'exp': 178}
+09:19:51 MILESTONE exp>=10 {'gin': 100, 'kee': 51, 'eff_kee': 100, 'sen': 100, 'water': 67, 'pot': 4, 'exp': 178}
+09:19:56 MILESTONE exp>=25 {'gin': 100, 'kee': 61, 'eff_kee': 100, 'sen': 100, 'water': 66, 'pot': 4, 'exp': 178}
+09:20:00 MILESTONE exp>=50 {'gin': 100, 'kee': 61, 'eff_kee': 100, 'sen': 100, 'water': 66, 'pot': 4, 'exp': 178}
+09:20:04 MILESTONE exp>=100 {'gin': 100, 'kee': 61, 'eff_kee': 100, 'sen': 100, 'water': 66, 'pot': 4, 'exp': 178}
+09:20:09 plan exp=178: rate~0.315/hb pot~0.018 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 12, 'parry': 12}, pot=4 gin=100)
+09:20:20 plan exp=178: rate~0.315/hb pot~0.018 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 12, 'parry': 12}, pot=4 gin=100)
+09:20:30 plan exp=180: rate~0.318/hb pot~0.024 lp=17 ld=3 att=0 k=3 (learning later: {'spring-blade': 12, 'parry': 10}, pot=4 gin=100)
+09:20:40 plan exp=182: rate~0.323/hb pot~0.024 lp=17 ld=3 att=0 k=3 (learning later: {'spring-blade': 12, 'parry': 10}, pot=4 gin=100)
+09:20:50 plan exp=186: rate~0.315/hb pot~0.023 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 12, 'parry': 12}, pot=5 gin=100)
+09:21:00 plan exp=190: rate~0.307/hb pot~0.023 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 12, 'parry': 12}, pot=5 gin=100)
+09:21:06 plan exp=193: rate~0.328/hb pot~0.023 lp=17 ld=3 att=0 k=3 (learning later: {'spring-blade': 12, 'parry': 10}, pot=5 gin=100)
+09:21:13 plan exp=195: rate~0.307/hb pot~0.024 lp=16 ld=3 att=0 k=3 (learning later: {'spring-blade': 12}, pot=5 gin=100)
+09:21:20 plan exp=199: rate~0.310/hb pot~0.019 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 12, 'parry': 12}, pot=5 gin=100)
+09:21:23 MILESTONE exp>=200 {'gin': 100, 'kee': 71, 'eff_kee': 100, 'sen': 100, 'water': 89, 'pot': 5, 'exp': 200}
+09:21:33 plan exp=205: rate~0.299/hb pot~0.022 lp=17 ld=3 att=0 k=3 (learning later: {'spring-blade': 12, 'parry': 10}, pot=5 gin=100)
+09:21:42 plan exp=207: rate~0.321/hb pot~0.027 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 12, 'parry': 12}, pot=5 gin=100)
+09:21:48 plan exp=211: rate~0.325/hb pot~0.027 lp=17 ld=3 att=0 k=3 (learning later: {'spring-blade': 12, 'parry': 10}, pot=5 gin=100)
+09:21:54 plan exp=216: rate~0.323/hb pot~0.024 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 12, 'parry': 12}, pot=5 gin=100)
+09:22:01 plan exp=219: rate~0.337/hb pot~0.023 lp=19 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 12}, pot=5 gin=100)
+09:22:12 plan exp=220: rate~0.335/hb pot~0.022 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 10}, pot=5 gin=100)
+09:22:24 plan exp=220: rate~0.335/hb pot~0.022 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 10}, pot=5 gin=100)
+09:22:35 plan exp=220: rate~0.335/hb pot~0.022 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 10}, pot=5 gin=100)
+09:22:46 plan exp=220: rate~0.335/hb pot~0.022 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 10}, pot=5 gin=100)
+09:22:57 plan exp=220: rate~0.335/hb pot~0.022 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 10}, pot=5 gin=100)
+09:23:09 plan exp=220: rate~0.335/hb pot~0.022 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 10}, pot=5 gin=100)
+09:23:20 plan exp=220: rate~0.335/hb pot~0.022 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 10}, pot=5 gin=100)
+09:23:31 plan exp=221: rate~0.335/hb pot~0.026 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 10}, pot=5 gin=100)
+09:23:41 plan exp=224: rate~0.323/hb pot~0.027 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 10}, pot=5 gin=100)
+09:23:52 plan exp=228: rate~0.329/hb pot~0.027 lp=19 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 12}, pot=5 gin=100)
+09:24:03 plan exp=228: rate~0.329/hb pot~0.027 lp=19 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 12}, pot=5 gin=100)
+09:24:15 plan exp=228: rate~0.329/hb pot~0.027 lp=19 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 12}, pot=5 gin=100)
+09:24:25 plan exp=229: rate~0.329/hb pot~0.027 lp=19 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 12}, pot=5 gin=100)
+09:24:37 plan exp=229: rate~0.329/hb pot~0.027 lp=19 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 12}, pot=5 gin=100)
+09:24:48 plan exp=230: rate~0.325/hb pot~0.029 lp=19 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 12}, pot=5 gin=100)
+09:24:49 progress exp=230 (0.172/s) kee=33/100 pot=5 water=69 skills={'dodge': (6, 30), 'liuh-ken': (5, 0), 'parry': (9, 11), 'spring-blade': (8, 73), 'unarmed': (7, 0)} k=3 active=[] plan=(19, 3, 0.325) cycle=421
+09:24:53 loop finished: {'gin': 100, 'kee': 33, 'eff_kee': 100, 'sen': 100, 'water': 69, 'pot': 5, 'exp': 230}
+09:25:09 connected; in room: 福林酒楼2
+09:25:10 inventory: ['你身上带著下列这些东西(负重 1%)：', '□竹剑(Bamboo sword)', '包子(Dumpling)', '包子(Dumpling)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '三十一文钱(Coin)'] (blade=False)
+09:25:11 starting: band 福林酒楼2 (servant x3) exp=230 skills={'dodge': (7, 0), 'liuh-ken': (5, 0), 'parry': (9, 43), 'spring-blade': (8, 73), 'unarmed': (7, 0)}
+09:25:11 MILESTONE exp>=1 {'gin': 100, 'kee': 43, 'eff_kee': 100, 'sen': 100, 'water': 68, 'pot': 5, 'exp': 230}
+09:25:15 MILESTONE exp>=10 {'gin': 100, 'kee': 43, 'eff_kee': 100, 'sen': 100, 'water': 68, 'pot': 5, 'exp': 230}
+09:25:20 MILESTONE exp>=25 {'gin': 100, 'kee': 43, 'eff_kee': 100, 'sen': 100, 'water': 68, 'pot': 5, 'exp': 230}
+09:25:24 MILESTONE exp>=50 {'gin': 100, 'kee': 53, 'eff_kee': 100, 'sen': 100, 'water': 67, 'pot': 5, 'exp': 230}
+09:25:28 MILESTONE exp>=100 {'gin': 100, 'kee': 53, 'eff_kee': 100, 'sen': 100, 'water': 67, 'pot': 5, 'exp': 230}
+09:25:32 MILESTONE exp>=200 {'gin': 100, 'kee': 63, 'eff_kee': 100, 'sen': 100, 'water': 66, 'pot': 5, 'exp': 230}
+09:25:37 plan exp=230: rate~0.325/hb pot~0.029 lp=19 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 12}, pot=5 gin=100)
+09:25:48 plan exp=231: rate~0.323/hb pot~0.029 lp=19 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 12}, pot=5 gin=100)
+09:25:59 plan exp=236: rate~0.320/hb pot~0.031 lp=19 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 12}, pot=5 gin=100)
+09:26:05 plan exp=238: rate~0.313/hb pot~0.033 lp=19 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 12}, pot=6 gin=100)
+09:26:11 plan exp=240: rate~0.323/hb pot~0.032 lp=19 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 12}, pot=6 gin=100)
+09:26:23 plan exp=240: rate~0.323/hb pot~0.032 lp=19 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 12}, pot=6 gin=100)
+09:26:34 plan exp=242: rate~0.323/hb pot~0.029 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 10}, pot=6 gin=100)
+09:26:46 plan exp=246: rate~0.323/hb pot~0.031 lp=17 ld=3 att=0 k=3 (learning later: {'spring-blade': 13}, pot=6 gin=100)
+09:26:56 plan exp=247: rate~0.340/hb pot~0.025 lp=19 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 12}, pot=6 gin=100)
+09:27:07 plan exp=250: rate~0.335/hb pot~0.029 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 10}, pot=6 gin=100)
+09:27:17 plan exp=253: rate~0.322/hb pot~0.027 lp=19 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 12}, pot=6 gin=100)
+09:27:25 not in 福林酒楼2 (福林酒楼3) -> walking back
+09:27:28 plan exp=254: rate~0.333/hb pot~0.026 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 10}, pot=6 gin=100)
+09:27:40 plan exp=254: rate~0.333/hb pot~0.026 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 10}, pot=6 gin=100)
+09:27:51 plan exp=254: rate~0.333/hb pot~0.026 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 10}, pot=6 gin=100)
+09:28:02 plan exp=254: rate~0.333/hb pot~0.026 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 10}, pot=6 gin=100)
+09:28:14 plan exp=254: rate~0.333/hb pot~0.026 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 10}, pot=6 gin=100)
+09:28:25 plan exp=254: rate~0.333/hb pot~0.026 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 10}, pot=6 gin=100)
+09:28:36 plan exp=254: rate~0.333/hb pot~0.026 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 10}, pot=6 gin=100)
+09:28:46 plan exp=257: rate~0.336/hb pot~0.029 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 10}, pot=6 gin=100)
+09:28:54 plan exp=259: rate~0.323/hb pot~0.029 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 10}, pot=6 gin=100)
+09:29:04 plan exp=263: rate~0.321/hb pot~0.034 lp=18 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 10}, pot=7 gin=100)
+09:29:15 plan exp=267: rate~0.327/hb pot~0.031 lp=19 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 12}, pot=7 gin=100)
+09:29:25 plan exp=268: rate~0.329/hb pot~0.038 lp=19 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 12}, pot=7 gin=100)
+09:29:37 plan exp=270: rate~0.328/hb pot~0.031 lp=19 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 12}, pot=7 gin=100)
+09:29:48 plan exp=270: rate~0.328/hb pot~0.031 lp=19 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 12}, pot=7 gin=100)
+09:29:59 plan exp=270: rate~0.328/hb pot~0.031 lp=19 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 12}, pot=7 gin=100)
+09:30:10 plan exp=270: rate~0.328/hb pot~0.031 lp=19 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 12}, pot=7 gin=100)
+09:30:11 progress exp=270 (0.133/s) kee=58/100 pot=7 water=70 skills={'dodge': (7, 0), 'liuh-ken': (5, 0), 'parry': (9, 43), 'spring-blade': (8, 73), 'unarmed': (7, 0)} k=3 active=[] plan=(19, 3, 0.328) cycle=391
+09:30:22 plan exp=270: rate~0.328/hb pot~0.031 lp=19 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 12}, pot=7 gin=100)
+09:30:33 plan exp=270: rate~0.328/hb pot~0.031 lp=19 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 12}, pot=7 gin=100)
+09:30:44 plan exp=270: rate~0.328/hb pot~0.031 lp=19 ld=3 att=0 k=3 (learning later: {'spring-blade': 13, 'parry': 12}, pot=7 gin=100)
+09:30:55 plan exp=275: rate~0.350/hb pot~0.030 lp=21 ld=3 att=0 k=3 (learning later: {'spring-blade': 14, 'parry': 14}, pot=8 gin=100)
+09:31:06 plan exp=276: rate~0.344/hb pot~0.035 lp=21 ld=3 att=0 k=3 (learning later: {'spring-blade': 14, 'parry': 14}, pot=8 gin=100)
+09:31:16 plan exp=281: rate~0.339/hb pot~0.035 lp=20 ld=7 att=0 k=3 (learning later: {'spring-blade': 14, 'parry': 12, 'dodge': 14}, pot=8 gin=100)
+09:31:26 plan exp=282: rate~0.347/hb pot~0.034 lp=19 ld=7 att=0 k=3 (learning later: {'spring-blade': 14, 'parry': 10, 'dodge': 14}, pot=8 gin=100)
+09:31:36 plan exp=287: rate~0.355/hb pot~0.033 lp=21 ld=3 att=0 k=3 (learning later: {'spring-blade': 14, 'parry': 14}, pot=8 gin=100)
+09:31:47 plan exp=292: rate~0.348/hb pot~0.031 lp=21 ld=3 att=0 k=3 (learning later: {'spring-blade': 14, 'parry': 14}, pot=8 gin=100)
+09:31:59 plan exp=293: rate~0.371/hb pot~0.033 lp=21 ld=7 att=0 k=3 (learning later: {'spring-blade': 14, 'parry': 14, 'dodge': 14}, pot=8 gin=100)
+09:32:10 plan exp=293: rate~0.371/hb pot~0.033 lp=21 ld=7 att=0 k=3 (learning later: {'spring-blade': 14, 'parry': 14, 'dodge': 14}, pot=8 gin=100)
+09:32:22 plan exp=293: rate~0.371/hb pot~0.033 lp=21 ld=7 att=0 k=3 (learning later: {'spring-blade': 14, 'parry': 14, 'dodge': 14}, pot=8 gin=100)
+09:32:33 plan exp=293: rate~0.371/hb pot~0.033 lp=21 ld=7 att=0 k=3 (learning later: {'spring-blade': 14, 'parry': 14, 'dodge': 14}, pot=8 gin=100)
+09:32:45 plan exp=293: rate~0.371/hb pot~0.033 lp=21 ld=7 att=0 k=3 (learning later: {'spring-blade': 14, 'parry': 14, 'dodge': 14}, pot=8 gin=100)
+09:32:56 plan exp=296: rate~0.345/hb pot~0.035 lp=21 ld=7 att=0 k=3 (learning later: {'spring-blade': 14, 'parry': 14, 'dodge': 14}, pot=8 gin=100)
+09:33:06 plan exp=297: rate~0.345/hb pot~0.029 lp=20 ld=7 att=0 k=3 (learning later: {'spring-blade': 14, 'parry': 12, 'dodge': 14}, pot=8 gin=100)
+09:33:14 MILESTONE exp>=300 {'gin': 100, 'kee': 95, 'eff_kee': 100, 'sen': 100, 'water': 81, 'pot': 8, 'exp': 300}
+09:33:21 plan exp=302: rate~0.343/hb pot~0.040 lp=21 ld=3 att=0 k=3 (learning later: {'spring-blade': 14, 'parry': 14}, pot=8 gin=100)
+09:33:31 plan exp=307: rate~0.345/hb pot~0.037 lp=18 ld=7 att=0 k=3 (learning later: {'spring-blade': 14, 'dodge': 14}, pot=8 gin=100)
+09:33:41 plan exp=308: rate~0.334/hb pot~0.040 lp=17 ld=7 att=0 k=3 (learning later: {'spring-blade': 14, 'dodge': 14}, pot=8 gin=100)
+09:33:51 plan exp=311: rate~0.343/hb pot~0.036 lp=20 ld=7 att=0 k=3 (learning later: {'spring-blade': 14, 'parry': 12, 'dodge': 14}, pot=8 gin=100)
+09:34:02 plan exp=314: rate~0.340/hb pot~0.043 lp=21 ld=7 att=0 k=3 (learning later: {'spring-blade': 14, 'parry': 14, 'dodge': 14}, pot=8 gin=100)
+09:34:10 plan exp=315: rate~0.340/hb pot~0.043 lp=21 ld=7 att=0 k=3 (learning later: {'spring-blade': 14, 'parry': 14, 'dodge': 14}, pot=8 gin=100)
+09:34:17 plan exp=316: rate~0.341/hb pot~0.041 lp=20 ld=7 att=0 k=3 (learning later: {'spring-blade': 14, 'parry': 12, 'dodge': 14}, pot=8 gin=100)
+09:34:26 plan exp=318: rate~0.328/hb pot~0.049 lp=18 ld=7 att=0 k=3 (learning later: {'spring-blade': 14, 'dodge': 14}, pot=8 gin=100)
+09:34:34 plan exp=320: rate~0.332/hb pot~0.032 lp=17 ld=7 att=0 k=3 (learning later: {'spring-blade': 14, 'dodge': 14}, pot=8 gin=100)
+09:34:40 plan exp=321: rate~0.332/hb pot~0.043 lp=20 ld=3 att=0 k=3 (learning later: {'spring-blade': 14, 'parry': 12}, pot=8 gin=100)
+09:34:47 plan exp=322: rate~0.328/hb pot~0.044 lp=20 ld=7 att=0 k=3 (learning later: {'spring-blade': 14, 'parry': 12, 'dodge': 14}, pot=8 gin=100)
+09:34:53 plan exp=324: rate~0.344/hb pot~0.037 lp=21 ld=3 att=0 k=3 (learning later: {'spring-blade': 14, 'parry': 14}, pot=8 gin=100)
+09:35:02 plan exp=324: rate~0.344/hb pot~0.037 lp=21 ld=3 att=0 k=3 (learning later: {'spring-blade': 14, 'parry': 14}, pot=8 gin=100)
+09:35:12 progress exp=324 (0.157/s) kee=19/100 pot=8 water=70 skills={'dodge': (7, 0), 'liuh-ken': (5, 0), 'parry': (9, 43), 'spring-blade': (8, 73), 'unarmed': (7, 0)} k=3 active=[] plan=(21, 3, 0.344) cycle=839
+09:35:14 plan exp=324: rate~0.344/hb pot~0.037 lp=21 ld=3 att=0 k=3 (learning later: {'spring-blade': 14, 'parry': 14}, pot=8 gin=100)
+09:35:24 loop finished: {'gin': 100, 'kee': 49, 'eff_kee': 100, 'sen': 100, 'water': 67, 'pot': 8, 'exp': 324}
+09:35:29 connected; in room: 福林酒楼2
+09:35:30 inventory: ['你身上带著下列这些东西(负重 1%)：', '□竹剑(Bamboo sword)', '包子(Dumpling)', '包子(Dumpling)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '三十一文钱(Coin)'] (blade=False)
+09:35:30 abandon dodge -> '你决定放弃继续学习dodge。\n>'
+09:35:32 starting: band 福林酒楼2 (servant x3) exp=324 skills={'dodge': (7, 39), 'liuh-ken': (5, 0), 'parry': (9, 96), 'spring-blade': (8, 73), 'unarmed': (7, 0)}
+09:35:32 MILESTONE exp>=1 {'gin': 100, 'kee': 49, 'eff_kee': 100, 'sen': 100, 'water': 67, 'pot': 8, 'exp': 324}
+09:35:36 MILESTONE exp>=10 {'gin': 100, 'kee': 49, 'eff_kee': 100, 'sen': 100, 'water': 67, 'pot': 8, 'exp': 324}
+09:35:40 MILESTONE exp>=25 {'gin': 100, 'kee': 59, 'eff_kee': 100, 'sen': 100, 'water': 66, 'pot': 8, 'exp': 324}
+09:35:44 MILESTONE exp>=50 {'gin': 100, 'kee': 59, 'eff_kee': 100, 'sen': 100, 'water': 66, 'pot': 8, 'exp': 324}
+09:35:49 MILESTONE exp>=100 {'gin': 100, 'kee': 69, 'eff_kee': 100, 'sen': 100, 'water': 65, 'pot': 8, 'exp': 324}
+09:35:53 MILESTONE exp>=200 {'gin': 100, 'kee': 69, 'eff_kee': 100, 'sen': 100, 'water': 65, 'pot': 8, 'exp': 324}
+09:35:57 MILESTONE exp>=300 {'gin': 100, 'kee': 69, 'eff_kee': 100, 'sen': 100, 'water': 65, 'pot': 8, 'exp': 324}
+09:36:01 quest: getting a blade (defeat 汤掌柜 for his silver, then buy from 兵器贩子)
+09:42:56 quest: fight timed out
+09:42:57 plan exp=352: rate~0.293/hb pot~0.111 lp=21 ld=0 att=0 k=3 (learning later: {'spring-blade': 15, 'parry': 12}, pot=9 gin=100)
+09:42:57 candidate 福林酒楼2    rate~0.293/hb
+09:42:57 candidate 内书房2     rate~0.129/hb
+09:42:57 candidate 棺材铺      rate~0.019/hb
+09:42:58 progress exp=354 (0.067/s) kee=89/90 pot=9 water=52 skills={'dodge': (7, 39), 'liuh-ken': (5, 0), 'parry': (9, 96), 'spring-blade': (8, 73), 'unarmed': (7, 0)} k=3 active=[1, 2, 3] plan=(21, 0, 0.293) cycle=1
+09:43:08 quest: getting a blade (defeat 汤掌柜 for his silver, then buy from 兵器贩子)
+09:44:17 connection lost (not connected); reconnecting
+09:44:22 connected; in room: 镖局
+09:44:22 quest: getting a blade (defeat 汤掌柜 for his silver, then buy from 兵器贩子)
+09:52:06 quest: fight timed out
+09:52:07 plan exp=409: rate~0.263/hb pot~0.113 lp=22 ld=0 att=0 k=3 -> learning {'spring-blade': 16, 'parry': 12}
+09:52:15 learned x9; skills={'dodge': (3, 11), 'liuh-ken': (5, 0), 'parry': (10, 39), 'spring-blade': (9, 89), 'unarmed': (7, 11)} {'gin': 11, 'kee': 57, 'eff_kee': 58, 'sen': 100, 'water': 32, 'pot': 13, 'exp': 409}
+09:52:21 progress exp=409 (0.084/s) kee=57/58 pot=13 water=62 skills={'dodge': (3, 11), 'liuh-ken': (5, 0), 'parry': (10, 39), 'spring-blade': (9, 89), 'unarmed': (7, 11)} k=3 active=[] plan=(22, 0, 0.263) cycle=16
+09:52:31 quest: getting a blade (defeat 汤掌柜 for his silver, then buy from 兵器贩子)
+09:55:33 connected; in room: 福林酒楼2
+09:55:34 inventory: ['你身上带著下列这些东西(负重 2%)：', '□布衣(Cloth)', '三十一文钱(Coin)'] (blade=False)
+09:55:34 abandon dodge -> '你决定放弃继续学习dodge。\n>'
+09:55:39 plan exp=409: A rate~0.333 pot~0.003 la=8 lp=14 k=3 [A:0.333+0.003 U:0.084+0.004] -> learning {'liuh-ken': 16}
+09:55:40 learn liuh-ken refused: '这项技能你恐怕必须找别人学了。\n>'
+09:55:40 learned x0; skills={'dodge': (3, 11), 'liuh-ken': (5, 0), 'parry': (10, 39), 'spring-blade': (9, 89), 'unarmed': (7, 11)} {'gin': 100, 'kee': 66, 'eff_kee': 67, 'sen': 100, 'water': 83, 'pot': 13, 'exp': 409}
+09:55:46 starting: band 福林酒楼2 (servant x3) exp=409 skills={'dodge': (3, 11), 'liuh-ken': (5, 0), 'parry': (10, 39), 'spring-blade': (9, 89), 'unarmed': (7, 11)}
+09:55:46 MILESTONE exp>=1 {'gin': 100, 'kee': 66, 'eff_kee': 67, 'sen': 100, 'water': 83, 'pot': 13, 'exp': 409}
+09:55:50 MILESTONE exp>=10 {'gin': 100, 'kee': 67, 'eff_kee': 68, 'sen': 100, 'water': 82, 'pot': 13, 'exp': 409}
+09:55:55 MILESTONE exp>=25 {'gin': 100, 'kee': 67, 'eff_kee': 68, 'sen': 100, 'water': 82, 'pot': 13, 'exp': 409}
+09:55:59 MILESTONE exp>=50 {'gin': 100, 'kee': 67, 'eff_kee': 68, 'sen': 100, 'water': 82, 'pot': 14, 'exp': 409}
+09:56:03 MILESTONE exp>=100 {'gin': 100, 'kee': 67, 'eff_kee': 68, 'sen': 100, 'water': 82, 'pot': 14, 'exp': 409}
+09:56:07 MILESTONE exp>=200 {'gin': 100, 'kee': 68, 'eff_kee': 69, 'sen': 100, 'water': 81, 'pot': 14, 'exp': 409}
+09:56:11 MILESTONE exp>=300 {'gin': 100, 'kee': 68, 'eff_kee': 69, 'sen': 100, 'water': 81, 'pot': 14, 'exp': 409}
+09:56:16 plan exp=409: A rate~0.333 pot~0.003 la=8 lp=14 k=3 [A:0.333+0.003 U:0.084+0.004] -> learning {'liuh-ken': 16}
+09:56:21 learn liuh-ken refused: '这项技能你恐怕必须找别人学了。\n>'
+09:56:21 learned x0; skills={'dodge': (3, 11), 'liuh-ken': (5, 0), 'parry': (10, 39), 'spring-blade': (9, 89), 'unarmed': (7, 11)} {'gin': 100, 'kee': 69, 'eff_kee': 70, 'sen': 100, 'water': 80, 'pot': 14, 'exp': 409}
+09:56:26 candidate 福林酒楼2    rate~0.339/hb
+09:56:26 candidate 内书房2     rate~0.133/hb
+09:56:26 candidate 棺材铺      rate~0.025/hb
+09:56:34 plan exp=411: A rate~0.326 pot~0.002 la=8 lp=14 k=3 [A:0.326+0.002 U:0.095+0.003] -> learning {'liuh-ken': 16}
+09:56:39 learn liuh-ken refused: '这项技能你恐怕必须找别人学了。\n>'
+09:56:39 learned x0; skills={'dodge': (3, 11), 'liuh-ken': (5, 0), 'parry': (10, 42), 'spring-blade': (9, 89), 'unarmed': (7, 11)} {'gin': 100, 'kee': 44, 'eff_kee': 70, 'sen': 100, 'water': 79, 'pot': 14, 'exp': 412}
+09:56:53 plan exp=413: A rate~0.335 pot~0.001 la=8 lp=14 k=3 [A:0.335+0.001 U:0.097+0.003] -> learning {'liuh-ken': 16}
+09:56:58 learn liuh-ken refused: '这项技能你恐怕必须找别人学了。\n>'
+09:56:58 learned x0; skills={'dodge': (3, 11), 'liuh-ken': (5, 0), 'parry': (10, 42), 'spring-blade': (9, 89), 'unarmed': (7, 11)} {'gin': 100, 'kee': 59, 'eff_kee': 70, 'sen': 100, 'water': 76, 'pot': 15, 'exp': 413}
+09:57:12 not in 福林酒楼2 (福林酒楼) -> walking back
+09:57:16 plan exp=415: A rate~0.330 pot~0.002 la=8 lp=14 k=3 [A:0.330+0.002 U:0.087+0.003] -> learning {'liuh-ken': 16}
+09:57:21 learn liuh-ken refused: '这项技能你恐怕必须找别人学了。\n>'
+09:57:21 learned x0; skills={'dodge': (0, 1), 'liuh-ken': (5, 0), 'parry': (10, 43), 'spring-blade': (9, 89), 'unarmed': (7, 11)} {'gin': 100, 'kee': 23, 'eff_kee': 71, 'sen': 100, 'water': 73, 'pot': 15, 'exp': 415}
+09:57:37 plan exp=415: A rate~0.330 pot~0.002 la=8 lp=14 k=3 [A:0.330+0.002 U:0.087+0.003] -> learning {'liuh-ken': 16}
+09:57:42 learn liuh-ken refused: '这项技能你恐怕必须找别人学了。\n>'
+09:57:42 learned x0; skills={'dodge': (0, 1), 'liuh-ken': (5, 0), 'parry': (10, 43), 'spring-blade': (9, 89), 'unarmed': (7, 11)} {'gin': 100, 'kee': 43, 'eff_kee': 71, 'sen': 100, 'water': 71, 'pot': 15, 'exp': 415}
+09:57:58 plan exp=415: A rate~0.330 pot~0.002 la=8 lp=14 k=3 [A:0.330+0.002 U:0.087+0.003] -> learning {'liuh-ken': 16}
+09:58:03 learn liuh-ken refused: '这项技能你恐怕必须找别人学了。\n>'
+09:58:03 learned x0; skills={'dodge': (0, 1), 'liuh-ken': (5, 0), 'parry': (10, 43), 'spring-blade': (9, 89), 'unarmed': (7, 11)} {'gin': 100, 'kee': 63, 'eff_kee': 71, 'sen': 100, 'water': 69, 'pot': 15, 'exp': 415}
+09:58:18 plan exp=423: A rate~0.323 pot~0.001 la=8 lp=14 k=3 [A:0.323+0.001 U:0.084+0.004] -> learning {'liuh-ken': 16}
+09:58:23 learn liuh-ken refused: '这项技能你恐怕必须找别人学了。\n>'
+09:58:24 learned x0; skills={'dodge': (1, 0), 'liuh-ken': (5, 0), 'parry': (10, 47), 'spring-blade': (9, 89), 'unarmed': (7, 14)} {'gin': 100, 'kee': 62, 'eff_kee': 72, 'sen': 100, 'water': 67, 'pot': 18, 'exp': 423}
+09:58:40 plan exp=428: A rate~0.327 pot~0.000 la=8 lp=14 k=3 [A:0.327+0.000 U:0.085+0.005] -> learning {'liuh-ken': 16}
+09:58:45 learn liuh-ken refused: '这项技能你恐怕必须找别人学了。\n>'
+09:58:46 learned x0; skills={'dodge': (1, 0), 'liuh-ken': (5, 0), 'parry': (10, 51), 'spring-blade': (9, 89), 'unarmed': (7, 15)} {'gin': 100, 'kee': 66, 'eff_kee': 73, 'sen': 100, 'water': 65, 'pot': 19, 'exp': 428}
+09:59:01 plan exp=432: A rate~0.336 pot~0.001 la=8 lp=14 k=3 [A:0.336+0.001 U:0.081+0.002] -> learning {'liuh-ken': 16}
+09:59:06 learn liuh-ken refused: '这项技能你恐怕必须找别人学了。\n>'
+09:59:06 learned x0; skills={'dodge': (1, 0), 'liuh-ken': (5, 0), 'parry': (10, 54), 'spring-blade': (9, 89), 'unarmed': (7, 16)} {'gin': 100, 'kee': 74, 'eff_kee': 75, 'sen': 100, 'water': 63, 'pot': 20, 'exp': 432}
+09:59:22 plan exp=439: A rate~0.326 pot~0.001 la=8 lp=14 k=3 [A:0.326+0.001 U:0.087+0.002] -> learning {'liuh-ken': 16}
+09:59:27 learn liuh-ken refused: '这项技能你恐怕必须找别人学了。\n>'
+09:59:27 learned x0; skills={'dodge': (1, 2), 'liuh-ken': (5, 0), 'parry': (10, 56), 'spring-blade': (9, 89), 'unarmed': (7, 19)} {'gin': 100, 'kee': 54, 'eff_kee': 76, 'sen': 100, 'water': 61, 'pot': 23, 'exp': 439}
+09:59:43 loop finished: {'gin': 100, 'kee': 64, 'eff_kee': 76, 'sen': 100, 'water': 60, 'pot': 24, 'exp': 441}
+09:59:50 connected; in room: 福林酒楼2
+09:59:51 inventory: ['你身上带著下列这些东西(负重 2%)：', '□布衣(Cloth)', '三十一文钱(Coin)'] (blade=False)
+09:59:51 abandon dodge -> '你决定放弃继续学习dodge。\n>'
+09:59:56 plan exp=446: A rate~0.327 pot~0.001 la=8 lp=14 k=3 [A:0.327+0.001 U:0.067+0.001] -> learning {'spring-blade': 16, 'parry': 16}
+10:00:01 learned x9; skills={'dodge': (1, 4), 'liuh-ken': (5, 0), 'parry': (10, 60), 'spring-blade': (11, 50), 'unarmed': (7, 20)} {'gin': 11, 'kee': 76, 'eff_kee': 77, 'sen': 100, 'water': 58, 'pot': 15, 'exp': 446}
+10:00:07 starting: band 福林酒楼2 (servant x3) exp=446 skills={'dodge': (1, 4), 'liuh-ken': (5, 0), 'parry': (10, 60), 'spring-blade': (11, 50), 'unarmed': (7, 20)}
+10:00:07 MILESTONE exp>=1 {'gin': 21, 'kee': 77, 'eff_kee': 78, 'sen': 100, 'water': 57, 'pot': 15, 'exp': 446}
+10:00:11 MILESTONE exp>=10 {'gin': 21, 'kee': 77, 'eff_kee': 78, 'sen': 100, 'water': 57, 'pot': 15, 'exp': 446}
+10:00:15 MILESTONE exp>=25 {'gin': 31, 'kee': 78, 'eff_kee': 79, 'sen': 100, 'water': 56, 'pot': 15, 'exp': 446}
+10:00:19 MILESTONE exp>=50 {'gin': 31, 'kee': 78, 'eff_kee': 79, 'sen': 100, 'water': 56, 'pot': 15, 'exp': 446}
+10:00:23 MILESTONE exp>=100 {'gin': 41, 'kee': 79, 'eff_kee': 80, 'sen': 100, 'water': 55, 'pot': 15, 'exp': 446}
+10:00:28 MILESTONE exp>=200 {'gin': 41, 'kee': 79, 'eff_kee': 80, 'sen': 100, 'water': 55, 'pot': 15, 'exp': 446}
+10:00:32 MILESTONE exp>=300 {'gin': 51, 'kee': 80, 'eff_kee': 81, 'sen': 100, 'water': 54, 'pot': 15, 'exp': 446}
+10:00:37 plan exp=446: A rate~0.341 pot~0.002 la=8 lp=16 k=3 [A:0.341+0.002 U:0.067+0.001] (learning later: {'spring-blade': 16, 'parry': 16}, pot=15 gin=51)
+10:00:37 candidate 福林酒楼2    rate~0.346/hb
+10:00:37 candidate 内书房2     rate~0.125/hb
+10:00:37 candidate 棺材铺      rate~0.026/hb
+10:00:47 plan exp=450: A rate~0.341 pot~0.001 la=8 lp=16 k=3 [A:0.341+0.001 U:0.069+0.002] (learning later: {'spring-blade': 16, 'parry': 16}, pot=18 gin=61)
+10:00:59 plan exp=455: A rate~0.338 pot~0.001 la=8 lp=16 k=3 [A:0.338+0.001 U:0.077+0.003] (learning later: {'spring-blade': 16, 'parry': 16}, pot=20 gin=71)
+10:01:10 plan exp=460: A rate~0.336 pot~0.001 la=8 lp=16 k=3 [A:0.336+0.001 U:0.068+0.003] -> learning {'spring-blade': 16, 'parry': 16}
+10:01:19 learned x8; skills={'dodge': (1, 3), 'liuh-ken': (5, 0), 'parry': (10, 62), 'spring-blade': (12, 14), 'unarmed': (7, 26)} {'gin': 3, 'kee': 59, 'eff_kee': 82, 'sen': 100, 'water': 80, 'pot': 15, 'exp': 461}
+10:01:35 plan exp=461: A rate~0.345 pot~0.001 la=8 lp=17 k=3 [A:0.345+0.001 U:0.069+0.003] (learning later: {'spring-blade': 16, 'parry': 16}, pot=15 gin=23)
+10:01:46 plan exp=461: A rate~0.345 pot~0.001 la=8 lp=17 k=3 [A:0.345+0.001 U:0.069+0.003] (learning later: {'spring-blade': 16, 'parry': 16}, pot=15 gin=33)
+10:01:56 plan exp=461: A rate~0.345 pot~0.001 la=8 lp=17 k=3 [A:0.345+0.001 U:0.069+0.003] (learning later: {'spring-blade': 16, 'parry': 16}, pot=15 gin=43)
+10:02:08 plan exp=465: A rate~0.340 pot~0.001 la=8 lp=17 k=3 [A:0.340+0.001 U:0.079+0.003] (learning later: {'spring-blade': 16, 'parry': 16}, pot=16 gin=53)
+10:02:19 plan exp=470: A rate~0.334 pot~0.001 la=8 lp=17 k=3 [A:0.334+0.001 U:0.066+0.002] (learning later: {'spring-blade': 16, 'parry': 16}, pot=18 gin=63)
+10:02:30 plan exp=470: A rate~0.334 pot~0.001 la=8 lp=17 k=3 [A:0.334+0.001 U:0.066+0.002] (learning later: {'spring-blade': 16, 'parry': 16}, pot=18 gin=83)
+10:02:41 plan exp=470: A rate~0.334 pot~0.001 la=8 lp=17 k=3 [A:0.334+0.001 U:0.066+0.002] -> learning {'spring-blade': 16, 'parry': 16}
+10:02:49 learned x8; skills={'dodge': (2, 3), 'liuh-ken': (5, 0), 'parry': (10, 63), 'spring-blade': (12, 122), 'unarmed': (7, 29)} {'gin': 5, 'kee': 63, 'eff_kee': 85, 'sen': 100, 'water': 71, 'pot': 10, 'exp': 470}
+10:03:05 plan exp=470: A rate~0.334 pot~0.001 la=8 lp=17 k=3 [A:0.334+0.001 U:0.066+0.002] (learning later: {'spring-blade': 16, 'parry': 16}, pot=10 gin=25)
+10:03:16 plan exp=470: A rate~0.334 pot~0.001 la=8 lp=17 k=3 [A:0.334+0.001 U:0.066+0.002] (learning later: {'spring-blade': 16, 'parry': 16}, pot=10 gin=35)
+10:03:28 plan exp=471: A rate~0.334 pot~0.001 la=8 lp=17 k=3 [A:0.334+0.001 U:0.073+0.002] (learning later: {'spring-blade': 16, 'parry': 16}, pot=11 gin=45)
+10:03:37 plan exp=475: A rate~0.334 pot~0.001 la=8 lp=17 k=3 [A:0.334+0.001 U:0.074+0.004] (learning later: {'spring-blade': 16, 'parry': 16}, pot=13 gin=55)
+10:03:49 plan exp=477: A rate~0.339 pot~0.001 la=8 lp=17 k=3 [A:0.339+0.001 U:0.071+0.003] (learning later: {'spring-blade': 16, 'parry': 16}, pot=14 gin=65)
+10:04:00 plan exp=477: A rate~0.339 pot~0.001 la=8 lp=17 k=3 [A:0.339+0.001 U:0.071+0.003] (learning later: {'spring-blade': 16, 'parry': 16}, pot=14 gin=85)
+10:04:10 plan exp=477: A rate~0.339 pot~0.001 la=8 lp=17 k=3 [A:0.339+0.001 U:0.071+0.003] -> learning {'spring-blade': 16, 'parry': 16}
+10:04:19 learned x9; skills={'dodge': (2, 3), 'liuh-ken': (5, 0), 'parry': (10, 66), 'spring-blade': (13, 86), 'unarmed': (7, 32)} {'gin': 6, 'kee': 72, 'eff_kee': 87, 'sen': 100, 'water': 61, 'pot': 5, 'exp': 477}
+10:04:35 plan exp=477: A rate~0.327 pot~0.000 la=8 lp=18 k=3 [A:0.327+0.000 U:0.071+0.003] (learning later: {'spring-blade': 16, 'parry': 16}, pot=5 gin=16)
+10:04:47 plan exp=477: A rate~0.327 pot~0.000 la=8 lp=18 k=3 [A:0.327+0.000 U:0.071+0.003] (learning later: {'spring-blade': 16, 'parry': 16}, pot=5 gin=26)
+10:04:58 plan exp=477: A rate~0.327 pot~0.000 la=8 lp=18 k=3 [A:0.327+0.000 U:0.071+0.003] (learning later: {'spring-blade': 16, 'parry': 16}, pot=5 gin=36)
+10:05:07 progress exp=477 (0.103/s) kee=67/90 pot=5 water=87 skills={'dodge': (2, 3), 'liuh-ken': (5, 0), 'parry': (10, 66), 'spring-blade': (13, 86), 'unarmed': (7, 32)} k=3 active=[1, 2, 3] plan=A la=8 lp=18 0.327 cycle=313
+10:05:08 plan exp=477: A rate~0.327 pot~0.000 la=8 lp=18 k=3 [A:0.327+0.000 U:0.071+0.003] (learning later: {'spring-blade': 16, 'parry': 16}, pot=5 gin=46)
+10:05:19 plan exp=479: A rate~0.342 pot~0.000 la=8 lp=18 k=3 [A:0.342+0.000 U:0.078+0.004] (learning later: {'spring-blade': 16, 'parry': 16}, pot=5 gin=56)
+10:05:30 plan exp=479: A rate~0.342 pot~0.000 la=8 lp=18 k=3 [A:0.342+0.000 U:0.078+0.004] (learning later: {'spring-blade': 16, 'parry': 16}, pot=5 gin=56)
+10:05:41 plan exp=479: A rate~0.342 pot~0.000 la=8 lp=18 k=3 [A:0.342+0.000 U:0.078+0.004] (learning later: {'spring-blade': 16, 'parry': 16}, pot=5 gin=76)
+10:05:52 plan exp=479: A rate~0.342 pot~0.000 la=8 lp=18 k=3 [A:0.342+0.000 U:0.078+0.004] (learning later: {'spring-blade': 16, 'parry': 16}, pot=5 gin=86)
+10:06:03 plan exp=479: A rate~0.342 pot~0.000 la=8 lp=18 k=3 [A:0.342+0.000 U:0.078+0.004] (learning later: {'spring-blade': 16, 'parry': 16}, pot=6 gin=96)
+10:06:14 plan exp=480: A rate~0.333 pot~0.000 la=8 lp=18 k=3 [A:0.333+0.000 U:0.078+0.004] (learning later: {'spring-blade': 16, 'parry': 16}, pot=7 gin=100)
+10:06:26 plan exp=486: A rate~0.333 pot~0.000 la=8 lp=18 k=3 [A:0.333+0.000 U:0.071+0.002] (learning later: {'spring-blade': 16, 'parry': 16}, pot=9 gin=100)
+10:06:33 loop finished: {'gin': 100, 'kee': 50, 'eff_kee': 90, 'sen': 100, 'water': 79, 'pot': 9, 'exp': 486}
+10:06:40 connected; in room: 福林酒楼2
+10:06:41 inventory: ['你身上带著下列这些东西(负重 2%)：', '□布衣(Cloth)', '三十一文钱(Coin)'] (blade=False)
+10:06:41 abandon dodge -> '你决定放弃继续学习dodge。\n>'
+10:06:43 starting: band 福林酒楼2 (servant x3) exp=486 skills={'dodge': (2, 6), 'liuh-ken': (5, 0), 'parry': (10, 69), 'spring-blade': (13, 86), 'unarmed': (7, 35)}
+10:06:43 MILESTONE exp>=1 {'gin': 100, 'kee': 50, 'eff_kee': 90, 'sen': 100, 'water': 79, 'pot': 9, 'exp': 486}
+10:06:47 MILESTONE exp>=10 {'gin': 100, 'kee': 60, 'eff_kee': 90, 'sen': 100, 'water': 78, 'pot': 9, 'exp': 486}
+10:06:51 MILESTONE exp>=25 {'gin': 100, 'kee': 60, 'eff_kee': 90, 'sen': 100, 'water': 78, 'pot': 9, 'exp': 486}
+10:06:55 MILESTONE exp>=50 {'gin': 100, 'kee': 60, 'eff_kee': 90, 'sen': 100, 'water': 78, 'pot': 9, 'exp': 486}
+10:06:59 MILESTONE exp>=100 {'gin': 100, 'kee': 60, 'eff_kee': 90, 'sen': 100, 'water': 78, 'pot': 9, 'exp': 486}
+10:07:04 MILESTONE exp>=200 {'gin': 100, 'kee': 70, 'eff_kee': 90, 'sen': 100, 'water': 77, 'pot': 9, 'exp': 486}
+10:07:08 MILESTONE exp>=300 {'gin': 100, 'kee': 70, 'eff_kee': 90, 'sen': 100, 'water': 77, 'pot': 9, 'exp': 486}
+10:07:13 plan exp=486: A rate~0.333 pot~0.000 la=8 lp=18 k=3 [A:0.333+0.000 U:0.071+0.002] (learning later: {'spring-blade': 16, 'parry': 16}, pot=9 gin=100)
+10:07:13 candidate 福林酒楼2    rate~0.333/hb
+10:07:13 candidate 内书房2     rate~0.143/hb
+10:07:13 candidate 棺材铺      rate~0.036/hb
+10:07:24 plan exp=492: A rate~0.333 pot~0.001 la=8 lp=18 k=3 [A:0.333+0.001 U:0.059+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=9 gin=100)
+10:07:33 MILESTONE exp>=500 {'gin': 100, 'kee': 44, 'eff_kee': 90, 'sen': 100, 'water': 75, 'pot': 10, 'exp': 500}
+10:07:39 plan exp=500: U rate~0.000 pot~0.003 la=3 lp=18 k=1 [U:0.000+0.003 A:0.000+0.002] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:07:39 candidate 内书房2     rate~0.179/hb
+10:07:39 candidate 棺材铺      rate~0.033/hb
+10:07:39 switching to band 内书房2 (girl x1)
+10:07:48 plan exp=500: U rate~0.069 pot~0.044 la=3 lp=18 k=1 [U:0.069+0.044 A:0.106+0.003] -> learning {'spring-blade': 17, 'parry': 17}
+10:07:56 learned x9; skills={'dodge': (1, 1), 'liuh-ken': (5, 0), 'parry': (10, 76), 'spring-blade': (14, 11), 'unarmed': (7, 35)} {'gin': 1, 'kee': 28, 'eff_kee': 90, 'sen': 100, 'water': 73, 'pot': 1, 'exp': 500}
+10:08:12 plan exp=500: U rate~0.069 pot~0.044 la=3 lp=19 k=1 [U:0.069+0.044 A:0.114+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=1 gin=11)
+10:08:23 plan exp=500: U rate~0.069 pot~0.044 la=3 lp=19 k=1 [U:0.069+0.044 A:0.114+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=1 gin=21)
+10:08:35 plan exp=500: U rate~0.069 pot~0.044 la=3 lp=19 k=1 [U:0.069+0.044 A:0.114+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=1 gin=41)
+10:08:44 plan exp=500: U rate~0.069 pot~0.044 la=3 lp=19 k=1 [U:0.069+0.044 A:0.114+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=1 gin=51)
+10:08:56 plan exp=501: U rate~0.069 pot~0.044 la=3 lp=19 k=1 [U:0.069+0.044 A:0.114+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=2 gin=61)
+10:09:06 plan exp=502: U rate~0.059 pot~0.040 la=3 lp=19 k=1 [U:0.059+0.040 A:0.114+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=71)
+10:09:17 plan exp=502: U rate~0.059 pot~0.040 la=3 lp=19 k=1 [U:0.059+0.040 A:0.114+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=81)
+10:09:24 plan exp=502: U rate~0.059 pot~0.040 la=3 lp=19 k=1 [U:0.059+0.040 A:0.114+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=91)
+10:09:36 plan exp=502: U rate~0.059 pot~0.040 la=3 lp=19 k=1 [U:0.059+0.040 A:0.114+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=100)
+10:09:46 plan exp=502: U rate~0.059 pot~0.040 la=3 lp=19 k=1 [U:0.059+0.040 A:0.114+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=100)
+10:09:53 plan exp=502: U rate~0.059 pot~0.040 la=3 lp=19 k=1 [U:0.059+0.040 A:0.114+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=100)
+10:10:02 plan exp=502: U rate~0.059 pot~0.040 la=3 lp=19 k=1 [U:0.059+0.040 A:0.114+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=100)
+10:10:11 plan exp=502: U rate~0.059 pot~0.040 la=3 lp=19 k=1 [U:0.059+0.040 A:0.114+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=100)
+10:10:29 plan exp=502: U rate~0.059 pot~0.040 la=3 lp=19 k=1 [U:0.059+0.040 A:0.114+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=100)
+10:10:46 plan exp=502: U rate~0.059 pot~0.040 la=3 lp=19 k=1 [U:0.059+0.040 A:0.114+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=100)
+10:11:02 plan exp=504: U rate~0.063 pot~0.042 la=3 lp=19 k=1 [U:0.063+0.042 A:0.115+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=4 gin=100)
+10:11:18 plan exp=504: U rate~0.063 pot~0.042 la=3 lp=19 k=1 [U:0.063+0.042 A:0.115+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=4 gin=100)
+10:11:35 plan exp=504: U rate~0.063 pot~0.042 la=3 lp=19 k=1 [U:0.063+0.042 A:0.115+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=4 gin=100)
+10:11:43 progress exp=506 (0.067/s) kee=65/90 pot=5 water=51 skills={'dodge': (0, 1), 'liuh-ken': (5, 0), 'parry': (10, 76), 'spring-blade': (14, 11), 'unarmed': (7, 38)} k=1 active=[1] plan=U la=3 lp=19 0.063 cycle=310
+10:11:48 plan exp=506: U rate~0.051 pot~0.037 la=3 lp=19 k=1 [U:0.051+0.037 A:0.115+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=5 gin=100)
+10:12:04 plan exp=508: U rate~0.057 pot~0.041 la=3 lp=19 k=1 [U:0.057+0.041 A:0.111+0.002] (learning later: {'spring-blade': 17, 'parry': 17}, pot=5 gin=100)
+10:12:23 plan exp=508: U rate~0.057 pot~0.041 la=3 lp=19 k=1 [U:0.057+0.041 A:0.111+0.002] (learning later: {'spring-blade': 17, 'parry': 17}, pot=5 gin=100)
+10:12:40 plan exp=508: U rate~0.057 pot~0.041 la=3 lp=19 k=1 [U:0.057+0.041 A:0.111+0.002] (learning later: {'spring-blade': 17, 'parry': 17}, pot=5 gin=100)
+10:12:48 loop finished: {'gin': 100, 'kee': 38, 'eff_kee': 90, 'sen': 100, 'water': 45, 'pot': 5, 'exp': 509}
+10:12:54 connected; in room: 内书房2
+10:12:55 inventory: ['你身上带著下列这些东西(负重 2%)：', '□布衣(Cloth)', '三十一文钱(Coin)'] (blade=False)
+10:12:56 abandon dodge -> '你决定放弃继续学习dodge。\n>'
+10:12:57 starting: band 内书房2 (girl x1) exp=509 skills={'dodge': (0, 1), 'liuh-ken': (5, 0), 'parry': (10, 78), 'spring-blade': (14, 11), 'unarmed': (7, 38)}
+10:12:57 MILESTONE exp>=1 {'gin': 100, 'kee': 48, 'eff_kee': 90, 'sen': 100, 'water': 44, 'pot': 5, 'exp': 509}
+10:13:01 MILESTONE exp>=10 {'gin': 100, 'kee': 48, 'eff_kee': 90, 'sen': 100, 'water': 44, 'pot': 5, 'exp': 509}
+10:13:05 MILESTONE exp>=25 {'gin': 100, 'kee': 58, 'eff_kee': 90, 'sen': 100, 'water': 43, 'pot': 5, 'exp': 509}
+10:13:09 MILESTONE exp>=50 {'gin': 100, 'kee': 68, 'eff_kee': 90, 'sen': 100, 'water': 42, 'pot': 5, 'exp': 509}
+10:13:14 MILESTONE exp>=100 {'gin': 100, 'kee': 68, 'eff_kee': 90, 'sen': 100, 'water': 42, 'pot': 5, 'exp': 509}
+10:13:18 MILESTONE exp>=200 {'gin': 100, 'kee': 78, 'eff_kee': 90, 'sen': 100, 'water': 41, 'pot': 5, 'exp': 509}
+10:13:22 MILESTONE exp>=300 {'gin': 100, 'kee': 78, 'eff_kee': 90, 'sen': 100, 'water': 41, 'pot': 5, 'exp': 509}
+10:13:26 MILESTONE exp>=500 {'gin': 100, 'kee': 88, 'eff_kee': 90, 'sen': 100, 'water': 40, 'pot': 5, 'exp': 509}
+10:13:32 plan exp=509: U rate~0.063 pot~0.047 la=3 lp=19 k=1 [U:0.063+0.047 A:0.112+0.002] (learning later: {'spring-blade': 17, 'parry': 17}, pot=5 gin=100)
+10:13:32 candidate 内书房2     rate~0.180/hb
+10:13:32 candidate 棺材铺      rate~0.029/hb
+10:13:46 plan exp=513: U rate~0.081 pot~0.050 la=3 lp=19 k=1 [U:0.081+0.050 A:0.107+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=6 gin=100)
+10:14:04 plan exp=514: U rate~0.073 pot~0.045 la=3 lp=19 k=1 [U:0.073+0.045 A:0.107+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=7 gin=100)
+10:14:20 plan exp=515: U rate~0.073 pot~0.045 la=3 lp=19 k=1 [U:0.073+0.045 A:0.107+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=7 gin=100)
+10:14:37 plan exp=518: U rate~0.073 pot~0.045 la=3 lp=19 k=1 [U:0.073+0.045 A:0.107+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=7 gin=100)
+10:14:54 plan exp=518: U rate~0.073 pot~0.045 la=3 lp=19 k=1 [U:0.073+0.045 A:0.107+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=7 gin=100)
+10:15:12 plan exp=518: U rate~0.073 pot~0.045 la=3 lp=19 k=1 [U:0.073+0.045 A:0.107+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=7 gin=100)
+10:15:29 plan exp=520: U rate~0.075 pot~0.045 la=3 lp=19 k=1 [U:0.075+0.045 A:0.109+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=7 gin=100)
+10:15:46 plan exp=521: U rate~0.075 pot~0.045 la=3 lp=19 k=1 [U:0.075+0.045 A:0.109+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=7 gin=100)
+10:16:04 plan exp=521: U rate~0.075 pot~0.045 la=3 lp=19 k=1 [U:0.075+0.045 A:0.109+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=7 gin=100)
+10:16:22 plan exp=521: U rate~0.075 pot~0.045 la=3 lp=19 k=1 [U:0.075+0.045 A:0.109+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=8 gin=100)
+10:16:37 plan exp=524: U rate~0.077 pot~0.049 la=3 lp=19 k=1 [U:0.077+0.049 A:0.109+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=8 gin=100)
+10:16:54 plan exp=525: U rate~0.077 pot~0.049 la=3 lp=19 k=1 [U:0.077+0.049 A:0.109+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=8 gin=100)
+10:17:10 plan exp=525: U rate~0.077 pot~0.049 la=3 lp=19 k=1 [U:0.077+0.049 A:0.109+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=8 gin=100)
+10:17:27 plan exp=525: U rate~0.077 pot~0.049 la=3 lp=19 k=1 [U:0.077+0.049 A:0.109+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=8 gin=100)
+10:17:45 plan exp=525: U rate~0.077 pot~0.049 la=3 lp=19 k=1 [U:0.077+0.049 A:0.109+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=8 gin=100)
+10:17:58 progress exp=527 (0.060/s) kee=26/90 pot=8 water=15 skills={'dodge': (0, 1), 'liuh-ken': (5, 0), 'parry': (10, 86), 'spring-blade': (14, 11), 'unarmed': (7, 38)} k=1 active=[] plan=U la=3 lp=19 0.077 cycle=238
+10:18:02 plan exp=527: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.113+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=8 gin=100)
+10:18:20 plan exp=527: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.113+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=8 gin=100)
+10:18:37 plan exp=527: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.113+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=8 gin=100)
+10:18:54 plan exp=527: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.113+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=8 gin=100)
+10:19:10 plan exp=527: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.113+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=8 gin=100)
+10:19:26 plan exp=528: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=9 gin=100)
+10:19:43 plan exp=528: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=9 gin=100)
+10:20:01 plan exp=528: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=9 gin=100)
+10:20:18 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:20:36 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:20:37 loop finished: {'gin': 100, 'kee': 29, 'eff_kee': 90, 'sen': 100, 'water': 0, 'pot': 10, 'exp': 529}
+10:22:41 connected; in room: 内书房2
+10:22:42 inventory: ['你身上带著下列这些东西(负重 2%)：', '□布衣(Cloth)', '三十一文钱(Coin)'] (blade=False)
+10:22:42 gear missing -> recovering
+10:22:43 gear: 0 wineskin, 0 sword, 0 dumpling after searching 内书房2
+10:22:51 gear: 2 wineskin, 1 sword, 2 dumpling after searching 福林酒楼2
+10:22:58 starting: band 内书房2 (girl x1) exp=529 skills={'liuh-ken': (5, 0), 'parry': (10, 87), 'spring-blade': (14, 11), 'unarmed': (7, 39)}
+10:23:01 water: fill wineskin -> '你将牛皮酒袋里剩下的红酒倒掉。\n你将牛皮酒袋装满清水。\n>'
+10:23:02 water: fill wineskin 2 -> '什么？\n>'
+10:23:02 water: fill wineskin 3 -> '什么？\n>'
+10:23:04 water: refilled at 小花池, back in 内书房2: {'gin': 100, 'kee': 29, 'eff_kee': 90, 'sen': 100, 'water': 30, 'pot': 10, 'exp': 529}
+10:23:04 MILESTONE exp>=1 {'gin': 100, 'kee': 29, 'eff_kee': 90, 'sen': 100, 'water': 30, 'pot': 10, 'exp': 529}
+10:23:09 MILESTONE exp>=10 {'gin': 100, 'kee': 29, 'eff_kee': 90, 'sen': 80, 'water': 29, 'pot': 10, 'exp': 529}
+10:23:13 MILESTONE exp>=25 {'gin': 100, 'kee': 29, 'eff_kee': 90, 'sen': 80, 'water': 29, 'pot': 10, 'exp': 529}
+10:23:18 MILESTONE exp>=50 {'gin': 100, 'kee': 29, 'eff_kee': 90, 'sen': 61, 'water': 28, 'pot': 10, 'exp': 529}
+10:23:22 MILESTONE exp>=100 {'gin': 100, 'kee': 29, 'eff_kee': 90, 'sen': 61, 'water': 28, 'pot': 10, 'exp': 529}
+10:23:27 MILESTONE exp>=200 {'gin': 100, 'kee': 29, 'eff_kee': 90, 'sen': 42, 'water': 27, 'pot': 10, 'exp': 529}
+10:23:31 MILESTONE exp>=300 {'gin': 100, 'kee': 29, 'eff_kee': 90, 'sen': 42, 'water': 27, 'pot': 10, 'exp': 529}
+10:23:35 MILESTONE exp>=500 {'gin': 100, 'kee': 29, 'eff_kee': 90, 'sen': 42, 'water': 27, 'pot': 10, 'exp': 529}
+10:23:40 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:23:40 candidate 内书房2     rate~0.207/hb
+10:23:40 candidate 棺材铺      rate~0.039/hb
+10:23:52 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:24:01 ALERT UNCONSCIOUS - pausing
+10:24:34 ALERT UNCONSCIOUS - pausing
+10:25:12 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=60)
+10:25:24 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=80)
+10:25:35 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=90)
+10:25:46 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=90)
+10:25:57 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:26:08 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:26:20 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:26:31 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:26:42 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:26:53 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:26:55 loop finished: {'gin': 100, 'kee': 97, 'eff_kee': 98, 'sen': 15, 'water': 68, 'pot': 10, 'exp': 529}
+10:27:02 connected; in room: 内书房2
+10:27:02 inventory: ['你身上带著下列这些东西(负重 3%)：', '包子(Dumpling)', '包子(Dumpling)', '竹剑(Bamboo sword)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '三十一文钱(Coin)'] (blade=False)
+10:27:04 starting: band 内书房2 (girl x1) exp=529 skills={'liuh-ken': (5, 0), 'parry': (10, 87), 'spring-blade': (14, 11), 'unarmed': (7, 39)}
+10:27:10 water: fill wineskin -> '你将牛皮酒袋里剩下的红酒倒掉。\n你将牛皮酒袋装满清水。\n>'
+10:27:11 water: drop wineskin -> '你丢下一个牛皮酒袋。\n>'
+10:27:11 water: fill wineskin -> '你将牛皮酒袋里剩下的清水倒掉。\n你将牛皮酒袋装满清水。\n>'
+10:27:11 water: get wineskin -> '你捡起一个牛皮酒袋。\n> 卖糖葫芦的吆喝道：糖葫芦！好甜好香的糖葫芦！'
+10:27:18 water: refilled at 南门广场, back in 内书房2: {'gin': 100, 'kee': 99, 'eff_kee': 100, 'sen': 17, 'water': 96, 'pot': 10, 'exp': 529}
+10:27:18 MILESTONE exp>=1 {'gin': 100, 'kee': 100, 'eff_kee': 100, 'sen': 18, 'water': 95, 'pot': 10, 'exp': 529}
+10:27:22 MILESTONE exp>=10 {'gin': 100, 'kee': 100, 'eff_kee': 100, 'sen': 18, 'water': 95, 'pot': 10, 'exp': 529}
+10:27:27 MILESTONE exp>=25 {'gin': 100, 'kee': 100, 'eff_kee': 100, 'sen': 18, 'water': 95, 'pot': 10, 'exp': 529}
+10:27:31 MILESTONE exp>=50 {'gin': 100, 'kee': 100, 'eff_kee': 100, 'sen': 18, 'water': 95, 'pot': 10, 'exp': 529}
+10:27:35 MILESTONE exp>=100 {'gin': 100, 'kee': 100, 'eff_kee': 100, 'sen': 19, 'water': 94, 'pot': 10, 'exp': 529}
+10:27:39 MILESTONE exp>=200 {'gin': 100, 'kee': 100, 'eff_kee': 100, 'sen': 19, 'water': 94, 'pot': 10, 'exp': 529}
+10:27:43 MILESTONE exp>=300 {'gin': 100, 'kee': 100, 'eff_kee': 100, 'sen': 20, 'water': 93, 'pot': 10, 'exp': 529}
+10:27:47 MILESTONE exp>=500 {'gin': 100, 'kee': 100, 'eff_kee': 100, 'sen': 20, 'water': 93, 'pot': 10, 'exp': 529}
+10:27:52 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:27:52 candidate 内书房2     rate~0.207/hb
+10:27:52 candidate 棺材铺      rate~0.039/hb
+10:28:04 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:28:15 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:28:26 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:28:37 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:28:48 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:29:00 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:29:11 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:29:22 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:29:33 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:29:44 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:29:56 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:30:07 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:30:18 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:30:29 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:30:41 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:30:52 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:31:03 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:31:14 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=11 gin=100)
+10:31:25 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=11 gin=100)
+10:31:37 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=11 gin=100)
+10:31:48 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=11 gin=100)
+10:31:59 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=11 gin=100)
+10:32:10 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=11 gin=100)
+10:32:19 progress exp=529 (0.000/s) kee=100/100 pot=11 water=68 skills={'liuh-ken': (5, 0), 'parry': (10, 87), 'spring-blade': (14, 11), 'unarmed': (7, 39)} k=1 active=[] plan=U la=3 lp=19 0.077 cycle=357
+10:32:21 plan exp=529: U rate~0.077 pot~0.052 la=3 lp=19 k=1 [U:0.077+0.052 A:0.108+0.003] (learning later: {'spring-blade': 17, 'parry': 17}, pot=11 gin=100)
+10:32:28 plan exp=530: U rate~0.079 pot~0.053 la=3 lp=19 k=1 [U:0.079+0.053 A:0.114+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=11 gin=100)
+10:32:34 plan exp=531: U rate~0.082 pot~0.049 la=3 lp=19 k=1 [U:0.082+0.049 A:0.114+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=11 gin=100)
+10:32:42 plan exp=532: U rate~0.077 pot~0.049 la=3 lp=19 k=1 [U:0.077+0.049 A:0.119+0.001] -> learning {'spring-blade': 17, 'parry': 17}
+10:32:50 learned x9; skills={'liuh-ken': (5, 0), 'parry': (10, 88), 'spring-blade': (14, 132), 'unarmed': (7, 40), 'dodge': (0, 1)} {'gin': 1, 'kee': 48, 'eff_kee': 100, 'sen': 48, 'water': 65, 'pot': 3, 'exp': 533}
+10:33:06 plan exp=533: U rate~0.077 pot~0.049 la=3 lp=19 k=1 [U:0.077+0.049 A:0.119+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=11)
+10:33:18 plan exp=533: U rate~0.077 pot~0.049 la=3 lp=19 k=1 [U:0.077+0.049 A:0.119+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=31)
+10:33:29 plan exp=533: U rate~0.077 pot~0.049 la=3 lp=19 k=1 [U:0.077+0.049 A:0.119+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=41)
+10:33:38 plan exp=533: U rate~0.077 pot~0.049 la=3 lp=19 k=1 [U:0.077+0.049 A:0.119+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=51)
+10:33:46 plan exp=534: U rate~0.077 pot~0.049 la=3 lp=19 k=1 [U:0.077+0.049 A:0.119+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=4 gin=61)
+10:33:55 plan exp=534: U rate~0.077 pot~0.049 la=3 lp=19 k=1 [U:0.077+0.049 A:0.119+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=4 gin=71)
+10:34:03 plan exp=534: U rate~0.077 pot~0.049 la=3 lp=19 k=1 [U:0.077+0.049 A:0.119+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=4 gin=71)
+10:34:04 not in 内书房2 (后厅走道2) -> walking back
+10:34:05 plan exp=534: U rate~0.077 pot~0.049 la=3 lp=19 k=1 [U:0.077+0.049 A:0.119+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=4 gin=71)
+10:34:17 plan exp=534: U rate~0.077 pot~0.049 la=3 lp=19 k=1 [U:0.077+0.049 A:0.119+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=4 gin=81)
+10:34:29 plan exp=534: U rate~0.077 pot~0.049 la=3 lp=19 k=1 [U:0.077+0.049 A:0.119+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=4 gin=91)
+10:34:38 plan exp=535: U rate~0.075 pot~0.048 la=3 lp=19 k=1 [U:0.075+0.048 A:0.119+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=4 gin=100)
+10:34:46 plan exp=535: U rate~0.075 pot~0.048 la=3 lp=19 k=1 [U:0.075+0.048 A:0.119+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=4 gin=100)
+10:34:58 plan exp=535: U rate~0.075 pot~0.048 la=3 lp=19 k=1 [U:0.075+0.048 A:0.119+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=4 gin=100)
+10:35:05 plan exp=537: U rate~0.076 pot~0.049 la=3 lp=19 k=1 [U:0.076+0.049 A:0.117+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=4 gin=100)
+10:35:05 candidate 内书房2     rate~0.198/hb
+10:35:05 candidate 棺材铺      rate~0.041/hb
+10:35:11 plan exp=539: U rate~0.077 pot~0.049 la=3 lp=19 k=1 [U:0.077+0.049 A:0.114+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=4 gin=100)
+10:35:18 plan exp=540: U rate~0.075 pot~0.051 la=3 lp=19 k=1 [U:0.075+0.051 A:0.114+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=4 gin=100)
+10:35:29 plan exp=541: U rate~0.080 pot~0.052 la=3 lp=19 k=1 [U:0.080+0.052 A:0.114+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=5 gin=100)
+10:35:40 plan exp=542: U rate~0.079 pot~0.053 la=3 lp=19 k=1 [U:0.079+0.053 A:0.114+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=6 gin=100)
+10:35:51 plan exp=542: U rate~0.079 pot~0.053 la=3 lp=19 k=1 [U:0.079+0.053 A:0.114+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=6 gin=100)
+10:36:01 plan exp=542: U rate~0.079 pot~0.053 la=3 lp=19 k=1 [U:0.079+0.053 A:0.114+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=6 gin=100)
+10:36:08 plan exp=543: U rate~0.079 pot~0.052 la=3 lp=19 k=1 [U:0.079+0.052 A:0.114+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=7 gin=100)
+10:36:16 plan exp=543: U rate~0.079 pot~0.052 la=3 lp=19 k=1 [U:0.079+0.052 A:0.114+0.001] (learning later: {'spring-blade': 17, 'parry': 17}, pot=7 gin=100)
+10:36:23 plan exp=546: U rate~0.074 pot~0.050 la=3 lp=19 k=1 [U:0.074+0.050 A:0.126+0.002] (learning later: {'spring-blade': 17, 'parry': 17}, pot=8 gin=100)
+10:36:34 plan exp=546: U rate~0.074 pot~0.050 la=3 lp=19 k=1 [U:0.074+0.050 A:0.126+0.002] (learning later: {'spring-blade': 17, 'parry': 17}, pot=8 gin=100)
+10:36:34 not in 内书房2 (后厅走道2) -> walking back
+10:36:36 plan exp=546: U rate~0.074 pot~0.050 la=3 lp=19 k=1 [U:0.074+0.050 A:0.126+0.002] (learning later: {'spring-blade': 17, 'parry': 17}, pot=8 gin=100)
+10:36:43 plan exp=546: U rate~0.074 pot~0.050 la=3 lp=19 k=1 [U:0.074+0.050 A:0.126+0.002] (learning later: {'spring-blade': 17, 'parry': 17}, pot=8 gin=100)
+10:36:50 plan exp=547: U rate~0.074 pot~0.050 la=3 lp=19 k=1 [U:0.074+0.050 A:0.126+0.002] (learning later: {'spring-blade': 17, 'parry': 17}, pot=8 gin=100)
+10:36:59 plan exp=548: U rate~0.076 pot~0.047 la=3 lp=19 k=1 [U:0.076+0.047 A:0.126+0.002] (learning later: {'spring-blade': 17, 'parry': 17}, pot=8 gin=100)
+10:37:10 plan exp=548: U rate~0.076 pot~0.047 la=3 lp=19 k=1 [U:0.076+0.047 A:0.126+0.002] (learning later: {'spring-blade': 17, 'parry': 17}, pot=8 gin=100)
+10:37:19 progress exp=548 (0.032/s) kee=33/100 pot=8 water=69 skills={'liuh-ken': (5, 0), 'parry': (10, 94), 'spring-blade': (14, 132), 'unarmed': (7, 44), 'dodge': (0, 1)} k=1 active=[] plan=U la=3 lp=19 0.076 cycle=822
+10:37:23 plan exp=548: U rate~0.076 pot~0.047 la=3 lp=19 k=1 [U:0.076+0.047 A:0.126+0.002] (learning later: {'spring-blade': 17, 'parry': 17}, pot=8 gin=100)
+10:37:31 plan exp=549: U rate~0.076 pot~0.047 la=3 lp=19 k=1 [U:0.076+0.047 A:0.126+0.002] (learning later: {'spring-blade': 17, 'parry': 17}, pot=9 gin=100)
+10:37:43 plan exp=549: U rate~0.076 pot~0.047 la=3 lp=19 k=1 [U:0.076+0.047 A:0.126+0.002] (learning later: {'spring-blade': 17, 'parry': 17}, pot=9 gin=100)
+10:37:50 plan exp=550: U rate~0.076 pot~0.047 la=3 lp=19 k=1 [U:0.076+0.047 A:0.125+0.002] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:37:59 plan exp=550: U rate~0.076 pot~0.047 la=3 lp=19 k=1 [U:0.076+0.047 A:0.125+0.002] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:38:11 plan exp=550: U rate~0.076 pot~0.047 la=3 lp=19 k=1 [U:0.076+0.047 A:0.125+0.002] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:38:22 plan exp=550: U rate~0.076 pot~0.047 la=3 lp=19 k=1 [U:0.076+0.047 A:0.125+0.002] (learning later: {'spring-blade': 17, 'parry': 17}, pot=10 gin=100)
+10:38:30 plan exp=552: U rate~0.083 pot~0.047 la=3 lp=19 k=1 [U:0.083+0.047 A:0.125+0.002] -> learning {'spring-blade': 17, 'parry': 17}
+10:38:38 learned x9; skills={'liuh-ken': (5, 0), 'parry': (10, 94), 'spring-blade': (15, 27), 'unarmed': (7, 47), 'dodge': (0, 1)} {'gin': 11, 'kee': 56, 'eff_kee': 100, 'sen': 81, 'water': 62, 'pot': 3, 'exp': 552}
+10:38:54 plan exp=552: U rate~0.083 pot~0.047 la=3 lp=20 k=1 [U:0.083+0.047 A:0.111+0.002] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=31)
+10:38:55 loop finished: {'gin': 41, 'kee': 86, 'eff_kee': 100, 'sen': 84, 'water': 59, 'pot': 3, 'exp': 552}
+10:39:00 connected; in room: 内书房2
+10:39:01 inventory: ['你身上带著下列这些东西(负重 3%)：', '牛皮酒袋(Wineskin)', '包子(Dumpling)', '包子(Dumpling)', '竹剑(Bamboo sword)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '三十一文钱(Coin)'] (blade=False)
+10:39:02 starting: band 内书房2 (girl x1) exp=552 skills={'liuh-ken': (5, 0), 'parry': (10, 94), 'spring-blade': (15, 27), 'unarmed': (7, 47)}
+10:39:03 MILESTONE exp>=1 {'gin': 51, 'kee': 96, 'eff_kee': 100, 'sen': 85, 'water': 58, 'pot': 3, 'exp': 552}
+10:39:07 MILESTONE exp>=10 {'gin': 51, 'kee': 96, 'eff_kee': 100, 'sen': 85, 'water': 58, 'pot': 3, 'exp': 552}
+10:39:11 MILESTONE exp>=25 {'gin': 51, 'kee': 96, 'eff_kee': 100, 'sen': 85, 'water': 58, 'pot': 3, 'exp': 552}
+10:39:15 MILESTONE exp>=50 {'gin': 51, 'kee': 96, 'eff_kee': 100, 'sen': 85, 'water': 58, 'pot': 3, 'exp': 552}
+10:39:19 MILESTONE exp>=100 {'gin': 61, 'kee': 100, 'eff_kee': 100, 'sen': 86, 'water': 57, 'pot': 3, 'exp': 552}
+10:39:23 MILESTONE exp>=200 {'gin': 61, 'kee': 100, 'eff_kee': 100, 'sen': 86, 'water': 57, 'pot': 3, 'exp': 552}
+10:39:28 MILESTONE exp>=300 {'gin': 71, 'kee': 100, 'eff_kee': 100, 'sen': 87, 'water': 56, 'pot': 3, 'exp': 552}
+10:39:32 MILESTONE exp>=500 {'gin': 81, 'kee': 100, 'eff_kee': 100, 'sen': 88, 'water': 55, 'pot': 3, 'exp': 552}
+10:39:37 plan exp=552: A rate~0.111 pot~0.002 la=8 lp=20 k=1 [A:0.111+0.002 U:0.083+0.047] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=81)
+10:39:37 candidate 内书房2     rate~0.111/hb
+10:39:37 candidate 棺材铺      rate~0.027/hb
+10:39:43 plan exp=553: A rate~0.111 pot~0.002 la=8 lp=20 k=1 [A:0.111+0.002 U:0.079+0.045] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=91)
+10:39:49 plan exp=555: A rate~0.111 pot~0.002 la=8 lp=20 k=1 [A:0.111+0.002 U:0.082+0.046] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=100)
+10:39:56 plan exp=557: A rate~0.115 pot~0.002 la=8 lp=20 k=1 [A:0.115+0.002 U:0.073+0.046] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=100)
+10:40:03 plan exp=560: A rate~0.115 pot~0.002 la=8 lp=20 k=1 [A:0.115+0.002 U:0.083+0.045] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=100)
+10:40:09 plan exp=560: A rate~0.115 pot~0.002 la=8 lp=20 k=1 [A:0.115+0.002 U:0.083+0.045] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=100)
+10:40:16 plan exp=560: A rate~0.115 pot~0.002 la=8 lp=20 k=1 [A:0.115+0.002 U:0.083+0.045] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=100)
+10:40:23 plan exp=562: A rate~0.109 pot~0.002 la=8 lp=20 k=1 [A:0.109+0.002 U:0.075+0.046] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=100)
+10:40:30 plan exp=563: A rate~0.109 pot~0.002 la=8 lp=20 k=1 [A:0.109+0.002 U:0.069+0.047] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=100)
+10:40:36 plan exp=565: A rate~0.110 pot~0.002 la=8 lp=20 k=1 [A:0.110+0.002 U:0.069+0.047] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=100)
+10:40:43 plan exp=566: A rate~0.119 pot~0.002 la=8 lp=20 k=1 [A:0.119+0.002 U:0.080+0.045] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=100)
+10:40:50 plan exp=567: A rate~0.119 pot~0.002 la=8 lp=20 k=1 [A:0.119+0.002 U:0.080+0.045] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=100)
+10:40:57 plan exp=568: A rate~0.119 pot~0.002 la=8 lp=20 k=1 [A:0.119+0.002 U:0.080+0.045] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=100)
+10:41:03 plan exp=572: A rate~0.122 pot~0.002 la=8 lp=20 k=1 [A:0.122+0.002 U:0.070+0.045] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=100)
+10:41:10 plan exp=573: A rate~0.122 pot~0.002 la=8 lp=20 k=1 [A:0.122+0.002 U:0.070+0.045] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=100)
+10:41:17 plan exp=575: A rate~0.122 pot~0.002 la=8 lp=20 k=1 [A:0.122+0.002 U:0.075+0.045] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=100)
+10:41:24 plan exp=576: A rate~0.122 pot~0.002 la=8 lp=20 k=1 [A:0.122+0.002 U:0.075+0.045] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=100)
+10:41:31 plan exp=577: A rate~0.113 pot~0.002 la=8 lp=20 k=1 [A:0.113+0.002 U:0.075+0.045] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=100)
+10:41:37 plan exp=579: A rate~0.113 pot~0.002 la=8 lp=20 k=1 [A:0.113+0.002 U:0.075+0.045] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=100)
+10:41:44 plan exp=580: A rate~0.113 pot~0.002 la=8 lp=20 k=1 [A:0.113+0.002 U:0.075+0.045] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=100)
+10:41:51 plan exp=581: A rate~0.113 pot~0.002 la=8 lp=20 k=1 [A:0.113+0.002 U:0.075+0.045] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=100)
+10:41:58 plan exp=581: A rate~0.113 pot~0.002 la=8 lp=20 k=1 [A:0.113+0.002 U:0.075+0.045] (learning later: {'spring-blade': 17, 'parry': 17}, pot=3 gin=100)
+10:42:05 plan exp=583: A rate~0.113 pot~0.002 la=8 lp=20 k=1 [A:0.113+0.002 U:0.075+0.045] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:42:12 plan exp=583: A rate~0.113 pot~0.002 la=8 lp=20 k=1 [A:0.113+0.002 U:0.075+0.045] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:42:19 plan exp=583: A rate~0.113 pot~0.002 la=8 lp=20 k=1 [A:0.113+0.002 U:0.075+0.045] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:42:25 plan exp=583: A rate~0.113 pot~0.002 la=8 lp=20 k=1 [A:0.113+0.002 U:0.075+0.045] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:42:32 plan exp=584: A rate~0.115 pot~0.002 la=8 lp=20 k=1 [A:0.115+0.002 U:0.070+0.041] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:42:39 plan exp=584: A rate~0.115 pot~0.002 la=8 lp=20 k=1 [A:0.115+0.002 U:0.070+0.041] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:42:45 plan exp=584: A rate~0.115 pot~0.002 la=8 lp=20 k=1 [A:0.115+0.002 U:0.070+0.041] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:42:52 plan exp=584: A rate~0.115 pot~0.002 la=8 lp=20 k=1 [A:0.115+0.002 U:0.070+0.041] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:42:59 plan exp=585: A rate~0.115 pot~0.002 la=8 lp=20 k=1 [A:0.115+0.002 U:0.069+0.043] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:43:06 plan exp=585: A rate~0.115 pot~0.002 la=8 lp=20 k=1 [A:0.115+0.002 U:0.069+0.043] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:43:13 plan exp=586: A rate~0.115 pot~0.002 la=8 lp=20 k=1 [A:0.115+0.002 U:0.073+0.049] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:43:19 plan exp=586: A rate~0.115 pot~0.002 la=8 lp=20 k=1 [A:0.115+0.002 U:0.073+0.049] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:43:26 plan exp=587: A rate~0.111 pot~0.002 la=8 lp=20 k=1 [A:0.111+0.002 U:0.079+0.047] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:43:33 plan exp=587: A rate~0.111 pot~0.002 la=8 lp=20 k=1 [A:0.111+0.002 U:0.079+0.047] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:43:40 plan exp=587: A rate~0.111 pot~0.002 la=8 lp=20 k=1 [A:0.111+0.002 U:0.079+0.047] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:43:47 plan exp=587: A rate~0.111 pot~0.002 la=8 lp=20 k=1 [A:0.111+0.002 U:0.079+0.047] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:43:53 plan exp=587: A rate~0.111 pot~0.002 la=8 lp=20 k=1 [A:0.111+0.002 U:0.079+0.047] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:44:00 plan exp=587: A rate~0.111 pot~0.002 la=8 lp=20 k=1 [A:0.111+0.002 U:0.079+0.047] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:44:03 progress exp=588 (0.120/s) kee=100/100 pot=3 water=61 skills={'liuh-ken': (5, 0), 'parry': (11, 2), 'spring-blade': (15, 27), 'unarmed': (7, 47), 'dodge': (0, 1)} k=1 active=[1] plan=A la=8 lp=20 0.111 cycle=592
+10:44:07 plan exp=589: A rate~0.109 pot~0.002 la=8 lp=20 k=1 [A:0.109+0.002 U:0.076+0.047] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:44:07 candidate 内书房2     rate~0.109/hb
+10:44:07 candidate 棺材铺      rate~0.023/hb
+10:44:14 plan exp=590: A rate~0.109 pot~0.002 la=8 lp=20 k=1 [A:0.109+0.002 U:0.075+0.046] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:44:21 plan exp=593: A rate~0.111 pot~0.002 la=8 lp=20 k=1 [A:0.111+0.002 U:0.073+0.048] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:44:28 plan exp=595: A rate~0.111 pot~0.002 la=8 lp=20 k=1 [A:0.111+0.002 U:0.073+0.048] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:44:35 plan exp=595: A rate~0.111 pot~0.002 la=8 lp=20 k=1 [A:0.111+0.002 U:0.073+0.048] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:44:42 plan exp=596: A rate~0.119 pot~0.001 la=8 lp=20 k=1 [A:0.119+0.001 U:0.073+0.048] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:44:48 plan exp=598: A rate~0.119 pot~0.001 la=8 lp=20 k=1 [A:0.119+0.001 U:0.083+0.045] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:44:55 plan exp=598: A rate~0.119 pot~0.001 la=8 lp=20 k=1 [A:0.119+0.001 U:0.083+0.045] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:45:02 plan exp=600: A rate~0.123 pot~0.001 la=8 lp=20 k=1 [A:0.123+0.001 U:0.081+0.045] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:45:09 plan exp=601: A rate~0.123 pot~0.001 la=8 lp=20 k=1 [A:0.123+0.001 U:0.081+0.045] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:45:15 plan exp=603: A rate~0.123 pot~0.001 la=8 lp=20 k=1 [A:0.123+0.001 U:0.073+0.049] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:45:22 plan exp=604: A rate~0.123 pot~0.001 la=8 lp=20 k=1 [A:0.123+0.001 U:0.073+0.049] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:45:29 plan exp=606: A rate~0.133 pot~0.001 la=8 lp=20 k=1 [A:0.133+0.001 U:0.073+0.049] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:45:35 plan exp=607: A rate~0.133 pot~0.001 la=8 lp=20 k=1 [A:0.133+0.001 U:0.075+0.053] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:45:42 plan exp=608: A rate~0.133 pot~0.001 la=8 lp=20 k=1 [A:0.133+0.001 U:0.075+0.053] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:45:49 plan exp=608: A rate~0.133 pot~0.001 la=8 lp=20 k=1 [A:0.133+0.001 U:0.075+0.053] (learning later: {'spring-blade': 18, 'parry': 18}, pot=3 gin=100)
+10:45:56 plan exp=611: A rate~0.133 pot~0.001 la=8 lp=20 k=1 [A:0.133+0.001 U:0.071+0.050] (learning later: {'spring-blade': 18, 'parry': 18}, pot=4 gin=100)
+10:46:02 plan exp=611: A rate~0.133 pot~0.001 la=8 lp=20 k=1 [A:0.133+0.001 U:0.071+0.050] (learning later: {'spring-blade': 18, 'parry': 18}, pot=4 gin=100)
+10:46:09 plan exp=611: A rate~0.133 pot~0.001 la=8 lp=20 k=1 [A:0.133+0.001 U:0.071+0.050] (learning later: {'spring-blade': 18, 'parry': 18}, pot=4 gin=100)
+10:46:16 plan exp=611: A rate~0.133 pot~0.001 la=8 lp=20 k=1 [A:0.133+0.001 U:0.071+0.050] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:46:23 plan exp=611: A rate~0.133 pot~0.001 la=8 lp=20 k=1 [A:0.133+0.001 U:0.071+0.050] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:46:29 plan exp=612: A rate~0.133 pot~0.001 la=8 lp=20 k=1 [A:0.133+0.001 U:0.068+0.047] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:46:36 plan exp=613: A rate~0.133 pot~0.001 la=8 lp=20 k=1 [A:0.133+0.001 U:0.068+0.047] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:46:43 plan exp=614: A rate~0.129 pot~0.002 la=8 lp=20 k=1 [A:0.129+0.002 U:0.068+0.047] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:46:50 plan exp=617: A rate~0.131 pot~0.001 la=8 lp=20 k=1 [A:0.131+0.001 U:0.068+0.047] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:46:56 plan exp=619: A rate~0.131 pot~0.001 la=8 lp=20 k=1 [A:0.131+0.001 U:0.069+0.044] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:47:03 plan exp=620: A rate~0.131 pot~0.001 la=8 lp=20 k=1 [A:0.131+0.001 U:0.069+0.044] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:47:10 plan exp=623: A rate~0.131 pot~0.001 la=8 lp=20 k=1 [A:0.131+0.001 U:0.072+0.051] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:47:17 plan exp=623: A rate~0.131 pot~0.001 la=8 lp=20 k=1 [A:0.131+0.001 U:0.072+0.051] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:47:23 plan exp=623: A rate~0.131 pot~0.001 la=8 lp=20 k=1 [A:0.131+0.001 U:0.072+0.051] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:47:30 plan exp=625: A rate~0.131 pot~0.001 la=8 lp=20 k=1 [A:0.131+0.001 U:0.073+0.049] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:47:37 plan exp=625: A rate~0.131 pot~0.001 la=8 lp=20 k=1 [A:0.131+0.001 U:0.073+0.049] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:47:44 plan exp=625: A rate~0.131 pot~0.001 la=8 lp=20 k=1 [A:0.131+0.001 U:0.073+0.049] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:47:50 plan exp=626: A rate~0.131 pot~0.001 la=8 lp=20 k=1 [A:0.131+0.001 U:0.073+0.049] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:47:57 plan exp=628: A rate~0.131 pot~0.001 la=8 lp=20 k=1 [A:0.131+0.001 U:0.073+0.048] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:48:04 plan exp=628: A rate~0.131 pot~0.001 la=8 lp=20 k=1 [A:0.131+0.001 U:0.073+0.048] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:48:10 plan exp=628: A rate~0.131 pot~0.001 la=8 lp=20 k=1 [A:0.131+0.001 U:0.073+0.048] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:48:17 plan exp=629: A rate~0.137 pot~0.001 la=8 lp=20 k=1 [A:0.137+0.001 U:0.073+0.048] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:48:24 plan exp=629: A rate~0.137 pot~0.001 la=8 lp=20 k=1 [A:0.137+0.001 U:0.073+0.048] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:48:31 plan exp=630: A rate~0.129 pot~0.001 la=8 lp=20 k=1 [A:0.129+0.001 U:0.073+0.048] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:48:38 plan exp=630: A rate~0.129 pot~0.001 la=8 lp=20 k=1 [A:0.129+0.001 U:0.073+0.048] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:48:38 candidate 内书房2     rate~0.129/hb
+10:48:38 candidate 棺材铺      rate~0.021/hb
+10:48:44 plan exp=632: A rate~0.129 pot~0.001 la=8 lp=20 k=1 [A:0.129+0.001 U:0.073+0.048] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:48:51 plan exp=632: A rate~0.129 pot~0.001 la=8 lp=20 k=1 [A:0.129+0.001 U:0.073+0.048] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:48:58 plan exp=632: A rate~0.129 pot~0.001 la=8 lp=20 k=1 [A:0.129+0.001 U:0.073+0.048] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:49:03 progress exp=635 (0.138/s) kee=100/100 pot=5 water=61 skills={'liuh-ken': (5, 0), 'parry': (11, 40), 'spring-blade': (15, 27), 'unarmed': (7, 47), 'dodge': (0, 1)} k=1 active=[1] plan=A la=8 lp=20 0.129 cycle=1259
+10:49:05 plan exp=635: A rate~0.123 pot~0.001 la=8 lp=20 k=1 [A:0.123+0.001 U:0.073+0.048] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:49:12 plan exp=637: A rate~0.122 pot~0.001 la=8 lp=20 k=1 [A:0.122+0.001 U:0.067+0.053] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:49:18 plan exp=638: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.067+0.053] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:49:26 plan exp=640: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.067+0.053] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:49:32 plan exp=641: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.067+0.053] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:49:39 plan exp=642: A rate~0.123 pot~0.001 la=8 lp=20 k=1 [A:0.123+0.001 U:0.067+0.053] (learning later: {'spring-blade': 18, 'parry': 18}, pot=5 gin=100)
+10:49:46 plan exp=643: A rate~0.123 pot~0.001 la=8 lp=20 k=1 [A:0.123+0.001 U:0.067+0.053] (learning later: {'spring-blade': 18, 'parry': 18}, pot=6 gin=100)
+10:49:52 plan exp=643: A rate~0.123 pot~0.001 la=8 lp=20 k=1 [A:0.123+0.001 U:0.067+0.053] (learning later: {'spring-blade': 18, 'parry': 18}, pot=6 gin=100)
+10:49:59 plan exp=643: A rate~0.123 pot~0.001 la=8 lp=20 k=1 [A:0.123+0.001 U:0.067+0.053] (learning later: {'spring-blade': 18, 'parry': 18}, pot=6 gin=100)
+10:50:06 plan exp=644: A rate~0.123 pot~0.001 la=8 lp=20 k=1 [A:0.123+0.001 U:0.067+0.053] (learning later: {'spring-blade': 18, 'parry': 18}, pot=6 gin=100)
+10:50:13 plan exp=645: A rate~0.123 pot~0.001 la=8 lp=20 k=1 [A:0.123+0.001 U:0.067+0.053] (learning later: {'spring-blade': 18, 'parry': 18}, pot=6 gin=100)
+10:50:19 plan exp=645: A rate~0.123 pot~0.001 la=8 lp=20 k=1 [A:0.123+0.001 U:0.067+0.053] (learning later: {'spring-blade': 18, 'parry': 18}, pot=6 gin=100)
+10:50:26 plan exp=646: A rate~0.119 pot~0.002 la=8 lp=20 k=1 [A:0.119+0.002 U:0.067+0.053] (learning later: {'spring-blade': 18, 'parry': 18}, pot=6 gin=100)
+10:50:33 plan exp=647: A rate~0.119 pot~0.002 la=8 lp=20 k=1 [A:0.119+0.002 U:0.067+0.053] (learning later: {'spring-blade': 18, 'parry': 18}, pot=6 gin=100)
+10:50:39 plan exp=648: A rate~0.119 pot~0.002 la=8 lp=20 k=1 [A:0.119+0.002 U:0.070+0.051] (learning later: {'spring-blade': 18, 'parry': 18}, pot=6 gin=100)
+10:50:46 plan exp=650: A rate~0.121 pot~0.001 la=8 lp=20 k=1 [A:0.121+0.001 U:0.070+0.051] (learning later: {'spring-blade': 18, 'parry': 18}, pot=6 gin=100)
+10:50:53 plan exp=653: A rate~0.121 pot~0.001 la=8 lp=20 k=1 [A:0.121+0.001 U:0.072+0.052] (learning later: {'spring-blade': 18, 'parry': 18}, pot=6 gin=100)
+10:51:00 plan exp=654: A rate~0.121 pot~0.001 la=8 lp=20 k=1 [A:0.121+0.001 U:0.072+0.052] (learning later: {'spring-blade': 18, 'parry': 18}, pot=6 gin=100)
+10:51:07 plan exp=657: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.071+0.050] (learning later: {'spring-blade': 18, 'parry': 18}, pot=7 gin=100)
+10:51:13 plan exp=659: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.071+0.050] (learning later: {'spring-blade': 18, 'parry': 18}, pot=7 gin=100)
+10:51:20 plan exp=659: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.071+0.050] (learning later: {'spring-blade': 18, 'parry': 18}, pot=7 gin=100)
+10:51:27 plan exp=660: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.071+0.050] (learning later: {'spring-blade': 18, 'parry': 18}, pot=7 gin=100)
+10:51:34 plan exp=662: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.071+0.050] (learning later: {'spring-blade': 18, 'parry': 18}, pot=7 gin=100)
+10:51:41 plan exp=663: A rate~0.121 pot~0.002 la=8 lp=20 k=1 [A:0.121+0.002 U:0.071+0.050] (learning later: {'spring-blade': 18, 'parry': 18}, pot=7 gin=100)
+10:51:47 plan exp=664: A rate~0.121 pot~0.002 la=8 lp=20 k=1 [A:0.121+0.002 U:0.079+0.053] (learning later: {'spring-blade': 18, 'parry': 18}, pot=7 gin=100)
+10:51:54 plan exp=664: A rate~0.121 pot~0.002 la=8 lp=20 k=1 [A:0.121+0.002 U:0.079+0.053] (learning later: {'spring-blade': 18, 'parry': 18}, pot=7 gin=100)
+10:52:01 plan exp=667: A rate~0.121 pot~0.002 la=8 lp=20 k=1 [A:0.121+0.002 U:0.079+0.053] (learning later: {'spring-blade': 18, 'parry': 18}, pot=7 gin=100)
+10:52:08 plan exp=667: A rate~0.121 pot~0.002 la=8 lp=20 k=1 [A:0.121+0.002 U:0.079+0.053] (learning later: {'spring-blade': 18, 'parry': 18}, pot=7 gin=100)
+10:52:15 plan exp=670: A rate~0.119 pot~0.002 la=8 lp=20 k=1 [A:0.119+0.002 U:0.069+0.053] (learning later: {'spring-blade': 18, 'parry': 18}, pot=9 gin=100)
+10:52:21 plan exp=670: A rate~0.119 pot~0.002 la=8 lp=20 k=1 [A:0.119+0.002 U:0.069+0.053] (learning later: {'spring-blade': 18, 'parry': 18}, pot=9 gin=100)
+10:52:28 plan exp=672: A rate~0.117 pot~0.002 la=8 lp=20 k=1 [A:0.117+0.002 U:0.071+0.051] (learning later: {'spring-blade': 18, 'parry': 18}, pot=9 gin=100)
+10:52:35 plan exp=675: A rate~0.127 pot~0.003 la=8 lp=20 k=1 [A:0.127+0.003 U:0.071+0.051] (learning later: {'spring-blade': 18, 'parry': 18}, pot=9 gin=100)
+10:52:42 plan exp=677: A rate~0.127 pot~0.003 la=8 lp=20 k=1 [A:0.127+0.003 U:0.073+0.051] (learning later: {'spring-blade': 18, 'parry': 18}, pot=9 gin=100)
+10:52:49 plan exp=677: A rate~0.127 pot~0.003 la=8 lp=20 k=1 [A:0.127+0.003 U:0.073+0.051] (learning later: {'spring-blade': 18, 'parry': 18}, pot=9 gin=100)
+10:52:55 plan exp=678: A rate~0.127 pot~0.003 la=8 lp=20 k=1 [A:0.127+0.003 U:0.067+0.050] (learning later: {'spring-blade': 18, 'parry': 18}, pot=9 gin=100)
+10:53:02 plan exp=679: A rate~0.127 pot~0.003 la=8 lp=20 k=1 [A:0.127+0.003 U:0.067+0.050] (learning later: {'spring-blade': 18, 'parry': 18}, pot=9 gin=100)
+10:53:09 plan exp=681: A rate~0.121 pot~0.002 la=8 lp=20 k=1 [A:0.121+0.002 U:0.060+0.050] (learning later: {'spring-blade': 18, 'parry': 18}, pot=9 gin=100)
+10:53:09 candidate 内书房2     rate~0.121/hb
+10:53:09 candidate 棺材铺      rate~0.020/hb
+10:53:16 plan exp=684: A rate~0.121 pot~0.002 la=8 lp=20 k=1 [A:0.121+0.002 U:0.060+0.050] (learning later: {'spring-blade': 18, 'parry': 18}, pot=9 gin=100)
+10:53:22 plan exp=685: A rate~0.121 pot~0.002 la=8 lp=20 k=1 [A:0.121+0.002 U:0.060+0.050] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:53:29 plan exp=686: A rate~0.121 pot~0.002 la=8 lp=20 k=1 [A:0.121+0.002 U:0.069+0.049] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:53:36 plan exp=687: A rate~0.121 pot~0.002 la=8 lp=20 k=1 [A:0.121+0.002 U:0.063+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:53:43 plan exp=687: A rate~0.121 pot~0.002 la=8 lp=20 k=1 [A:0.121+0.002 U:0.063+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:53:50 plan exp=688: A rate~0.121 pot~0.002 la=8 lp=20 k=1 [A:0.121+0.002 U:0.063+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:53:57 plan exp=688: A rate~0.121 pot~0.002 la=8 lp=20 k=1 [A:0.121+0.002 U:0.063+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:54:03 plan exp=688: A rate~0.121 pot~0.002 la=8 lp=20 k=1 [A:0.121+0.002 U:0.063+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:54:04 progress exp=688 (0.151/s) kee=100/100 pot=9 water=62 skills={'liuh-ken': (5, 0), 'parry': (11, 80), 'spring-blade': (15, 27), 'unarmed': (7, 47), 'dodge': (0, 1)} k=1 active=[1] plan=A la=8 lp=20 0.121 cycle=1921
+10:54:10 plan exp=688: A rate~0.121 pot~0.002 la=8 lp=20 k=1 [A:0.121+0.002 U:0.063+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:54:17 plan exp=690: A rate~0.121 pot~0.002 la=8 lp=20 k=1 [A:0.121+0.002 U:0.067+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:54:24 plan exp=690: A rate~0.121 pot~0.002 la=8 lp=20 k=1 [A:0.121+0.002 U:0.067+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:54:31 plan exp=692: A rate~0.121 pot~0.002 la=8 lp=20 k=1 [A:0.121+0.002 U:0.066+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:54:38 plan exp=692: A rate~0.121 pot~0.002 la=8 lp=20 k=1 [A:0.121+0.002 U:0.066+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:54:45 plan exp=692: A rate~0.121 pot~0.002 la=8 lp=20 k=1 [A:0.121+0.002 U:0.066+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:54:52 plan exp=692: A rate~0.121 pot~0.002 la=8 lp=20 k=1 [A:0.121+0.002 U:0.066+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:54:58 plan exp=693: A rate~0.121 pot~0.002 la=8 lp=20 k=1 [A:0.121+0.002 U:0.066+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:55:05 plan exp=694: A rate~0.120 pot~0.001 la=8 lp=20 k=1 [A:0.120+0.001 U:0.062+0.049] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:55:12 plan exp=694: A rate~0.120 pot~0.001 la=8 lp=20 k=1 [A:0.120+0.001 U:0.062+0.049] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:55:19 plan exp=695: A rate~0.120 pot~0.001 la=8 lp=20 k=1 [A:0.120+0.001 U:0.062+0.049] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:55:26 plan exp=695: A rate~0.120 pot~0.001 la=8 lp=20 k=1 [A:0.120+0.001 U:0.062+0.049] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:55:32 plan exp=695: A rate~0.120 pot~0.001 la=8 lp=20 k=1 [A:0.120+0.001 U:0.062+0.049] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:55:39 plan exp=695: A rate~0.120 pot~0.001 la=8 lp=20 k=1 [A:0.120+0.001 U:0.062+0.049] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:55:46 plan exp=695: A rate~0.120 pot~0.001 la=8 lp=20 k=1 [A:0.120+0.001 U:0.062+0.049] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:55:53 plan exp=696: A rate~0.129 pot~0.001 la=8 lp=20 k=1 [A:0.129+0.001 U:0.073+0.057] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:56:00 plan exp=696: A rate~0.129 pot~0.001 la=8 lp=20 k=1 [A:0.129+0.001 U:0.073+0.057] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:56:06 plan exp=698: A rate~0.133 pot~0.001 la=8 lp=20 k=1 [A:0.133+0.001 U:0.058+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:56:13 plan exp=699: A rate~0.133 pot~0.001 la=8 lp=20 k=1 [A:0.133+0.001 U:0.069+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:56:20 plan exp=699: A rate~0.133 pot~0.001 la=8 lp=20 k=1 [A:0.133+0.001 U:0.069+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:56:21 MILESTONE exp>=700 {'gin': 100, 'kee': 100, 'eff_kee': 100, 'sen': 100, 'water': 80, 'pot': 9, 'exp': 700}
+10:56:32 plan exp=702: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.062+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:56:39 plan exp=702: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.062+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:56:45 plan exp=703: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.062+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:56:52 plan exp=704: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.068+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:56:59 plan exp=705: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.068+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:57:06 plan exp=706: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.065+0.049] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:57:12 plan exp=706: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.065+0.049] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:57:19 plan exp=706: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.065+0.049] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:57:26 plan exp=707: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.065+0.049] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:57:32 plan exp=707: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.065+0.049] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:57:39 plan exp=708: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.065+0.048] (learning later: {'spring-blade': 19, 'parry': 19}, pot=9 gin=100)
+10:57:46 plan exp=709: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.065+0.048] (learning later: {'spring-blade': 19, 'parry': 19}, pot=10 gin=100)
+10:57:46 candidate 内书房2     rate~0.125/hb
+10:57:46 candidate 棺材铺      rate~0.023/hb
+10:57:53 plan exp=709: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.065+0.048] (learning later: {'spring-blade': 19, 'parry': 19}, pot=10 gin=100)
+10:58:00 plan exp=709: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.065+0.048] (learning later: {'spring-blade': 19, 'parry': 19}, pot=10 gin=100)
+10:58:07 plan exp=711: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.071+0.047] (learning later: {'spring-blade': 19, 'parry': 19}, pot=10 gin=100)
+10:58:13 plan exp=712: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.071+0.047] (learning later: {'spring-blade': 19, 'parry': 19}, pot=11 gin=100)
+10:58:20 plan exp=713: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.071+0.047] (learning later: {'spring-blade': 19, 'parry': 19}, pot=11 gin=100)
+10:58:26 plan exp=714: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.071+0.047] (learning later: {'spring-blade': 19, 'parry': 19}, pot=11 gin=100)
+10:58:33 plan exp=715: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.071+0.047] (learning later: {'spring-blade': 19, 'parry': 19}, pot=11 gin=100)
+10:58:40 plan exp=717: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.071+0.047] (learning later: {'spring-blade': 19, 'parry': 19}, pot=11 gin=100)
+10:58:47 plan exp=718: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.067+0.049] (learning later: {'spring-blade': 19, 'parry': 19}, pot=11 gin=100)
+10:58:53 plan exp=718: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.067+0.049] (learning later: {'spring-blade': 19, 'parry': 19}, pot=11 gin=100)
+10:59:00 plan exp=720: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.069+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=11 gin=100)
+10:59:04 progress exp=720 (0.140/s) kee=53/100 pot=11 water=65 skills={'liuh-ken': (5, 0), 'parry': (11, 102), 'spring-blade': (15, 27), 'unarmed': (7, 47), 'dodge': (0, 1)} k=1 active=[1] plan=A la=8 lp=20 0.125 cycle=2575
+10:59:07 plan exp=721: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.069+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=11 gin=100)
+10:59:14 plan exp=721: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.069+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=11 gin=100)
+10:59:21 plan exp=721: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.069+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=11 gin=100)
+10:59:27 plan exp=721: A rate~0.125 pot~0.001 la=8 lp=20 k=1 [A:0.125+0.001 U:0.069+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=11 gin=100)
+10:59:34 plan exp=722: A rate~0.133 pot~0.001 la=8 lp=20 k=1 [A:0.133+0.001 U:0.069+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=11 gin=100)
+10:59:41 plan exp=722: A rate~0.133 pot~0.001 la=8 lp=20 k=1 [A:0.133+0.001 U:0.069+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=11 gin=100)
+10:59:48 plan exp=723: A rate~0.133 pot~0.001 la=8 lp=20 k=1 [A:0.133+0.001 U:0.069+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=11 gin=100)
+10:59:55 plan exp=725: A rate~0.133 pot~0.000 la=8 lp=20 k=1 [A:0.133+0.000 U:0.070+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=11 gin=100)
+11:00:02 plan exp=725: A rate~0.133 pot~0.000 la=8 lp=20 k=1 [A:0.133+0.000 U:0.070+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=11 gin=100)
+11:00:09 plan exp=728: A rate~0.133 pot~0.000 la=8 lp=20 k=1 [A:0.133+0.000 U:0.071+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=11 gin=100)
+11:00:15 plan exp=731: A rate~0.133 pot~0.000 la=8 lp=20 k=1 [A:0.133+0.000 U:0.067+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=11 gin=100)
+11:00:23 plan exp=732: A rate~0.133 pot~0.000 la=8 lp=20 k=1 [A:0.133+0.000 U:0.067+0.051] -> learning {'spring-blade': 19, 'parry': 19}
+11:00:31 learned x9; skills={'liuh-ken': (5, 0), 'parry': (11, 109), 'spring-blade': (15, 195), 'unarmed': (7, 47), 'dodge': (0, 1)} {'gin': 11, 'kee': 88, 'eff_kee': 100, 'sen': 100, 'water': 88, 'pot': 3, 'exp': 732}
+11:00:41 not in 内书房2 (后厅走道2) -> walking back
+11:00:47 plan exp=732: A rate~0.133 pot~0.000 la=8 lp=20 k=1 [A:0.133+0.000 U:0.067+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=3 gin=21)
+11:00:59 plan exp=732: A rate~0.133 pot~0.000 la=8 lp=20 k=1 [A:0.133+0.000 U:0.067+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=3 gin=31)
+11:01:10 plan exp=732: A rate~0.133 pot~0.000 la=8 lp=20 k=1 [A:0.133+0.000 U:0.067+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=3 gin=41)
+11:01:19 plan exp=732: A rate~0.133 pot~0.000 la=8 lp=20 k=1 [A:0.133+0.000 U:0.067+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=3 gin=51)
+11:01:26 plan exp=732: A rate~0.133 pot~0.000 la=8 lp=20 k=1 [A:0.133+0.000 U:0.067+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=4 gin=51)
+11:01:33 plan exp=733: A rate~0.133 pot~0.000 la=8 lp=20 k=1 [A:0.133+0.000 U:0.067+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=4 gin=61)
+11:01:40 plan exp=735: A rate~0.133 pot~0.000 la=8 lp=20 k=1 [A:0.133+0.000 U:0.067+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=4 gin=61)
+11:01:47 plan exp=735: A rate~0.133 pot~0.000 la=8 lp=20 k=1 [A:0.133+0.000 U:0.067+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=4 gin=71)
+11:01:54 plan exp=735: A rate~0.133 pot~0.000 la=8 lp=20 k=1 [A:0.133+0.000 U:0.067+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=4 gin=81)
+11:02:01 plan exp=736: A rate~0.133 pot~0.000 la=8 lp=20 k=1 [A:0.133+0.000 U:0.073+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=4 gin=91)
+11:02:07 plan exp=738: A rate~0.130 pot~0.000 la=8 lp=20 k=1 [A:0.130+0.000 U:0.077+0.049] (learning later: {'spring-blade': 19, 'parry': 19}, pot=4 gin=91)
+11:02:14 plan exp=738: A rate~0.130 pot~0.000 la=8 lp=20 k=1 [A:0.130+0.000 U:0.077+0.049] (learning later: {'spring-blade': 19, 'parry': 19}, pot=4 gin=100)
+11:02:21 plan exp=738: A rate~0.130 pot~0.000 la=8 lp=20 k=1 [A:0.130+0.000 U:0.077+0.049] (learning later: {'spring-blade': 19, 'parry': 19}, pot=4 gin=100)
+11:02:28 plan exp=738: A rate~0.130 pot~0.000 la=8 lp=20 k=1 [A:0.130+0.000 U:0.077+0.049] (learning later: {'spring-blade': 19, 'parry': 19}, pot=4 gin=100)
+11:02:35 plan exp=739: A rate~0.130 pot~0.000 la=8 lp=20 k=1 [A:0.130+0.000 U:0.077+0.049] (learning later: {'spring-blade': 19, 'parry': 19}, pot=4 gin=100)
+11:02:42 plan exp=739: A rate~0.130 pot~0.000 la=8 lp=20 k=1 [A:0.130+0.000 U:0.077+0.049] (learning later: {'spring-blade': 19, 'parry': 19}, pot=4 gin=100)
+11:02:49 plan exp=739: A rate~0.130 pot~0.000 la=8 lp=20 k=1 [A:0.130+0.000 U:0.077+0.049] (learning later: {'spring-blade': 19, 'parry': 19}, pot=4 gin=100)
+11:02:49 candidate 内书房2     rate~0.130/hb
+11:02:49 candidate 棺材铺      rate~0.021/hb
+11:02:56 plan exp=741: A rate~0.130 pot~0.000 la=8 lp=20 k=1 [A:0.130+0.000 U:0.077+0.049] (learning later: {'spring-blade': 19, 'parry': 19}, pot=4 gin=100)
+11:03:02 plan exp=743: A rate~0.128 pot~0.000 la=8 lp=20 k=1 [A:0.128+0.000 U:0.077+0.049] (learning later: {'spring-blade': 19, 'parry': 19}, pot=4 gin=100)
+11:03:10 plan exp=746: A rate~0.129 pot~0.000 la=8 lp=20 k=1 [A:0.129+0.000 U:0.073+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=5 gin=100)
+11:03:16 plan exp=747: A rate~0.129 pot~0.000 la=8 lp=20 k=1 [A:0.129+0.000 U:0.073+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=5 gin=100)
+11:03:23 plan exp=747: A rate~0.129 pot~0.000 la=8 lp=20 k=1 [A:0.129+0.000 U:0.073+0.051] (learning later: {'spring-blade': 19, 'parry': 19}, pot=5 gin=100)
+11:03:30 plan exp=749: A rate~0.129 pot~0.000 la=8 lp=20 k=1 [A:0.129+0.000 U:0.070+0.048] (learning later: {'spring-blade': 19, 'parry': 19}, pot=5 gin=100)
+11:03:37 plan exp=751: A rate~0.129 pot~0.000 la=8 lp=20 k=1 [A:0.129+0.000 U:0.070+0.048] (learning later: {'spring-blade': 19, 'parry': 19}, pot=5 gin=100)
+11:03:43 plan exp=753: A rate~0.129 pot~0.000 la=8 lp=20 k=1 [A:0.129+0.000 U:0.070+0.048] (learning later: {'spring-blade': 19, 'parry': 19}, pot=5 gin=100)
+11:03:50 plan exp=755: A rate~0.129 pot~0.000 la=8 lp=20 k=1 [A:0.129+0.000 U:0.070+0.048] (learning later: {'spring-blade': 19, 'parry': 19}, pot=5 gin=100)
+11:03:57 plan exp=756: A rate~0.129 pot~0.000 la=8 lp=20 k=1 [A:0.129+0.000 U:0.070+0.048] (learning later: {'spring-blade': 19, 'parry': 19}, pot=5 gin=100)
+11:04:00 loop finished: {'gin': 100, 'kee': 90, 'eff_kee': 100, 'sen': 100, 'water': 67, 'pot': 5, 'exp': 756}

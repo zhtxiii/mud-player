@@ -1,0 +1,6 @@
+16:45:42 --- session start (test lesson, 2 min): exp by save 3525
+16:45:51 gear: ['你身上带著下列这些东西(负重 4%)：', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  十二文钱(Coin)']
+16:46:05 start: exp 3525 pot 4 kee 114/155 gin 140/140 sword 30 F 23 parry 16 | powers (21725, 3525, 13425) | 十六岁, bellicosity 8, 10 kills
+16:46:25 lesson: 4 lessons in 0.1 min (pot 0 left, gin 97) | sword 30 F 23 parry 16 force 20 fonxanforce 5
+16:46:32 snapshot R3525 训练暂停（在淳风武馆大厅）：经验 3525 exp=3525
+16:46:34 saved and quit (淳风武馆大厅)

@@ -1,0 +1,10 @@
+1 restock: True; coins 12, buns 4, floor 0; get all x3, buys 4; visits ['饮风客栈', '曲桥5']
+OK   restock picks the floor up first
+2 nothing to be had: buns 0; visits ['饮风客栈', '曲桥5'] then ['饮风客栈', '曲桥5']; log ['upkeep: no buns to be had (in 曲桥5, 12 coins) - not again for ten minutes']; next in 600 s
+OK   no bun: once, then ten minutes of peace
+OK   ... and tried again once the ten minutes are over
+3 buns carried: visits []; eaten [1]
+OK   buns carried: eaten, no walk
+4 water low: T.water ['曲桥5']; visits []
+OK   water low: fetched
+ALL OK

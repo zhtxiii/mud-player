@@ -1,0 +1,11 @@
+11:47:16 --- session start (test prey, 8 min): exp by save 14080
+11:47:25 gear: ['你身上带著下列这些东西(负重 43%)：', '□紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  八十五两银子(Silver)', '  一两黄金(Gold)', '  五十八文钱(Coin)']
+11:47:25 gear: armor 46
+11:47:27 start: exp 14080 pot 81 kee 155/155 gin 103/140 sword 43 F 36 parry 26 | powers (75780, 14480, 53280) | 十六岁, bellicosity 707, 709 kills
+11:47:27 model (tx_duel.py, his inner strength 3000): exp 14080, 剑法 43, 封山剑法 36, 招架 26, 有效气上限 155, 内力上限 61 -> 胜 0.011 一场, 死 0.633 一场, 分出胜负的场次中我方 0.017
+11:47:42 prey: "看起来卧龙岗强盗" - someone else sets on us: out
+11:47:45 prey: 游客: 0 fights, 0.0 min in the fight of 0.3, out 1 times, kee low 101 %, 0 practices, +0 exp (0/h in the fight; lost)
+11:47:45 prey test: 'lost' (in 曲桥5)
+11:48:06 snapshot R14080 训练暂停（在淳风武馆大厅）：经验 14080 exp=14080
+11:48:07 saved and quit (淳风武馆大厅)
+test exit 0

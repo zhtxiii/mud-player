@@ -1,0 +1,25 @@
+2026-12-10 21:29:41 lab: the save of make put back before the login
+21:29:43 gear: no sword to be found
+21:29:48 gear: ['你身上带著下列这些东西(负重 7%)：', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '□布衣(Cloth)', '  三百八十五文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+21:29:48 gear: armor 1
+21:30:15 lab: the bamboo sword lay on the floor at home - another one left it
+21:30:18 armor trip: money {'gold': 2, 'silver': 100, 'coin': 385}
+21:30:31 armor trip: bought and put on 战靴 (你穿上一件象皮战靴。
+> 
+> 你穿上一件象皮战靴。)
+21:30:38 armor trip: bought and put on 战盔 (上一件紫铜战盔。
+> 万晓生忽然间似乎想起了远在美国的朋友和当年同闯江湖的情形。)
+21:30:48 gear: armor trip: bought 战靴 and 战盔; money left {'gold': 0, 'silver': 80, 'coin': 385}; in 城隍庙; 0.5 min
+21:30:48 lab: armor trip 'done'; armor 46
+21:30:49 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.635 一场, 死 0.066 一场, 分出胜负的场次中我方 0.905
+21:32:46 lab: the hall was made anew (116.6 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+21:33:01 lab: read of me before the bout: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': 0, 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:33:06 lab: read of us while the bout was on: [(1.3, {'busy': 0, 'parry': 171}), (2.6, {'busy': 0, 'parry': 171}), (4.1, {'busy': 0, 'parry': 171})]
+21:33:06 duel: bout 1: hit (my strikes 0, after his power-up 0; his 1; power-ups 0; exp 215000 before)
+21:33:06 lab: bout 1 hit (the hall made anew, his inner strength 4000): 4.1 s in the bout, 132.7 s waiting for it; effective kee 307 -> 84 - {'hit': 1}
+21:33:14 lab: wounded - the session ends here (the next one begins whole, from the save of make)
+21:33:14 lab: 1 bouts, {'hit': 1}
+21:33:14 lab: 1 bouts: {'hit': 1}
+21:33:15 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215001, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 84, 内力上限 350 -> 胜 0.635 一场, 死 0.255 一场, 分出胜负的场次中我方 0.714
+21:33:21 snapshot R215001 训练暂停（在城隍庙）：经验 215001 exp=215001
+21:33:23 saved and quit (城隍庙)

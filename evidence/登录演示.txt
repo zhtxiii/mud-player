@@ -1,0 +1,109 @@
+--- after login ---
+▲ 镖局
+  你现在正站在镖局里。靠近门口的地方有一块乌木雕成的招牌(sign)。
+  这里唯一的出口是 north。
+  振远镖局开山祖师「霹雳刀」陈剑秋(Master guardman)
+  振远镖局第二代趟子手 趟子手(Bfighter)
+>
+
+> hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  71/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 7
+ 饮水：  62/  400      经验： 10003
+>
+
+> score
+编译时段错误：/cmds/usr/score.c:132:1: warning: Unused local variable 'str'
+  132 | }
+      | ^
+
+
+执行时段错误：*Value being indexed is zero.
+
+程式：/adm/daemons/chinesed.c 第 121 行
+物件: /adm/daemons/chinesed
+呼叫来自：/feature/command.c 的 command_hook() 第 43 行，物件： /obj/user#1551 ("云无心")
+呼叫来自：/cmds/usr/score.c 的 main() 第 50 行，物件： /cmds/usr/score
+呼叫来自：/adm/daemons/chinesed.c 的 chinese_date() 第 121 行，物件： /adm/daemons/chinesed
+>
+
+> skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 9/94
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 半生不熟 26/329
+□spring-blade (spring-blade)  - 马马虎虎 31/608
+  unarmed (unarmed)            - 初学乍练 7/48
+
+>
+
+> uptime
+东方故事Ⅱ已经执行了二十小时五十一分十八秒
+
+>
+
+> who
+◎ 东方故事II
+—————————————————————————————————————
+云无心         
+—————————————————————————————————————
+共有 1 位使用者连线中，系统负担：0.01 cmds/s, 2.24 comp lines/s
+
+>
+
+> i
+编译时段错误：/cmds/usr/inventory.c:32:1: warning: Unused local variable 'i'
+   32 | }
+      | ^
+
+你身上带著下列这些东西(负重 2%)：
+□布衣(Cloth)
+  五文钱(Coin)
+  十两银子(Silver)
+>
+
+> id
+编译时段错误：/cmds/usr/id.c:38:1: warning: Unused local variable 'j'
+   38 | }
+      | ^
+
+编译时段错误：/cmds/usr/id.c:38:1: warning: Unused local variable 'obj'
+   38 | }
+      | ^
+
+编译时段错误：/cmds/usr/id.c:38:1: warning: Unused local variable 'id'
+   38 | }
+      | ^
+
+你身上携带物品的别称如下(右方) :
+布衣                 = cloth
+钱                   = coin, coins, coin_money
+银子                 = silver, ingot, silver_money
+>
+
+> help
+东方故事Ⅱ的说明文件全部都是重新写过的，并非翻译，如果你觉得有什麽地方有疏
+失或错别字，请利用留言板告诉巫师，以下是说明文件几个主要的部份，你可以用
+
+help <主题>
+
+得到更进一步的说明。
+
+about       有关....和游戏无关的一些资料。
+cmds        列出一些常用的指令。
+setup       游戏制度中各项数值与相关的意义和设定。
+start       新手如何适应这个世界，欢迎老手投稿:)。
+story       故事、神话、历史背景....等等，让你知道一些练功以外的东西。
+rules       游戏规则，跟您的权益关系重大，不可不看！
+
+By Annihilator@ES2 (11/08/94)
+>
+
+> quit
+你丢下一件布衣。
+因为这样东西并不值钱，所以人们并不会注意到它的存在。
+欢迎下次再来！

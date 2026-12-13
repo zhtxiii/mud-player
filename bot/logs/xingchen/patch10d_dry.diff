@@ -1,0 +1,68 @@
+--- /home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py
++++ /home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py (patched)
+@@ -268,2 +268,7 @@
+     exercise_minutes=10,     # how long one block of exercise may last
++    exercise_bag=True,       # ... taken beside the best bag while one pays (patch_cycle10d, 2026-12-10): the bag never
++                             # strikes, so the kee heals for the exercise as in the hall, and its bouts pay experience
++                             # (about 550 an hour) for the waits between two rounds; with the hall's lessons left out
++                             # the gin stays whole and a round is made whenever the kee is spare.  No bag, or the
++                             # key off: the round in 淳风武馆大厅 as before
+     exercise_goal=0,         # the inner strength's maximum that the all-the-time phase of exercise_due goes to (0: the
+@@ -1811,3 +1816,3 @@
+ 
+-def bag_fight(p, sk, st, c, out, deadline, bag=None):
++def bag_fight(p, sk, st, c, out, deadline, bag=None, stay=False):
+     """Bare-handed bouts with a bag until `deadline`.  A bout lasts until a blow of ours lands
+@@ -1816,3 +1821,5 @@
+     whole: the spare kee goes into practice here.  Returns 'time', 'pot' (the unspent potential
+-    at its cap), 'lost' (the bag is not in its room, or it struck after all), 'none', 'stop'."""
++    at its cap), 'lost' (the bag is not in its room, or it struck after all), 'none', 'stop'.
++    `stay` (patch_cycle10d): the leg is ended by neither potential nor gin - only by the time, a
++    lost bag, or the exercise that has reached its goal ('cap')."""
+     v = bag or best_bag(sk, st, c)
+@@ -1866,3 +1873,6 @@
+             T.kee_now(st)
+-            if st['pot'][0] >= 97 and not (c.get('shuttle') and c.get('shuttle_gin')
++            if stay and not exercise_wanted(sk, st, c):      # the maximum is where it should be (patch_cycle10d)
++                result = 'cap'
++                break
++            if not stay and st['pot'][0] >= 97 and not (c.get('shuttle') and c.get('shuttle_gin')
+                                               and len(st.get('gin') or ()) >= 3 and st['gin'][2] < leg_gin(sk, st, c)):     # the gin: the shuttle (patch_cycle9)
+@@ -3931,3 +3941,4 @@
+ def exercise_visit(p, sk, st, c, out):
+-    """`exercise` in 淳风武馆大厅 until the inner strength's maximum is what exercise.c
++    """`exercise` in 淳风武馆大厅 - or, while `exercise_bag` is on and a bag pays, beside that bag
++    (exercise_bag, patch_cycle10d) - until the inner strength's maximum is what exercise.c
+     allows or the block is over.  One exercise turns kee into inner strength (kee x (基本内功
+@@ -3936,2 +3947,6 @@
+     mapped inner art and no fight.  Returns the points the maximum gained."""
++    if c.get('exercise_bag') and exercise_wanted(sk, st, c):
++        v = best_bag(sk, st, c)
++        if v is not None:
++            return exercise_bag(p, sk, st, c, out, v)
+     if p.room() != HALL and not go_to(p, HALL):
+@@ -3986,2 +4001,24 @@
+     return gained
++
++
++def exercise_bag(p, sk, st, c, out, v):
++    """One block of the all-the-time exercise beside the bag `v` (patch_cycle10d, 2026-12-10): bag_fight
++    with stay - the bouts and their experience between the exercise rounds (patch_cycle10b: wherever the kee is
++    spare from exercise_gin of the gin up; the gin is whole here, no lessons take it), the block over at its
++    time, when the maximum is where it should be, or when the bag is lost - then the next turn takes the hall's
++    round, best_bag leaves a lost bag alone.  Returns the points the maximum gained."""
++    t_end = time.time() + c['exercise_minutes'] * 60
++    if SESSION_END:
++        t_end = min(t_end, SESSION_END - 120)
++    t0, f0 = time.time(), st['force'][1]
++    ex0, g0 = R.get('shuttle_ex', 0), R.get('shuttle_gained', 0)
++    r = bag_fight(p, sk, st, dict(c, bag_stay=True), out, t_end, v, stay=True)
++    st = hp(p)
++    T.kee_now(st)
++    R['exercise_end'] = time.time()
++    save_state()
++    event('exercise', '%d exercises in %.1f min beside %s (%s): inner strength %d -> %d (cap %d), kee %d/%d, exp %d' % (
++        R.get('shuttle_ex', 0) - ex0, (time.time() - t0) / 60.0, v['name'], r, f0, st['force'][1], exercise_cap(sk),
++        st['kee'][0], st['kee'][1], st['exp'][0]))
++    return R.get('shuttle_gained', 0) - g0
+ 

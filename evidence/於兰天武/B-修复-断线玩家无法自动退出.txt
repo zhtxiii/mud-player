@@ -1,0 +1,42 @@
+记录 B：源代码修复 —— 断线玩家无法自动退出（2026-11-27 12:08）
+
+用户许可（原话）：“如果判定有关键的源代码错误，比如影响功能，可以在留下记录的情况下修改。”
+本修复只影响断线处理，对“打败於兰天武”没有任何帮助，也不改变任何战斗规则。
+
+现象
+----
+- 11:24 陪练程序因故没有发出 quit 就断开了连接（程序自身的毛病，已在 bot 端修正：
+  txlib.go_to 在“动作还没有完成，不能移动”时重试；离开时无论在哪里都存盘并退出；每 10 分钟存盘一次）。
+- 游戏对断线玩家的处理：obj/user.c 的 net_dead() 在 NET_DEAD_TIMEOUT（900 秒）后调用
+  user_dump(DUMP_NET_DEAD)，其中的 command("quit") 会存盘并让角色退出。
+- 实际结果：run\log\debug.log 在 11:39:04 记下运行期错误
+      *Bad argument 4 to EFUN message()  Expected: object, array,  Got: int(0).
+      程式：/adm/obj/simul_efun.c 第 38 行
+      呼叫来自：/obj/user.c 的 user_dump() 第 77 行，物件： /obj/user#439 ("顾星尘")
+  user_dump 在 command("quit") 之前就出错了，所以断线的角色永远不会被存盘、也不会退出，
+  一直挂在游戏里；存档文件 data/user/x/xingchen.o 从 09:37 起再没有被写过。
+  （所在房间 福林酒楼2 在无人时被游戏回收，角色被挪进了 /obj/void「最後乐园」。）
+
+原因
+----
+adm/simul_efun/message.c 的 tell_room(ob, str, exclude) 直接把 exclude 传给驱动程序的
+message()。FluffOS v2026.1101 对第 4 个参数要求 object 或 array，调用方省略它时传入的是
+整数 0，于是每次两参数的 tell_room() 都会报错。整个 mudlib 里共有 17 处这样的调用，
+包括断线自动退出这一处。
+
+修改（仅此一行，另加两行注释）
+--------------------------------
+文件：mudlib/adm/simul_efun/message.c 第 38 行
+  改前： if( ob ) message("tell_room", str, ob, exclude);
+  改后： if( ob ) message("tell_room", str, ob, exclude ? exclude : ({}));
+省略 exclude 时传空数组，含义不变（不排除任何人）。原文件、diff 和重启前的 debug.log
+都保存在本目录（bugfix-tell_room/）。
+
+生效方式
+--------
+simul_efun 只在驱动启动时加载，所以修改后重启了本地服务器（12:09 前后，当时 who 里没有
+其他玩家）。重启会让世界重新载入（NPC、地上的物品恢复到初始状态），这与任何一次重启相同。
+
+验证
+----
+待服务器重启后补充。

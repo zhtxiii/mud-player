@@ -1,0 +1,37 @@
+18. 读书识字 in the shuttle: result 'time' in 12.4 game-min; fights 111, landed 88, learns 36, exercises 5 (levels 1), regens 0, capped 33; pot 89 gin 84 kee 175 pool 63/63; room hall
+    an hour of the game: 428 landed, 175 lessons (potential spent), 24 exercises; at the hall (pot, gin %): [(92, 74), (100, 90), (100, 90), (91, 46)]
+    event: shuttle bag: 4 legs, +88 exp, +19 pot, 36 lessons, 5 exercises (1 levels), inner strength 62 -> 63 in 4.1 min (time)
+    log: literacy: 魏无极 has taken the fee of five silver
+    after what (the bag's own lines left out): fee lit lit lit lit lit lit lesson lesson lesson lesson lesson shuttle
+    FAIL
+19. the jade quest, then studies: result 'time' in 10.5 game-min; fights 83, landed 68, learns 26, exercises 2 (levels 0), regens 0, capped 17; pot 95 gin 83 kee 235 pool 100/62; room hall
+    an hour of the game: 388 landed, 148 lessons (potential spent), 11 exercises; at the hall (pot, gin %): [(100, 100), (100, 86), (100, 62)]
+    event: shuttle bag: 3 legs, +68 exp, +25 pot, 26 lessons, 2 exercises (0 levels), inner strength 62 -> 62 in 3.5 min (time)
+    after what (the bag's own lines left out): jade study? study study? study study? study study? study study? study study? study lesson study? study study? study lesson study? study study? study lesson shuttle
+    OK
+20. the jade: nothing to study for at the goal: result 'time' in 5.4 game-min; fights 51, landed 41, learns 17, exercises 3 (levels 0), regens 0, capped 0; pot 94 gin 81 kee 220 pool 98/62; room hall
+    an hour of the game: 457 landed, 190 lessons (potential spent), 33 exercises; at the hall (pot, gin %): [(98, 100), (99, 64)]
+    event: shuttle bag: 2 legs, +41 exp, +24 pot, 17 lessons, 3 exercises (0 levels), inner strength 62 -> 62 in 1.8 min (time)
+    after what (the bag's own lines left out): lesson lesson shuttle
+    OK
+21. the jade: the sen floor: result 'time' in 5.4 game-min; fights 51, landed 41, learns 17, exercises 3 (levels 0), regens 0, capped 0; pot 94 gin 81 kee 220 pool 98/62; room hall
+    an hour of the game: 457 landed, 190 lessons (potential spent), 33 exercises; at the hall (pot, gin %): [(98, 100), (99, 64)]
+    event: shuttle bag: 2 legs, +41 exp, +24 pot, 17 lessons, 3 exercises (0 levels), inner strength 62 -> 62 in 1.8 min (time)
+    after what (the bag's own lines left out): lesson lesson shuttle
+    OK
+22. the drunk has wine of his own: result 'time' in 6.6 game-min; fights 51, landed 41, learns 17, exercises 3 (levels 0), regens 0, capped 1; pot 93 gin 76 kee 211 pool 104/62; room hall
+    an hour of the game: 374 landed, 155 lessons (potential spent), 27 exercises; at the hall (pot, gin %): [(100, 100), (98, 59)]
+    event: shuttle bag: 2 legs, +41 exp, +23 pot, 17 lessons, 3 exercises (0 levels), inner strength 62 -> 62 in 2.2 min (time)
+    log: jade: the drunk still has wine of his own - again in 10 min
+    after what (the bag's own lines left out): lesson lesson shuttle
+    FAIL
+23. no way to 书院: result 'lost' in 3.0 game-min; fights 35, landed 28, learns 0, exercises 3 (levels 0), regens 0, capped 0; pot 98 gin 220 kee 94 pool 98/62; room bag
+    event: shuttle bag: 1 legs, +28 exp, +28 pot, 0 lessons, 3 exercises (0 levels), inner strength 62 -> 62 in 1.0 min (lost)
+    log: literacy: no way to 书院 (in 客房6) - ten minutes
+    after what (the bag's own lines left out): shuttle
+    OK
+24. the rules of 读书识字, the jade and the study: (False, False, False, False, True, False, False, False, False, False, True, False, False)
+    FAIL
+SOMETHING FAILED (7 checks run)
+rc 1
+09:43:59

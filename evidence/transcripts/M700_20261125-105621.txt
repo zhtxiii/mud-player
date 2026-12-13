@@ -1,0 +1,39 @@
+里程碑 M700：经验达到 700
+记录时间（本机时钟）：2026-11-25 10:56:21
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+> uptime
+东方故事Ⅱ已经执行了三小时二十六分二十五秒
+
+> 
+> hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 9
+ 饮水：  80/  400      经验： 700
+> 
+婢女对准你的左肩用力挥出一拳！
+但是和你左肩偏了几寸。
+你慢慢地移动著脚步，伺机出手。
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 0/1
+  liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 11/90
+□spring-blade (spring-blade)  - 粗通皮毛 15/27
+  unarmed (unarmed)            - 初学乍练 7/47
+
+> 婢女正盯著你的一举一动，随时准备发动攻势。
+> save
+档案储存完毕。
+> 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\M700_20261125-105621_yunwuxin.o
+SHA-256：c4cd1bb36d6c29365c2cfb406a422d7df6359ba6af2a86b40ce0b81a1dfff5a8
+关键字段：{'potential': 151, 'max_kee': 100, 'combat_exp': 701, 'score': 0, 'learned_points': 142, 'bellicosity': 0, 'age': 14, 'family': '(["enter_time":1795567802,"title":"弟子","privs":0,"master_id":"master guardman","family_name":"振远镖局","master_name":"陈剑秋","generation":2,])'}

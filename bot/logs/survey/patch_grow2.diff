@@ -1,0 +1,80 @@
+--- tx_run.py
++++ tx_run.py (patched)
+@@ -1943,3 +1943,3 @@
+ PREY = [dict(room='曲桥3', id='visitor', name='游客', copies=4, k=4, A=23290, exp=5000, cor=50, hit=19,
+-             out='east', back='west', eat=True, minutes=30, grow=3500),   # the room to recover in (曲桥5: two 书生, peaceful) and the way back
++             out='east', back='west', eat=True, minutes=30, grow=2000),   # the room to recover in (曲桥5: two 书生, peaceful) and the way back
+         # 2026-12-06 evening (E record 十八): the three bare-handed soldiers of the canyon camp.  小兵营帐2 holds
+@@ -1958,4 +1958,8 @@
+         # is the share of the hour the model takes off for that; `minutes` the length of a block.
++        # Measured 22:12-23:06 on 2026-12-06: 1,162 an hour in the fight, 584 over the block (the kee stops take
++        # half the time; the cor of these three is ≈ 41-47 of the 60 the model counts) - `calib` is 584 over
++        # what the model said (1,223).  So calibrated it loses to the bouts (711-766 measured the same night),
++        # and best_prey keeps away from it unless the bouts stop paying.
+         dict(room='小兵营帐2', id='guard', name='小兵', names=('小兵', '老兵'), k=3, copies=3, A=42666, exp=40000,
+-             cor=20, hit=26, out='north', back='south', chain=True, eat=True, stop=0.22, minutes=30)]
++             cor=20, hit=26, out='north', back='south', chain=True, eat=True, stop=0.22, minutes=30, calib=0.48)]
+ PAY_WATCH = (240, 0.35)      # the fight itself is watched: after this many seconds in it, less than this share of
+@@ -1964,6 +1968,11 @@
+                              # Not for prey that grows: its fight is unpaid by design for a time.
+-GROW_WATCH = 100 * 60        # prey that grows: this many seconds of fight with less than GROW_PAID experience mean
+-GROW_PAID = 100              # the growth does not work as read - out, and the room is left alone for six hours.
++GROW_FIRST = 150 * 60       # prey that grows: before its first pay this many seconds of fight ...
++GROW_WATCH = 240 * 60       # ... and afterwards this many (a level of his takes 35 min of fight at int 30, 114 at
++GROW_PAID = 100             # int 10, and longer at every level) ... with less than GROW_PAID of experience mean
++                             # the growth does not work as read - out, and the room is left alone for six hours.
+                              # (A blow of theirs that lands hard is +1 experience too, about 20 an hour with four:
+                              # the count begins again only when the fight has really paid.)
++GROW_SPAN, GROW_RATE = 4 * 3600, 900   # and the ladder must be worth its kee: from the first pay on, less than this
++                             # an hour of fight over that much fight - out as well (the bouts brought 711-766 an
++                             # hour on 2026-12-06 21:50-22:08, about 85 % of their time inside the bout: ≈ 880)
+ PREY_ARMOR = 46              # the boots and the helmet (R['armor']): a kill fight wounds with every blow that
+@@ -2015,3 +2024,3 @@
+         duty = 1.0 - pt['stop']                   # enough over the hour: what the stops cost is `stop`
+-    rate = 3600.0 * r * D * 0.59 * duty
++    rate = 3600.0 * r * D * 0.59 * duty * pt.get('calib', 1.0)   # calib: measured over model, where it was measured
+     if md >= pt['A']:
+@@ -2023,2 +2032,5 @@
+ 
++SPAR_REAL = 1.5              # what the bouts really pay over what spar_plan says (measured once, 2026-12-06)
++
++
+ def best_prey(sk, st, c):
+@@ -2028,3 +2040,4 @@
+         return None
+-    spar = max([spar_plan(pt, sk, st, c)[0] for pt in PARTNERS if pt['room'] not in R['bad_rooms']] or [0.0])
++    # the bouts' model is low: 船夫 paid 711-766 an hour on 2026-12-06 21:50-22:08 where it said 488
++    spar = SPAR_REAL * max([spar_plan(pt, sk, st, c)[0] for pt in PARTNERS if pt['room'] not in R['bad_rooms']] or [0.0])
+     now = time.time()
+@@ -2204,10 +2217,21 @@
+                 cum = gw.get('off', 0.0) + run
+-                if 'exp' not in gw or st['exp'][0] - gw['exp'] >= GROW_PAID:      # the first reading begins a window
++                if 'exp' not in gw:                              # the first reading begins a window
++                    gw.update(exp=st['exp'][0], mark=cum)
++                if st['exp'][0] - gw['exp'] >= GROW_PAID:
+                     gw['exp'], gw['mark'] = st['exp'][0], cum
+-                gw['fought'] = cum - gw.get('mark', 0.0)
+-                if gw['fought'] >= GROW_WATCH:
+-                    log('prey: %s unpaid for %.0f min of the fight (%+d experience; experience %d, dodge power %d, his at first %d) - out' % (
+-                        label, gw['fought'] / 60.0, st['exp'][0] - gw.get('exp', st['exp'][0]), st['exp'][0],
++                    if not gw.get('paid'):                      # the long window of the rate begins with the first pay
++                        gw.update(paid=True, exp6=st['exp'][0], mark6=cum)
++                gw['fought'] = cum - gw['mark']
++                slow = False
++                if gw.get('paid'):
++                    gw['rate'] = (st['exp'][0] - gw['exp6']) * 3600.0 / max(cum - gw['mark6'], 1.0)
++                    slow = cum - gw['mark6'] >= GROW_SPAN and gw['rate'] < GROW_RATE
++                if gw['fought'] >= (GROW_WATCH if gw.get('paid') else GROW_FIRST) or slow:
++                    log('prey: %s %s (%+d experience in %.0f min of the fight%s; experience %d, dodge power %d, his at first %d) - out' % (
++                        label, 'too slow' if slow else 'unpaid', st['exp'][0] - gw['exp6' if slow else 'exp'],
++                        (cum - gw['mark6']) / 60.0 if slow else gw['fought'] / 60.0,
++                        '; %.0f an hour of the fight' % gw['rate'] if slow else '', st['exp'][0],
+                         powers(sk, st['exp'][0])[1], pt['A']))
+                     prey_lost(pt['room'], 6.0)
++                    R['grow'] = {}                             # the next trial, in six hours, begins with a clean count
+                     result = 'lost'
+@@ -2316,2 +2340,4 @@
+         unpaid = '; unpaid fight %.0f min' % (gw.get('fought', 0.0) / 60.0)
++        if gw.get('paid'):                        # what the ladder has paid since its first pay, an hour of fight
++            unpaid += ', %.0f/h of the fight since the first pay' % gw.get('rate', 0.0)
+     event('prey', '%s: %d fights, %.1f min in the fight of %.1f, out %d times, kee low %d %%, %d practices, %+d exp (%.0f/h in the fight; %s%s)' % (

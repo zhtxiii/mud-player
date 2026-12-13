@@ -1,0 +1,17 @@
+stays: result 'stop', fights in ['青石峪', '青石峪', '青石峪', '青石峪'], moves [], looks 1, we in 青石峪
+    event: 老者: 4 bouts, 3 of ours landed, 1 of his (1800/h), +0 exp +0 pot in 0.0 min, followed 0, waited 0; sword 30 unarmed 20 (stop)
+    OK
+followed: result 'stop', fights in ['青石峪', '竹林', '青石峪', '桐柏山', '青石峪', '青石峪'], moves [('westdown', '竹林'), ('eastup', '青石峪'), ('southup', '桐柏山'), ('northdown', '青石峪')], looks 5, we in 青石峪
+    event: 老者: 6 bouts, 5 of ours landed, 1 of his (3000/h), +0 exp +0 pot in 0.0 min, followed 4, waited 0; sword 30 unarmed 20 (stop)
+    OK
+no-fight room: result 'stop', fights in ['青石峪', '竹林', '青石峪', '青石峪'], moves [('westdown', '竹林'), ('west', '草堂')], looks 4, we in 青石峪
+    event: 老者: 4 bouts, 3 of ours landed, 1 of his (1800/h), +0 exp +0 pot in 0.0 min, followed 2, waited 1; sword 30 unarmed 20 (stop)
+    log: pot: no fights in 草堂
+    log: pot: he is back
+    OK
+lost for good: result 'lost', fights in ['青石峪', '青石小路9', '青石小路10', '土路2'], moves [('northdown', '青石小路9'), ('northdown', '青石小路10'), ('north', '土路2')], looks 6, we in 青石峪
+    event: 老者: 4 bouts, 4 of ours landed, 0 of his (2400/h), +0 exp +0 pot in 0.1 min, followed 3, waited 1; sword 30 unarmed 20 (lost)
+    log: pot: he went 西 from 土路2 - not followed
+    log: pot: lost him near 土路2
+    OK
+ALL OK

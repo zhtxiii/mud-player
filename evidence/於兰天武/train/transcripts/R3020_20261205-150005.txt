@@ -1,0 +1,74 @@
+里程碑 R3020：训练暂停（在淳风武馆大厅）：经验 3020
+记录时间（本机时钟）：2026-12-05 15:00:05
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：顾星尘（id: xingchen）
+
+> uptime
+东方故事Ⅱ已经执行了五十五分三十二秒
+
+> 
+> hp
+▼ 【 剑  士 】封山剑派第十四代弟子 顾星尘(Xingchen)
+ 精： 140/ 140 (100%)  灵力：   0/   0 (+0)
+ 气： 114/ 152 ( 98%)  内力：  27/  61 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：  15/  340      潜能： 52
+ 饮水：  80/  340      经验： 3020
+> 
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 8/18
+□fonxanforce (fonxanforce)    - 初学乍练 4/0
+□fonxansword (fonxansword)    - 半生不熟 23/156
+  force (force)                - 半生不熟 20/7
+  liuh-ken (liuh-ken)          - 初学乍练 9/0
+  parry (parry)                - 粗通皮毛 15/141
+  spring-blade (spring-blade)  - 粗通皮毛 13/0
+  sword (sword)                - 半生不熟 29/74
+  unarmed (unarmed)            - 半生不熟 20/79
+
+> 
+> i
+你身上带著下列这些东西(负重 4%)：
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  牛皮酒袋(Wineskin)
+□匕首(Dagger)
+  竹剑(Bamboo sword)
+□布衣(Cloth)
+  十八文钱(Coin)
+> 
+> enable
+以下是你目前使用中的特殊技能。
+  内功 (force)        ： fonxanforce           有效等级： 14
+  拳脚 (unarmed)      ： 无                    有效等级： 10
+  轻功 (dodge)        ： 无                    有效等级：  4
+  剑法 (sword)        ： fonxansword           有效等级： 37
+  招架 (parry)        ： fonxansword           有效等级： 30
+> 
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 8/18
+□fonxanforce (fonxanforce)    - 初学乍练 4/0
+□fonxansword (fonxansword)    - 半生不熟 23/156
+  force (force)                - 半生不熟 20/7
+  liuh-ken (liuh-ken)          - 初学乍练 9/0
+  parry (parry)                - 粗通皮毛 15/141
+  spring-blade (spring-blade)  - 粗通皮毛 13/0
+  sword (sword)                - 半生不熟 29/74
+  unarmed (unarmed)            - 半生不熟 20/79
+
+> 
+> save
+当你下次连线进来时，会从这里开始。
+档案储存完毕。
+> 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：/home/user/project/mud_player/mud-migration-20261130/MUD-ES2/mudlib/data/user/x/xingchen.o
+副本：/home/user/project/mud_player/mud-migration-20261130/evidence/於兰天武/train/save-snapshots/R3020_20261205-150005_xingchen.o
+SHA-256：c7db1f3a29552613994de907db42645a1dccc9ffbc7a14d9d8f9e5bd190256aa
+关键字段：{'combat_exp': 3020, 'potential': 1545, 'learned_points': 1493, 'bellicosity': 8, 'betrayer': 1, 'max_force': 61, 'force': 37, 'max_kee': 155, 'eff_kee': 152, 'kee': 121, 'sen': 100, 'gin': 140, 'water': 79, 'MKS': 10, 'score': 10, 'mud_age': 178562, 'age': 16, 'family': '(["enter_time":1795754550,"privs":0,"title":"弟子","master_id":"master swordsman","family_name":"封山剑派","master_name":"柳淳风","generation":14,])'}

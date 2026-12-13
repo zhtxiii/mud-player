@@ -1,0 +1,206 @@
+--- tx_run.py
++++ tx_run.py (patched)
+@@ -1815,3 +1815,3 @@
+     if kind == 'prey':
+-        until = time.time() + c['prey_minutes'] * 60
++        until = time.time() + prey.get('minutes', c['prey_minutes']) * 60
+         if SESSION_END:
+@@ -1879,4 +1879,56 @@
+ # experience: not listed yet - a friendly monk in a temple whose 护寺武僧 (heroism) are next door.
++FAR_SIDE = ('黄石隘口尾', '隘口小路', '隘口小路2', '隘口中道', '关外小路', '天驼关谷地', '天驼关谷地2',
++            '军营入口', '小兵营帐', '小兵营帐2', '营火区', '小队长营帐', '小队长营帐2', '副将营帐', '将军营帐', '兵器库')
++
++
++def chain_open(p):
++    """The chain of 碎石小路 in the walkable world, both ways (armor_trip adds the same two edges)."""
++    for a, d, b_ in CHAIN:
++        p.world.setdefault(a, {})[d] = b_
++        p.world.setdefault(b_, {})[d] = a
++
++
++def beyond(p, c):
++    """Before the walk to a prey beyond the chain (2026-12-06: the camp): the way is made walkable, and
++    the buns for the stay are bought while still in town - the inn is two climbs away."""
++    chain_open(p)
++    if buns(p) < c['food_keep'] and p.room() not in FAR_SIDE:
++        restock(p, c, None)
++
++
++_T_REFILL = T.refill
++
++
++def refill(p, back):
++    """T.refill with the water rooms of the side of the chain we are on: the well of 营火区 beyond it
++    (resource/water, two rooms from the camp), 南门广场 in town.  T.refill takes the nearest water room
++    it is told of - told of both, a refill in town would go over the chain."""
++    was = b.WATER_ROOMS
++    b.WATER_ROOMS = ('营火区',) if p.room() in FAR_SIDE else ('南门广场',)
++    try:
++        return _T_REFILL(p, back)
++    finally:
++        b.WATER_ROOMS = was
++
++
++T.refill = refill
++
+ PREY = [dict(room='曲桥3', id='visitor', name='游客', copies=4, A=23289, exp=5000, cor=50, hit=19,
+-             out='east', back='west')]       # the room to recover in (曲桥5: two 书生, peaceful) and the way back
++             out='east', back='west'),       # the room to recover in (曲桥5: two 书生，peaceful) and the way back
++        # 2026-12-06 evening (E record 十八): the three bare-handed soldiers of the canyon camp.  小兵营帐2 holds
++        # two 小兵 (d/canyon/npc/guard1.c) and one 老兵 (guard2.c): both id "guard", str 26, unarmed 40, parry 60,
++        # dodge 50, combat_exp 40,000, no art on anything, attitude peaceful - attack power 42,666, so it pays
++        # from where the visitor stops (23.3k) to about 42,000 experience, at cor 20 each (a blow is str alone,
++        # 26 at most: too light for a wound through armor 46).  Nothing in the mudlib caps how many may hit us
++        # at once (feature/attack.c: fight_ob appends to the enemy list; MAX_OPPONENT only draws whom WE
++        # attack), so all three are set on at once (k): three times the blows of a single partner.  No pursuit,
++        # no chat in a fight, no helper; the room's only exit leads to 军营入口 (two 小兵 with a 军刀 no art of
++        # theirs is on: they never strike) - that is where the kee is recovered.  15 rooms from the hall
++        # through the chain of 碎石小路 (climb chain: gin 20, kee 30, sen 10 going down, 30/40/20 up), 营火区
++        # two rooms on has a well for the bag (resource/water), the inn is two climbs away: the buns for the
++        # stay are bought in town (chain).  With three of them the kee drains faster than heal_up brings it
++        # back, so the room is left every minute or so for `exert recover` and a bite of a bun (eat): `stop`
++        # is the share of the hour the model takes off for that; `minutes` the length of a block.
++        dict(room='小兵营帐2', id='guard', name='小兵', names=('小兵', '老兵'), k=3, copies=3, A=42666, exp=40000,
++             cor=20, hit=26, out='north', back='south', chain=True, eat=True, stop=0.22, minutes=30)]
+ PREY_ARMOR = 46              # the boots and the helmet (R['armor']): a kill fight wounds with every blow that
+@@ -1891,9 +1943,11 @@
+     "…使出「荒山虎吟」击向你胸口")."""
++    `name` is the prey's name, or several: the 小兵 and the 老兵 of the camp are both the prey (2026-12-06)."""
++    names = (name,) if isinstance(name, str) else tuple(name)
+     for s in lines:
+         s = s.lstrip('> ').strip()
+-        if '想杀死你' in s and name + '想杀死你' not in s:
++        if '想杀死你' in s and not any(n + '想杀死你' in s for n in names):
+             return s[:s.find('想杀死你')][-10:]
+-        if '看招' in s and not s.startswith('你') and not s.startswith(name):
++        if '看招' in s and not s.startswith('你') and not any(s.startswith(n) for n in names):
+             return s[:10]
+-        if ('往你' in s or '向你' in s) and not s.startswith('你') and not s.startswith(name):
++        if ('往你' in s or '向你' in s) and not s.startswith('你') and not any(s.startswith(n) for n in names):
+             return s[:10]
+@@ -1906,3 +1960,4 @@
+     lands does not end the fight - it only costs kee.  Where the kee would not last the hour the
+-    rate is cut to the share of it that does."""
++    rate is cut to the share of it that does.  k bodies at once: their blows add up; `stop` is the share
++    of the hour the model takes off for the kee stops (the camp)."""
+     E = st['exp'][0]
+@@ -1912,3 +1967,3 @@
+     D = defence(pt['A'], md, pp, bare=True)
+-    r = min(1.0, pt['cor'] / 66.0)                     # his blows a second (cor over 3 x our cps)
++    r = min(1.0, pt.get('k', 1) * pt['cor'] / 66.0)   # his blows a second: k bodies at once (cor over 3 x our cps)
+     dmg = max(1.0, 0.75 * pt['hit'] * dmg_mult(E, pt['exp']))
+@@ -1919,3 +1974,3 @@
+     have = 3600.0 * regen
+-    return 3600.0 * r * D * 0.59 * min(1.0, have / max(need, 1.0)), need, have
++    return (3600.0 * r * D * 0.59 * (1.0 - pt.get('stop', 0.0)) * min(1.0, have / max(need, 1.0)), need, have)
+ 
+@@ -1979,2 +2034,9 @@
+     t_pract = time.time() + min(120, c['practice_gap'] * 30)   # the fight has its turn first
++    k = pt.get('k', 1)                             # bodies of the prey set on us at once
++    names = pt.get('names') or (pt['name'],)       # what they are called: all of them are "the prey" below
++    label = pt['name'] + (' x%d' % k if k > 1 else '')
++    keep = pt.get('keep', c['prey_keep'])          # percent of the kee the room is left at
++    nofood = False                                 # a bite was not to be had (no bun carried): not tried again
++    if pt.get('chain'):
++        beyond(p, c)
+     if p.room() != pt['room'] and not go_to(p, pt['room']):
+@@ -2008,3 +2070,7 @@
+     def rest():
+-        """The kee back next door, by heal_up and `exert recover`, until prey_back or the deadline."""
++        """The kee back next door, by heal_up and `exert recover`, until prey_back or the deadline.  A body
++        without food regenerates no inner strength (heal_up), and eating or drinking in a fight makes busy
++        for two heartbeats - a busy defender's powers count a third, and every attacker strikes at once
++        (do_attack, fight) - so the bite is taken here, outside the room of the prey."""
++        nonlocal nofood
+         while time.time() < deadline and not stopped():
+@@ -2012,2 +2078,7 @@
+             T.kee_now(st)
++            if pt.get('eat') and not nofood and st.get('food') and st['food'][0] < 40:
++                r = ask(p, 'eat dumpling', 0.3, 1.5)  # a bite: +60 food (feature/food.c); a bun has three
++                if '咬了几口' not in r and '乾乾净净' not in r:
++                    nofood = True
++                    log('prey: eat -> %r (in %s)' % (r.strip()[-50:], p.room()))
+             if st['kee'][0] >= c['prey_back'] * eff / 100.0:
+@@ -2019,2 +2090,23 @@
+         return False
++
++    def start_many():
++        """k bodies at once: "kill guard 1", "kill guard 2", ... - the numbers follow the order of the room.
++        False when none of them answered, which the loop counts as a failed start."""
++        nonlocal active, t_act, fights, fails
++        started, r = 0, ''
++        for i in range(1, k + 1):
++            r = ask(p, 'kill %s %d' % (pt['id'], i), 0.15, 0.6)
++            if '喝道' in r:
++                started += 1
++            elif '这里没有这个人' in r or '看清楚' in r:
++                log('prey: %s %d not in %s (%s)' % (pt['id'], i, pt['room'], r.strip()[-40:]))
++        if not started:
++            log('prey: kill -> %r' % r.strip()[-60:])
++            return False
++        fights += started
++        fails = 0
++        active, t_act = True, time.time()
++        if started < k:
++            log('prey: %d of %d %s set on us (kee %d)' % (started, k, pt['name'], T.kee_now()))
++        return True
+ 
+@@ -2029,6 +2121,6 @@
+         if w == 'down':
+-            log('prey: knocked out by %s' % pt['name'])
++            log('prey: knocked out by %s' % label)
+             result = 'lost'
+             break
+-        who = stranger(lines, pt['name'])
++        who = stranger(lines, names)
+         if who:                                    # one with a sword would wound: the room is left alone
+@@ -2038,5 +2130,5 @@
+             break
+-        if w == 'won' or any(s.lstrip('> ').strip().startswith('( ' + pt['name']) for s in lines):
++        if w == 'won' or any(s.lstrip('> ').strip().startswith(tuple('( ' + n for n in names)) for s in lines):
+             # the game's status line about him: a blow of ours landed after all - not to be worn down
+-            log('prey: %s hurt by a blow of ours - out' % pt['name'])
++            log('prey: %s hurt by a blow of ours - out' % label)
+             prey_lost(pt['room'])
+@@ -2045,3 +2137,3 @@
+         if w == 'fled':
+-            log('prey: %s fled' % pt['name'])
++            log('prey: %s fled' % label)
+             active = False
+@@ -2069,3 +2161,6 @@
+                     t_act = None
+-            elif st['kee'][0] < c['prey_keep'] * eff / 100.0:      # prey_keep and prey_back are percentages
++            elif st['kee'][0] < keep * eff / 100.0 or (pt.get('eat') and not nofood and st.get('food')
++                                                       and st['food'][0] < 15):
++                # keep and prey_back are percentages; a body without food regenerates no inner strength
++                # (heal_up): the stop for the kee is where a bite is taken
+                 if not leave():
+@@ -2099,3 +2194,3 @@
+                     t_upkeep = time.time() + 540     # nothing was to be had: not again for ten minutes
+-            status(p, 'prey %s' % pt['name'], sk)
++            status(p, 'prey %s' % label, sk)
+         if not active:
+@@ -2106,2 +2201,10 @@
+             forget_events()                         # nothing of the way back counts as an attack
++            if k > 1:
++                if not start_many():                # nobody answered: counted like a failed start
++                    fails += 1
++                    if fails >= 3:
++                        result = 'lost'
++                        break
++                    time.sleep(3)
++                continue
+             r = ask(p, 'kill %s' % pt['id'], 0.2, 1.0)
+@@ -2131,3 +2234,3 @@
+     event('prey', '%s: %d fights, %.1f min in the fight of %.1f, out %d times, kee low %d %%, %d practices, %+d exp (%.0f/h in the fight; %s)' % (
+-        pt['name'], fights, fought / 60.0, mins, lefts, low, practised, max(0, st['exp'][0] - exp0),
++        label, fights, fought / 60.0, mins, lefts, low, practised, max(0, st['exp'][0] - exp0),
+         (st['exp'][0] - exp0) * 3600.0 / max(fought, 1.0), result))
+@@ -3021,4 +3124,5 @@
+             return 0
+-        if test == 'prey':                            # `--test prey 8`: the kill fight with prey, then home
+-            r = prey_fight(p, sk, st, cfg(), out, time.time() + minutes * 60, PREY[0])
++        if test == 'prey':                            # `--test prey 8 [小兵]`: the kill fight with that prey, then home
++            v = next((q for q in PREY if q['name'] == (args[1] if len(args) > 1 else None)), PREY[0])
++            r = prey_fight(p, sk, st, cfg(), out, time.time() + minutes * 60, v)
+             log('prey test: %r (in %s)' % (r, p.room()))

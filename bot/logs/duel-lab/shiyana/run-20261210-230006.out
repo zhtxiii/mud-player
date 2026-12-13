@@ -1,0 +1,25 @@
+2026-12-10 23:00:06 lab: the save of make put back before the login
+23:00:14 gear: no sword to be found
+23:00:16 gear: ['你身上带著下列这些东西(负重 43%)：', '  包子(Dumpling)', '□紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '□布衣(Cloth)', '  四百八十五文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+23:00:16 gear: armor 46
+23:00:26 lab: the bamboo sword is had in 兵器储藏室
+23:00:31 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.641 一场, 死 0.059 一场, 分出胜负的场次中我方 0.915
+23:03:48 lab: the hall was made anew (196.7 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+23:04:05 lab: read of me before the bout: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23565 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:04:10 lab: read of us while the bout was on: [(1.3, {'busy': 0, 'parry': 171}), (2.6, {'busy': 0, 'parry': 171}), (3.9, {'busy': 0, 'parry': 171}), (5.2, {'busy': 0, 'parry': 171})]
+23:04:10 duel: bout 1: win (my strikes 1, after his power-up 0; his 0; power-ups 0; exp 215000 before)
+23:04:10 lab: bout 1 win (the hall made anew, his inner strength 4000): 5.2 s in the bout, 213.7 s waiting for it; effective kee 307 -> 307 - {'win': 1}
+23:05:24 lab: the hall was made anew (65.8 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+23:05:39 lab: read of us while the bout was on: [(1.3, {'busy': 0, 'parry': 171}), (2.6, {'busy': 0, 'parry': 171}), (3.9, {'busy': 0, 'parry': 171}), (5.2, {'busy': 0, 'parry': 171})]
+23:05:39 duel: bout 2: window (my strikes 3, after his power-up 3; his 0; power-ups 1; exp 215001 before)
+23:05:40 lab: bout 2 window (in his power-up) (the hall made anew, his inner strength 4000): 6.5 s in the bout, 74.8 s waiting for it; effective kee 307 -> 307 - {'win': 1, 'window': 1}
+23:06:16 lab: the hall was made anew (28.4 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+23:06:29 lab: read of us while the bout was on: [(1.3, {'busy': 0, 'parry': 171}), (3.0, {'busy': 0, 'parry': 171}), (4.3, {'busy': 0, 'parry': 171})]
+23:06:29 duel: bout 3: hit (my strikes 0, after his power-up 0; his 1; power-ups 0; exp 215001 before)
+23:06:30 lab: bout 3 hit (the hall made anew, his inner strength 4000): 4.3 s in the bout, 37.5 s waiting for it; effective kee 307 -> 47 - {'win': 1, 'window': 1, 'hit': 1}
+23:06:38 lab: wounded - the session ends here (the next one begins whole, from the save of make)
+23:06:38 lab: 3 bouts, {'win': 1, 'window': 1, 'hit': 1}
+23:06:38 lab: 3 bouts: {'win': 1, 'window': 1, 'hit': 1}
+23:06:38 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215002, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 47, 内力上限 350 -> 胜 0.641 一场, 死 0.258 一场, 分出胜负的场次中我方 0.713
+23:06:46 snapshot R215002 训练暂停（在城隍庙）：经验 215002 exp=215002
+23:06:47 saved and quit (城隍庙)

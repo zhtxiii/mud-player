@@ -1,0 +1,7 @@
+armor: rc=0 11 OK, 0 bad, 48 s; last: ALL OK
+bag: rc=0 0 OK, 0 bad, 16 s; last: ALL OK
+pot: rc=0 0 OK, 0 bad, 3 s; last: ALL OK
+upkeep: rc=0 5 OK, 0 bad, 0 s; last: ALL OK
+pick: rc=0 9 OK, 0 bad, 0 s; last: ALL OK
+camp: rc=1 18 OK, 1 bad, 271 s; last: SOMETHING FAILED
+prey: rc=1 21 OK, 1 bad, 538 s; last: SOMETHING FAILED

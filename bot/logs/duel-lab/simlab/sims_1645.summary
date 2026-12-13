@@ -1,0 +1,8 @@
+start 16:45:02 (tx_run.py 0b6da7e7, 4561 lines)
+upkeep rc=0 16:45:02 ALL OK
+armor rc=0 16:45:50 ALL OK
+bag rc=0 16:46:07 ALL OK
+pick rc=0 16:46:07 ALL OK
+shield rc=0 16:46:07 ALL OK
+pot rc=0 16:46:20 ALL OK
+INTERRUPTED on purpose at 16:50:32: the chain was stopped for a change in the patch's comments and begun again (sims_1649) - not a failure

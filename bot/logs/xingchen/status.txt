@@ -1,0 +1,2 @@
+15:18:23 loop
+exp=190770 pot=49 kee=307/307 gin=100% water=96 force=34/350 sword=91 F=123 parry=65 base_force=27 celestial=0 attack_level=168 attack_power=1771270 cap=124 farm=0/0 online=238.3h room=张百万家2

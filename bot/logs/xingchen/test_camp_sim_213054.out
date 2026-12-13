@@ -1,0 +1,38 @@
+1 fight: 'time'; starts 12; kills ['kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3']; restocks [None]; visits ['小兵营帐2', '小兵营帐2', '小兵营帐2', '小兵营帐2']; exp 23380; kee 137; in 军营入口
+    event: prey 小兵 x3: 12 fights, 1.3 min in the fight of 1.3, out 4 times, kee low 45 %, 0 practices, +380 exp (17584/h in the fight; time)
+    log: prey: kee 71 - out to recover
+    log: prey: kee 74 - out to recover
+    log: prey: kee 74 - out to recover
+FAIL three at once, stop, bite outside the room, again
+1b from beside it: 'time'; restocks []; visits ['小兵营帐2']; kills ['kill guard 1', 'kill guard 2', 'kill guard 3']
+OK   no walk to the inn from beyond the chain
+2 one missing: 'time'; kills ['kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3']; on []; log ['prey: guard 3 not in 小兵营帐2 (这里没有这个人。)', 'prey: 2 of 3 小兵 set on us (kee 120)', 'prey: guard 3 not in 小兵营帐2 (这里没有这个人。)', 'prey: 2 of 3 小兵 set on us (kee 120)']
+FAIL a body missing: the others
+3 nobody: 'lost'; kills asked 9; in 军营入口; log ['prey: guard 3 not in 小兵营帐2 (这里没有这个人。)', "prey: kill -> '这里没有这个人。'"]
+FAIL nobody there
+4 a stranger: 'lost'; in 军营入口; on []; log ['prey: "看起来樵夫" - someone else sets on us: out']
+OK   a stranger
+5 the 老兵 hurt: 'lost'; in 军营入口; on []; log ['prey: 小兵 x3 hurt by a blow of ours - out']
+OK   the prey hurt (老兵)
+6 lesson due: 'gin'; in 军营入口; on []
+OK   lesson due
+6b knocked out: 'lost'; kills 3
+OK   knocked out
+6c fled: 'time'; kills ['kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3']; log ['prey: not in 小兵营帐2 but 隘口中道 (kee 119) - back', 'prey: not in 小兵营帐2 but 隘口中道 (kee 107) - back', 'prey: not in 小兵营帐2 but 隘口中道 (kee 95) - back', 'prey: not in 小兵营帐2 but 隘口中道 (kee 83) - back', 'prey: not in 小兵营帐2 but 隘口中道 (kee 71) - back', 'prey: not in 小兵营帐2 but 隘口中道 (kee 60) - back', 'prey: not in 小兵营帐2 but 隘口中道 (kee 60) - back', 'prey: not in 小兵营帐2 but 隘口中道 (kee 60) - back', 'prey: not in 小兵营帐2 but 隘口中道 (kee 60) - back', 'prey: not in 小兵营帐2 but 隘口中道 (kee 60) - back', 'prey: not in 小兵营帐2 but 隘口中道 (kee 60) - back', 'prey: not in 小兵营帐2 but 隘口中道 (kee 60) - back']
+FAIL fled by the body
+7 no bun: 'time'; tried in ['军营入口']; log []
+FAIL no bun: tried once
+exp 22000: visitor 1470/h | camp  644/h | bouts 485/h | chosen 游客
+exp 23000: visitor    0/h | camp  666/h | bouts 489/h | chosen 小兵
+exp 30000: visitor    0/h | camp  830/h | bouts 513/h | chosen 小兵
+exp 40000: visitor    0/h | camp 1091/h | bouts 539/h | chosen 小兵
+exp 42500: visitor    0/h | camp    0/h | bouts 542/h | chosen None
+exp 44000: visitor    0/h | camp    0/h | bouts 456/h | chosen None
+FAIL the numbers
+OK   rooms without a route are not chosen
+OK   a camp left alone for some hours is not chosen
+OK   ... and again once the hours are over
+9 refill: [('营火区',), ('南门广场', '傍厅')]; after: ('南门广场', '傍厅')
+OK   water rooms by the side of the chain
+FAIL stranger: 小兵 and 老兵 are the prey
+SOMETHING FAILED

@@ -1,0 +1,16 @@
+check-in after 55 minutes
+progress: (('F', '23'), ('base_force', '13'), ('exp', '2109'), ('farm', '1127/1139'), ('force', '85/61'), ('pot', '71'))
+ (2005,)}
+02:43:21 >> spar  (exp 2005 pot 66 kee 113 force 103/59 sword 20 F 23 parry 15 base_force 13 cel 0 attack 13905 punch 4605 | lesson ('sword', 27) | fist 芳绫 0.15 | brawl 伙计 x8 D 0.74 k 1 70/h dagger)
+02:43:30 brawl in 棺材铺 vs 伙计 x8: D 0.74, k 1, about 70/h, dagger; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (103, 59, 0), 'water': (109, 400), 'food': (0, 400), 'pot': (66,), 'exp': (2005,)}
+03:08:30 spar calibration: measured 19/h vs model 278/h -> calib 0.161
+03:08:30 brawl block in 棺材铺 vs 伙计 x8 (D 0.74, k 1, dagger): 0 hits, 6 blows taken, 0 refused, 0 strikes in 25 min; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (103, 59, 0), 'water': (59, 400), 'food': (0, 400), 'pot': (69,), 'exp': (2013,)}
+03:08:33 >> farm  (exp 2013 pot 69 kee 113 force 103/59 sword 20 F 23 parry 15 base_force 13 cel 0 attack 13913 punch 4613 | lesson ('sword', 27) | fist 芳绫 0.15 | brawl 伙计 x8 D 0.74 k 1 45/h dagger)
+03:23:00 farm: the unspent potential is at its cap of 100 - off to the lessons
+03:23:01 farm block in 禁闭房 vs 芳绫 (chance 0.43): 36 hits in 112 strikes (7/min), 35 refused, 14 min; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (103, 59, 0), 'water': (88, 400), 'food': (0, 400), 'pot': (97,), 'exp': (2040,)}
+03:23:03 >> base  (exp 2040 pot 97 kee 113 force 103/59 sword 20 F 23 parry 15 base_force 13 cel 0 attack 13940 punch 4640 | lesson ('sword', 27) | fist 芳绫 0.16 | brawl 伙计 x8 D 0.74 k 1 45/h dagger)
+03:48:20 base block in 淳风武馆大厅: 24 kee turns (exercise/practice), 99 lessons; {'gin': (100, 100, 100, 100), 'kee': (22, 113, 19, 100), 'sen': (100, 100, 100, 100), 'force': (85, 61, 0), 'water': (62, 400), 'food': (0, 400), 'pot': (0,), 'exp': (2040,)}
+03:48:23 >> farm  (exp 2040 pot 0 kee 22 force 85/61 sword 23 F 23 parry 15 base_force 13 cel 0 attack 15140 punch 4640 | lesson ('sword', 27) | fist 芳绫 0.16 | brawl 伙计 x8 D 0.74 k 1 45/h dagger)
+04:08:37 farm block in 禁闭房 vs 芳绫 (chance 0.45): 86 hits in 202 strikes (10/min), 64 refused, 20 min; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (85, 61, 0), 'water': (68, 400), 'food': (0, 400), 'pot': (71,), 'exp': (2109,)}
+04:08:39 >> spar  (exp 2109 pot 71 kee 113 force 85/61 sword 23 F 23 parry 15 base_force 13 cel 0 attack 15209 punch 4709 | lesson ('sword', 27) | fist 芳绫 0.16 | brawl 伙计 x8 D 0.74 k 1 46/h dagger)
+

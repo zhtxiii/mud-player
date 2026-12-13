@@ -1,0 +1,19 @@
+里程碑 S3876：阶段结束：经验 3876
+记录时间（本机时钟）：2026-11-25 19:50:25
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+> uptime
+什么？
+> hp
+什么？
+> skills
+什么？
+> save
+什么？
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S3876_20261125-195025_yunwuxin.o
+SHA-256：079a5ec604ec425dbae9dbfae22fd288ac45fe6c3030dc406c60dc0822ad9c02
+关键字段：{'potential': 633, 'max_kee': 100, 'MKS': 1, 'combat_exp': 3754, 'score': 0, 'learned_points': 626, 'bellicosity': 1, 'age': 14, 'family': '(["enter_time":1795567802,"title":"弟子","privs":0,"master_id":"master guardman","family_name":"振远镖局","master_name":"陈剑秋","generation":2,])'}

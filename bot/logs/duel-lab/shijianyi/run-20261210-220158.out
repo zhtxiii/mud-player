@@ -1,0 +1,17 @@
+2026-12-10 22:01:58 lab: the save of make put back before the login
+22:02:08 gear: ['你身上带著下列这些东西(负重 44%)：', '□紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  五百文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+22:02:08 gear: armor 46
+22:02:11 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.641 一场, 死 0.059 一场, 分出胜负的场次中我方 0.915
+22:02:17 lab: the hall was made anew (6.0 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+22:02:33 lab: read of me before the bout: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21744 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+22:02:39 lab: read of us while the bout was on: [(1.5, {'busy': 0, 'parry': 171}), (2.8, {'busy': 0, 'parry': 171}), (4.1, {'busy': 0, 'parry': 171})]
+22:02:39 duel: bout 1: hit (my strikes 1, after his power-up 0; his 1; power-ups 0; exp 215000 before)
+22:02:49 lab: hp after the bout unreadable (KeyError('kee'))
+22:02:49 lab: bout 1 hit (the hall made anew, his inner strength 4000): 5.7 s in the bout, 22.6 s waiting for it; effective kee 307 -> None - {'hit': 1}
+22:02:49 lab: the body is down - waiting for it to come round (30 - 112 s, feature/damage.c)
+22:03:20 lab: the body did not come round in four minutes - the session ends here
+22:03:22 lab: 1 bouts, {'hit': 1}
+22:03:22 lab: 1 bouts: {'hit': 1}
+22:03:35 lab: the figures at the end are unreadable (KeyError('exp'))
+22:04:03 snapshot R215001 训练暂停（在城隍庙）：经验 215001 exp=215001
+22:04:04 saved and quit (城隍庙)

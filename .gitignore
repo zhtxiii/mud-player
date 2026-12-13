@@ -1,0 +1,16 @@
+# secrets (the *.example files are published)
+bot/secrets.json
+bot/tools/bark.key
+# third-party downloads: the driver and its ICU data (see README)
+_downloads/
+# run-time
+__pycache__/
+*.pyc
+*.pid
+# the repository keeps the raw session logs xz-compressed; these are the unpacked copies
+bot/logs/**/*.raw.log
+# rebuilt on demand
+report-20261213/build/fonts/
+report-20261213/build/pages/
+report-20261213/build/report-cover.pdf
+report-20261213/build/report-body.pdf

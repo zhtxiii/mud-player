@@ -1,0 +1,40 @@
+里程碑 R-death1：死亡：经验 193501
+记录时间（本机时钟）：2026-12-10 21:51:32
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：试剑戊（id: shijianwu）
+
+> uptime
+东方故事Ⅱ已经执行了四天六小时四十八分三十三秒
+
+> 
+> hp
+▼ 【 剑  士 】封山剑派第十四代弟子 试剑戊(Shijianwu)
+ 精：   1/ 220 (100%)  灵力：   0/   0 (+0)
+ 气：   1/ 307 (100%)  内力： 350/ 350 (+0)
+ 神：   1/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  340      潜能： 150
+ 饮水：   0/  340      经验： 193501
+> 庙祝说道：这位壮士，捐点香火钱积点阴德吧。
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 出类拔萃 51/0
+  fonxanforce (fonxanforce)    - 马马虎虎 39/0
+  fonxansword (fonxansword)    - 深不可测 128/0
+  force (force)                - 半生不熟 24/0
+  liuh-ken (liuh-ken)          - 初学乍练 8/0
+  parry (parry)                - 登峰造极 83/0
+  spring-blade (spring-blade)  - 粗通皮毛 12/0
+  sword (sword)                - 出类拔萃 55/0
+  unarmed (unarmed)            - 半生不熟 28/0
+
+> 
+> save
+档案储存完毕。
+> 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：/home/user/project/mud_player/mud-migration-20261130/MUD-ES2/mudlib/data/user/s/shijianwu.o
+副本：/home/user/project/mud_player/mud-migration-20261130/evidence/於兰天武/duel-lab/shijianwu/train/save-snapshots/R-death1_20261210-215132_shijianwu.o
+SHA-256：1dcc742958abbf746323cbea01238ead09056726911031d6b70fd2a54fa3ef55
+关键字段：{'combat_exp': 193501, 'potential': 150, 'learned_points': 0, 'bellicosity': 0, 'betrayer': 1, 'max_force': 350, 'force': 350, 'max_kee': 307, 'eff_kee': 307, 'kee': 1, 'sen': 1, 'gin': 1, 'water': 0, 'MKS': 751, 'score': 10, 'mud_age': 605851, 'age': 21, 'family': '(["enter_time":1795754550,"title":"弟子","privs":0,"master_id":"master swordsman","family_name":"封山剑派","master_name":"柳淳风","generation":14,])'}

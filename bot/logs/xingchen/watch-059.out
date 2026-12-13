@@ -1,0 +1,5 @@
+watch: units: inactive active at 05:01:31 (started 04:06:00)
+events by kind: {'spar': 5, 'lesson': 1}
+spar: 5 events ({'郑屠夫': 5}), 90 bouts (86 lost), +318 exp in 52 min -> 367/h; events with 0 bouts: 0
+lessons: 13 in 1 visits, pot left after a visit: avg 72; last: 13 lessons in 0.3 min (pot 72 left, gin 54) | sword 45 F 38 parry 32 force 21 fonxanforce 20
+status: 05:01:28 prey 瓜农 x3 | exp=25436 pot=77 kee=124/175 gin=100% water=87 force=61/61 sword=45 F=38 parry=32 base_force=21 celestial=0 attack_level=60 attack_power=97436 cap=63 farm=1672/1684 online=84.8h room=瓜棚

@@ -1,0 +1,16 @@
+1. shuttle, 200 s: result 'time' in 10.5 game-min; fights 99, landed 81, learns 31, exercises 5 (levels 1), regens 0, capped 29; pot 91 gin 78 kee 121 pool 63/63; room hall
+    an hour of the game: 465 landed, 178 lessons (potential spent), 29 exercises; at the hall (pot, gin %): [(98, 100), (100, 86), (100, 82)]
+    event: shuttle bag: 3 legs, +81 exp, +21 pot, 31 lessons, 5 exercises (1 levels), inner strength 62 -> 63 in 3.5 min (time)
+    after what (the bag's own lines left out): lesson lesson lesson shuttle
+    OK
+12. level with the base sword: result 'time' in 6.4 game-min; fights 62, landed 50, learns 20, exercises 4 (levels 0), regens 0, capped 8; pot 92 gin 80 kee 112 pool 117/62; room hall
+    an hour of the game: 467 landed, 187 lessons (potential spent), 37 exercises; at the hall (pot, gin %): [(98, 100), (100, 77)]
+    event: shuttle bag: 2 legs, +50 exp, +22 pot, 20 lessons, 4 exercises (0 levels), inner strength 62 -> 62 in 2.1 min (time)
+    after what (the bag's own lines left out): lesson lesson shuttle
+    OK
+16. the cap reached in the round: result 'none' in 3.4 game-min; fights 35, landed 28, learns 12, exercises 3 (levels 0), regens 0, capped 0; pot 86 gin 81 kee 112 pool 98/62; room hall
+    an hour of the game: 488 landed, 209 lessons (potential spent), 52 exercises; at the hall (pot, gin %): [(98, 100)]
+    event: shuttle bag: 1 legs, +28 exp, +16 pot, 12 lessons, 3 exercises (0 levels), inner strength 62 -> 62 in 1.1 min (none)
+    after what (the bag's own lines left out): lesson shuttle
+    OK
+ALL OK (3 checks run)

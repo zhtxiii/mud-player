@@ -1,0 +1,10 @@
+2026-12-10 22:02:22 lab: the save of make put back before the login
+22:02:33 gear: ['你身上带著下列这些东西(负重 44%)：', '□紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  五百文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+22:02:33 gear: armor 46
+22:02:35 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.641 一场, 死 0.059 一场, 分出胜负的场次中我方 0.915
+22:03:13 lab: the hall was not to be had within the time
+22:03:13 lab: 0 bouts, {}
+22:03:13 lab: 0 bouts: {}
+22:03:13 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.641 一场, 死 0.059 一场, 分出胜负的场次中我方 0.915
+22:03:20 snapshot R215000 训练暂停（在城隍庙）：经验 215000 exp=215000
+22:03:22 saved and quit (城隍庙)

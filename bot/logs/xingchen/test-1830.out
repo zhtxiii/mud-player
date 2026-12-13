@@ -1,0 +1,4 @@
+18:37:45 >> farm  (exp 1032 pot 9 kee 113 force 108/54 sword 2 F 7 parry 14 base_force 13 cel 0 attack 1132 punch 1032 | lesson ('fonxansword', 21) | fist 玄真 0.09 | brawl 玄和 x1 D 0.89 k 1 431/h dagger)
+18:57:46 farm block in 石英岩石阶2 vs 玄真 (chance 0.09): 43 hits in 399 strikes, 0 refused, 20 min; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (108, 54, 0), 'water': (84, 400), 'food': (0, 400), 'pot': (42,), 'exp': (1063,)}
+18:57:54 snapshot F1063 训练暂停（在石英岩石阶2）：经验 1063 exp=1063
+18:57:56 saved and quit (石英岩石阶2)

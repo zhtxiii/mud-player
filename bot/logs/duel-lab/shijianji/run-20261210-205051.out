@@ -1,0 +1,15 @@
+2026-12-10 20:50:51 lab: the save of make put back before the login
+20:51:03 gear: ['你身上带著下列这些东西(负重 44%)：', '  包子(Dumpling)', '  包子(Dumpling)', '□紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  四百七十文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+20:51:03 gear: armor 46
+20:51:05 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.635 一场, 死 0.066 一场, 分出胜负的场次中我方 0.905
+20:51:55 lab: the hall was made anew (50.0 s); he: force 4000 powerup 0 attack 0 defense 0 blade 120 dodge 125 parry 50 bellicosity 0 cor 30 exp 1000000 kee 770
+20:52:11 lab: read of me before the bout: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21232 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+20:52:16 duel: bout 1: hit (my strikes 0, after his power-up 0; his 1; power-ups 0; exp 215000 before)
+20:52:26 lab: hp after the bout unreadable (KeyError('kee'))
+20:52:26 lab: bout 1 hit (the hall made anew, his inner strength 4000): 4.9 s in the bout, 66.0 s waiting for it; effective kee 307 -> None - {'hit': 1}
+20:55:11 lab: not whole within the time
+20:55:11 lab: 1 bouts, {'hit': 1}
+20:55:11 lab: 1 bouts: {'hit': 1}
+20:55:12 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215001, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.635 一场, 死 0.066 一场, 分出胜负的场次中我方 0.905
+20:55:19 snapshot R215001 训练暂停（在城隍庙）：经验 215001 exp=215001
+20:55:20 saved and quit (城隍庙)

@@ -1,0 +1,71 @@
+4. bags absent: result 'none' in 0.4 game-min; fights 2, landed 0, learns 0, exercises 1 (levels 0), regens 0, capped 0; pot 70 gin 160 kee 94 pool 81/62; room bag
+    event: shuttle bag: 2 legs, +0 exp, +0 pot, 0 lessons, 1 exercises (0 levels), inner strength 62 -> 62 in 0.1 min (none)
+    log: bag: 芙云 not in 客房6 (你想攻击谁？)
+    log: bag: 昭蓉 not in 内厅2 (你想攻击谁？)
+    after what (the bag's own lines left out): shuttle
+    OK
+6. routine, key on: result 'time' in 6.7 game-min; fights 60, landed 50, learns 19, exercises 4 (levels 0), regens 0, capped 8; pot 93 gin 82 kee 235 pool 114/62; room hall
+    an hour of the game: 447 landed, 170 lessons (potential spent), 36 exercises; at the hall (pot, gin %): [(100, 100), (100, 73)]
+    event: shuttle bag: 2 legs, +50 exp, +23 pot, 19 lessons, 4 exercises (0 levels), inner strength 62 -> 62 in 2.2 min (time)
+    after what (the bag's own lines left out): lesson lesson shuttle
+    OK
+8. routine, key on, no way to the hall: result 'spar-stub' in 3.6 game-min; fights 37, landed 31, learns 0, exercises 4 (levels 0), regens 0, capped 1; pot 100 gin 220 kee 94 pool 114/62; room bag
+    event: shuttle bag: 1 legs, +31 exp, +30 pot, 0 lessons, 4 exercises (0 levels), inner strength 62 -> 62 in 1.2 min (lost)
+    log: lesson: no way to 淳风武馆大厅 (in 客房6) - ten minutes
+    after what (the bag's own lines left out): shuttle
+    OK
+9. the old man first: result 'time' in 5.0 game-min; fights 40, landed 34, learns 31, exercises 4 (levels 0), regens 0, capped 24; pot 89 gin 83 kee 136 pool 97/62; room hall
+    an hour of the game: 408 landed, 372 lessons (potential spent), 48 exercises; at the hall (pot, gin %): [(95, 90), (100, 95)]
+    event: shuttle bag: 4 legs, +84 exp, +19 pot, 31 lessons, 4 exercises (0 levels), inner strength 62 -> 62 in 1.7 min (time)
+    after what (the bag's own lines left out): old lesson old lesson old lesson lesson shuttle
+    OK
+11. a bag that brings nothing: result 'none' in 1.3 game-min; fights 14, landed 11, learns 0, exercises 1 (levels 0), regens 0, capped 0; pot 40 gin 190 kee 146 pool 81/62; room bag
+    event: shuttle bag: 2 legs, +11 exp, +0 pot, 0 lessons, 1 exercises (0 levels), inner strength 62 -> 62 in 0.4 min (none)
+    after what (the bag's own lines left out): shuttle
+    OK
+12. level with the base sword: result 'time' in 6.4 game-min; fights 58, landed 48, learns 19, exercises 4 (levels 0), regens 0, capped 6; pot 93 gin 72 kee 235 pool 114/62; room hall
+    an hour of the game: 449 landed, 178 lessons (potential spent), 37 exercises; at the hall (pot, gin %): [(100, 100), (100, 68)]
+    event: shuttle bag: 2 legs, +48 exp, +23 pot, 19 lessons, 4 exercises (0 levels), inner strength 62 -> 62 in 2.1 min (time)
+    after what (the bag's own lines left out): lesson lesson shuttle
+    OK
+14. routine, key on, at the cap: result 'spar-stub' in 0.0 game-min; fights 0, landed 0, learns 0, exercises 0 (levels 0), regens 0, capped 0; pot 70 gin 150 kee 230 pool 40/62; room bag
+    OK
+15. routine, key on, a level below the cap: result 'spar-stub' in 4.0 game-min; fights 37, landed 31, learns 12, exercises 4 (levels 0), regens 0, capped 1; pot 88 gin 81 kee 142 pool 114/62; room hall
+    an hour of the game: 468 landed, 181 lessons (potential spent), 60 exercises; at the hall (pot, gin %): [(100, 100)]
+    event: shuttle bag: 1 legs, +31 exp, +18 pot, 12 lessons, 4 exercises (0 levels), inner strength 62 -> 62 in 1.3 min (none)
+    after what (the bag's own lines left out): lesson shuttle
+    OK
+16. the cap reached in the round: result 'none' in 4.0 game-min; fights 37, landed 31, learns 12, exercises 4 (levels 0), regens 0, capped 1; pot 88 gin 81 kee 142 pool 114/62; room hall
+    an hour of the game: 468 landed, 181 lessons (potential spent), 60 exercises; at the hall (pot, gin %): [(100, 100)]
+    event: shuttle bag: 1 legs, +31 exp, +18 pot, 12 lessons, 4 exercises (0 levels), inner strength 62 -> 62 in 1.3 min (none)
+    after what (the bag's own lines left out): lesson shuttle
+    OK
+17. a teacher that answers nothing: result 'none' in 4.4 game-min; fights 37, landed 31, learns 0, exercises 5 (levels 0), regens 0, capped 1; pot 100 gin 220 kee 128 pool 122/62; room hall
+    event: shuttle bag: 2 legs, +31 exp, +30 pot, 0 lessons, 5 exercises (0 levels), inner strength 62 -> 62 in 1.5 min (none)
+    after what (the bag's own lines left out): lesson lesson shuttle
+    OK
+20. the jade: nothing to study for at the goal: result 'time' in 5.4 game-min; fights 47, landed 39, learns 16, exercises 4 (levels 0), regens 0, capped 1; pot 92 gin 73 kee 235 pool 114/62; room hall
+    an hour of the game: 436 landed, 179 lessons (potential spent), 45 exercises; at the hall (pot, gin %): [(100, 100), (96, 55)]
+    event: shuttle bag: 2 legs, +39 exp, +22 pot, 16 lessons, 4 exercises (0 levels), inner strength 62 -> 62 in 1.8 min (time)
+    after what (the bag's own lines left out): lesson lesson shuttle
+    OK
+21. the jade: the sen floor: result 'time' in 5.4 game-min; fights 47, landed 39, learns 16, exercises 4 (levels 0), regens 0, capped 1; pot 92 gin 73 kee 235 pool 114/62; room hall
+    an hour of the game: 436 landed, 179 lessons (potential spent), 45 exercises; at the hall (pot, gin %): [(100, 100), (96, 55)]
+    event: shuttle bag: 2 legs, +39 exp, +22 pot, 16 lessons, 4 exercises (0 levels), inner strength 62 -> 62 in 1.8 min (time)
+    after what (the bag's own lines left out): lesson lesson shuttle
+    OK
+24. the rules of 读书识字, the jade and the study: (True, False, False, False, True, False, False, False, False, False, True, False, False)
+    OK
+25. a second exercise in every leg: result 'time' in 10.4 game-min; fights 95, landed 80, learns 28, exercises 7 (levels 1), regens 0, capped 26; pot 96 gin 83 kee 235 pool 79/63; room hall
+    an hour of the game: 463 landed, 162 lessons (potential spent), 41 exercises; at the hall (pot, gin %): [(100, 100), (100, 100), (100, 57)]
+    event: shuttle bag: 3 legs, +80 exp, +26 pot, 28 lessons, 7 exercises (1 levels), inner strength 62 -> 63 in 3.5 min (time)
+    after what (the bag's own lines left out): lesson lesson lesson shuttle
+    OK
+26. no round between two bouts above the share: result 'time' in 10.5 game-min; fights 95, landed 78, learns 29, exercises 2 (levels 0), regens 0, capped 24; pot 95 gin 81 kee 235 pool 100/62; room hall
+    an hour of the game: 447 landed, 166 lessons (potential spent), 11 exercises; at the hall (pot, gin %): [(98, 100), (100, 100), (100, 61)]
+    event: shuttle bag: 3 legs, +78 exp, +25 pot, 29 lessons, 2 exercises (0 levels), inner strength 62 -> 62 in 3.5 min (time)
+    log: exercise -> '战斗中不能练内功，会走火入魔。'
+    after what (the bag's own lines left out): lesson lesson lesson shuttle
+    OK
+ALL OK (15 checks run)
+rc 0

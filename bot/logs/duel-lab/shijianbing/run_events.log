@@ -1,0 +1,65 @@
+2026-12-10 18:42:13	lab	0 bouts: {}
+2026-12-10 18:51:18	lab	0 bouts: {}
+2026-12-10 19:16:41	lab	0 bouts: {}
+2026-12-10 19:58:04	lab	0 bouts: {}
+2026-12-10 20:35:20	gear	armor trip: bought 战靴 and 战盔; money left {'gold': 0, 'silver': 80, 'coin': 385}; in 城隍庙; 0.7 min
+2026-12-10 20:36:40	duel	bout 1: win (my strikes 2, after his power-up 0; his 1; power-ups 0; exp 215000 before)
+2026-12-10 20:37:11	duel	bout 2: hit (my strikes 0, after his power-up 0; his 1; power-ups 0; exp 215001 before)
+2026-12-10 20:55:12	lab	2 bouts: {'win': 1, 'hit': 1}
+2026-12-10 21:01:36	lab	0 bouts: {}
+2026-12-10 21:13:55	duel	bout 1: killed (my strikes 1, after his power-up 0; his 1; power-ups 0; exp 215000 before)
+2026-12-10 21:13:55	death	顾星尘 died in 水烟阁正厅
+2026-12-10 21:14:22	salvage	水烟阁正厅: all of it back; armor 46
+2026-12-10 21:14:35	lab	1 bouts: {'killed': 1}
+2026-12-10 21:18:28	duel	bout 1: win (my strikes 1, after his power-up 1; his 0; power-ups 1; exp 215000 before)
+2026-12-10 21:33:47	duel	bout 2: killed (my strikes 2, after his power-up 0; his 2; power-ups 0; exp 215000 before)
+2026-12-10 21:33:47	death	顾星尘 died in 水烟阁正厅
+2026-12-10 21:39:25	salvage	水烟阁正厅: missing ['布衣', '战靴']; armor 30
+2026-12-10 21:39:37	lab	2 bouts: {'win': 1, 'killed': 1}
+2026-12-10 21:40:25	gear	armor trip: bought 战靴 and 战盔; money left {'gold': 1, 'silver': 80, 'coin': 470}; in 城隍庙; 0.5 min
+2026-12-10 21:44:14	duel	bout 1: win (my strikes 2, after his power-up 1; his 1; power-ups 1; exp 215000 before)
+2026-12-10 21:44:45	duel	bout 2: win (my strikes 3, after his power-up 1; his 1; power-ups 1; exp 215000 before)
+2026-12-10 21:45:14	duel	bout 3: win (my strikes 2, after his power-up 0; his 0; power-ups 0; exp 215000 before)
+2026-12-10 21:45:23	lab	3 bouts: {'win': 3}
+2026-12-10 21:52:19	duel	bout 1: hit (my strikes 4, after his power-up 0; his 5; power-ups 0; exp 215000 before)
+2026-12-10 21:52:29	lab	1 bouts: {'hit': 1}
+2026-12-10 21:55:42	duel	bout 1: win (my strikes 1, after his power-up 0; his 0; power-ups 0; exp 215000 before)
+2026-12-10 21:56:11	duel	bout 2: win (my strikes 4, after his power-up 2; his 1; power-ups 1; exp 215001 before)
+2026-12-10 21:56:44	duel	bout 3: win (my strikes 4, after his power-up 1; his 4; power-ups 1; exp 215001 before)
+2026-12-10 21:56:52	lab	3 bouts: {'win': 3}
+2026-12-10 21:59:23	duel	bout 1: window (my strikes 4, after his power-up 3; his 1; power-ups 1; exp 215000 before)
+2026-12-10 22:03:14	lab	1 bouts: {'window': 1}
+2026-12-10 22:49:27	duel	bout 1: window (my strikes 3, after his power-up 2; his 1; power-ups 1; exp 215000 before)
+2026-12-10 22:49:59	duel	bout 2: hit (my strikes 0, after his power-up 0; his 1; power-ups 0; exp 215001 before)
+2026-12-10 22:50:07	lab	2 bouts: {'window': 1, 'hit': 1}
+2026-12-10 22:51:02	duel	bout 1: hit (my strikes 1, after his power-up 0; his 2; power-ups 0; exp 215000 before)
+2026-12-10 22:51:10	lab	1 bouts: {'hit': 1}
+2026-12-10 22:58:18	duel	bout 1: win (my strikes 2, after his power-up 0; his 1; power-ups 0; exp 215000 before)
+2026-12-10 23:01:53	duel	bout 2: win (my strikes 3, after his power-up 0; his 1; power-ups 0; exp 215002 before)
+2026-12-10 23:02:45	duel	bout 3: win (my strikes 1, after his power-up 0; his 0; power-ups 0; exp 215003 before)
+2026-12-10 23:02:53	lab	3 bouts: {'win': 3}
+2026-12-10 23:07:35	duel	bout 1: win (my strikes 3, after his power-up 1; his 1; power-ups 1; exp 215000 before)
+2026-12-10 23:08:01	duel	bout 2: win (my strikes 1, after his power-up 1; his 0; power-ups 1; exp 215001 before)
+2026-12-10 23:08:26	duel	bout 3: win (my strikes 2, after his power-up 1; his 1; power-ups 1; exp 215001 before)
+2026-12-10 23:08:34	lab	3 bouts: {'win': 3}
+2026-12-10 23:12:45	duel	bout 1: hit (my strikes 1, after his power-up 0; his 1; power-ups 0; exp 215000 before)
+2026-12-10 23:21:58	duel	bout 2: killed (my strikes 0, after his power-up 0; his 1; power-ups 0; exp 215001 before)
+2026-12-10 23:21:58	death	顾星尘 died in 水烟阁正厅
+2026-12-10 23:22:13	salvage	水烟阁正厅: all of it back; armor 46
+2026-12-10 23:22:30	lab	2 bouts: {'hit': 1, 'killed': 1}
+2026-12-10 23:32:25	duel	bout 1: win (my strikes 3, after his power-up 3; his 0; power-ups 1; exp 215000 before)
+2026-12-10 23:37:00	duel	bout 2: win (my strikes 2, after his power-up 2; his 0; power-ups 1; exp 215000 before)
+2026-12-10 23:42:37	duel	bout 3: win (my strikes 1, after his power-up 0; his 0; power-ups 0; exp 215000 before)
+2026-12-10 23:42:46	lab	3 bouts: {'win': 3}
+2026-12-10 23:44:20	duel	bout 1: win (my strikes 1, after his power-up 0; his 0; power-ups 0; exp 215000 before)
+2026-12-10 23:44:46	duel	bout 2: hit (my strikes 1, after his power-up 0; his 2; power-ups 0; exp 215000 before)
+2026-12-10 23:45:41	lab	2 bouts: {'win': 1, 'hit': 1}
+2026-12-10 23:48:04	duel	bout 1: window (my strikes 4, after his power-up 3; his 1; power-ups 1; exp 215000 before)
+2026-12-10 23:48:30	duel	bout 2: hit (my strikes 0, after his power-up 0; his 1; power-ups 0; exp 215001 before)
+2026-12-11 00:04:00	duel	bout 3: win (my strikes 2, after his power-up 1; his 1; power-ups 1; exp 215001 before)
+2026-12-11 00:04:09	lab	3 bouts: {'window': 1, 'hit': 1, 'win': 1}
+2026-12-11 00:05:42	duel	bout 1: win (my strikes 3, after his power-up 2; his 0; power-ups 1; exp 215000 before)
+2026-12-11 00:06:15	duel	bout 2: win (my strikes 3, after his power-up 2; his 1; power-ups 1; exp 215000 before)
+2026-12-11 00:07:07	duel	bout 3: window (my strikes 2, after his power-up 2; his 0; power-ups 1; exp 215001 before)
+2026-12-11 00:07:16	lab	3 bouts: {'win': 2, 'window': 1}
+2026-12-11 00:07:59	lab	0 bouts: {}

@@ -1,0 +1,1634 @@
+"""tx_run.py - the long training of 顾星尘 for the bout against 於兰天武 (scheduler of 2026-12-05).
+
+It replaces tx_sched.py (2026-11-27).  Two defects of that program, both read off its
+session logs of 2026-11-30, held the training to a fraction of what the game allows:
+a bout that ended inside the reading window of its own `fight` command was never seen
+ending by the sparring loop, so the copy stayed "active" and nothing more was started
+for the rest of a 25-minute block; and every command took the pending text off the
+connection itself (Player.cmd0 consumes it), so whatever the game said while a block
+loop was not reading was lost.  Here the connection is read in one place (Events):
+every line the game sends goes into a log that the activities read, and a command
+only returns its own answer.
+
+What the mudlib does (read in the sources):
+
+  powers      COMBAT_D->skill_power: combat_exp + (base/2 + mapped art)^3 / 3; a skill
+              without a level behind it is combat_exp / 2.  Every roll is A / (A + B).
+  experience  do_attack: +1 for a blow of ours that lands while our attack power is
+              below the other's dodge power (3 in 4), +1 for a blow of his that we turn
+              aside while HIS attack power is above OUR dodge power (59 %), +1 for a
+              blow of his that lands hard; a quest kill pays half to all of the quest's
+              bonus (COMBAT_D->killer_reward) and +1 bellicosity, which is 1/50 of an
+              attack a heartbeat more in every later fight (fight()).
+  bouts       a non-lethal fight ends with the first blow that does damage (do_attack).
+              An NPC takes `fight` at 90 % of gin, kee and sen unless its attitude is
+              friendly or it fights already.  The dagger is a shield only: its own
+              attack is void (reset_action: no art is mapped on "dagger"), so the bouts
+              are pure defence.
+  death       a blow wounds while the attacker kills or holds a weapon; a wound larger
+              than the effective kee is death at once (heart_beat: eff_kee < 0).  So a
+              kill fight is only taken against an opponent who cannot reach that.
+  quests      u/cloud/npc/god.c: `quest` in 场院前厅 draws from the tier the combat
+              experience puts us in (qlist2000 from 2000), three finished in a row go
+              one tier up, an expired one one tier down and halves the kee.  The reward
+              settles on the kill; the target must die before task_time.
+  limits      potential that is not spent stops at 100; gin limits the lessons (12 each,
+              con/3 per heal tick); kee limits the sparring (con/3 + force/10 per tick,
+              `exert recover`: 20 inner strength for force-skill/3 + 10 kee).
+
+The loop, decided again after every block from what the game reports:
+  lessons  whenever the gin has grown back (lesson_gin): half a minute at 柳淳风's turns it
+           into lessons (12 gin each; the potential the quests bring is worth more lessons
+           than there is gin for, so the gin is never left unused), spare kee into `practice`
+           meanwhile (封山剑法 towards the base skill, for kee instead of potential);
+  quests   one after the other; a target that is not worth its risk cannot be refused,
+           so its clock is waited out where the waiting pays (棺材铺 is two rooms from
+           朱鸿雪, and the 伙计 there are bare-handed);
+  spar     the dagger in hand, one bout after the other, wherever a wait has to be filled.
+The bout against the champion is attempted only when duel_enable is set (see duel_* in
+DEFAULT_CFG); tx_duel.py has the arithmetic of the windows.
+
+Usage:  python -X utf8 tx_run.py [minutes]
+        python -X utf8 tx_run.py --test gear|spar|quest|lesson [minutes]
+Settings that may be changed while it runs: logs/xingchen/run_cfg.json.
+Ends with the STOP file or the time limit; then it walks to 淳风武馆大厅, saves and quits.
+"""
+import json
+import os
+import re
+import sys
+import time
+import traceback
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import bot
+import bot2 as b
+import tx_boot
+import tx_sched as T
+import txlib
+from txlib import ANSI, CNAME, MYLOG, Player2, connect, go_to, hp, log, now, skills, snapshot, write_record
+from bot import Danger
+
+STOP_FILE = tx_boot.STOP_FILE
+STATUS = os.path.join(MYLOG, 'status.txt')
+CFG_FILE = os.path.join(MYLOG, 'run_cfg.json')
+STATE_FILE = os.path.join(MYLOG, 'run_state.json')
+EVENTS = os.path.join(MYLOG, 'run_events.log')
+ZHU, HALL, INN, STORAGE = T.ZHU, T.HALL_S, '饮风客栈', T.STORAGE
+
+DEFAULT_CFG = dict(
+    lesson_cost=150,        # lessons one level of a skill may cost now (a level costs more later)
+    lesson_gin=120,         # the gin a visit to the teacher waits for (20 above: with 20 potential up)
+    lesson_pot=85,          # unspent potential from which the visit waits for the gin (the cap is 100)
+    lesson_minutes=12,      # how long one visit to the teacher may last at most
+    spar_keep=0.55,         # a bout starts only above this share of the effective kee (0.70 with two at once)
+    practice=False,         # spare kee into 封山剑法 (`practice`): 30 kee for base/5 + 1 points - at 3.5k
+                            # experience that is 3.5 bouts (7 experience) for 6 points: not worth the kee
+    recover=True,           # `exert recover`: 20 inner strength for kee, when kee is low
+    skill_target=110, parry_target=60,
+    food_keep=3,            # buns carried
+    bel_cap=900,            # bellicosity (杀气) up to which quests are still killed: from 960 on the body
+                            # turns berserk at whoever walks in (feature/attack.c init: random(杀气/40) > cps)
+    wimpy=25,                # the body's own flee line (percent of kee, gin, sen) - kept from the old runs
+    duel_enable=1,           # the bout against 於兰天武 (tx_duel.py): when the model of the bout says so
+    duel_exp_min=300000,     # ... and not below this experience (the model: below it the deaths outweigh the wins)
+    duel_first_min=0.90,     # of the decided bouts (a win of ours or our death) at least this share ours
+    duel_dead_max=0.08,      # and at most this share of all bouts deadly
+    duel_first_floor=0.85,   # the same share once nothing has improved for duel_patience_h hours
+    duel_patience_h=24,
+    duel_armor=1,            # our apply/armor in the model (the cloth; no better armor is for sale here)
+    duel_his_force=3000,     # his inner strength in the model: 2200 is his cap, 4000 what he is made with
+    duel_eff_min=95,         # percent of effective kee a bout is started with (a wound heals slowly)
+    duel_minutes=120,        # how long one visit to the hall may last
+    duel_pause_hours=6,      # training again after a death in the hall before the next visit
+    exercise_exp_min=340000, # from this experience on the bouts pay little (保镖 and 水烟阁司事 need our
+                             # dodge power below their attack power, 343k / 346k): all the kee goes into
+                             # the inner strength then - a quarter of its maximum is added to the kee
+    exercise_early_goal=200, # before that, a share of the time while the maximum is below this: every
+                             # point makes heal_up give a tenth of a kee more a tick, and the bouts are
+                             # what the kee limits from 45k experience on
+    exercise_share=0.34,     # that share of the time (a block of exercise_minutes, then thrice that of bouts)
+    exercise_minutes=10,     # how long one block of exercise may last
+    session_hours=8,        # a fresh login recomputes max_kee / max_gin from the age
+)
+
+# What this run has seen: rooms without a route, targets with a grudge (they attack on sight
+# once a kill was begun and not finished: is_killing survives until the NPC is gone), counters.
+R = dict(bad_rooms=[], wanted={}, kills={}, hit={}, quest_done=0, quest_skip=0, quest_fail=0,
+         spar_bouts=0, spar_lost=0, lessons=0, practices=0, deaths=0, bel=0)
+EV = None                     # the Events log of the current connection
+SESSION_END = None            # when the session is to end (main): waits are cut short there
+
+
+def cfg():
+    c = dict(DEFAULT_CFG)
+    try:
+        c.update(json.load(open(CFG_FILE, encoding='utf-8')))
+    except (OSError, ValueError):
+        pass
+    return c
+
+
+def load_state():
+    try:
+        d = json.load(open(STATE_FILE, encoding='utf-8'))
+    except (OSError, ValueError):
+        d = {}
+    for k in ('bad_rooms',):
+        R[k] = list(d.get(k, []))
+    for k in ('wanted', 'kills', 'hit'):
+        R[k] = dict(d.get(k, {}))
+    for k in ('quest_done', 'quest_skip', 'quest_fail', 'spar_bouts', 'spar_lost', 'lessons',
+              'practices', 'deaths', 'bel', 'duel_deaths'):
+        R[k] = int(d.get(k, 0))
+    for k in ('duel_after', 'duel_progress_t', 'exercise_end'):   # the moments of the duel's and the exercise's book-keeping
+        R[k] = float(d.get(k, 0))
+    for k in ('duel_best', 'duel_fig'):
+        R[k] = list(d.get(k, []))
+
+
+def save_state():
+    json.dump(R, open(STATE_FILE, 'w', encoding='utf-8'))
+
+
+def event(kind, text):
+    """One line per finished block: the record the rates are read from."""
+    with open(EVENTS, 'a', encoding='utf-8') as fh:
+        fh.write('%s\t%s\t%s\n' % (now(), kind, ANSI.sub('', text)))
+    log('%s: %s' % (kind, text))
+
+
+# ---- numbers of the game ---------------------------------------------------------------------------
+
+CN = {'一': 1, '二': 2, '两': 2, '三': 3, '四': 4, '五': 5, '六': 6, '七': 7, '八': 8, '九': 9}
+
+
+def cn_int(s):
+    """CHINESE_D->chinese_number read back: 十五 / 四十 / 一百 / 一百零五."""
+    total = cur = 0
+    for ch in s:
+        if ch == '十':
+            total += (cur or 1) * 10
+            cur = 0
+        elif ch == '百':
+            total += (cur or 1) * 100
+            cur = 0
+        elif ch == '零':
+            continue
+        elif ch in CN:
+            cur = CN[ch]
+    return total + cur
+
+
+def cn_time(s):
+    """Seconds in "五分零秒" / "五十秒" / "一分四十秒"."""
+    sec = 0
+    for num, unit in re.findall(r'([一二两三四五六七八九十百零]+)(秒|分|小时|天)', s):
+        sec += {'秒': 1, '分': 60, '小时': 3600, '天': 86400}[unit] * cn_int(num)
+    return sec
+
+
+def lv(sk, name):
+    return sk.get(name, (0, 0))[0]
+
+
+def cube(level):
+    """skill_power's cube part: (level^3 / 3 / max_sen) * sen with max_sen = sen = 100."""
+    return level ** 3 // 3 // 100 * 100 if level > 0 else 0
+
+
+def powers(sk, E):
+    """(attack power with the sword, dodge power, parry power with a weapon in hand)."""
+    ap = E + cube(lv(sk, 'sword') // 2 + lv(sk, 'fonxansword')) if T.sword_mode(sk) else E // 2
+    md = E + cube(lv(sk, 'dodge') // 2)
+    pp = E + cube(lv(sk, 'parry') // 2 + max(lv(sk, 'fonxansword'), lv(sk, 'spring-blade')))
+    return ap, md, pp
+
+
+def defence(A, md, pp, bare):
+    """Share of his blows we turn aside: the dodge roll first, then the parry (doubled
+    against a bare-handed attacker while we hold a weapon: do_attack)."""
+    if A <= 0:
+        return 1.0
+    pd = md / float(md + A)
+    pp = 2 * pp if bare else pp
+    return pd + (1 - pd) * pp / float(pp + A)
+
+
+# ---- the quest targets --------------------------------------------------------------------------------
+# name: ([(room, copies), ...] nearest first, id, kind, attack power, his damage a blow, his kee,
+#        his dodge power, his parry power against a weapon, wanders, wimpy)
+# wimpy  the NPC's env/wimpy (percent of kee): at or below it he runs from the fight at every
+#        heartbeat (std/char.c heart_beat -> GO_CMD->do_flee).  Up to 15 the chase below still
+#        finishes him; from 20 on he is never low enough for one blow to take him below zero.
+# kind  'void'  holds a weapon no art of his is mapped on: such a wielder never strikes
+#              (reset_action hands the weapon's "actions" on, which only "verbs" exist as)
+#       'bare'  bare hands: his blows can land - and wound, for we are killing him
+#       'armed' strikes with a mapped weapon
+# The powers follow skill_power from the NPC files (attributes not set there are random: the
+# middle of 10..30 is assumed); see qtargets.py / ktargets.py of the evidence.
+QUESTS = {
+    '农夫': ((('雪亭镇街道4', 2),), 'farmer', 'bare', 10, 18, 200, 10, 0, False, 60),
+    '鸨母': ((('怡红院', 1),), 'mother', 'bare', 41600, 8, 200, 5, 0, False, 0),
+    '樵夫': ((('桑邻药铺', 1),), 'woodcutter', 'bare', 70, 20, 200, 70, 0, True, 10),
+    '书生': ((('曲桥5', 2),), 'scholar', 'bare', 5, 16, 200, 5, 0, False, 100),
+    '仆役': ((('柴房', 2),), 'servant', 'bare', 50, 18, 200, 50, 0, False, 0),
+    '旅客': ((('饮风客栈', 2),), 'traveller', 'bare', 3600, 14, 250, 5400, 0, True, 0),
+    '玄真': ((('石英岩石阶2', 1),), 'xuan', 'bare', 750, 15, 400, 1600, 0, False, 0),
+    '知客僧': ((('山烟寺山门', 2), ('山烟寺前广场', 2)), 'bonze', 'bare', 4600, 16, 300, 4600, 0, False, 0),
+    '圆春': ((('后厅', 1),), 'yuan', 'bare', 6600, 13, 220, 6600, 0, False, 0),
+    '惜春': ((('内书房2', 1),), 'shi-chung', 'bare', 14000, 14, 220, 10200, 0, False, 0),
+    '跛僧人': ((('庭园', 1),), 'bonze', 'bare', 5100, 16, 450, 5100, 0, True, 0),
+    '药僧': ((('流云轩', 1),), 'bonze', 'bare', 8300, 20, 300, 5300, 0, False, 0),
+    '船夫': ((('江北渡口', 1),), 'boater', 'bare', 43100, 16, 220, 2600, 0, False, 0),
+    '李火狮': ((('淳风武馆教练场', 1),), 'trainer', 'bare', 17200, 16, 250, 4100, 0, False, 0),
+    '化缘和尚': ((('斋院', 1),), 'monk', 'bare', 31300, 18, 350, 12600, 0, False, 0),
+    '郑屠夫': ((('镇北肉铺', 1),), 'butcher', 'bare', 44100, 18, 300, 44100, 0, False, 0),
+    '袭人': ((('沁芳亭', 1),), 'shi', 'bare', 16000, 13, 220, 9600, 0, False, 0),
+    '昭仪': ((('后院书房', 1),), 'zauyi', 'armed', 4500, 28, 270, 5100, 2000, False, 0),
+    '弈者': ((('香茗坊二楼', 1),), 'player', 'void', 0, 0, 200, 21800, 0, False, 0),
+    '宝官': ((('赌场2', 1),), 'judge', 'void', 0, 0, 200, 250, 3500, False, 0),
+    '裁缝': ((('布庄', 1),), 'tailor', 'void', 0, 0, 200, 1600, 1600, False, 0),
+    '杂货贩': ((('杂货铺', 1),), 'seller', 'void', 0, 0, 200, 6200, 0, False, 0),
+    '贵公子': ((('福林酒楼2', 1),), 'youngman', 'void', 0, 0, 220, 5100, 5100, False, 50),
+    '芳绫': ((('禁闭房', 1),), 'funlin', 'void', 0, 0, 250, 16200, 1000, False, 0),
+    '王铁匠': ((('打铁铺子', 1),), 'wang', 'void', 0, 0, 200, 200, 0, False, 0),
+    '扫地僧': ((('塔林', 1),), 'bonze', 'void', 0, 0, 200, 200, 0, False, 0),
+    '茶工': ((('茶场', 6),), 'worker', 'void', 0, 0, 200, 800, 800, False, 0),
+    '柳绘心': ((('书房', 1),), 'liuh', 'void', 0, 0, 220, 12000, 4000, False, 0),
+    '趟子手': ((('镖局', 1),), 'bfighter', 'void', 0, 0, 300, 11100, 15200, False, 30),
+    '兵器贩子': ((('兵器屋', 1),), 'weaponor', 'void', 0, 0, 300, 61600, 10000, False, 0),
+    '独眼头陀': ((('石板大道', 1),), 'monk', 'void', 0, 0, 600, 81300, 30000, False, 0),
+    '卧龙岗强盗': ((('卧龙岗', 2),), 'gangster', 'void', 0, 0, 300, 12600, 15200, False, 0),
+    '刘安禄': ((('淳风武馆大门', 1),), 'liu', 'void', 0, 0, 400, 25000, 76600, False, 0),
+}
+
+# bare-handed partners for the bouts (combatd.c: a blow wounds only while the attacker kills or
+# holds a weapon, so nobody is ever hurt here).  From the NPC files: attack power A = exp +
+# (unarmed/2 + art)^3/3, cor (not set in the file: the middle of the random 10..30), copies in
+# the room, and `bonus`: what do_attack calls damage_bonus - str + force_factor, plus the inner
+# art's hit_ob for the two 天邪神功 fighters (force/20 + factor - our force/25).  A blow does
+# (bonus + random(bonus))/2 at most, less by dmg_mult.
+PARTNERS = [
+    dict(room='棺材铺', id='waiter', name='伙计', copies=8, A=10000, exp=1000, bonus=30, cor=35),
+    dict(room='镇北肉铺', id='butcher', name='郑屠夫', copies=1, A=44100, exp=2500, bonus=29, cor=20),
+    dict(room='淳风武馆教练场', id='trainer', name='李火狮', copies=1, A=17200, exp=3000, bonus=27, cor=20),
+    dict(room='江北渡口', id='boater', name='船夫', copies=1, A=43100, exp=1500, bonus=27, cor=20),
+    dict(room='张百万家2', id='guard', name='保镖', copies=5, A=343300, exp=10000, bonus=29, cor=56),
+    dict(room='水烟阁半山亭', id='watcher', name='水烟阁司事', copies=1, A=345700, exp=60000, bonus=89, cor=23),
+    dict(room='聆啸厅', id='yen wei', name='颜违', copies=1, A=846000, exp=270000, bonus=119, cor=23),
+]
+
+
+def dmg_mult(E, e):
+    """What is left of a blow's damage after "Let combat exp take effect" (do_attack): while
+    random(defender's exp) > attacker's exp the damage loses a third, the roll halving each
+    time - so a weak NPC's blow shrinks as our experience grows."""
+    r, p, cur, df = 0.0, 1.0, 1.0, max(E, 1)
+    while True:
+        pk = max(0.0, df - e - 1) / df
+        r += p * (1 - pk) * cur
+        if pk <= 0:
+            return r
+        p, cur, df = p * pk, cur * 2 / 3, df // 2
+
+
+STEP = 0.7                 # seconds a room costs on a walk (measured 2026-12-05: 0.5 .. 0.6)
+BLOW = 35                  # our damage a blow with the bamboo sword (checked against the kills)
+RATE = 0.29                # our blows a heartbeat: (cor 18 + bellicosity / 50) / (3 * cps 20.5)
+ACCEPT = ('奉陪', '出招吧', '进招', '加油')   # what an NPC says when it takes `fight` (npc.c)
+END_WORDS = ('承让', '佩服，佩服', '果然高明')   # winner_msg / loser_msg of combatd.c
+
+
+# ---- the event log ------------------------------------------------------------------------------------
+
+class Dead(Exception):
+    """The game declared the character dead (你死了)."""
+
+
+class Events:
+    """Every line the game sends, in one place.  The text of the connection is cumulative
+    (MudClient.text); whatever was pumped - by a command or by drain() - is taken here and
+    cut into lines, complete ones only."""
+
+    def __init__(self, c):
+        self.c, self.seen, self.pending, self.buf, self.last = c, len(c.text), '', [], time.time()
+
+    def check(self):
+        c = self.c
+        if len(c.text) > self.seen:
+            self.pending += ANSI.sub('', c.text[self.seen:])
+            self.seen = len(c.text)
+            self.last = time.time()
+            if '\n' in self.pending:
+                lines = self.pending.split('\n')
+                self.pending = lines.pop()
+                self.buf.extend(l.strip() for l in lines)
+        return self.buf
+
+    def take(self):
+        lines, self.buf = self.buf, []
+        return lines
+
+    def drain(self, quiet=0.2, limit=2.0):
+        """The lines since the last take; waits until the game has been silent for `quiet`
+        seconds (at most `limit`).  _pump blocks up to 0.2 s when nothing arrives, so an
+        idle caller is paced by it."""
+        t0 = time.time()
+        while True:
+            self.c._pump()
+            self.check()
+            if self.c.closed or time.time() - self.last >= quiet or time.time() - t0 >= limit:
+                break
+        return self.take()
+
+
+def ask(p, cmd, quiet=0.25, limit=2.0):
+    """One command and its answer.  The answer has gone through the event log as well, so a
+    caller that watches for events must look at it too (the answer may already hold them)."""
+    t = p.cmd(cmd, 2.5)
+    p.c.consume()
+    EV.check()
+    return ANSI.sub('', t) + '\n' + '\n'.join(EV.drain(quiet, limit))
+
+
+def watch(lines):
+    """Lines of the log: what they mean for a fight we are in.
+    ('end', won) a bout ended (the winner says 承让, the loser 佩服 - our own words are
+    shown to us as 你…), 'down', 'fled', 'dead' (raises), 'won' (a quest kill paid),
+    or None."""
+    for s in lines:
+        if not s:
+            continue
+        if '眼前一黑' in s:
+            return 'down'
+        if '慌里慌张' in s:
+            return 'fled'
+        if '你死了' in s:
+            raise Dead('killed')
+        if '恭喜你' in s or '你被奖励了' in s:
+            return 'won'
+    for s in lines:
+        if any(k in s for k in END_WORDS):
+            return 'end', (s.startswith('你') == ('承让' in s))
+    return None
+
+
+def stopped():
+    return os.path.exists(STOP_FILE)
+
+
+# status_msg of combatd.c: what the game prints about us after every blow that lands, with
+# the band of the kee (in percent of the maximum) that each line means
+BANDS = (('充满活力', 100, 100), ('似乎有些疲惫', 95, 100), ('看起来可能有些累了', 90, 95),
+         ('动作似乎开始有点不太灵光', 80, 90), ('气喘嘘嘘', 60, 80), ('似乎十分疲惫', 40, 60),
+         ('头重脚轻', 30, 40), ('力不从心', 20, 30), ('摇头晃脑', 10, 20))
+
+
+def kee_band(lines, eff):
+    """(low, high) of the kee at the moment of a blow, from the status line after it; None."""
+    for s in lines:
+        if '( 你' in s:
+            for key, low, top in BANDS:
+                if key in s:
+                    return low * eff // 100, top * eff // 100
+    return None
+
+
+# ---- upkeep ------------------------------------------------------------------------------------------
+
+def restock(p, c, back):
+    """Buns from the inn (15 coins each): food is what makes the inner strength grow back
+    (heal_up), and the inner strength is kee (`exert recover`).  Back to `back` afterwards."""
+    if not go_to(p, INN):
+        return False
+    have = carried(p)
+    n = c['food_keep'] * 2 - sum('Dumpling' in l for l in have.split('\n'))
+    n = min(n, tx_boot.coins(p) // 15)
+    for _ in range(max(0, n)):
+        if '买下' not in ask(p, 'buy dumpling from waiter', 0.3, 1.5):
+            break
+    if back and back != INN:
+        go_to(p, back)
+    return True
+
+
+def upkeep(p, st, c, back):
+    """Water and food, from whatever `hp` says (heal_up: without water nothing grows back,
+    without food no inner strength)."""
+    if st.get('water') and st['water'][0] < 70:
+        if p.room() is None or not T.water(p, back):
+            raise RuntimeError('no water (in %s)' % p.room())
+        st = hp(p)
+        T.kee_now(st)
+    if st.get('food') and st['food'][0] < 40 and not sum('Dumpling' in l for l in carried(p).split('\n')):
+        restock(p, c, back)
+        st = hp(p)
+        T.kee_now(st)
+    if st.get('food') and st['food'][0] < 1:
+        T.eat_food(p, st)
+    return st
+
+
+REPEAT = ['', 0]           # the last input and how often it was sent in a row
+CMD0 = bot.Player.cmd0    # the original, kept before the guard below replaces it
+
+
+def cmd0(self, line, timeout=2.0):
+    """Every input of this program goes through Player.cmd0 (txlib.hp and txlib.skills call
+    it directly).  The game kicks a player after 31 identical inputs in a row (feature/alias.c
+    process_input: the 侮天鬼王 sends it off with `quit` - on 2026-12-05 15:23 that ended a
+    lesson wait in which only `hp` had been sent for six minutes), so the 24th repetition is
+    preceded by another harmless reading."""
+    if line == REPEAT[0]:
+        REPEAT[1] += 1
+        if REPEAT[1] >= 24:
+            REPEAT[0], REPEAT[1] = None, 0
+            CMD0(self, 'skills' if line == 'hp' else 'hp', timeout)
+    else:
+        REPEAT[0], REPEAT[1] = line, 1
+    return CMD0(self, line, timeout)
+
+
+def read_force_map(p):
+    """Which inner art is mapped, from the `enable` listing.  (tx_sched.read_force_map's
+    pattern expects the colon right after "(force)"; the listing has columns of spaces
+    there, so it always answered None - and the first `enable force` of a session then threw
+    the inner strength away, which every enable does.)"""
+    t = ask(p, 'enable', 0.3, 1.5)
+    m = re.search(r'\(force\)\s*：\s*(\S+)', t)
+    if not m or '无' in m.group(1):
+        T.S['force_map'] = None
+    elif 'celestial' in m.group(1) or '天邪神功' in m.group(1):
+        T.S['force_map'] = 'celestial'
+    else:
+        T.S['force_map'] = 'fonxanforce'
+    T.save_state()
+    return T.S['force_map']
+
+
+def read_score(p):
+    """杀气 (bellicosity: +1 for every kill, zeroed by death), our age and the kill count, from
+    `score` (cmds/usr/score.c)."""
+    t = ask(p, 'score', 0.3, 1.5)
+    m = re.search(r'杀\s*气：\s*(-?\d+)', t)
+    if m:
+        R['bel'] = int(m.group(1))
+    age = re.search(r'\n\s*([^\s，]+岁)', t)
+    kills = re.search(r'总共杀过\s*(\d+)\s*个人', t)
+    return R['bel'], (age.group(1) if age else '?'), (int(kills.group(1)) if kills else -1)
+
+
+def recover(p, st, c):
+    """`exert recover` while the kee is low: 20 inner strength for force-skill/3 + 10 kee.
+    The kee track is read again afterwards (the game does not say how much it gave)."""
+    if not c['recover'] or st.get('force') is None or st['force'][0] < 20:
+        return False
+    t = ask(p, 'exert recover', 0.2, 1.0)
+    if '脸色看起来好多了' not in t:
+        return False
+    T.kee_now(hp(p))
+    return True
+
+
+def practice_burst(p, sk, st, c, out, floor, limit=12):
+    """Spare kee into 封山剑法 while it is below its base skill: `practice` gives base/5 + 1
+    points for 30 kee and 3 inner strength (cmds/std/practice.c, fonxansword.c)."""
+    if not c['practice']:
+        return 0
+    n = 0
+    while n < limit and not stopped() and T.practice_open(sk, st) and st['kee'][0] - 30 >= floor:
+        if T.one_practice(p, sk, out, st) != 'done':
+            break
+        T.kee_spend(30)
+        n += 1
+        R['practices'] += 1
+        st = hp(p)
+        T.kee_now(st)
+    return n
+
+
+# ---- lessons -----------------------------------------------------------------------------------------
+
+def next_lesson(sk, st, c=None):
+    """(skill, goal) of the next lesson, or None - the contract of tx_sched.lesson_plan,
+    which tx_sched's lesson loop calls with ITS configuration: the targets are read from
+    this file's.  A lesson gives random(int + exp / (1000 + exp / 1000)) points (learn.c)
+    and a level costs the square of its number: so a level is bought while it costs at
+    most lesson_cost lessons, which keeps the skills near what the experience allows
+    (level^3 / 10 <= exp).  In order: the inner art to 20 (every level makes `exert
+    recover` give a third of a kee more, and the kee is what limits the bouts); the sword
+    art 封山剑法, for it counts full in the attack power and in the parry power (the base
+    skill only half: sword/2 + art); the inner art to 40 (柳淳风 teaches a betrayer so far
+    and no further; his base force skill is 40, so ours stops at 20 and cannot be raised
+    any other way before 40); the base sword, within ten levels of the art, so that
+    `practice` can draw on it.  招架 grows by itself, a point for every blow turned aside."""
+    mc = cfg()
+    E = st['exp'][0]
+    top = min(T.cap_raw(E), 129)              # he teaches a betrayer up to his own level - 20
+    pts = (24 + E / (1000.0 + E / 1000.0)) / 2.0      # points a lesson gives at this experience
+    S_, F, fo, ff = lv(sk, 'sword'), lv(sk, 'fonxansword'), lv(sk, 'force'), lv(sk, 'fonxanforce')
+    if fo < 1:
+        return 'force', 1
+    if ff < 1:
+        return 'fonxanforce', 1
+    afford = lambda level: (level + 1) ** 2 / max(pts, 1.0) <= mc['lesson_cost']
+    if ff < 20:
+        return 'fonxanforce', 20
+    if F < top and afford(F):
+        return 'fonxansword', top
+    if ff < min(40, top) and afford(ff):
+        return 'fonxanforce', min(40, top)
+    if S_ < top and S_ < F + 10 and afford(S_):
+        return 'sword', min(top, F + 10)
+    # nothing is cheap: potential left unspent stops at 100, so the cheapest level goes
+    left = [(x, min(top, x + 1)) for x in (F, S_, ff) if x < top and (x != ff or ff < 40)]
+    if not left:
+        return None
+    x, goal = min(left, key=lambda t: (t[0] + 1) ** 2)
+    return ('fonxansword' if x == F else 'sword' if x == S_ else 'fonxanforce'), goal
+
+
+def lesson_due(st, c, sk=None):
+    """Whether a walk to the teacher pays now.  Lessons cost potential, and the quests bring
+    5 .. 20 of it at a time; they cost gin too, and the bouts pay best with the gin bar
+    full (do_attack's roll runs on gin + int).  So the gin is left to the bouts until
+    enough potential has come in for a batch of lessons."""
+    pot, gin = st['pot'][0], st['gin'][0]
+    if pot < c['lesson_pot'] // 4 or (sk is not None and not next_lesson(sk, st, c)):
+        return False                     # less than a batch: the gin bar may sit full, nothing is lost
+    return pot >= c['lesson_pot'] or gin >= c['lesson_gin']
+
+
+def lessons_here(p, sk, st, c, out, deadline):
+    """柳淳风's lessons while the gin, the potential and the plan allow.  The gin is left
+    at 30 % of the bar: the body runs from any fight below a quarter of kee, gin or sen
+    (env/wimpy, std/char.c heart_beat), and a bout started with the gin low is fled from in
+    its first heartbeat.  Returns the number of lessons."""
+    n = 0
+    while time.time() < deadline and not stopped():
+        st = hp(p)
+        T.kee_now(st)
+        need = next_lesson(sk, st, c)
+        if not need or st['pot'][0] < 1 or st['gin'][0] < 0.38 * st['gin'][1]:
+            break
+        if T.teacher(need[0])[0] != p.room():
+            break
+        # the sword art is only taught with a sword in hand (valid_learn), the rest empty-handed
+        if need[0] == 'fonxansword':
+            T.sword_stance(p, sk, force=True)
+        else:
+            T.bare_stance(p)
+        t = ask(p, 'learn %s from %s' % (need[0], T.teacher(need[0])[1]), 0.3, 1.5)
+        if '有些心得' not in t:
+            if '请教有关' in t:
+                log('lesson %s not taught: %r' % (need[0], t.strip()[-90:]))
+            break                           # too tired, or nothing offered
+        n += 1
+        R['lessons'] += 1
+        if n % 10 == 1:
+            out.extend(['', '> learn %s from %s' % (need[0], T.teacher(need[0])[1]), t.strip()])
+        if '进步了' in t:
+            sk[need[0]] = (lv(sk, need[0]) + 1, 0)
+    return n
+
+
+def lesson_visit(p, sk, st, c, out):
+    """柳淳风's room: the potential the quests brought becomes skill levels (lessons_here),
+    and spare kee goes into `practice` (封山剑法 towards the base skill, for kee instead of
+    potential).  The visit is short - six lessons take the gin from 120 to 50 - and comes
+    every quarter of an hour or so, as the potential comes in (lesson_due)."""
+    if p.room() != HALL and not go_to(p, HALL):
+        return None
+    deadline = time.time() + c['lesson_minutes'] * 60
+    n0, t0, idle = R['lessons'], time.time(), 0
+    wait = st['pot'][0] >= c['lesson_pot']       # potential enough to wait for the gin
+    liu = [pt for pt in PARTNERS if pt['id'] == 'trainer'][0]
+    while time.time() < deadline and not stopped():
+        if not p.alive():
+            raise ConnectionError('closed')
+        st = hp(p)
+        T.kee_now(st)
+        if not next_lesson(sk, st, c) or st['pot'][0] < 1:
+            break
+        st = upkeep(p, st, c, HALL)
+        if st['gin'][0] >= 0.38 * st['gin'][1]:
+            idle = 0
+            lessons_here(p, sk, st, c, out, deadline)
+            continue
+        if T.practice_open(sk, st) and st['kee'][0] >= 60:
+            practice_burst(p, sk, st, c, out, floor=45, limit=8)
+        if not wait:
+            break
+        idle += 1
+        if idle > 12:
+            break                           # potential left, but no gin for a quarter hour
+        if spar_plan(liu, sk, st, c)[0] > 0:
+            if go_to(p, liu['room']):
+                spar(p, sk, st, c, time.time() + 240, pt=liu, until_gin=110)
+                go_to(p, HALL)
+        else:
+            time.sleep(30)
+    n = R['lessons'] - n0
+    mins = (time.time() - t0) / 60.0
+    sk = skills(p)
+    st = hp(p)
+    event('lesson', '%d lessons in %.1f min (pot %d left, gin %d) | sword %d F %d parry %d force %d fonxanforce %d' % (
+        n, mins, st['pot'][0], st['gin'][0], lv(sk, 'sword'), lv(sk, 'fonxansword'), lv(sk, 'parry'),
+        lv(sk, 'force'), lv(sk, 'fonxanforce')))
+    return n
+
+
+def spar_plan(pt, sk, st, c):
+    """(experience an hour, bouts at once) against one partner, or (0, 1) when its blows no
+    longer pay.  +1 experience for every blow turned aside (59 %) while his attack power is
+    above our dodge power; a bout lasts until one of his blows lands and then costs the
+    damage of that blow in kee; several bouts at once only shorten a bout (the same blows
+    before one lands, in less time), so they are taken when the clock and not the kee is
+    the limit."""
+    return _plan(pt, sk, st, c)[:2]
+
+
+def kee_limited(pt, sk, st, c):
+    """Whether the kee and not the clock limits the bouts against this partner (then more
+    inner strength - a faster heal_up - would make them pay more, see exercise_due)."""
+    rate, _k, clock, kee = _plan(pt, sk, st, c)
+    return rate > 0 and kee < clock
+
+
+def _plan(pt, sk, st, c):
+    """(experience an hour, bouts at once, what the clock allows, what the kee allows)."""
+    E = st['exp'][0]
+    ap, md, pp = powers(sk, E)
+    if md >= pt['A']:
+        return 0.0, 1, 0.0, 0.0
+    D = defence(pt['A'], md, pp, bare=True)
+    r = (pt['cor'] or 20) / 66.0                      # his blows a second (cor over 3 * our cps)
+    per_bout = D / (1 - D) * 0.59
+    dmg = max(1.0, 0.75 * pt['bonus'] * dmg_mult(E, pt['exp']))
+    # heal_up (feature/damage.c), every 5..15 heartbeats: kee += con/3 + inner strength/10, inner
+    # strength += base force/2 (con is 17 for this body); `exert recover`: 20 of it for
+    # (base force/2 + art)/3 + 10 kee
+    heal = (lv(sk, 'force') // 2 + lv(sk, 'fonxanforce')) // 3 + 10
+    regen = (5 + 3) / 10.5 + ((lv(sk, 'force') / 2.0) / 10.5) * (heal / 20.0 if c['recover'] else 0.0)
+    best = (0.0, 1, 0.0, 0.0)
+    for k in (1, 2, 3, 4):                              # four is the game's MAX_OPPONENT
+        if k > pt['copies']:
+            break
+        bout = 1.0 / max(k * r * (1 - D), 0.01) + 1.2 + 0.4 * k   # the bout, its restart and the reading
+        clock = 3600.0 / bout                           # bouts an hour if the kee never ran short
+        kee = regen * 3600.0 / max(0.01, (1 - D) * dmg) # only a lost bout costs its blow: (1 - D) of them
+        rate = min(clock, kee) * per_bout
+        if rate > best[0] + 1.0:
+            best = (rate, k, clock * per_bout, kee * per_bout)
+    return best
+
+
+def pick_partner(p, sk, st, c, here=None, budget=None):
+    """The partner whose bouts pay most just now; with a clock running (`budget` seconds)
+    only rooms that are close enough for the walk there and back to cost less than a third
+    of it, and the walk is taken off the rate."""
+    best = None
+    for pt in PARTNERS:
+        if pt['room'] in R['bad_rooms']:
+            continue
+        rate = spar_plan(pt, sk, st, c)[0]
+        if rate <= 0:
+            continue
+        if budget and here:
+            steps = route(p, here, pt['room'])
+            if not steps:
+                continue
+            walk = 2 * (STEP * len(steps) + 4)
+            if walk > 0.35 * budget:
+                continue
+            rate *= 1.0 - walk / budget
+        elif pt['room'] == here:
+            rate *= 1.25
+        if best is None or rate > best[0]:
+            best = (rate, pt)
+    return best[1] if best else None
+
+
+def spar(p, sk, st, c, deadline, pt=None, until_gin=None):
+    """Bouts against the copies of one bare-handed partner, the dagger in hand, until
+    `deadline`.  Every line the game sends is read here, whoever sent the last command: a
+    bout that ends inside its own command's answer is seen as well.
+    The kee is not read after every bout (a reading, a pause and the next command cost as
+    much as the bout itself): a lost bout costs one of his blows in the track, the status
+    line the game prints after every blow that lands pins the track to its band
+    (kee_band), and `hp` corrects it every twelve seconds.
+    Returns why it ended: 'time', 'stop', 'pot' (unspent potential at its cap), 'gin' (a
+    visit to the teacher is due), 'lost', 'none'."""
+    if pt is None:
+        pt = pick_partner(p, sk, st, c, here=p.room(), budget=deadline - time.time())
+    if pt is None:
+        return 'none'
+    room, tid, name, copies = pt['room'], pt['id'], pt['name'], pt['copies']
+    if p.room() != room:
+        if not go_to(p, room):
+            R['bad_rooms'].append(room)
+            return 'lost'
+    if not T.dagger_carried(p) and not T.ensure_dagger(p):
+        return 'lost'
+    # spare kee first: the sword art towards its base skill (it wields the sword for a moment)
+    if c['practice'] and T.practice_open(sk, st) and st['kee'][0] >= 0.85 * st['kee'][1]:
+        practice_burst(p, sk, st, c, None, floor=0.70 * st['kee'][1], limit=10)
+    T.shield_stance(p, sk)
+    T.kee_now(st)
+    eff = st['kee'][1]
+    hit = pt['bonus']                             # the most one of his blows takes (12 .. 24 seen)
+    heal = (lv(sk, 'force') // 2 + lv(sk, 'fonxanforce')) // 3 + 10     # d/force/recover.c
+    k = 1
+    exp0, t0 = st['exp'][0], time.time()
+    bouts = lost = refused = 0
+    active, t_bout, t_next, t_maint, t_sk = [], 0.0, time.time() + 1.0, 0.0, 0.0
+    rest, rot, down, t_poll = {}, 0, False, 0.0
+    fought = 0.0                                  # seconds a bout was running (the measure of the overhead)
+    t_act = None
+    ends_top = ends_ans = 0                       # bouts ended: seen by the loop / inside a command's answer
+    fest0, t_f = st.get('force', (0, 0))[0], time.time()      # inner strength since the last reading
+    fmax = st.get('force', (0, 0))[1]
+    frate = lv(sk, 'force') / 2.0 / 10.5         # heal_up: base force/2 a tick, a tick 10.5 s
+    result = 'time'
+
+    def regain():
+        """`exert recover` between two bouts: 20 inner strength for `heal` kee.  In a fight
+        it makes busy for a heartbeat (recover.c) and a busy defender's powers count a
+        third (do_attack) - so never while a bout runs."""
+        nonlocal fest0, t_f
+        if not c['recover'] or T.kee_now() >= eff - 5:
+            return False
+        fest = min(fmax, fest0 + frate * (time.time() - t_f))
+        if fest < 20:
+            return False
+        t_f = time.time()
+        fest0 = fest - 20
+        if '脸色看起来好多了' not in ask(p, 'exert recover', 0.1, 0.5):
+            fest0 = 0                              # less than the track thought: read it again later
+            return False
+        T.kee_spend(-heal)
+        return True
+
+    def note(w, lines):
+        """One event of the log applied to the bookkeeping; True when the bout is over."""
+        nonlocal active, down, lost, t_maint, fought, t_act, ends_top, ends_ans
+        if w and active and t_act is not None:       # only an event ends the measured bout
+            fought += time.time() - t_act
+            t_act = None
+        if w == 'down':
+            down = True
+            active = []
+            log('spar: knocked out by %s' % name)
+            return True
+        if w == 'fled':
+            log('spar: fled (kee %.0f, gin %d)' % (T.kee_now(), st['gin'][0]))
+            active = []
+            t_maint = 0.0                         # back into the room at once
+            return True
+        if w and w[0] == 'end':
+            if not w[1]:                          # a blow of his landed: the kee track knows it even
+                T.kee_spend(hit)                  # when the bout was not seen starting
+                band = kee_band(lines, eff)
+                if band:
+                    T.S['kee0'] = min(max(T.kee_now(), band[0]), band[1])
+                    T.S['kee_t'] = time.time()
+            if active:
+                lost += 0 if w[1] else 1
+                if len(active) > 1:
+                    p.cmd('surrender', 2.0)       # the others go on fighting; a bout is won as a whole
+                    p.c.consume()
+                active = []
+                return True
+        return False
+
+    while time.time() < deadline:
+        if stopped():
+            result = 'stop'
+            break
+        if not p.alive():
+            raise ConnectionError('closed')
+        lines = EV.drain(0.15, 0.6) if active else EV.drain(0.4, 2.0)
+        w = watch(lines)
+        if w and note(w, lines):
+            ends_top += 1
+            t_next = time.time() + 0.3
+        t = time.time()
+        if down:
+            if t >= t_poll:                       # unconscious: 30..100 heartbeats, then revive
+                t_poll = t + 5
+                st = hp(p)
+                if st['kee'][0] > 0:
+                    down = False
+                    T.kee_now(st)
+            time.sleep(4)
+            continue
+        if t - t_maint >= 12:
+            t_maint = t
+            st = hp(p)
+            T.kee_now(st)
+            eff = st['kee'][1]
+            fest0, t_f = st.get('force', (0, 0))[0], t
+            if st['pot'][0] >= 97:
+                result = 'pot'
+                break
+            if until_gin is not None and st['gin'][0] >= until_gin:
+                result = 'gin'
+                break
+            if until_gin is None and lesson_due(st, c, sk):
+                result = 'gin'                    # the walk to the teacher pays now
+                break
+            st = upkeep(p, st, c, room)
+            if p.room() != room:
+                log('spar: not in %s any more (%s) - back' % (room, p.room()))
+                if not go_to(p, room):
+                    result = 'lost'
+                    break
+                active = []
+            if t - t_sk >= 300:
+                t_sk = t
+                sk = skills(p)
+            status(p, 'spar %s x%d' % (name, copies), sk)
+            k = spar_plan(pt, sk, st, c)[1]
+        # one landed blow costs up to 30 kee and the body runs from a fight at 25 % of kee,
+        # gin or sen (env/wimpy: std/char.c heart_beat) - and the game pays no experience
+        # for a blow turned aside while the gin is low (do_attack): a bout starts only well
+        # above both
+        keep = c['spar_keep'] if k == 1 else max(c['spar_keep'], 0.70)
+        if len(active) < k and t >= t_next:
+            if T.kee_now() >= keep * eff and T.kee_now() - hit > 0.30 * eff \
+                    and st['gin'][0] >= 0.30 * st['gin'][1] and st['sen'][0] >= 0.5 * st['sen'][1]:
+                free = [i for i in range(1, copies + 1) if i not in active and rest.get(i, 0) < t]
+                if free:
+                    i = free[rot % len(free)]
+                    rot += 1
+                    r = ask(p, 'fight %s %d' % (tid, i), 0.25, 1.0)
+                    rl = r.split('\n')
+                    taken = any(x in r for x in ACCEPT)
+                    if taken:
+                        # taken - and perhaps already decided inside this very answer
+                        bouts += 1
+                        active.append(i)
+                        if len(active) == 1:
+                            t_bout, t_act = t, time.time()
+                    if note(watch(rl), rl):       # ended inside the answer (or the last one's end came late)
+                        ends_ans += 1
+                        t_next = t + 0.6
+                    elif not taken and '并不想' in r:
+                        rest[i] = t + 45                      # below 90 %: not before it has recovered
+                        refused += 1
+                        if len(free) == 1:
+                            t_next = t + 15
+                    elif not taken and '倚多为胜' in r:
+                        rest[i] = t + 3
+                    elif not taken and ('这里没有这个人' in r or '你想攻击谁' in r):
+                        log('spar: no %s in %s' % (tid, room))
+                        t_next = t + 30
+                    elif not taken:
+                        rest[i] = t + 8
+                        if '无法战斗' not in r:
+                            log('spar: fight -> %r' % r.strip()[-60:])
+                else:
+                    t_next = t + 10
+            elif not active:
+                regain()
+        elif not active:
+            regain()
+        elif active and t - t_bout > 150 * k + 30:
+            log('spar: no end of the bout for %d s - surrender' % (150 * k + 30))
+            p.cmd('surrender', 2.0)
+            p.c.consume()
+            active = []
+    mins = (time.time() - t0) / 60.0
+    st = hp(p)
+    T.kee_now(st)
+    gain = st['exp'][0] - exp0
+    R['spar_bouts'] += bouts
+    R['spar_lost'] += lost
+    if active:
+        p.cmd('surrender', 2.0)
+        p.c.consume()
+    event('spar', '%s: %d bouts, %d lost, %d refused, %+d exp in %.0f min (%.0f/h, %.1f s a bout, %.1f of it in the bout)' % (
+        name, bouts, lost, refused, gain, mins, gain * 60.0 / max(mins, 1.0),
+        mins * 60.0 / max(bouts, 1.0), fought / max(bouts, 1.0)))
+    if ends_ans or fought < 0.5 * mins * 60:
+        log('spar: ends seen by the loop %d, inside an answer %d; a bout ran %.1f s' % (
+            ends_top, ends_ans, fought / max(ends_top + ends_ans, 1.0)))
+    return result
+
+
+# ---- quests ------------------------------------------------------------------------------------------
+
+def quest_cmd(p):
+    """`quest` at 朱鸿雪's.  His own action hands out what is new (or expired); with an
+    unexpired quest it returns 0 and the user command of the same name tells the status.
+    Returns (name, limit seconds, fresh) / 'refused' / 'none'."""
+    t = ask(p, 'quest', 0.4, 2.5)
+    if '还不快滚' in t:
+        return 'refused'
+    m = re.search(r'替我杀了『(.+?)』', t)
+    fresh = m is not None
+    if m is None:
+        m = re.search(r'任务是杀『(.+?)』', t)
+    if m is None:
+        return 'none'
+    m2 = re.search(r'请在(.+?)内', t) if fresh else re.search(r'你还有(.+?)去完成', t)
+    limit = cn_time(m2.group(1)) if m2 else 120
+    if '真没用' in t:
+        log('quest: the old one had expired - kee halved, the tier back by one')
+    return m.group(1), limit, fresh
+
+
+def route(p, a, b_):
+    """The steps from a to b_ with the bandit hill 卧龙岗 passable: it is the only link
+    between the two towns (雪亭镇 with the school and the inn, 绮云镇 with 朱鸿雪), and its
+    bandits hold weapons no art of theirs is mapped on - they never strike (go_to does
+    the same and walks it with `rushing` set)."""
+    H = b.HAZARD
+    b.HAZARD = H - {'卧龙岗'}
+    try:
+        return p.route(a, b_)
+    finally:
+        b.HAZARD = H
+
+
+def nearest(p, rooms):
+    """(steps, room) of the first reachable room of the list, or (None, None)."""
+    cur = p.room()
+    if cur is None:
+        return None, None
+    best = None
+    for room, _n in rooms:
+        if room in R['bad_rooms']:
+            continue
+        steps = route(p, cur, room)
+        if steps and (best is None or len(steps) < best[0]):
+            best = (len(steps), room)
+    return best if best else (None, None)
+
+
+def quest_verdict(name, sk, st, c, limit, steps):
+    """('kill', reason) or ('skip', reason) for a drawn target: the clock and the danger.
+    A bout with a kill opponent is only taken when the damage he is expected to do is a
+    small share of the kee and no single blow can reach half of it."""
+    tgt = QUESTS.get(name)
+    if tgt is None:
+        return 'skip', 'not in the table'
+    rooms, tid, kind, A, dmg, kee, dp, pp, wanders, wimpy = tgt
+    if name in R['wanted'] and R['wanted'][name] > time.time() and (kind != 'bare' or A >= 1000):
+        return 'skip', 'holds a grudge: he strikes on sight'     # a weak bare-handed one: the same fight
+    if wimpy >= 20:
+        return 'skip', 'runs at %d %% kee - not to be caught' % wimpy
+    if R['bel'] >= c['bel_cap']:
+        return 'skip', 'bellicosity %d: no more kills' % R['bel']
+    E = st['exp'][0]
+    ap, md, pp = powers(sk, E)
+    hit = ap / float(ap + dp)                      # his dodge, then his parry against our sword
+    if pp > 0:
+        hit *= ap / float(ap + pp)
+    seen = R['kills'].get(name)
+    if seen and seen[0] >= 2:
+        fight = seen[1] / seen[0] + 4               # measured: the fights of this run so far
+    else:
+        fight = kee / float(BLOW) / max(RATE * hit, 0.01) + 4
+    travel = STEP * steps + 12
+    need = 2 * travel + fight + 20 + (25 if wanders else 0) + (70 if wimpy else 0)
+    if need > limit:
+        return 'skip', '%d s needed, %d s allowed' % (need, limit)
+    eff = st['kee'][1]
+    if kind == 'void':
+        return 'kill', 'never strikes'
+    D = defence(A, md, pp, bare=(kind == 'bare'))
+    taken = 20.5 / 66.0 * fight * (1 - D) * dmg
+    if st['kee'][3] < 92:                    # hp prints effective / max kee in percent
+        return 'skip', 'wounded (kee %d %%)' % st['kee'][3]
+    if dmg * 1.6 > 0.45 * st['kee'][0] or taken > max(15.0, 0.12 * st['kee'][0]) or D < 0.80:
+        return 'skip', 'defence %.2f, about %.0f damage expected' % (D, taken)
+    return 'kill', 'defence %.2f, about %.0f damage expected' % (D, taken)
+
+
+def chase(p, name, tid, deadline):
+    """The target ran (NPCs with env/wimpy flee at every heartbeat while their kee is at or
+    below the mark: std/char.c heart_beat).  He stops once the kee is above it again, and
+    then one blow takes him below zero: an opponent who is out cold is hit every heartbeat
+    for certain and cannot run (fight: !living(victim)).  So: give him ten heartbeats, then
+    look for him where he went - the neighbouring rooms, two steps out - and begin again."""
+    time.sleep(10)
+    start = p.room()
+    if start is None:
+        return False
+    seen, rooms = [start], []
+    for near in p.world.get(start, {}).values():
+        if near not in seen and near not in b.HAZARD and near not in R['bad_rooms']:
+            seen.append(near)
+            rooms.append(near)
+    for near in list(rooms):
+        for far in p.world.get(near, {}).values():
+            if far not in seen and far not in b.HAZARD and far not in R['bad_rooms']:
+                seen.append(far)
+                rooms.append(far)
+    here = re.compile(re.escape(name) + r'\(')
+    for room in rooms[:14]:
+        if time.time() > deadline - STEP * steps_back(p, room) - 40 or stopped():
+            return False
+        if not go_to(p, room):
+            R['bad_rooms'].append(room)
+            continue
+        if here.search(ask(p, 'look', 0.3, 2.0)):
+            r = ask(p, 'kill %s' % tid, 0.3, 2.0)
+            if '这里没有这个人' not in r and '看清楚' not in r:
+                log('quest: %s found again in %s' % (name, room))
+                return True
+    return False
+
+
+def steps_back(p, room):
+    r = route(p, room, ZHU)
+    return len(r) if r else 40
+
+
+def kill_target(p, sk, st, c, name, deadline, steps):
+    """The kill fight with the sword in hand.  'done', 'gone' (not there), 'late' (the clock
+    ran out), 'hurt' / 'stuck' (given up: he holds a grudge now), 'lost' (no route).
+    `deadline` is the moment by which we must be back under way (the quest's task_time)."""
+    rooms, tid = QUESTS[name][0], QUESTS[name][1]
+    room = nearest(p, rooms)[1]
+    if room is None:
+        R['bad_rooms'].append(rooms[0][0])
+        return 'lost'
+    prev = p.room()
+    if not go_to(p, room):
+        R['bad_rooms'].append(room)
+        return 'lost'
+    here = re.compile(re.escape(name) + r'\(')       # the listing names a present NPC as 名字(Id)
+    t = ask(p, 'look', 0.3, 2.0)
+    t_find = time.time()
+    while not here.search(t) and time.time() - t_find < 30 and time.time() < deadline - STEP * steps - 45:
+        time.sleep(6)                               # the wanderers (旅客, 樵夫…) come home again
+        t = ask(p, 'look', 0.3, 2.0)
+    if not here.search(t):
+        log('quest: %s not in %s (%r)' % (name, room, t.strip()[:80]))
+        return 'gone'
+    if not T.sword_stance(p, sk, force=True):
+        return 'lost'
+    T.kee_now(st)
+    eff = st['kee'][1]
+    was_rushing = p.rushing
+    p.rushing = room in b.HAZARD or was_rushing    # 卧龙岗: its bandits "attack" on sight
+    try:
+        r = ask(p, 'kill %s' % tid, 0.3, 2.0)
+        if '这里没有这个人' in r or '看清楚' in r:
+            return 'gone'
+        t_fight = t_hp = t_poll = time.time()
+        result = None
+        while result is None:
+            if not p.alive():
+                raise ConnectionError('closed')
+            if stopped():
+                break
+            lines = EV.drain(0.2, 0.5)
+            w = watch(lines)
+            if w == 'won':
+                result = 'done'
+            elif w == 'down' or w == 'fled':
+                log('quest: %s while fighting %s' % (w, name))
+                result = 'hurt'
+            elif any(name in s and '落荒而逃' in s for s in lines):
+                log('quest: %s runs - ten heartbeats, then after him' % name)
+                if not chase(p, name, tid, deadline):
+                    log('quest: %s got away' % name)
+                    result = 'gone'
+                else:
+                    st = hp(p)
+                    T.kee_now(st)
+                    t_fight = t_poll = time.time()
+            if result is not None:
+                break
+            t_now = time.time()
+            if t_now - t_hp >= 4:
+                t_hp = t_now
+                st = hp(p)
+                T.kee_now(st)
+                if st['kee'][0] < 0.45 * eff:
+                    log('quest: kee %d - leaving %s' % (st['kee'][0], name))
+                    break
+                if st['food'][0] < 1:
+                    T.eat_food(p, st)
+            if t_now - t_poll >= 30:
+                t_poll = t_now                     # the reward may have come without the words
+                if '没有任何任务' in ask(p, 'quest', 0.2, 1.0):
+                    result = 'done'
+                    break
+            if t_now > t_fight + 240 or t_now > deadline - STEP * steps - 8:
+                log('quest: %s not finished in time' % name)
+                break
+        if result is None:
+            if go_to(p, prev):                      # walking out ends the fight (go.c: remove_all_enemy)
+                st = hp(p)
+                T.kee_now(st)
+            R['wanted'][name] = time.time() + 3600
+            return 'stuck' if st['kee'][0] >= 0.45 * eff else 'hurt'
+        if result == 'done':
+            time.sleep(1.0)
+            for what in ('coin', 'silver', 'gold'):
+                ask(p, 'get %s from corpse' % what, 0.15, 0.8)
+            R['bel'] += 1
+            k = R['kills'].setdefault(name, [0, 0.0])
+            k[0] += 1
+            k[1] += time.time() - t_fight
+        return result
+    finally:
+        p.rushing = was_rushing
+
+
+def wait_out(p, sk, st, c, until):
+    """An unexpired quest that is not worth its risk cannot be dropped: its clock is waited
+    out where the waiting pays (bouts), with practice when no partner pays any more.  The
+    expiry halves the kee (god.c), so the last half minute is spent filling it up instead
+    of fighting it down: the loss is then 80 kee, not the bout's worth on top of it."""
+    back = 12                            # the walk back to 朱鸿雪 is made by the next cycle
+    if SESSION_END:
+        until = min(until, SESSION_END)  # the session ends: the quest may expire while we walk off
+    calm = until - back - 25             # from here on no bout starts any more
+    if calm - time.time() < 25:          # nearly over: just let it expire where we stand
+        time.sleep(max(1.0, min(25.0, until + 3 - time.time())))
+        return 'time'
+    while time.time() < calm and not stopped():
+        r = spar(p, sk, st, c, min(calm, time.time() + 900))
+        st = hp(p)
+        if r in ('stop', 'pot', 'gin'):
+            return r
+        if r == 'none' and T.practice_open(sk, st):
+            practice_burst(p, sk, st, c, None, floor=40, limit=30)
+            continue
+        if r in ('lost', 'none'):
+            time.sleep(45)               # nothing pays here: let the clock run
+        st = upkeep(p, st, c, p.room())
+    while time.time() < until - back and not stopped():
+        if not recover(p, st, c):        # inner strength into kee, for the halving
+            time.sleep(6)
+        st = hp(p)
+        T.kee_now(st)
+    return 'time'
+
+
+def quest_cycle(p, sk, st, c, out):
+    """One quest: take it at 朱鸿雪's, do what it is worth, and be back for the next.
+    Returns 'done' / 'skipped' / 'failed' / 'pot' / 'stop' / 'none'."""
+    if p.room() != ZHU and not go_to(p, ZHU):
+        R['bad_rooms'].append(p.room() or '?')
+        return 'none'
+    st = hp(p)
+    T.kee_now(st)
+    q = quest_cmd(p)
+    if q in ('refused', 'none'):
+        R['noanswer'] = R.get('noanswer', 0) + 1
+        log('quest: %r (%s) #%d' % (q, p.room(), R['noanswer']))
+        if R['noanswer'] >= 5:
+            R['noanswer'] = 0
+            raise RuntimeError('朱鸿雪 does not answer `quest` five times (%s)' % p.room())
+        time.sleep(30)
+        return 'none'
+    R['noanswer'] = 0
+    name, limit, fresh = q
+    st = hp(p)                                  # an expired quest halved the kee inside that answer
+    T.kee_now(st)
+    t_end = time.time() + limit
+    steps, room = nearest(p, QUESTS[name][0] if name in QUESTS else ((ZHU, 1),))
+    verdict, why = quest_verdict(name, sk, st, c, limit, steps or 99)
+    if verdict == 'skip':
+        R['quest_skip'] += 1
+        log('quest: %s skipped (%s) - %d s' % (name, why, limit))
+        save_state()
+        r = wait_out(p, sk, st, c, t_end + 3)
+        if r in ('stop', 'pot', 'gin'):
+            return r
+        return 'skipped'
+    t_wait = time.time() + 90
+    while (st['kee'][3] < 95 or st['kee'][0] < 0.9 * st['kee'][1] or st['gin'][0] < 0.32 * st['gin'][1]) \
+            and time.time() < t_wait and not stopped():      # the body flees below 25 % of either
+        if not recover(p, st, c):
+            time.sleep(8)
+        st = hp(p)
+        T.kee_now(st)
+    log('quest: %s - kill (%s), %d steps, %d s' % (name, why, steps, limit))
+    save_state()
+    r = kill_target(p, sk, st, c, name, t_end - 3, steps or 0)
+    if r == 'done':
+        R['quest_done'] += 1
+        event('quest', '%s killed (%s; %d done, %d skipped, %d failed; bellicosity %d)' % (
+            name, why, R['quest_done'], R['quest_skip'], R['quest_fail'], R['bel']))
+        save_state()
+        return 'done'
+    R['quest_fail'] += 1
+    event('quest', '%s not killed: %s' % (name, r))
+    save_state()
+    st = hp(p)
+    T.kee_now(st)
+    if r == 'lost':
+        return 'failed'
+    r = wait_out(p, sk, st, c, t_end + 3)
+    return r if r in ('stop', 'pot', 'gin') else 'failed'
+
+
+# ---- gear and the end of a session -------------------------------------------------------------------
+
+def carried(p):
+    """The inventory listing, ANSI-free; refreshes the bookkeeping of the reused modules."""
+    t = p.cmd0('i', 2.0)
+    p.c.consume()
+    t = ANSI.sub('', t)
+    p.inventory = [l.strip() for l in t.splitlines() if l.strip() and l.strip() != '>']
+    return t
+
+
+def gear_up(p, c):
+    """Everything the loop assumes is carried: the bamboo sword, the dagger, the water bag,
+    buns.  A logout drops what we carry (cmds/usr/quit.c), so the first place to look is the
+    floor of the room a session starts in - 淳风武馆大厅, where every session also ends."""
+    t = ask(p, 'look', 0.3, 2.0)
+    for cmd, key in (('get sword', '竹剑'), ('get dagger', '匕首'), ('get wineskin', '酒袋'),
+                     ('get dumpling', '包子')):
+        for _ in range(min(6, t.count(key))):
+            ask(p, cmd, 0.15, 0.8)
+    have = carried(p)
+    dagger = 'Dagger' in have
+    skins, swords, dumps = (sum(key in l for l in have.split('\n')) for key in ('Wineskin', 'Bamboo sword', 'Dumpling'))
+    if not swords and not tx_boot.fetch_bamboo(p):
+        log('gear: no sword to be found')
+    need = (0 if dagger else 50) + (0 if skins else 20) + 15 * max(0, c['food_keep'] - dumps)
+    fresh = not skins                     # a bag from the shop holds wine: water has to be fetched
+    if need > 0 and go_to(p, INN):
+        for _ in range(3):
+            if tx_boot.coins(p) >= need:
+                break
+            ask(p, 'get all', 0.4, 2.0)                # the inn keeps coins on its floor
+        if not dagger:
+            ask(p, 'buy dagger from waiter', 0.3, 1.5)
+        if not skins:
+            ask(p, 'buy wineskin from waiter', 0.3, 1.5)
+        have = carried(p)
+        for _ in range(max(0, c['food_keep'] - sum('Dumpling' in l for l in have.split('\n')))):
+            if '买下' not in ask(p, 'buy dumpling from waiter', 0.3, 1.5):
+                break
+    have = carried(p)
+    log('gear: %s' % [l for l in have.split('\n') if l.strip() and l.strip() != '>'])
+    # only a new bag holds wine: plain water is fetched before the first drink (the nearest
+    # well is 乔阴县's 南门广场, 24 rooms from the hall, 20 from the coffin shop)
+    if fresh and 'Wineskin' in have and go_to(p, '南门广场'):
+        ask(p, 'fill wineskin', 0.4, 2.0)
+    return True
+
+
+def end_session(p, out):
+    """Save and quit in 淳风武馆大厅: a fresh login starts there, so the gear lies at our
+    feet next time (gear_up), and the fresh login also brings max_kee and max_gin up to
+    the age (CHAR_D->setup_char)."""
+    try:
+        p.cmd('surrender', 2.0)
+        p.c.consume()
+        try:
+            go_to(p, HALL)
+        except Exception as e:
+            log('end_session: cannot walk to %s (%r)' % (HALL, e))
+        room = p.room()
+        try:
+            T.sync(p)
+        except Exception as e:
+            log('end_session: hp unreadable (%r)' % (e,))
+        snapshot(p.c, 'R%s' % p.st.get('exp', '?'), '训练暂停（在%s）：经验 %s' % (room, p.st.get('exp', '?')),
+                 extra_cmds=('i', 'enable', 'skills'), phase='train')
+        if room and room != HALL:
+            with open(tx_boot.GEAR_FILE, 'a', encoding='utf-8') as fh:
+                fh.write(room + '\n')
+        p.cmd('quit', 3.0)
+        time.sleep(1.5)
+        log('saved and quit (%s)' % room)
+    except Exception as e:
+        log('end_session: %r' % e)
+    p.c.close()
+
+
+def status(p, note, sk=None):
+    try:
+        T.status(p, note, sk or skills(p))
+    except Exception as e:
+        log('status: %r' % e)
+
+
+# ---- the main loop ------------------------------------------------------------------------------------
+
+def after_death(p, out):
+    """What death leaves: the ghost is led back by 白无常 within half a minute (d/death),
+    the mappings are gone, exp -10 %, each skill a level.  Recorded, then on."""
+    R['deaths'] += 1
+    event('death', '顾星尘 died')
+    for _ in range(30):
+        time.sleep(5)
+        st = hp(p)
+        if st['kee'][0] > 2:
+            break
+    try:
+        snapshot(p.c, 'R-death%d' % R['deaths'], '死亡：经验 %s' % st.get('exp', '?'), phase='train')
+    except Exception as e:
+        log('after_death: snapshot %r' % (e,))
+    T.S['stance'] = T.S['sword_mapped'] = T.S['parry_mapped'] = T.S['fist_mapped'] = None
+    read_force_map(p)
+    go_to(p, HALL)
+    save_state()
+
+
+# ---- the duel: when to go, and what prepares it -----------------------------------------------------
+
+_VERDICT = {}                # what the model says, by the numbers it was computed from
+
+
+def duel_figure(sk, st, c):
+    """The numbers the model reads, as they are now: experience, 剑法, 封山剑法, 招架, 轻功,
+    bellicosity (what fight() counts: courage + bellicosity / 50), the effective kee we bring
+    (the maximum: a bout is only started whole), our armor, our inner strength."""
+    return (st['exp'][0], lv(sk, 'sword'), lv(sk, 'fonxansword'), lv(sk, 'parry'), lv(sk, 'dodge'),
+            min(R['bel'], c['bel_cap']), st['kee'][1], c['duel_armor'], st['force'][1])
+
+
+def duel_verdict(sk, st, c):
+    """tx_duel.verdict for the figures of now: win, dead, first (wins among the decided bouts)
+    and window (surrendered) of one bout - computed once for every set of figures."""
+    import tx_duel
+    fig = duel_figure(sk, st, c)
+    key = fig + (c['duel_his_force'],)
+    if key not in _VERDICT:
+        _VERDICT[key] = tx_duel.verdict(fig[0], fig[1], fig[2], fig[3], dodge=fig[4], bel=fig[5], eff_kee=fig[6],
+                                        armor=fig[7], force=fig[8], his_force=c['duel_his_force'])
+    return _VERDICT[key]
+
+
+def duel_model_line(sk, st, c):
+    v = duel_verdict(sk, st, c)
+    fig = duel_figure(sk, st, c)
+    return ('model (tx_duel.py, his inner strength %d): exp %d, 剑法 %d, 封山剑法 %d, 招架 %d, 有效气上限 %d, 内力上限 %d'
+            ' -> 胜 %.3f 一场, 死 %.3f 一场, 分出胜负的场次中我方 %.3f' % (
+                c['duel_his_force'], fig[0], fig[1], fig[2], fig[3], fig[6], fig[8], v['win'], v['dead'], v['first']))
+
+
+def duel_ready(st, sk, c):
+    """Whether tx_duel.visit is run now: switched on in the configuration (duel_enable) and
+    the model of the bout says so.  The gate opens when at least duel_first_min of the
+    decided bouts would be ours and at most duel_dead_max of all bouts deadly (tx_duel.py;
+    his inner strength as configured, the middle of what he may carry).  A run that has come
+    to a standstill - no experience, no skill, no effective kee gained for duel_patience_h
+    hours - is let in at duel_first_floor, so that it still comes to an end; anything below
+    that is not fought."""
+    if not c['duel_enable'] or time.time() < R.get('duel_after', 0) or not T.sword_mode(sk):
+        return False
+    if st['exp'][0] < c['duel_exp_min']:
+        note_progress(duel_figure(sk, st, c))       # the book-keeping goes on, the gate does not open
+        return False
+    fig = note_progress(duel_figure(sk, st, c))
+    v = duel_verdict(sk, st, c)
+    if v['first'] >= c['duel_first_min'] and v['dead'] <= c['duel_dead_max']:
+        if not R.get('duel_open'):
+            R['duel_open'] = time.time()
+            event('duel', 'the gate opens: %s' % duel_model_line(sk, st, c))
+        return True
+    R['duel_open'] = 0
+    idle = time.time() - R.get('duel_progress_t', time.time())
+    if idle > c['duel_patience_h'] * 3600 and v['first'] >= c['duel_first_floor'] \
+            and v['dead'] <= 1.5 * c['duel_dead_max']:
+        if not R.get('duel_open'):
+            R['duel_open'] = time.time()
+            event('duel', 'nothing gained for %.1f h: the gate opens on the floor - %s' % (idle / 3600.0, duel_model_line(sk, st, c)))
+        return True
+    return False
+
+
+def note_progress(fig):
+    """Remembers when one of the duel's figures last grew (experience, the three skills, the
+    effective kee): a standstill is measured from then.  Returns the figures."""
+    now_ = list(fig[:4]) + [fig[6]]
+    if now_ != R.get('duel_fig'):
+        R['duel_fig'] = now_
+        best = R.get('duel_best') or [0] * 5
+        if any(a > b for a, b in zip(now_, best)):
+            R['duel_best'] = [max(a, b) for a, b in zip(now_, best)]
+            R['duel_progress_t'] = time.time()
+        save_state()
+    if not R.get('duel_progress_t'):
+        R['duel_progress_t'] = time.time()           # the first look: the clock starts here
+    return fig
+
+
+def exercise_cap(sk):
+    """The inner strength's maximum that exercise.c lets the body reach: (raw 基本内功 +
+    effective 内功 / 5) x 10, the effective skill being half the base plus the mapped art."""
+    return (lv(sk, 'force') + (lv(sk, 'force') // 2 + lv(sk, 'fonxanforce')) // 5) * 10
+
+
+def exercise_due(st, sk, c):
+    """Whether the time goes into the inner strength now rather than into quests and bouts.
+    A quarter of the inner strength's maximum is added to the maximum kee (race/human.c), and
+    the kee decides whether a blow of his kills (tx_duel.py).  heal_up also gives con/3 plus a
+    tenth of the inner strength back a tick, so every point of the maximum is 38 more kee an
+    hour.  A point costs 8.1 x (maximum + 1) kee (exercise.c: kee x (20 + 17) / 300 becomes
+    strength; the maximum grows when the strength is above twice it).  So the kee is spent on
+    it only where it pays: all the time from exercise_exp_min on (where the bouts pay little
+    anyway); before that a share of the time (exercise_share: a block, then thrice that of
+    bouts) while the maximum is below exercise_early_goal AND the kee, not the clock, limits
+    the best partner's bouts (kee_limited); after six hours in which nothing grew at all;
+    never while the duel's gate is open or the maximum is at its cap."""
+    cap, E = exercise_cap(sk), st['exp'][0]
+    if st['force'][1] >= cap or duel_ready(st, sk, c):
+        return False
+    if E >= c['exercise_exp_min']:
+        return True
+    if st['force'][1] >= c['exercise_early_goal']:
+        return False
+    if time.time() - R.get('duel_progress_t', time.time()) >= 6 * 3600:
+        return True                           # nothing grows any more: at least the kee can
+    paying = [pt for pt in PARTNERS if pt['room'] not in R['bad_rooms'] and spar_plan(pt, sk, st, c)[0] > 0]
+    if not paying or not kee_limited(max(paying, key=lambda pt: spar_plan(pt, sk, st, c)[0]), sk, st, c):
+        return False                          # the clock limits the best partner's bouts: strength would not pay
+    since = time.time() - R.get('exercise_end', 0)
+    return since >= (1.0 / c['exercise_share'] - 1.0) * c['exercise_minutes'] * 60
+
+
+def exercise_visit(p, sk, st, c, out):
+    """`exercise` in 淳风武馆大厅 until the inner strength's maximum is what exercise.c
+    allows or the block is over.  One exercise turns kee into inner strength (kee x (基本内功
+    + con) / 300); whenever the strength is above twice its maximum, the maximum grows by
+    one and the strength is set to it (cmds/std/exercise.c).  It needs 70 % sen and gin, a
+    mapped inner art and no fight.  Returns the points the maximum gained."""
+    if p.room() != HALL and not go_to(p, HALL):
+        return 0
+    if not T.sword_stance(p, sk, force=True):       # 封山内功 mapped: what exercise asks for
+        return 0
+    t_end = time.time() + c['exercise_minutes'] * 60
+    if SESSION_END:
+        t_end = min(t_end, SESSION_END - 120)
+    t0, f0, gained, n = time.time(), st['force'][1], 0, 0
+    while time.time() < t_end and not stopped():
+        if not p.alive():
+            raise ConnectionError('closed')
+        st = hp(p)
+        T.kee_now(st)
+        if st['force'][1] >= exercise_cap(sk):
+            break
+        st = upkeep(p, st, c, HALL)
+        spare = T.kee_now() - max(45, 0.40 * (st['kee'][1] or 1))
+        if spare < 60 or st['sen'][2] < 75 or st['gin'][2] < 75:
+            time.sleep(8)                             # the kee, sen or gin comes back by itself
+            continue
+        k = int(min(spare, 250))
+        t = ask(p, 'exercise %d' % k, 0.4, 3.0)
+        if '坐下来' not in t:                         # only a done exercise begins with 你坐下来运气用功
+            log('exercise -> %r' % t.strip()[-80:])
+            if '必须先用' in t and not T.map_force(p, sk, T.default_art(sk)):
+                break
+            time.sleep(5)
+            continue
+        T.kee_spend(k)
+        n += 1
+        if '内力增强了' in t:
+            gained += 1
+        if n % 20 == 1:
+            out.extend(['', '> exercise %d' % k, t.strip()])
+        if '功力提升' in t:                           # 没有功力提升的迹象: the maximum is at its cap
+            break
+    st = hp(p)
+    T.kee_now(st)
+    R['exercise_end'] = time.time()
+    save_state()
+    event('exercise', '%d exercises in %.1f min: inner strength %d -> %d (cap %d), kee %d/%d, exp %d' % (
+        n, (time.time() - t0) / 60.0, f0, st['force'][1], exercise_cap(sk), st['kee'][0], st['kee'][1], st['exp'][0]))
+    return gained
+
+
+def duel(p, sk, st, c, out):
+    """One visit to the hall.  'win' ends the training (the STOP file says won); a death is
+    recorded and followed by hours of training before the next visit."""
+    import tx_duel
+    r = tx_duel.visit(p, sk, st, c, out)
+    if r == 'died':
+        R['duel_deaths'] = R.get('duel_deaths', 0) + 1
+        R['duel_after'] = time.time() + c['duel_pause_hours'] * 3600
+        R['duel_open'] = 0
+        R['duel_best'] = []                          # what death left: growing back is progress again
+        R['duel_fig'] = []
+        R['duel_progress_t'] = time.time()
+        save_state()
+    return r
+
+
+def main():
+    global EV, SESSION_END
+    sys.stdout.reconfigure(encoding='utf-8', errors='replace')
+    test = None
+    args = [a for a in sys.argv[1:]]
+    if args and args[0] == '--test':
+        test = args[1]
+        args = args[2:]
+    minutes = float(args[0]) if args else 0
+    tx_boot.overrides()
+    bot.Player.cmd0 = cmd0                     # the robot check of the game, kept in one place
+    T.load_state()
+    load_state()
+    T.lesson_plan = next_lesson                     # the plan of this file, inside tx_sched's loop
+    for k in ('stance', 'sword_mapped', 'parry_mapped', 'fist_mapped', 'force_map'):
+        T.S[k] = None                               # a new body: nothing of the stance memory holds
+    p = Player2()
+    p.pt, p.plan = None, None
+    p.session_log = os.path.join(MYLOG, time.strftime('session-%Y%m%d-%H%M%S.raw.log'))
+    p.c = connect(logfile=p.session_log)
+    EV = Events(p.c)
+    out = ['记录 R：训练阶段（任务、比试、学艺、练剑）', '记录时间（本机时钟）：%s' % now(),
+           '角色：%s。以下是游戏指令和游戏的回答（节选）。' % CNAME]
+    t0 = time.time()
+    code = 0
+    try:
+        p.cmd('set wimpy %d' % cfg()['wimpy'], 2.0)
+        log('--- session start (test %s, %.0f min): exp by save %s' % (
+            test, minutes, txlib.save_fields().get('combat_exp')))
+        gear_up(p, cfg())
+        read_force_map(p)
+        st = T.sync(p)
+        sk = skills(p)
+        bel, age, kills = read_score(p)
+        log('start: exp %d pot %d kee %d/%d gin %d/%d sword %d F %d parry %d | powers %s | %s, bellicosity %d, %d kills' % (
+            st['exp'][0], st['pot'][0], st['kee'][0], st['kee'][1], st['gin'][0], st['gin'][1],
+            lv(sk, 'sword'), lv(sk, 'fonxansword'), lv(sk, 'parry'), powers(sk, st['exp'][0]), age, bel, kills))
+        if test != 'gear':
+            try:                                     # what the model says of this, once a session
+                log(duel_model_line(sk, st, cfg()))
+            except Exception as e:
+                log('model: %r' % (e,))
+        if test == 'gear':
+            return 0
+        if test == 'spar':
+            spar(p, sk, st, cfg(), time.time() + minutes * 60, pt=PARTNERS[0], until_gin=999)
+            return 0
+        if test == 'lesson':
+            lesson_visit(p, sk, st, cfg(), out)
+            return 0
+        if test == 'exercise':
+            SESSION_END = time.time() + minutes * 60 + 60
+            exercise_visit(p, sk, st, cfg(), out)
+            return 0
+        if test == 'duel':                           # the walk to the hall and back, no bout
+            import tx_duel
+            r = tx_duel.visit(p, sk, st, cfg(), out, dry=True)
+            log('duel test: %r (in %s)' % (r, p.room()))
+            return 0
+        if test == 'quest':
+            t_end = time.time() + minutes * 60
+            while time.time() < t_end and not stopped():
+                r = quest_cycle(p, sk, st, cfg(), out)
+                log('quest test: %r (%d exp, %d pot)' % (r, st['exp'][0], st['pot'][0]))
+                st = T.sync(p)
+                sk = skills(p)
+            return 0
+        c = cfg()
+        t_end = t0 + (minutes * 60 if minutes else c['session_hours'] * 3600)   # the argument is minutes
+        SESSION_END = t_end
+        while time.time() < t_end and not stopped():
+            c = cfg()
+            if not p.alive():
+                raise ConnectionError('closed')
+            st = T.sync(p)
+            sk = skills(p)
+            st = upkeep(p, st, c, p.room())
+            if duel_ready(st, sk, c) and duel(p, sk, st, c, out) == 'win':
+                break
+            elif lesson_due(st, c, sk):
+                lesson_visit(p, sk, st, c, out)
+                sk = skills(p)
+            elif exercise_due(st, sk, c):
+                exercise_visit(p, sk, st, c, out)
+                sk = skills(p)
+            else:
+                r = quest_cycle(p, sk, st, c, out)
+                if r == 'stop':
+                    break
+            status(p, 'loop', skills(p))
+            save_state()
+            txlib.save_game(p)
+    except Dead:
+        try:
+            after_death(p, out)
+        except Exception as e:
+            log('after death: %r' % (e,))
+            code = 2
+    except Danger as e:
+        log('DANGER: %s' % (e,))
+        code = 2
+    except Exception:
+        log('CRASH: ' + traceback.format_exc().replace('\n', ' | '))
+        code = 2
+    finally:
+        write_record('R-训练阶段.txt', out)
+        end_session(p, out)
+    return code
+
+
+if __name__ == '__main__':
+    sys.exit(main())

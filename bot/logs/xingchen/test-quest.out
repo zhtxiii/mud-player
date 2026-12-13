@@ -1,0 +1,12 @@
+15:01:53 --- session start (test quest, 12 min): exp by save 3020
+15:02:02 gear: ['你身上带著下列这些东西(负重 4%)：', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  三文钱(Coin)']
+15:02:16 start: exp 3020 pot 52 kee 138/152 gin 140/140 sword 29 F 23 parry 15 | powers (19820, 3020, 12020)
+15:02:27 quest: the old one had expired - kee halved, the tier back by one
+15:02:27 quest: 樵夫 - kill (defence 1.00, about 0 damage expected), 16 steps, 500 s
+15:02:36 inner art mapped: fonxanforce (Ok)
+15:06:37 quest: 樵夫 not finished in time
+15:06:44 quest: 樵夫 not killed: stuck
+15:08:30 spar: 伙计: 20 bouts, 10 lost, 0 refused, +29 exp in 2 min (1015/h)
+15:08:30 quest test: 'stop' (3020 exp, 52 pot)
+15:08:43 snapshot R3049 训练暂停（在淳风武馆大厅）：经验 3049 exp=3049
+15:08:45 saved and quit (淳风武馆大厅)

@@ -1,0 +1,28 @@
+{
+  "vermin_exp_min": 0,
+  "lesson_pot": 85,
+  "lesson_lead": [
+    8,
+    4
+  ],
+  "practice_gap": 6,
+  "pot_exp_min": 190000,
+  "duel_exp_min": 230000,
+  "vermin_again": 3000,
+  "vermin_recheck": 1800,
+  "prey_minutes": 18,
+  "vermin": false,
+  "prey": true,
+  "prey_only": [
+    "小兵",
+    "渔夫",
+    "衙役"
+  ],
+  "bag": false,
+  "prey_k": {},
+  "prey_calib": {
+    "小兵": 0.67,
+    "渔夫": 0.75,
+    "衙役": 1.0
+  }
+}

@@ -1,0 +1,22 @@
+check-in after 55 minutes
+progress: (('F', '0'), ('base_force', '13'), ('exp', '1009'), ('farm', '74/86'), ('force', '57/37'), ('pot', '9'))
+ farm  (exp 993 pot 0 kee 14 force 37/29 sword 0 F 0 parry 14 base_force 12 cel 0 attack 993 | lesson ('force', 13) | farm 玄真 0.09)
+15:27:55 farm block in 石英岩石阶2 vs 玄真 (chance 0.09): 0 hits in 6 min, 9 kee turns; {'gin': (100, 100, 100), 'kee': (100, 104, 100), 'sen': (100, 100, 100), 'force': (31, 31, 0), 'water': (102, 400), 'food': (0, 400), 'pot': (1,), 'exp': (993,)}
+15:27:56 >> farm  (exp 993 pot 1 kee 100 force 31/31 sword 0 F 0 parry 14 base_force 12 cel 0 attack 993 | lesson ('force', 13) | farm 玄真 0.09)
+15:37:11 farm block in 石英岩石阶2 vs 玄真 (chance 0.09): 9 hits in 9 min, 26 kee turns; {'gin': (100, 100, 100), 'kee': (22, 104, 100), 'sen': (100, 100, 100), 'force': (41, 33, 0), 'water': (80, 400), 'food': (0, 400), 'pot': (11,), 'exp': (1002,)}
+15:37:19 snapshot F1002 训练暂停（在石英岩石阶2）：经验 1002 exp=1002
+15:37:21 saved and quit (石英岩石阶2)
+2026-11-27 15:37:21 supervisor: exit=0 after 3398 s
+2026-11-27 15:37:21 supervisor: STOP file present - not relaunching
+2026-11-27 15:37:21 supervisor: exit=stopped
+2026-11-27 15:37:23 supervisor: launch 1
+15:38:06 >> farm  (exp 1002 pot 11 kee 78 force 41/33 sword 0 F 0 parry 14 base_force 12 cel 0 attack 1002 | lesson ('force', 13) | farm 玄真 0.09)
+15:38:08 inner art mapped: fonxanforce (Ok)
+15:44:14 exercise -> '战斗中不能练内功，会走火入魔。\n> \n你挥拳攻击玄真的小腹！\n结果被他挡开了。\n玄真见你攻击失误，趁机发动攻击！\n玄真目'
+15:53:09 farm block in 石英岩石阶2 vs 玄真 (chance 0.09): 13 hits in 15 min, 26 kee turns; {'gin': (100, 100, 100), 'kee': (60, 108, 100), 'sen': (100, 100, 100), 'force': (36, 36, 0), 'water': (76, 400), 'food': (0, 400), 'pot': (19,), 'exp': (1009,)}
+15:53:11 >> base  (exp 1009 pot 19 kee 60 force 36/36 sword 0 F 0 parry 14 base_force 12 cel 0 attack 1009 | lesson ('force', 13) | farm 玄真 0.09)
+16:18:18 base block in 淳风武馆大厅: 1279 kee turns (exercise/practice), 80 lessons; {'gin': (10, 100, 100), 'kee': (108, 108, 100), 'sen': (100, 100, 100), 'force': (36, 36, 0), 'water': (85, 400), 'food': (0, 400), 'pot': (8,), 'exp': (1009,)}
+16:18:20 >> farm  (exp 1009 pot 8 kee 108 force 36/36 sword 0 F 0 parry 14 base_force 13 cel 0 attack 1009 | lesson ('sword', 1) | farm 玄真 0.09)
+16:24:30 farm block in 石英岩石阶2 vs 玄真 (chance 0.09): 0 hits in 6 min, 10 kee turns; {'gin': (100, 100, 100), 'kee': (90, 108, 100), 'sen': (100, 100, 100), 'force': (57, 37, 0), 'water': (80, 400), 'food': (0, 400), 'pot': (9,), 'exp': (1009,)}
+16:24:32 >> farm  (exp 1009 pot 9 kee 90 force 57/37 sword 0 F 0 parry 14 base_force 13 cel 0 attack 1009 | lesson ('sword', 1) | farm 玄真 0.09)
+

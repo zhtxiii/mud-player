@@ -1,0 +1,88 @@
+里程碑 D-win：切磋中一剑命中於兰天武，游戏判定我方获胜：经验 190772
+记录时间（本机时钟）：2026-12-13 15:18:50
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：顾星尘（id: xingchen）
+
+> uptime
+东方故事Ⅱ已经执行了七天十五分五十一秒
+
+> 
+> hp
+▼ 【 剑  士 】封山剑派第十四代弟子 顾星尘(Xingchen)
+ 精： 220/ 220 (100%)  灵力：   0/   0 (+0)
+ 气： 307/ 307 (100%)  内力：  73/ 350 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：  55/  340      潜能： 49
+ 饮水：  93/  340      经验： 190772
+> 
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 出类拔萃 58/1897
+□fonxanforce (fonxanforce)    - 驾轻就熟 40/0
+□fonxansword (fonxansword)    - 深不可测 123/0
+  force (force)                - 半生不熟 27/224
+□liuh-ken (liuh-ken)          - 初学乍练 9/0
+  parry (parry)                - 神乎其技 65/1894
+  spring-blade (spring-blade)  - 粗通皮毛 13/0
+  sword (sword)                - 一代宗师 91/1475
+  unarmed (unarmed)            - 驾轻就熟 42/190
+
+> 
+> i
+你身上带著下列这些东西(负重 48%)：
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  十二文钱(Coin)
+  山药蛋(Tomatoo)
+□牛皮盾(Leather shield)
+□紫铜战盔(Armor)
+□象皮战靴(Elephant boots)
+  牛皮酒袋(Wineskin)
+  匕首(Dagger)
+□竹剑(Bamboo sword)
+□布衣(Cloth)
+  一两黄金(Gold)
+  六十一两银子(Silver)
+> 
+> enable
+以下是你目前使用中的特殊技能。
+  内功 (force)        ： fonxanforce           有效等级： 53
+  拳脚 (unarmed)      ： liuh-ken              有效等级： 30
+  轻功 (dodge)        ： 无                    有效等级： 18
+  剑法 (sword)        ： fonxansword           有效等级：168
+  招架 (parry)        ： fonxansword           有效等级：155
+> 
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 出类拔萃 58/1897
+□fonxanforce (fonxanforce)    - 驾轻就熟 40/0
+□fonxansword (fonxansword)    - 深不可测 123/0
+  force (force)                - 半生不熟 27/224
+□liuh-ken (liuh-ken)          - 初学乍练 9/0
+  parry (parry)                - 神乎其技 65/1894
+  spring-blade (spring-blade)  - 粗通皮毛 13/0
+  sword (sword)                - 一代宗师 91/1475
+  unarmed (unarmed)            - 驾轻就熟 42/190
+
+> 
+> hp
+▼ 【 剑  士 】封山剑派第十四代弟子 顾星尘(Xingchen)
+ 精： 220/ 220 (100%)  灵力：   0/   0 (+0)
+ 气： 307/ 307 (100%)  内力：  86/ 350 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：  54/  340      潜能： 49
+ 饮水：  92/  340      经验： 190772
+> 
+> save
+当你下次连线进来时，会从这里开始。
+档案储存完毕。
+> 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：/home/user/project/mud_player/mud-migration-20261130/MUD-ES2/mudlib/data/user/x/xingchen.o
+副本：/home/user/project/mud_player/mud-migration-20261130/evidence/於兰天武/duel/save-snapshots/D-win_20261213-151850_xingchen.o
+SHA-256：8580681c98e0231fbe29f4a69cd6b44516d5e30a79fdf55663fa1acaf585e6ea
+关键字段：{'combat_exp': 190772, 'potential': 15354, 'learned_points': 15305, 'bellicosity': 749, 'betrayer': 1, 'max_force': 350, 'force': 86, 'max_kee': 307, 'eff_kee': 307, 'kee': 307, 'sen': 100, 'gin': 220, 'water': 92, 'MKS': 751, 'score': 10, 'mud_age': 858892, 'age': 23, 'family': '(["enter_time":1795754550,"title":"弟子","privs":0,"master_id":"master swordsman","family_name":"封山剑派","master_name":"柳淳风","generation":14,])'}

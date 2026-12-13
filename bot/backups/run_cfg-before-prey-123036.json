@@ -1,0 +1,11 @@
+{
+  "vermin_exp_min": 0,
+  "lesson_pot": 85,
+  "lesson_lead": [
+    8,
+    4
+  ],
+  "practice_gap": 6,
+  "pot_exp_min": 190000,
+  "duel_exp_min": 230000
+}

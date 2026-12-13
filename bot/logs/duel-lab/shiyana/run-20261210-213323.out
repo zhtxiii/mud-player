@@ -1,0 +1,19 @@
+2026-12-10 21:33:23 lab: the save of make put back before the login
+21:33:33 gear: no sword to be found
+21:33:33 gear: ['你身上带著下列这些东西(负重 43%)：', '□紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '□布衣(Cloth)', '  五百文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+21:33:33 gear: armor 46
+21:33:48 lab: the bamboo sword is had in 兵器储藏室
+21:33:53 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.635 一场, 死 0.066 一场, 分出胜负的场次中我方 0.905
+21:40:58 lab: the hall was made anew (425.2 s); he: force 4000 powerup 0 attack 0 defense 0 blade 120 dodge 125 parry 50 bellicosity 0 cor 30 exp 1000000 kee 770
+21:41:15 lab: read of me before the bout: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#22469 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:41:20 lab: read of us while the bout was on: [(1.3, {'busy': 0, 'parry': 171}), (2.6, {'busy': 0, 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}), (3.9, {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}), (5.2, {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'})]
+21:41:20 duel: bout 1: hit (my strikes 0, after his power-up 0; his 1; power-ups 0; exp 215000 before)
+21:41:30 lab: hp after the bout unreadable (KeyError('kee'))
+21:41:30 lab: bout 1 hit (the hall made anew, his inner strength 4000): 5.2 s in the bout, 442.1 s waiting for it; effective kee 307 -> None - {'hit': 1}
+21:41:30 lab: the body is down - the session ends here; the gear lies where the body fell
+21:41:32 lab: 1 bouts, {'hit': 1}
+21:41:32 lab: 1 bouts: {'hit': 1}
+21:41:45 lab: the figures at the end are unreadable (KeyError('exp'))
+21:42:25 end_session: hp unreadable (ConnectionError('hp not answered: {}'))
+21:42:31 snapshot R215000 训练暂停（在None）：经验 215000 exp=215000
+21:42:35 saved and quit (None)

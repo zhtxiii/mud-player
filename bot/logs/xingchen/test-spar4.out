@@ -1,0 +1,9 @@
+19:18:13 --- session start (test spar, 10 min): exp by save 4834
+19:18:22 gear: ['你身上带著下列这些东西(负重 5%)：', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  五两银子(Silver)', '  四百五十四文钱(Coin)', '> 店小二用脖子上的毛巾抹了抹手，说道：这位小老弟，请进请进。']
+19:18:24 start: exp 4834 pot 30 kee 130/155 gin 110/140 sword 30 F 23 parry 19 | powers (23034, 4834, 15734) | 十六岁, bellicosity 10, 12 kills
+19:18:24 model (tx_duel.py, his inner strength 3000): exp 4834, 剑法 30, 封山剑法 23, 招架 19, 有效气上限 155, 内力上限 61 -> 胜 0.001 一场, 死 0.742 一场, 分出胜负的场次中我方 0.002
+19:26:26 CRASH: Traceback (most recent call last): |   File "/home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py", line 1637, in main |     spar(p, sk, st, cfg(), time.time() + minutes * 60, pt=PARTNERS[0], until_gin=999) |     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |   File "/home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py", line 901, in spar |     practise(min(deadline, t + c['practice_minutes'] * 60))   # the kee is spare here: into the sword art |     ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |   File "/home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py", line 804, in practise |     if T.one_practice(p, sk, out, st) != 'done': |                              ^^^ | NameError: name 'out' is not defined. Did you mean: 'oct'? | 
+19:26:38 snapshot R5003 训练暂停（在淳风武馆大厅）：经验 5003 exp=5003
+19:26:40 saved and quit (淳风武馆大厅)
+exit=2 at 19:26:40
+训练已起 19:26:40 active

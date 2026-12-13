@@ -1,0 +1,9 @@
+2026-12-10 19:17:50 lab: the save of make put back before the login
+19:18:08 gear: ['你身上带著下列这些东西(负重 89%)：', '□紫铜战盔(Armor)', '  紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  象皮战靴(Elephant boots)', '  象皮战靴(Elephant boots)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  牛皮酒袋(Wineskin)', '  牛皮酒袋(Wineskin)', '  牛皮酒袋(Wineskin)', '  牛皮酒袋(Wineskin)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  匕首(Dagger)', '  匕首(Dagger)', '  匕首(Dagger)', '  匕首(Dagger)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  五百文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+19:18:08 gear: armor 46
+19:18:10 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.635 一场, 死 0.066 一场, 分出胜负的场次中我方 0.905
+19:19:33 lab: 0 bouts, {}
+19:19:33 lab: 0 bouts: {}
+19:19:34 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.635 一场, 死 0.066 一场, 分出胜负的场次中我方 0.905
+19:19:40 snapshot R215000 训练暂停（在城隍庙）：经验 215000 exp=215000
+19:19:42 saved and quit (城隍庙)

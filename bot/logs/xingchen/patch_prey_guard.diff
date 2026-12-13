@@ -1,0 +1,86 @@
+--- /home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py
++++ /home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py (patched)
+@@ -1962,3 +1962,4 @@
+ PREY = [dict(room='曲桥3', id='visitor', name='游客', copies=4, k=4, A=23290, exp=5000, cor=50, hit=19,
+-             out='east', back='west', eat=True, minutes=30, grow=15),   # the room to recover in (曲桥5: two 书生, peaceful) and the way back
++             out='east', back='west', recover='曲桥5', eat=True, minutes=30, grow=15),   # recover: the room next door
++             # (曲桥5: two 书生, peaceful), where the way in begins (2026-12-07)
+         # 2026-12-06 evening (E record 十八): the three bare-handed soldiers of the canyon camp.  小兵营帐2 holds
+@@ -1982,3 +1983,4 @@
+         dict(room='小兵营帐2', id='guard', name='小兵', names=('小兵', '老兵'), k=3, copies=3, A=42666, exp=40000,
+-             cor=20, hit=26, out='north', back='south', chain=True, eat=True, stop=0.22, minutes=30, calib=0.48),
++             cor=20, hit=26, out='north', back='south', recover='军营入口', chain=True, eat=True, stop=0.22, minutes=30,
++             calib=0.48),
+         # 2026-12-07 (E record 十八.11): the village south of the canyon, where the survey of 2026-12-06 could
+@@ -1995,15 +1997,13 @@
+         # clock: about 1,700 an hour where the bouts bring 747.  It pays to 29,261 experience (29,333
+-        # less the 72 of dodge 30).  The way and the fight were measured: see the record.
++        # less the 72 of dodge 30).  Measured 2026-12-07 05:00-05:10: 27 fights, 7.7 min in the fight of
++        # 10.0, +273 (2,124 an hour in the fight, 1,638 over the block); of 499 blows 47.5 % dodged, 42.1 %
++        # turned aside, 10.4 % landed.  Its greeting ("要不要买个西瓜") is all the chat does.
+         dict(room='瓜棚', id='meloner', name='瓜农', k=3, copies=3, A=29333, exp=8000, cor=26, hit=29,
+-             out='northwest', back='southeast', chain=True, eat=True, minutes=30),
+-        # 玉螺湖畔 (d/village/lakeside.c), two rooms on through 青石小路6: three 渔夫 (npc/fisher.c): int, cor
++             out='northwest', back='southeast', recover='青石小路6', chain=True, eat=True, minutes=30)]
++        # 玉螺湖畔 (d/village/lakeside.c), two rooms on through 青石小路6, holds three 渔夫 (npc/fisher.c): int, cor
+         # and str drawn 10..30 when the body is made, unarmed 120 without an art, exp 20,000: attack power
+-        # 92,000; friendly; its combat chat (10 %) is a sentence; force_factor 0.  cor 20 on the average:
+-        # 0.91 blows a second, a quarter to a half of which get through, so the kee limits the fight - and
+-        # the stops for it cost more of the clock than the model counts (calib 0.79: the fight with the four
+-        # visitors took 69 % of the clock where prey_plan said 88 %, 2026-12-07 00:57-01:27).  So it is taken
+-        # from about 44,000 experience, where it pays more than the bouts, and the fight itself is watched
+-        # (PAY_WATCH).  It pays to 91,928.
+-        dict(room='玉螺湖畔', id='fisher', name='渔夫', k=3, copies=3, A=92000, exp=20000, cor=20, hit=20,
+-             out='east', back='west', chain=True, eat=True, minutes=30, calib=0.79)]
++        # 92,000, so it would pay to 91,928 experience.  NOT LISTED (2026-12-07 05:12): its one trial
++        # (`--test prey 6 渔夫`) lasted 0.7 minutes and took the kee from 145 to 53 - a quarter to a half of
++        # their blows get through and each takes up to 30 -, and nothing else was measured.  To be measured
++        # with `--test prey 10 渔夫` when its line comes (about 44,000 experience) before it is listed again.
+ PAY_WATCH = (240, 0.35)      # the fight itself is watched: after this many seconds in it, less than this share of
+@@ -2029,2 +2029,6 @@
+                              # lands (do_attack: random(damage) > apply/armor), his are 19 at most
++PREY_GIN = 0.40                # the room of prey is entered with prey_back of the kee and this share of the gin, never
++                             # with less: the body flees from a fight at a quarter of either (env/wimpy, std/char.c
++                             # heart_beat).  2026-12-07 05:18: back from a lesson with 51 of 175 kee and 38 of 160
++                             # gin it was made to flee at the door of 瓜棚, twice, between two blows.
+ 
+@@ -2152,3 +2156,4 @@
+         beyond(p, c)
+-    if p.room() != pt['room'] and not go_to(p, pt['room']):
++    # the way in begins next door (2026-12-07 05:18): the prey remembers us and sets on us as we enter
++    if p.room() != pt['room'] and pt.get('recover') and not go_to(p, pt['recover']):
+         prey_lost(pt['room'])
+@@ -2181,3 +2186,4 @@
+     def rest():
+-        """The kee back next door, by heal_up and `exert recover`, until prey_back or the deadline.  A body
++        """The kee back next door, by heal_up and `exert recover`, until prey_back and PREY_GIN of the gin,
++        or the deadline.  A body
+         without food regenerates no inner strength (heal_up), and eating or drinking in a fight makes busy
+@@ -2194,4 +2200,4 @@
+                     log('prey: eat -> %r (in %s)' % (r.strip()[-50:], p.room()))
+-            if st['kee'][0] >= c['prey_back'] * eff / 100.0:
+-                return True
++            if st['kee'][0] >= c['prey_back'] * eff / 100.0 and st['gin'][0] >= PREY_GIN * st['gin'][1]:
++                return True                             # the gin as well: the body flees from a fight at a quarter of it
+             if c['recover'] and st.get('force') and st['force'][0] >= 20:
+@@ -2201,2 +2207,8 @@
+         return False
++
++    def rested():
++        """Whether the room of the prey may be entered: the kee at prey_back, the gin at PREY_GIN."""
++        st = hp(p)
++        T.kee_now(st)
++        return st['kee'][0] >= c['prey_back'] * eff / 100.0 and st['gin'][0] >= PREY_GIN * st['gin'][1]
+ 
+@@ -2347,2 +2359,11 @@
+         if not active:
++            if p.room() != pt['room'] and pt.get('recover') and p.room() != pt['recover'] \
++                    and not go_to(p, pt['recover']):
++                prey_lost(pt['room'])              # fled into another room: the way in begins next door all the same
++                result = 'lost'
++                break
++            if p.room() != pt['room'] and not rested():
++                log('prey: kee %d, gin %d %% - rested next door before going in' % (T.kee_now(), 100 * hp(p)['gin'][0] // max(1, hp(p)['gin'][1])))
++                if not rest():
++                    break                          # the deadline, or the STOP file: not into the room unrested
+             if p.room() != pt['room'] and not go_to(p, pt['room']):

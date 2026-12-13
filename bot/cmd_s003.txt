@@ -1,0 +1,14 @@
+west
+look
+hp
+kill trainee
+@15
+hp
+@15
+hp
+@15
+hp
+east
+@25
+hp
+skills

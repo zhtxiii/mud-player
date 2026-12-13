@@ -1,0 +1,21 @@
+{
+ "start_time": "19:37:20",
+ "cid": "scoutone",
+ "start_coins": 0,
+ "pickups": [
+  {
+   "t": 4.0,
+   "wall": "19:37:27",
+   "total_after": 1
+  },
+  {
+   "t": 103.0,
+   "wall": "19:39:06",
+   "total_after": 1
+  }
+ ],
+ "end_coins": 1,
+ "gained": 1,
+ "window_s": 901.6,
+ "end_time": "19:52:25"
+}

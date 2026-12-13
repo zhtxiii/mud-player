@@ -1,0 +1,78 @@
+里程碑 R193501：训练暂停（在城隍庙）：经验 193501
+记录时间（本机时钟）：2026-12-11 09:27:08
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：试剑己（id: shijianji）
+
+> uptime
+东方故事Ⅱ已经执行了四天十八小时二十四分九秒
+
+> 
+> hp
+▼ 【 剑  士 】封山剑派第十四代弟子 试剑己(Shijianji)
+ 精：  21/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 161/ 187 (100%)  内力： 350/ 350 (+0)
+ 神：  21/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：  19/  340      潜能： 150
+ 饮水：  76/  340      经验： 193501
+> 
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 出类拔萃 51/0
+  fonxanforce (fonxanforce)    - 马马虎虎 39/0
+  fonxansword (fonxansword)    - 深不可测 128/0
+  force (force)                - 半生不熟 24/0
+  liuh-ken (liuh-ken)          - 初学乍练 8/0
+  parry (parry)                - 登峰造极 83/0
+  spring-blade (spring-blade)  - 粗通皮毛 12/0
+  sword (sword)                - 出类拔萃 55/0
+  unarmed (unarmed)            - 马马虎虎 34/0
+
+> 
+> i
+你身上带著下列这些东西(负重 57%)：
+  二两黄金(Gold)
+  一百两银子(Silver)
+  五百文钱(Coin)
+□布衣(Cloth)
+  竹剑(Bamboo sword)
+  匕首(Dagger)
+  匕首(Dagger)
+  牛皮酒袋(Wineskin)
+  牛皮酒袋(Wineskin)
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+□象皮战靴(Elephant boots)
+□紫铜战盔(Armor)
+□牛皮盾(Leather shield)
+  牛皮盾(Leather shield)
+> 
+> enable
+你现在没有使用任何特殊技能。
+> 
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 出类拔萃 51/0
+  fonxanforce (fonxanforce)    - 马马虎虎 39/0
+  fonxansword (fonxansword)    - 深不可测 128/0
+  force (force)                - 半生不熟 24/0
+  liuh-ken (liuh-ken)          - 初学乍练 8/0
+  parry (parry)                - 登峰造极 83/0
+  spring-blade (spring-blade)  - 粗通皮毛 12/0
+  sword (sword)                - 出类拔萃 55/0
+  unarmed (unarmed)            - 马马虎虎 34/0
+
+> 
+> save
+档案储存完毕。
+> 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：/home/user/project/mud_player/mud-migration-20261130/MUD-ES2/mudlib/data/user/s/shijianji.o
+副本：/home/user/project/mud_player/mud-migration-20261130/evidence/於兰天武/duel-lab/shijianji/train/save-snapshots/R193501_20261211-092708_shijianji.o
+SHA-256：8881f26914148ec68296a4281280a1e56c83754c2765cd6162756524634c53f1
+关键字段：{'combat_exp': 193501, 'potential': 150, 'learned_points': 0, 'bellicosity': 0, 'betrayer': 1, 'max_force': 350, 'force': 350, 'max_kee': 187, 'eff_kee': 187, 'kee': 161, 'sen': 21, 'gin': 21, 'water': 76, 'MKS': 751, 'score': 10, 'mud_age': 662036, 'age': 11, 'family': '(["enter_time":1795754550,"title":"弟子","privs":0,"master_id":"master swordsman","family_name":"封山剑派","master_name":"柳淳风","generation":14,])'}

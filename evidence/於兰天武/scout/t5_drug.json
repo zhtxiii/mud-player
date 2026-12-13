@@ -1,0 +1,39 @@
+{
+ "start_time": "19:53:01",
+ "cid": "scoutone",
+ "coins": 197,
+ "hp0": {
+  "gin": [
+   100,
+   100
+  ],
+  "kee": [
+   100,
+   100
+  ],
+  "sen": [
+   100,
+   100
+  ],
+  "water": [
+   122,
+   400
+  ],
+  "food": [
+   122,
+   400
+  ],
+  "pot": [
+   5,
+   3
+  ],
+  "exp": [
+   2
+  ]
+ },
+ "walk_ok": true,
+ "list": "你可以购买下列这些东西：\n金疮药(medicine)：  20两银子\n蛇药(snake drug)：  10两银子\n>",
+ "wounded": false,
+ "result": "not affordable: medicine costs 2000 文 (value in hurt_drug.c), scout holds 197 coins; effect per code: eff_kee += min(20, max_kee-eff_kee), out of combat only",
+ "end_time": "19:53:02"
+}

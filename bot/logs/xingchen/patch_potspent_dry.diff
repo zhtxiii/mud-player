@@ -1,0 +1,53 @@
+--- tx_run.py
++++ tx_run.py (patch_potspent)
+@@ -1552,3 +1552,4 @@
+ #     with attack power / (attack power + 205k) - our attack power is the experience plus the fists
+-#     (unarmed and its art: about 25k more) - and is +1 experience, +1 potential (75 %) and +1 point
++#     ((基本拳脚 / 2 + 柳家拳法)^3 / 3: 2.3k on 12-06, 6.6k on 2026-12-12, a level more every 1,500 .. 2,000
++#     paid blows) - and is +1 experience, +1 potential (75 %) and +1 point
+ #     of 基本拳脚 (combatd.c do_attack).  Unspent potential caps at 100.  Measured at 9,461
+@@ -1560,6 +1561,10 @@
+ #     random(42) points of 基本拳脚 - about 30,000 points, i.e. ten levels, in an hour of fighting.
+-#     His attack power is (unarmed + 10)^3 / 3 + experience: 10k after six minutes, 34k after half an
+-#     hour, 60k after an hour - and it never comes down (his reset() saves it).  Once it is above our
+-#     dodge power his blows end the bouts as well; then he is left alone until our experience has
+-#     passed his attack power again (pot_spent_min).
++#     His attack power is (unarmed / 2 + 10 + apply/attack)^3 / 3 + experience, and his reset() (every
++#     400 .. 800 s) turns the potential our landed blows give him (random(his max kee + kee) < our damage)
++#     into apply/attack, apply/dodge and apply/damage alike: his dodge power grows as well, and a blow
++#     of ours lands less and less often.  Measured 2026-12-12 04:50-07:35 at 133k experience: 2,000
++#     landed an hour at the start, 385 after two hours; his landed blows a stretch 1, then 14, 38, 142;
++#     about 900 of potential and 1,100 of experience in 2.2 hours from one copy.  Then our body ran
++#     ('fled' twice), and that is 'spent' now (patch_potspent): he is left alone for pot_spent_min, and
++#     the room, without a player for 20 .. 40 minutes, makes him anew - he has no save at all.
+ #  *  he walks only outside a fight (chat() reads chat_chance_combat in a fight and he has only
+@@ -1571,3 +1576,3 @@
+ #  *  1200 s after the last player left it the room is cleaned up with him in it
+-#     (feature/clean_up.c) and he is made anew - at home, with what he has saved - when we come
++#     (feature/clean_up.c) and he is made anew - at home, as new - when we come
+ #     (pot_gap_min).
+@@ -1608,2 +1613,10 @@
+         and t - R.get('pot_spent_t', 0.0) >= c['pot_spent_min'] * 60
++
++
++def pot_worn(mins, gain, lost, landed):
++    """Whether a stretch showed this copy of 采药老者 to be worn out (patch_potspent, 2026-12-12): five minutes
++    or more, less than five of potential a minute, and he landed at least as many blows as we did.  The legs
++    of 12-12 04:51-07:35 through it: 3.0 min / +47 / 1 : 56, 6.9 / +48 / 3 : 74, 9.8 / +48 / 38 : 71 are not,
++    13.0 / +49 / 142 : 75 is - and after that one the body fled twice."""
++    return mins >= 5 and lost >= landed and gain < 5.0 * mins
+ 
+@@ -1682,5 +1695,7 @@
+         """A bout that ended: counted.  True when it was lost or worse."""
+-        nonlocal active, bouts, landed
++        nonlocal active, bouts, landed, result
+         if w in ('down', 'fled'):
+             log('pot: %s' % w)
++            if bouts - landed > landed:              # he landed more than we did: this one is too strong for
++                result = 'spent'                     # us now (patch_potspent: 07:17 and 07:35 on 12-12)
+             return True
+@@ -1789,2 +1804,4 @@
+     if result == 'time' and bouts >= 30 and lost >= 2 * landed:
++        result = 'spent'
++    if result != 'spent' and pot_worn(mins, st['pot'][0] - pot0, lost, landed):
+         result = 'spent'

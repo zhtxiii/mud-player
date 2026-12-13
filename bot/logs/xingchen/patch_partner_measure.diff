@@ -1,0 +1,82 @@
+--- /home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py
++++ /home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py (patched)
+@@ -900,6 +900,28 @@
+ 
++SPAR_EXPLORE = 1.3            # a partner whose present body has not been counted yet is taken as if it struck
++                              # 30 % oftener than the model says, until SPAR_MEASURE seconds of its bouts are counted
++SPAR_MEASURE = 60.0           # ... that is about two to four minutes of bouts
++BODY_TTL = 20 * 60            # a room without a player for this long loses its NPCs (feature/clean_up.c, time to
++                              # clean up 1200 s): the body is another one then, with another composure
++
++
++def measured_cor(pt):
++    """The composure of the partner's present body, from the blows it struck in its bouts (fight(): a body
++    strikes with the chance cor / (3 x our cps of 22) a second); None when there are less than
++    SPAR_MEASURE seconds of them, or when the room was not fought in for BODY_TTL - then the count is
++    dropped, for the body may be another one (2026-12-07: 船夫 struck 0.45 times a second, 郑屠夫 0.16)."""
++    m = R.get('spar_meas', {}).get(pt['room'])
++    if not m:
++        return None
++    if time.time() - m[2] > BODY_TTL:
++        del R['spar_meas'][pt['room']]
++        return None
++    return None if m[1] < SPAR_MEASURE else min(70.0, max(5.0, 66.0 * m[0] / m[1]))
++
++
+ def pick_partner(p, sk, st, c, here=None, budget=None):
+-    """The partner whose bouts pay most just now; with a clock running (`budget` seconds)
+-    only rooms that are close enough for the walk there and back to cost less than a third
+-    of it, and the walk is taken off the rate."""
++    """The partner whose bouts pay most just now - by the counted composure of its present body where
++    there is one, by the model (a little optimistic) where there is none; with a clock running
++    (`budget` seconds) only rooms that are close enough for the walk there and back to cost less than a
++    third of it, and the walk is taken off the rate."""
+     best = None
+@@ -911,2 +933,7 @@
+             continue
++        cor = measured_cor(pt)
++        if cor is not None:
++            rate = spar_plan(dict(pt, cor=cor), sk, st, c)[0]
++        else:
++            rate *= SPAR_EXPLORE
+         if budget and here:
+@@ -950,2 +977,10 @@
+             return 'lost'
++    try:                                            # the count of this body's blows begins here (measured_cor)
++        now = time.time()
++        m = R.setdefault('spar_meas', {}).get(room)
++        if m is None or now - m[2] > BODY_TTL:      # another body, perhaps: not mixed with the old count
++            R['spar_meas'][room] = m = [0.0, 0.0, now]
++        m[2] = now
++    except Exception as e:
++        log('spar: the count of the blows could not be begun: %r' % (e,))
+     if not T.dagger_carried(p) and not T.ensure_dagger(p):
+@@ -967,2 +1002,3 @@
+     fought = 0.0                                  # seconds a bout was running (the measure of the overhead)
++    blows = 0                                     # of his blow lines while a bout ran: his composure (measured_cor)
+     t_act = None
+@@ -1055,2 +1091,4 @@
+         lines = EV.drain(0.15, 0.6) if active else EV.drain(0.4, 2.0)
++        if active:                                # his blows (the line of an attack names us: 往你 / 向你)
++            blows += sum(1 for s in lines if s.lstrip('> ').startswith(name) and ('往你' in s or '向你' in s))
+         w = watch(lines)
+@@ -1171,2 +1209,13 @@
+     gain = st['exp'][0] - exp0
++    cor = None
++    try:                                            # into the count of the body (measured_cor): a copy's blows a second
++        m = R.setdefault('spar_meas', {}).setdefault(room, [0.0, 0.0, time.time()])
++        if fought > 0:
++            m[0] += blows / float(max(k, 1))
++            m[1] += fought
++        m[2] = time.time()
++        if m[1] >= SPAR_MEASURE and m[0] > 0:
++            cor = min(70.0, max(5.0, 66.0 * m[0] / m[1]))
++    except Exception as e:
++        log('spar: the blows could not be counted: %r' % (e,))
+     R['spar_bouts'] += bouts
+@@ -1179,3 +1228,4 @@
+         mins * 60.0 / max(bouts, 1.0), fought / max(bouts, 1.0),
+-        '; %d practices, art %d' % (practised, lv(sk, 'fonxansword')) if practised else ''))
++        '; %d practices, art %d' % (practised, lv(sk, 'fonxansword')) if practised else '')
++        + ('; cor %.0f' % cor if cor is not None else ''))     # the composure of this body, counted (measured_cor)
+     if ends_ans or fought < 0.5 * mins * 60:

@@ -1,0 +1,23 @@
+check-in after 55 minutes
+progress: (('F', '0'), ('base_force', '13'), ('exp', '1019'), ('farm', '85/97'), ('force', '51/51'), ('pot', '10'))
+7 sword 0 F 0 parry 14 base_force 13 cel 0 attack 1009 | lesson ('sword', 1) | farm 玄真 0.09)
+16:35:09 farm block in 石英岩石阶2 vs 玄真 (chance 0.09): 2 hits in 10 min, 18 kee turns; {'gin': (100, 100, 100), 'kee': (40, 108, 100), 'sen': (100, 100, 100), 'force': (62, 40, 0), 'water': (81, 400), 'food': (0, 400), 'pot': (10,), 'exp': (1010,)}
+16:35:10 >> farm  (exp 1010 pot 10 kee 56 force 62/40 sword 0 F 0 parry 14 base_force 13 cel 0 attack 1010 | lesson ('sword', 1) | farm 玄真 0.09)
+16:36:51 farm block in 石英岩石阶2 vs 玄真 (chance 0.09): 1 hits in 1 min, 2 kee turns; {'gin': (100, 100, 100), 'kee': (78, 108, 100), 'sen': (100, 100, 100), 'force': (80, 40, 0), 'water': (71, 400), 'food': (0, 400), 'pot': (12,), 'exp': (1011,)}
+16:36:59 snapshot F1011 训练暂停（在灵心观前）：经验 1011 exp=1011
+16:37:00 saved and quit (灵心观前)
+2026-11-27 16:37:00 supervisor: exit=0 after 3577 s
+2026-11-27 16:37:00 supervisor: STOP file present - not relaunching
+2026-11-27 16:37:00 supervisor: exit=stopped
+2026-11-27 16:37:02 supervisor: launch 1
+16:38:01 >> base  (exp 1011 pot 12 kee 110 force 80/40 sword 0 F 0 parry 14 base_force 13 cel 0 attack 1011 | lesson ('sword', 1) | farm 玄真 0.09)
+16:38:19 inner art mapped: fonxanforce (Ok)
+17:03:11 base block in 淳风武馆大厅: 66 kee turns (exercise/practice), 14 lessons; {'gin': (100, 100, 100, 100), 'kee': (18, 110, 16, 100), 'sen': (100, 100, 100, 100), 'force': (57, 45, 0), 'water': (74, 400), 'food': (0, 400), 'pot': (0,), 'exp': (1011,)}
+17:03:13 >> farm  (exp 1011 pot 0 kee 18 force 57/45 sword 1 F 0 parry 14 base_force 13 cel 0 attack 1011 | lesson ('force', 20) | farm 玄真 0.09)
+17:18:22 farm block in 石英岩石阶2 vs 玄真 (chance 0.09): 7 hits in 15 min, 30 kee turns; {'gin': (100, 100, 100, 100), 'kee': (94, 110, 85, 100), 'sen': (100, 100, 100, 100), 'force': (72, 48, 0), 'water': (79, 400), 'food': (0, 400), 'pot': (8,), 'exp': (1018,)}
+17:18:23 >> farm  (exp 1018 pot 8 kee 94 force 72/48 sword 1 F 0 parry 14 base_force 13 cel 0 attack 1018 | lesson ('force', 20) | farm 玄真 0.09)
+17:23:28 inner-strength capacity 50
+17:23:33 snapshot F-force50 内力上限达到 50 exp=1019
+17:28:34 farm block in 石英岩石阶2 vs 玄真 (chance 0.09): 1 hits in 10 min, 14 kee turns; {'gin': (100, 100, 100, 100), 'kee': (25, 110, 22, 100), 'sen': (100, 100, 100, 100), 'force': (51, 51, 0), 'water': (83, 400), 'food': (0, 400), 'pot': (10,), 'exp': (1019,)}
+17:28:36 >> farm  (exp 1019 pot 10 kee 25 force 51/51 sword 1 F 0 parry 14 base_force 13 cel 0 attack 1019 | lesson ('fonxansword', 21) | farm 玄真 0.09)
+

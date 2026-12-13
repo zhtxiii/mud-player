@@ -1,0 +1,52 @@
+里程碑 S951：第一阶段暂停：经验 951
+记录时间（本机时钟）：2026-11-27 13:08:50
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：顾星尘（id: xingchen）
+
+> uptime
+东方故事Ⅱ已经执行了五十九分五十二秒
+
+> 
+> hp
+▼ 【 剑  士 】封山剑派第十四代弟子 顾星尘(Xingchen)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  50/ 100 (100%)  内力：   3/   2 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 0
+ 饮水：  85/  400      经验： 951
+> 
+> skills
+你目前所学过的技能：
+
+□fonxanforce (fonxanforce)    - 初学乍练 5/0
+  force (force)                - 初学乍练 3/0
+  parry (parry)                - 粗通皮毛 14/90
+□spring-blade (spring-blade)  - 粗通皮毛 13/106
+  unarmed (unarmed)            - 初学乍练 1/1
+
+> 
+> i
+你身上带著下列这些东西(负重 3%)：
+□匕首(Dagger)
+  匕首(Dagger)
+  包子(Dumpling)
+  包子(Dumpling)
+  牛皮酒袋(Wineskin)
+□布衣(Cloth)
+  四文钱(Coin)
+> 
+> enable
+以下是你目前使用中的特殊技能。
+  内功 (force)        ： fonxanforce           有效等级：  6
+  招架 (parry)        ： spring-blade          有效等级： 20
+> 
+> save
+当你下次连线进来时，会从这里开始。
+档案储存完毕。
+> 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\x\xingchen.o
+副本：C:\Users\project\mud\evidence\於兰天武\bootstrap\save-snapshots\S951_20261127-130850_xingchen.o
+SHA-256：fca38825fd75150dc402283dd2e730fa01e17186c97471c8fc05f16543f79f2d
+关键字段：{'combat_exp': 951, 'potential': 134, 'learned_points': 134, 'bellicosity': 1, 'betrayer': 1, 'max_force': 2, 'force': 3, 'max_kee': 100, 'eff_kee': 100, 'kee': 50, 'sen': 100, 'gin': 100, 'water': 85, 'MKS': 1, 'score': 0, 'mud_age': 11540, 'age': 14, 'family': '(["enter_time":1795754550,"title":"弟子","privs":0,"master_id":"master swordsman","family_name":"封山剑派","master_name":"柳淳风","generation":14,])'}

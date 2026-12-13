@@ -1,0 +1,33 @@
+check-in after 55 minutes
+progress: (('F', '23'), ('base_force', '19'), ('exp', '2576'), ('farm', '1672/1684'), ('force', '61/61'), ('pot', '60'))
+3 parry 15 base_force 19 cel 0 attack 19368 punch 4768 | lesson ('force', 20) | fist 芳绫 0.16 | brawl 伙计 x8 D 0.76 k 1 40/h dagger)
+22:33:07 CRASH: Traceback (most recent cal22:34:25 fetch_bamboo: no sword there
+22:35:28 buy wineskin from waiter -> bought
+22:35:28 buy dumpling from waiter -> bought
+22:35:28 buy dumpling from waiter -> bought
+22:35:28 inventory after shopping: ['你身上带著下列这些东西(负重 1%)：', '包子(Dumpling)', '包子(Dumpling)', '牛皮酒袋(Wineskin)', '四十九文钱(Coin)', '竹剑(Bamboo sword)']
+22:35:32 >> quest  (exp 2568 pot 53 kee 68 force 0/61 sword 28 F 23 parry 15 base_force 19 cel 0 attack 19368 punch 4768 | lesson ('force', 20) | fist 芳绫 0.16 | brawl 伙计 x8 D 0.76 k 1 40/h dagger)
+22:37:41 quest: 药僧 not in the table - waiting 0 s for the expiry
+22:37:53 quest: 药僧 not in the table - waiting 9 s for the expiry
+22:38:13 quest: 裁缝 not in the table - waiting 210 s for the expiry
+22:41:54 quest: 知客僧 not in the table - waiting 210 s for the expiry
+22:45:35 quest: 金丝雀 not in the table - waiting 210 s for the expiry
+22:49:16 quest: 杜宽 not in the table - waiting 210 s for the expiry
+22:52:57 quest: 蝴蝶 not in the table - waiting 210 s for the expiry
+22:56:38 quest block: 0 done, 0 skipped, 1 failed, +4 exp in 21 min (11/h)
+22:56:40 >> quest  (exp 2572 pot 57 kee 24 force 61/61 sword 28 F 23 parry 15 base_force 19 cel 0 attack 19372 punch 4772 | lesson ('force', 20) | fist 芳绫 0.16 | brawl 伙计 x8 D 0.76 k 1 40/h dagger)
+22:59:58 quest: 药僧 not in the table - waiting 0 s for the expiry
+23:00:09 quest: 药僧 not in the table - waiting 0 s for the expiry
+23:00:20 quest: 药僧 not in the table - waiting 4 s for the expiry
+23:00:36 quest: 蜘蛛 not in the table - waiting 210 s for the expiry
+23:04:17 quest: 裁缝 not in the table - waiting 210 s for the expiry
+23:07:58 quest: 化缘和尚 not in the table - waiting 210 s for the expiry
+23:11:39 quest: 化缘和尚 not in the table - waiting 240 s for the expiry
+23:15:50 quest: 化缘和尚 not in the table - waiting 0 s for the expiry
+23:16:01 quest: 化缘和尚 not in the table - waiting 0 s for the expiry
+23:16:13 quest: 化缘和尚 not in the table - waiting 5 s for the expiry
+23:16:29 quest: 蝴蝶 not in the table - waiting 210 s for the expiry
+23:20:09 quest block: 0 done, 0 skipped, 1 failed, +4 exp in 23 min (10/h)
+23:20:11 >> quest  (exp 2576 pot 60 kee 27 force 61/61 sword 28 F 23 parry 15 base_force 19 cel 0 attack 19376 punch 4776 | lesson ('force', 20) | fist 芳绫 0.16 | brawl 伙计 x8 D 0.76 k 1 41/h dagger)
+23:27:45 quest: 金丝雀 not in the table - waiting 210 s for the expiry
+

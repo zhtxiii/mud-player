@@ -1,0 +1,15 @@
+1 fight: 'time'; fights 8; rooms ['曲桥5', '曲桥3', '曲桥3']; exp 14004; kee 101; reads 18
+    event: prey 游客 x4: 8 fights, 0.9 min in the fight of 0.9, out 2 times, kee low 45 %, 0 practices, +240 exp (16625/h in the fight; time; unpaid fight 0 min, 17965/h of the fight since the first pay)
+    log: prey: kee 71, food 200 - out to recover
+    log: prey: a stop next door took 0.0 s of rest (3.0 casts, 0 of 1 ended by the floor) and 0.0 s on the way in; a stay 26.0 s
+OK   four at once, recover, four again
+1b stale threats: 'time'; fights 8; rooms ['曲桥5', '曲桥3', '曲桥3']; log ['prey: kee 71, food 200 - out to recover', 'prey: a stop next door took 0.0 s of rest (3.0 casts, 0 of 1 ended by the floor) and 0.0 s on the way in; a stay 20.0 s']
+OK   stale threats dropped
+2 would not pay: 'none'; asked []
+OK   would not pay
+2a unpaid fight: 'time'; starts 12; exp 23900; asked ['look', 'look', 'look', 'look']; unpaid 56 s; log ['prey: a stop next door took 0.0 s of rest (1.5 casts, 0 of 2 ended by the floor) and 0.0 s on the way in; a stay 20.0 s']
+OK   unpaid by design: the watch for the end of a pay keeps still
+2b cloth only: 'none'; asked []; chosen None; log ['prey: armor 1 - a blow of his that lands would wound']
+OK   cloth only
+3 no prey: 'lost'; kills asked 12; bad_rooms []
+OK   no prey

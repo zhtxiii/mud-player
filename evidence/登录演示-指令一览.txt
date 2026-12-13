@@ -1,0 +1,44 @@
+walked to 棺材铺: True
+> look
+▲ 棺材铺
+  你现在正站在棺材铺里    靠近门口的地方有一块乌木雕成的招牌(sign)。
+  这里唯一的出口是 east。
+  棺材铺 伙计(Waiter)
+  棺材铺 伙计(Waiter)
+  棺材铺 伙计(Waiter)
+  棺材铺 伙计(Waiter)
+  棺材铺 伙计(Waiter)
+  棺材铺 伙计(Waiter)
+  棺材铺 伙计(Waiter)
+  棺材铺 伙计(Waiter)
+  棺材铺老板 林三爷(Boxboss)
+>
+
+> help cmds
+[探险用指令]
+  buy  close  drop  get  give  go  hp  id  inventory  look  open  put
+  skills  score  team  follow steal
+[战斗用指令]
+  cast  fight  kill  remove  surrender  unwield  wear  wield
+  wimpy  exert  conjure
+[沟通用指令]
+  ask  finger  reply  say  semote  shout  tell  tune  whisper  who
+  emote
+[武功]
+  enable  enchant  enforce  exercise  learn  meditate  practice  respirate
+  study  perform  abandon  
+[门派]
+  apprentice  expell  nick  recruit
+[对特定对象使用的指令]
+  eat  drink  list  fill  push  pull  fillwater scribe   
+[其他]
+  alias  help  passwd  quit  save  suicide  time  set  unset  to  wizlist
+uptime version scribe title
+
+注意：绝大部分指令参数都是英文小写，使用命令id here可以查看当前位置物品的准确英文名称。单独id命令会显示
+你身上所携带物品的名称。
+□ 如果你是巫师的话，请用 help wizcmds 查询巫师专用指令。
+== 未完继续 95% == (ENTER 继续下一页，q 离开，b 前一页)
+
+> quit
+== 未完继续 95% == (ENTER 继续下一页，q 离开，b 前一页)

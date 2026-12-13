@@ -1,0 +1,8 @@
+17:14:34 --- session start (test duel, 0 min): exp by save 3688
+17:14:40 gear: ['你身上带著下列这些东西(负重 5%)：', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  六十四文钱(Coin)']
+17:14:41 start: exp 3688 pot 1 kee 155/155 gin 140/140 sword 30 F 23 parry 17 | powers (21888, 3688, 13588) | 十六岁, bellicosity 8, 10 kills
+17:14:41 duel: visit - exp 3688, sword 30 F 23 parry 17, kee 155/155
+17:14:52 duel: dry run - the hall is reached (水烟阁正厅), he is there; no bout
+17:14:53 duel test: 'nowin' (in 水烟阁正厅)
+17:15:08 snapshot R3688 训练暂停（在淳风武馆大厅）：经验 3688 exp=3688
+17:15:10 saved and quit (淳风武馆大厅)

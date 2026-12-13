@@ -1,0 +1,1249 @@
+07:31:39 07:30:53 prey 瓜农 x3 exp 29212 pot 74 kee 129/175 gin 100% water 86 force 61/61 sword 46 F 292120 parry 292121 room 292122
+07:31:41 07:30:53 prey 瓜农 x3 exp 29212 pot 74 kee 129/175 gin 100% water 86 force 61/61 sword 46 F 292120 parry 292121 room 292122
+07:31:43 07:30:53 prey 瓜农 x3 exp 29212 pot 74 kee 129/175 gin 100% water 86 force 61/61 sword 46 F 292120 parry 292121 room 292122
+07:31:45 07:30:53 prey 瓜农 x3 exp 29212 pot 74 kee 129/175 gin 100% water 86 force 61/61 sword 46 F 292120 parry 292121 room 292122
+07:31:47 07:30:53 prey 瓜农 x3 exp 29212 pot 74 kee 129/175 gin 100% water 86 force 61/61 sword 46 F 292120 parry 292121 room 292122
+07:31:49 07:30:53 prey 瓜农 x3 exp 29212 pot 74 kee 129/175 gin 100% water 86 force 61/61 sword 46 F 292120 parry 292121 room 292122
+07:31:51 07:30:53 prey 瓜农 x3 exp 29212 pot 74 kee 129/175 gin 100% water 86 force 61/61 sword 46 F 292120 parry 292121 room 292122
+07:31:53 07:30:53 prey 瓜农 x3 exp 29212 pot 74 kee 129/175 gin 100% water 86 force 61/61 sword 46 F 292120 parry 292121 room 292122
+07:31:55 07:30:53 prey 瓜农 x3 exp 29212 pot 74 kee 129/175 gin 100% water 86 force 61/61 sword 46 F 292120 parry 292121 room 292122
+07:31:57 07:30:53 prey 瓜农 x3 exp 29212 pot 74 kee 129/175 gin 100% water 86 force 61/61 sword 46 F 292120 parry 292121 room 292122
+07:31:59 07:30:53 prey 瓜农 x3 exp 29212 pot 74 kee 129/175 gin 100% water 86 force 61/61 sword 46 F 292120 parry 292121 room 292122
+07:32:01 07:32:00 prey 小兵 x3 exp 29212 pot 74 kee 92/175 gin 75% water 83 force 61/61 sword 46 F 292120 parry 292121 room 292122
+07:32:03 07:32:00 prey 小兵 x3 exp 29212 pot 74 kee 92/175 gin 75% water 83 force 61/61 sword 46 F 292120 parry 292121 room 292122
+07:32:05 07:32:00 prey 小兵 x3 exp 29212 pot 74 kee 92/175 gin 75% water 83 force 61/61 sword 46 F 292120 parry 292121 room 292122
+07:32:07 07:32:07 prey 小兵 x3 exp 29212 pot 74 kee 152/175 gin 75% water 83 force 1/61 sword 46 F 292120 parry 292121 room 292122
+07:32:09 07:32:07 prey 小兵 x3 exp 29212 pot 74 kee 152/175 gin 75% water 83 force 1/61 sword 46 F 292120 parry 292121 room 292122
+07:32:11 07:32:11 prey 小兵 x3 exp 29215 pot 74 kee 157/175 gin 78% water 82 force 11/61 sword 46 F 292150 parry 292151 room 292152
+07:32:13 07:32:11 prey 小兵 x3 exp 29215 pot 74 kee 157/175 gin 78% water 82 force 11/61 sword 46 F 292150 parry 292151 room 292152
+07:32:15 07:32:15 prey 小兵 x3 exp 29215 pot 74 kee 157/175 gin 78% water 82 force 11/61 sword 46 F 292150 parry 292151 room 292152
+07:32:17 07:32:15 prey 小兵 x3 exp 29215 pot 74 kee 157/175 gin 78% water 82 force 11/61 sword 46 F 292150 parry 292151 room 292152
+07:32:19 07:32:19 prey 小兵 x3 exp 29215 pot 74 kee 157/175 gin 78% water 82 force 11/61 sword 46 F 292150 parry 292151 room 292152
+07:32:21 07:32:19 prey 小兵 x3 exp 29215 pot 74 kee 157/175 gin 78% water 82 force 11/61 sword 46 F 292150 parry 292151 room 292152
+07:32:23 07:32:23 prey 小兵 x3 exp 29217 pot 74 kee 163/175 gin 81% water 81 force 21/61 sword 46 F 292170 parry 292171 room 292172
+07:32:25 07:32:23 prey 小兵 x3 exp 29217 pot 74 kee 163/175 gin 81% water 81 force 21/61 sword 46 F 292170 parry 292171 room 292172
+07:32:27 07:32:27 prey 小兵 x3 exp 29219 pot 74 kee 163/175 gin 81% water 81 force 21/61 sword 46 F 292190 parry 292191 room 292192
+07:32:29 07:32:27 prey 小兵 x3 exp 29219 pot 74 kee 163/175 gin 81% water 81 force 21/61 sword 46 F 292190 parry 292191 room 292192
+07:32:31 07:32:31 prey 小兵 x3 exp 29222 pot 74 kee 163/175 gin 81% water 81 force 21/61 sword 46 F 292220 parry 292221 room 292222
+07:32:33 07:32:31 prey 小兵 x3 exp 29222 pot 74 kee 163/175 gin 81% water 81 force 21/61 sword 46 F 292220 parry 292221 room 292222
+07:32:35 07:32:35 prey 小兵 x3 exp 29225 pot 74 kee 124/175 gin 84% water 80 force 31/61 sword 46 F 292250 parry 292251 room 292252
+07:32:37 07:32:35 prey 小兵 x3 exp 29225 pot 74 kee 124/175 gin 84% water 80 force 31/61 sword 46 F 292250 parry 292251 room 292252
+07:32:39 07:32:39 prey 小兵 x3 exp 29225 pot 74 kee 100/175 gin 84% water 80 force 31/61 sword 46 F 292250 parry 292251 room 292252
+07:32:41 07:32:39 prey 小兵 x3 exp 29225 pot 74 kee 100/175 gin 84% water 80 force 31/61 sword 46 F 292250 parry 292251 room 292252
+07:32:43 07:32:43 prey 小兵 x3 exp 29225 pot 74 kee 100/175 gin 84% water 80 force 31/61 sword 46 F 292250 parry 292251 room 292252
+07:32:45 07:32:43 prey 小兵 x3 exp 29225 pot 74 kee 100/175 gin 84% water 80 force 31/61 sword 46 F 292250 parry 292251 room 292252
+07:32:47 07:32:43 prey 小兵 x3 exp 29225 pot 74 kee 100/175 gin 84% water 80 force 31/61 sword 46 F 292250 parry 292251 room 292252
+07:32:49 07:32:43 prey 小兵 x3 exp 29225 pot 74 kee 100/175 gin 84% water 80 force 31/61 sword 46 F 292250 parry 292251 room 292252
+07:32:51 07:32:43 prey 小兵 x3 exp 29225 pot 74 kee 100/175 gin 84% water 80 force 31/61 sword 46 F 292250 parry 292251 room 292252
+07:32:53 07:32:43 prey 小兵 x3 exp 29225 pot 74 kee 100/175 gin 84% water 80 force 31/61 sword 46 F 292250 parry 292251 room 292252
+07:32:55 07:32:43 prey 小兵 x3 exp 29225 pot 74 kee 100/175 gin 84% water 80 force 31/61 sword 46 F 292250 parry 292251 room 292252
+07:32:57 07:32:43 prey 小兵 x3 exp 29225 pot 74 kee 100/175 gin 84% water 80 force 31/61 sword 46 F 292250 parry 292251 room 292252
+07:32:59 07:32:43 prey 小兵 x3 exp 29225 pot 74 kee 100/175 gin 84% water 80 force 31/61 sword 46 F 292250 parry 292251 room 292252
+07:33:01 07:32:43 prey 小兵 x3 exp 29225 pot 74 kee 100/175 gin 84% water 80 force 31/61 sword 46 F 292250 parry 292251 room 292252
+07:33:03 07:32:43 prey 小兵 x3 exp 29225 pot 74 kee 100/175 gin 84% water 80 force 31/61 sword 46 F 292250 parry 292251 room 292252
+07:33:05 07:32:43 prey 小兵 x3 exp 29225 pot 74 kee 100/175 gin 84% water 80 force 31/61 sword 46 F 292250 parry 292251 room 292252
+07:33:07 07:33:07 prey 小兵 x3 exp 29226 pot 74 kee 155/175 gin 93% water 77 force 1/61 sword 46 F 292260 parry 292261 room 292262
+07:33:09 07:33:07 prey 小兵 x3 exp 29226 pot 74 kee 155/175 gin 93% water 77 force 1/61 sword 46 F 292260 parry 292261 room 292262
+07:33:12 07:33:11 prey 小兵 x3 exp 29228 pot 74 kee 160/175 gin 96% water 76 force 11/61 sword 46 F 292280 parry 292281 room 292282
+07:33:14 07:33:11 prey 小兵 x3 exp 29228 pot 74 kee 160/175 gin 96% water 76 force 11/61 sword 46 F 292280 parry 292281 room 292282
+07:33:16 07:33:15 prey 小兵 x3 exp 29228 pot 74 kee 160/175 gin 96% water 76 force 11/61 sword 46 F 292280 parry 292281 room 292282
+07:33:18 07:33:15 prey 小兵 x3 exp 29228 pot 74 kee 160/175 gin 96% water 76 force 11/61 sword 46 F 292280 parry 292281 room 292282
+07:33:20 
+07:33:22 07:33:19 prey 小兵 x3 exp 29230 pot 74 kee 160/175 gin 96% water 76 force 11/61 sword 46 F 292300 parry 292301 room 292302
+07:33:24 
+07:33:26 07:33:23 prey 小兵 x3 exp 29232 pot 74 kee 166/175 gin 100% water 75 force 21/61 sword 46 F 292320 parry 292321 room 292322
+07:33:28 07:33:27 prey 小兵 x3 exp 29234 pot 74 kee 166/175 gin 100% water 75 force 21/61 sword 46 F 292340 parry 292341 room 292342
+07:33:30 07:33:27 prey 小兵 x3 exp 29234 pot 74 kee 166/175 gin 100% water 75 force 21/61 sword 46 F 292340 parry 292341 room 292342
+07:33:32 
+07:33:34 07:33:31 prey 小兵 x3 exp 29237 pot 74 kee 147/175 gin 100% water 75 force 21/61 sword 46 F 292370 parry 292371 room 292372
+07:33:36 
+07:33:38 07:33:35 prey 小兵 x3 exp 29239 pot 74 kee 132/175 gin 100% water 75 force 21/61 sword 46 F 292390 parry 292391 room 292392
+07:33:40 
+07:33:42 07:33:39 prey 小兵 x3 exp 29240 pot 74 kee 139/175 gin 100% water 74 force 31/61 sword 46 F 292400 parry 292401 room 292402
+07:33:44 
+07:33:46 07:33:43 prey 小兵 x3 exp 29243 pot 74 kee 139/175 gin 100% water 74 force 31/61 sword 46 F 292430 parry 292431 room 292432
+07:33:48 07:33:47 prey 小兵 x3 exp 29244 pot 74 kee 147/175 gin 100% water 73 force 41/61 sword 46 F 292440 parry 292441 room 292442
+07:33:50 07:33:47 prey 小兵 x3 exp 29244 pot 74 kee 147/175 gin 100% water 73 force 41/61 sword 46 F 292440 parry 292441 room 292442
+07:33:52 07:33:51 prey 小兵 x3 exp 29245 pot 74 kee 147/175 gin 100% water 73 force 41/61 sword 46 F 292450 parry 292451 room 292452
+07:33:54 07:33:51 prey 小兵 x3 exp 29245 pot 74 kee 147/175 gin 100% water 73 force 41/61 sword 46 F 292450 parry 292451 room 292452
+07:33:56 07:33:55 prey 小兵 x3 exp 29248 pot 74 kee 147/175 gin 100% water 73 force 41/61 sword 46 F 292480 parry 292481 room 292482
+07:33:58 07:33:55 prey 小兵 x3 exp 29248 pot 74 kee 147/175 gin 100% water 73 force 41/61 sword 46 F 292480 parry 292481 room 292482
+07:34:00 07:34:00 prey 小兵 x3 exp 29249 pot 74 kee 156/175 gin 100% water 72 force 51/61 sword 46 F 292490 parry 292491 room 292492
+07:34:02 07:34:00 prey 小兵 x3 exp 29249 pot 74 kee 156/175 gin 100% water 72 force 51/61 sword 46 F 292490 parry 292491 room 292492
+07:34:04 07:34:04 prey 小兵 x3 exp 29250 pot 74 kee 156/175 gin 100% water 72 force 51/61 sword 46 F 292500 parry 292501 room 292502
+07:34:06 07:34:04 prey 小兵 x3 exp 29250 pot 74 kee 156/175 gin 100% water 72 force 51/61 sword 46 F 292500 parry 292501 room 292502
+07:34:08 07:34:08 prey 小兵 x3 exp 29253 pot 74 kee 166/175 gin 100% water 71 force 61/61 sword 46 F 292530 parry 292531 room 292532
+07:34:10 07:34:08 prey 小兵 x3 exp 29253 pot 74 kee 166/175 gin 100% water 71 force 61/61 sword 46 F 292530 parry 292531 room 292532
+07:34:12 07:34:12 prey 小兵 x3 exp 29255 pot 74 kee 166/175 gin 100% water 71 force 61/61 sword 46 F 292550 parry 292551 room 292552
+07:34:14 07:34:12 prey 小兵 x3 exp 29255 pot 74 kee 166/175 gin 100% water 71 force 61/61 sword 46 F 292550 parry 292551 room 292552
+07:34:16 07:34:16 prey 小兵 x3 exp 29258 pot 74 kee 160/175 gin 100% water 70 force 61/61 sword 46 F 292580 parry 292581 room 292582
+07:34:18 07:34:16 prey 小兵 x3 exp 29258 pot 74 kee 160/175 gin 100% water 70 force 61/61 sword 46 F 292580 parry 292581 room 292582
+07:34:20 07:34:20 prey 小兵 x3 exp 29260 pot 74 kee 160/175 gin 100% water 70 force 61/61 sword 46 F 292600 parry 292601 room 292602
+07:34:22 07:34:20 prey 小兵 x3 exp 29260 pot 74 kee 160/175 gin 100% water 70 force 61/61 sword 46 F 292600 parry 292601 room 292602
+07:34:24 07:34:20 prey 小兵 x3 exp 29260 pot 74 kee 160/175 gin 100% water 70 force 61/61 sword 46 F 292600 parry 292601 room 292602
+07:34:26 07:34:20 prey 小兵 x3 exp 29260 pot 74 kee 160/175 gin 100% water 70 force 61/61 sword 46 F 292600 parry 292601 room 292602
+07:34:28 07:34:28 prey 小兵 x3 exp 29262 pot 74 kee 154/175 gin 100% water 99 force 61/61 sword 46 F 292620 parry 292621 room 292622
+07:34:30 07:34:28 prey 小兵 x3 exp 29262 pot 74 kee 154/175 gin 100% water 99 force 61/61 sword 46 F 292620 parry 292621 room 292622
+07:34:32 07:34:31 prey 小兵 x3 exp 29263 pot 74 kee 165/175 gin 100% water 98 force 61/61 sword 46 F 292630 parry 292631 room 292632
+07:34:34 07:34:31 prey 小兵 x3 exp 29263 pot 74 kee 165/175 gin 100% water 98 force 61/61 sword 46 F 292630 parry 292631 room 292632
+07:34:36 07:34:35 prey 小兵 x3 exp 29263 pot 74 kee 144/175 gin 100% water 98 force 61/61 sword 46 F 292630 parry 292631 room 292632
+07:34:38 07:34:35 prey 小兵 x3 exp 29263 pot 74 kee 144/175 gin 100% water 98 force 61/61 sword 46 F 292630 parry 292631 room 292632
+07:34:40 07:34:39 prey 小兵 x3 exp 29267 pot 74 kee 155/175 gin 100% water 97 force 61/61 sword 46 F 292670 parry 292671 room 292672
+07:34:42 07:34:39 prey 小兵 x3 exp 29267 pot 74 kee 155/175 gin 100% water 97 force 61/61 sword 46 F 292670 parry 292671 room 292672
+07:34:44 07:34:43 prey 小兵 x3 exp 29269 pot 74 kee 155/175 gin 100% water 97 force 61/61 sword 46 F 292690 parry 292691 room 292692
+07:34:46 07:34:43 prey 小兵 x3 exp 29269 pot 74 kee 155/175 gin 100% water 97 force 61/61 sword 46 F 292690 parry 292691 room 292692
+07:34:48 07:34:47 prey 小兵 x3 exp 29271 pot 74 kee 155/175 gin 100% water 97 force 61/61 sword 46 F 292710 parry 292711 room 292712
+07:34:50 07:34:47 prey 小兵 x3 exp 29271 pot 74 kee 155/175 gin 100% water 97 force 61/61 sword 46 F 292710 parry 292711 room 292712
+07:34:53 07:34:51 prey 小兵 x3 exp 29275 pot 74 kee 155/175 gin 100% water 97 force 61/61 sword 46 F 292750 parry 292751 room 292752
+07:34:55 07:34:51 prey 小兵 x3 exp 29275 pot 74 kee 155/175 gin 100% water 97 force 61/61 sword 46 F 292750 parry 292751 room 292752
+07:34:57 07:34:55 prey 小兵 x3 exp 29276 pot 74 kee 166/175 gin 100% water 96 force 61/61 sword 46 F 292760 parry 292761 room 292762
+07:34:59 07:34:55 prey 小兵 x3 exp 29276 pot 74 kee 166/175 gin 100% water 96 force 61/61 sword 46 F 292760 parry 292761 room 292762
+07:35:01 07:34:59 prey 小兵 x3 exp 29278 pot 74 kee 166/175 gin 100% water 96 force 61/61 sword 46 F 292780 parry 292781 room 292782
+07:35:03 07:34:59 prey 小兵 x3 exp 29278 pot 74 kee 166/175 gin 100% water 96 force 61/61 sword 46 F 292780 parry 292781 room 292782
+07:35:05 07:35:03 prey 小兵 x3 exp 29280 pot 74 kee 175/175 gin 100% water 95 force 61/61 sword 46 F 292800 parry 292801 room 292802
+07:35:07 07:35:03 prey 小兵 x3 exp 29280 pot 74 kee 175/175 gin 100% water 95 force 61/61 sword 46 F 292800 parry 292801 room 292802
+07:35:09 07:35:07 prey 小兵 x3 exp 29283 pot 74 kee 175/175 gin 100% water 94 force 61/61 sword 46 F 292830 parry 292831 room 292832
+07:35:11 07:35:07 prey 小兵 x3 exp 29283 pot 74 kee 175/175 gin 100% water 94 force 61/61 sword 46 F 292830 parry 292831 room 292832
+07:35:13 07:35:11 prey 小兵 x3 exp 29285 pot 74 kee 175/175 gin 100% water 94 force 61/61 sword 46 F 292850 parry 292851 room 292852
+07:35:15 07:35:11 prey 小兵 x3 exp 29285 pot 74 kee 175/175 gin 100% water 94 force 61/61 sword 46 F 292850 parry 292851 room 292852
+07:35:17 07:35:15 prey 小兵 x3 exp 29286 pot 74 kee 175/175 gin 100% water 94 force 61/61 sword 46 F 292860 parry 292861 room 292862
+07:35:19 07:35:15 prey 小兵 x3 exp 29286 pot 74 kee 175/175 gin 100% water 94 force 61/61 sword 46 F 292860 parry 292861 room 292862
+07:35:21 07:35:19 prey 小兵 x3 exp 29287 pot 74 kee 148/175 gin 100% water 93 force 61/61 sword 46 F 292870 parry 292871 room 292872
+07:35:23 07:35:19 prey 小兵 x3 exp 29287 pot 74 kee 148/175 gin 100% water 93 force 61/61 sword 46 F 292870 parry 292871 room 292872
+07:35:25 07:35:23 prey 小兵 x3 exp 29289 pot 74 kee 148/175 gin 100% water 93 force 61/61 sword 46 F 292890 parry 292891 room 292892
+07:35:27 07:35:23 prey 小兵 x3 exp 29289 pot 74 kee 148/175 gin 100% water 93 force 61/61 sword 46 F 292890 parry 292891 room 292892
+07:35:29 07:35:27 prey 小兵 x3 exp 29293 pot 74 kee 127/175 gin 100% water 93 force 61/61 sword 46 F 292930 parry 292931 room 292932
+07:35:31 07:35:27 prey 小兵 x3 exp 29293 pot 74 kee 127/175 gin 100% water 93 force 61/61 sword 46 F 292930 parry 292931 room 292932
+07:35:33 07:35:31 prey 小兵 x3 exp 29294 pot 74 kee 127/175 gin 100% water 93 force 61/61 sword 46 F 292940 parry 292941 room 292942
+07:35:35 07:35:31 prey 小兵 x3 exp 29294 pot 74 kee 127/175 gin 100% water 93 force 61/61 sword 46 F 292940 parry 292941 room 292942
+07:35:37 07:35:35 prey 小兵 x3 exp 29296 pot 74 kee 138/175 gin 100% water 92 force 61/61 sword 46 F 292960 parry 292961 room 292962
+07:35:39 07:35:35 prey 小兵 x3 exp 29296 pot 74 kee 138/175 gin 100% water 92 force 61/61 sword 46 F 292960 parry 292961 room 292962
+07:35:41 07:35:39 prey 小兵 x3 exp 29296 pot 74 kee 149/175 gin 100% water 91 force 61/61 sword 46 F 292960 parry 292961 room 292962
+07:35:43 07:35:39 prey 小兵 x3 exp 29296 pot 74 kee 149/175 gin 100% water 91 force 61/61 sword 46 F 292960 parry 292961 room 292962
+07:35:45 07:35:43 prey 小兵 x3 exp 29298 pot 74 kee 149/175 gin 100% water 91 force 61/61 sword 46 F 292980 parry 292981 room 292982
+07:35:47 07:35:43 prey 小兵 x3 exp 29298 pot 74 kee 149/175 gin 100% water 91 force 61/61 sword 46 F 292980 parry 292981 room 292982
+07:35:49 07:35:47 prey 小兵 x3 exp 29299 pot 74 kee 134/175 gin 100% water 90 force 61/61 sword 46 F 292990 parry 292991 room 292992
+07:35:51 07:35:47 prey 小兵 x3 exp 29299 pot 74 kee 134/175 gin 100% water 90 force 61/61 sword 46 F 292990 parry 292991 room 292992
+07:35:53 07:35:47 prey 小兵 x3 exp 29299 pot 74 kee 134/175 gin 100% water 90 force 61/61 sword 46 F 292990 parry 292991 room 292992
+07:35:55 07:35:47 prey 小兵 x3 exp 29299 pot 74 kee 134/175 gin 100% water 90 force 61/61 sword 46 F 292990 parry 292991 room 292992
+07:35:57 07:35:47 prey 小兵 x3 exp 29299 pot 74 kee 134/175 gin 100% water 90 force 61/61 sword 46 F 292990 parry 292991 room 292992
+07:35:59 07:35:47 prey 小兵 x3 exp 29299 pot 74 kee 134/175 gin 100% water 90 force 61/61 sword 46 F 292990 parry 292991 room 292992
+07:36:01 07:35:47 prey 小兵 x3 exp 29299 pot 74 kee 134/175 gin 100% water 90 force 61/61 sword 46 F 292990 parry 292991 room 292992
+07:36:03 07:36:02 prey 小兵 x3 exp 29301 pot 74 kee 151/175 gin 100% water 89 force 11/61 sword 46 F 293010 parry 293011 room 293012
+07:36:05 07:36:02 prey 小兵 x3 exp 29301 pot 74 kee 151/175 gin 100% water 89 force 11/61 sword 46 F 293010 parry 293011 room 293012
+07:36:07 07:36:06 prey 小兵 x3 exp 29301 pot 74 kee 151/175 gin 100% water 89 force 11/61 sword 46 F 293010 parry 293011 room 293012
+07:36:09 07:36:06 prey 小兵 x3 exp 29301 pot 74 kee 151/175 gin 100% water 89 force 11/61 sword 46 F 293010 parry 293011 room 293012
+07:36:11 07:36:10 prey 小兵 x3 exp 29301 pot 74 kee 109/175 gin 100% water 89 force 11/61 sword 46 F 293010 parry 293011 room 293012
+07:36:13 07:36:10 prey 小兵 x3 exp 29301 pot 74 kee 109/175 gin 100% water 89 force 11/61 sword 46 F 293010 parry 293011 room 293012
+07:36:15 07:36:14 prey 小兵 x3 exp 29302 pot 74 kee 109/175 gin 100% water 89 force 11/61 sword 46 F 293020 parry 293021 room 293022
+07:36:17 07:36:14 prey 小兵 x3 exp 29302 pot 74 kee 109/175 gin 100% water 89 force 11/61 sword 46 F 293020 parry 293021 room 293022
+07:36:19 07:36:18 prey 小兵 x3 exp 29304 pot 74 kee 115/175 gin 100% water 88 force 21/61 sword 46 F 293040 parry 293041 room 293042
+07:36:21 07:36:18 prey 小兵 x3 exp 29304 pot 74 kee 115/175 gin 100% water 88 force 21/61 sword 46 F 293040 parry 293041 room 293042
+07:36:24 07:36:22 prey 小兵 x3 exp 29306 pot 74 kee 115/175 gin 100% water 88 force 21/61 sword 46 F 293060 parry 293061 room 293062
+07:36:26 07:36:22 prey 小兵 x3 exp 29306 pot 74 kee 115/175 gin 100% water 88 force 21/61 sword 46 F 293060 parry 293061 room 293062
+07:36:28 07:36:26 prey 小兵 x3 exp 29306 pot 74 kee 115/175 gin 100% water 88 force 21/61 sword 46 F 293060 parry 293061 room 293062
+07:36:30 07:36:26 prey 小兵 x3 exp 29306 pot 74 kee 115/175 gin 100% water 88 force 21/61 sword 46 F 293060 parry 293061 room 293062
+07:36:32 07:36:30 prey 小兵 x3 exp 29310 pot 74 kee 122/175 gin 100% water 87 force 31/61 sword 46 F 293100 parry 293101 room 293102
+07:36:34 07:36:30 prey 小兵 x3 exp 29310 pot 74 kee 122/175 gin 100% water 87 force 31/61 sword 46 F 293100 parry 293101 room 293102
+07:36:36 07:36:34 prey 小兵 x3 exp 29310 pot 74 kee 99/175 gin 100% water 87 force 31/61 sword 46 F 293100 parry 293101 room 293102
+07:36:38 07:36:34 prey 小兵 x3 exp 29310 pot 74 kee 99/175 gin 100% water 87 force 31/61 sword 46 F 293100 parry 293101 room 293102
+07:36:40 07:36:38 prey 小兵 x3 exp 29312 pot 74 kee 99/175 gin 100% water 87 force 31/61 sword 46 F 293120 parry 293121 room 293122
+07:36:42 07:36:38 prey 小兵 x3 exp 29312 pot 74 kee 99/175 gin 100% water 87 force 31/61 sword 46 F 293120 parry 293121 room 293122
+07:36:44 07:36:42 prey 小兵 x3 exp 29313 pot 74 kee 99/175 gin 100% water 87 force 31/61 sword 46 F 293130 parry 293131 room 293132
+07:36:46 07:36:42 prey 小兵 x3 exp 29313 pot 74 kee 99/175 gin 100% water 87 force 31/61 sword 46 F 293130 parry 293131 room 293132
+07:36:48 07:36:46 prey 小兵 x3 exp 29313 pot 74 kee 107/175 gin 100% water 86 force 41/61 sword 46 F 293130 parry 293131 room 293132
+07:36:50 07:36:46 prey 小兵 x3 exp 29313 pot 74 kee 107/175 gin 100% water 86 force 41/61 sword 46 F 293130 parry 293131 room 293132
+07:36:52 07:36:50 prey 小兵 x3 exp 29314 pot 74 kee 107/175 gin 100% water 86 force 41/61 sword 46 F 293140 parry 293141 room 293142
+07:36:54 07:36:50 prey 小兵 x3 exp 29314 pot 74 kee 107/175 gin 100% water 86 force 41/61 sword 46 F 293140 parry 293141 room 293142
+07:36:56 07:36:54 prey 小兵 x3 exp 29315 pot 74 kee 116/175 gin 100% water 85 force 51/61 sword 46 F 293150 parry 293151 room 293152
+07:36:58 07:36:54 prey 小兵 x3 exp 29315 pot 74 kee 116/175 gin 100% water 85 force 51/61 sword 46 F 293150 parry 293151 room 293152
+07:37:00 07:36:58 prey 小兵 x3 exp 29317 pot 74 kee 116/175 gin 100% water 85 force 51/61 sword 46 F 293170 parry 293171 room 293172
+07:37:02 07:36:58 prey 小兵 x3 exp 29317 pot 74 kee 116/175 gin 100% water 85 force 51/61 sword 46 F 293170 parry 293171 room 293172
+07:37:04 07:37:02 prey 小兵 x3 exp 29321 pot 74 kee 116/175 gin 100% water 85 force 51/61 sword 46 F 293210 parry 293211 room 293212
+07:37:06 
+07:37:08 07:37:06 prey 小兵 x3 exp 29324 pot 74 kee 116/175 gin 100% water 85 force 51/61 sword 46 F 293240 parry 293241 room 293242
+07:37:10 
+07:37:12 07:37:10 prey 小兵 x3 exp 29324 pot 74 kee 126/175 gin 100% water 84 force 61/61 sword 46 F 293240 parry 293241 room 293242
+07:37:14 07:37:10 prey 小兵 x3 exp 29324 pot 74 kee 126/175 gin 100% water 84 force 61/61 sword 46 F 293240 parry 293241 room 293242
+07:37:16 07:37:14 prey 小兵 x3 exp 29326 pot 74 kee 103/175 gin 100% water 84 force 61/61 sword 46 F 293260 parry 293261 room 293262
+07:37:18 07:37:14 prey 小兵 x3 exp 29326 pot 74 kee 103/175 gin 100% water 84 force 61/61 sword 46 F 293260 parry 293261 room 293262
+07:37:20 07:37:18 prey 小兵 x3 exp 29329 pot 74 kee 103/175 gin 100% water 84 force 61/61 sword 46 F 293290 parry 293291 room 293292
+07:37:22 
+07:37:24 07:37:22 prey 小兵 x3 exp 29330 pot 74 kee 88/175 gin 100% water 83 force 61/61 sword 46 F 293300 parry 293301 room 293302
+07:37:26 
+07:37:28 07:37:26 prey 小兵 x3 exp 29331 pot 74 kee 88/175 gin 100% water 83 force 61/61 sword 46 F 293310 parry 293311 room 293312
+07:37:30 
+07:37:32 07:37:30 prey 小兵 x3 exp 29331 pot 74 kee 88/175 gin 100% water 83 force 61/61 sword 46 F 293310 parry 293311 room 293312
+07:37:34 07:37:30 prey 小兵 x3 exp 29331 pot 74 kee 88/175 gin 100% water 83 force 61/61 sword 46 F 293310 parry 293311 room 293312
+07:37:36 07:37:30 prey 小兵 x3 exp 29331 pot 74 kee 88/175 gin 100% water 83 force 61/61 sword 46 F 293310 parry 293311 room 293312
+07:37:38 07:37:30 prey 小兵 x3 exp 29331 pot 74 kee 88/175 gin 100% water 83 force 61/61 sword 46 F 293310 parry 293311 room 293312
+07:37:40 07:37:39 prey 小兵 x3 exp 29333 pot 75 kee 149/175 gin 100% water 81 force 11/61 sword 46 F 293330 parry 293331 room 293332
+07:37:42 07:37:39 prey 小兵 x3 exp 29333 pot 75 kee 149/175 gin 100% water 81 force 11/61 sword 46 F 293330 parry 293331 room 293332
+07:37:44 07:37:43 prey 小兵 x3 exp 29333 pot 75 kee 149/175 gin 100% water 81 force 11/61 sword 46 F 293330 parry 293331 room 293332
+07:37:46 07:37:43 prey 小兵 x3 exp 29333 pot 75 kee 149/175 gin 100% water 81 force 11/61 sword 46 F 293330 parry 293331 room 293332
+07:37:48 07:37:47 prey 小兵 x3 exp 29334 pot 75 kee 125/175 gin 100% water 81 force 11/61 sword 46 F 293340 parry 293341 room 293342
+07:37:50 07:37:47 prey 小兵 x3 exp 29334 pot 75 kee 125/175 gin 100% water 81 force 11/61 sword 46 F 293340 parry 293341 room 293342
+07:37:52 07:37:51 prey 小兵 x3 exp 29336 pot 75 kee 131/175 gin 100% water 80 force 21/61 sword 46 F 293360 parry 293361 room 293362
+07:37:55 07:37:51 prey 小兵 x3 exp 29336 pot 75 kee 131/175 gin 100% water 80 force 21/61 sword 46 F 293360 parry 293361 room 293362
+07:37:57 07:37:55 prey 小兵 x3 exp 29340 pot 75 kee 138/175 gin 100% water 79 force 31/61 sword 46 F 293400 parry 293401 room 293402
+07:37:59 07:37:55 prey 小兵 x3 exp 29340 pot 75 kee 138/175 gin 100% water 79 force 31/61 sword 46 F 293400 parry 293401 room 293402
+07:38:01 07:37:59 prey 小兵 x3 exp 29343 pot 75 kee 138/175 gin 100% water 79 force 31/61 sword 46 F 293430 parry 293431 room 293432
+07:38:03 07:37:59 prey 小兵 x3 exp 29343 pot 75 kee 138/175 gin 100% water 79 force 31/61 sword 46 F 293430 parry 293431 room 293432
+07:38:05 07:38:03 prey 小兵 x3 exp 29344 pot 75 kee 121/175 gin 100% water 79 force 31/61 sword 46 F 293440 parry 293441 room 293442
+07:38:07 07:38:03 prey 小兵 x3 exp 29344 pot 75 kee 121/175 gin 100% water 79 force 31/61 sword 46 F 293440 parry 293441 room 293442
+07:38:09 07:38:07 prey 小兵 x3 exp 29344 pot 75 kee 129/175 gin 100% water 78 force 41/61 sword 46 F 293440 parry 293441 room 293442
+07:38:11 07:38:07 prey 小兵 x3 exp 29344 pot 75 kee 129/175 gin 100% water 78 force 41/61 sword 46 F 293440 parry 293441 room 293442
+07:38:13 07:38:11 prey 小兵 x3 exp 29347 pot 75 kee 129/175 gin 100% water 78 force 41/61 sword 46 F 293470 parry 293471 room 293472
+07:38:15 07:38:11 prey 小兵 x3 exp 29347 pot 75 kee 129/175 gin 100% water 78 force 41/61 sword 46 F 293470 parry 293471 room 293472
+07:38:17 07:38:15 prey 小兵 x3 exp 29350 pot 75 kee 138/175 gin 100% water 77 force 51/61 sword 46 F 293500 parry 293501 room 293502
+07:38:19 07:38:15 prey 小兵 x3 exp 29350 pot 75 kee 138/175 gin 100% water 77 force 51/61 sword 46 F 293500 parry 293501 room 293502
+07:38:21 07:38:19 prey 小兵 x3 exp 29352 pot 75 kee 138/175 gin 100% water 77 force 51/61 sword 46 F 293520 parry 293521 room 293522
+07:38:23 07:38:19 prey 小兵 x3 exp 29352 pot 75 kee 138/175 gin 100% water 77 force 51/61 sword 46 F 293520 parry 293521 room 293522
+07:38:25 07:38:23 prey 小兵 x3 exp 29354 pot 75 kee 148/175 gin 100% water 76 force 61/61 sword 46 F 293540 parry 293541 room 293542
+07:38:27 
+07:38:29 07:38:27 prey 小兵 x3 exp 29356 pot 75 kee 126/175 gin 100% water 76 force 61/61 sword 46 F 293560 parry 293561 room 293562
+07:38:31 
+07:38:33 07:38:31 prey 小兵 x3 exp 29358 pot 75 kee 137/175 gin 100% water 75 force 61/61 sword 46 F 293580 parry 293581 room 293582
+07:38:35 
+07:38:37 07:38:35 prey 小兵 x3 exp 29358 pot 75 kee 137/175 gin 100% water 75 force 61/61 sword 46 F 293580 parry 293581 room 293582
+07:38:39 
+07:38:41 07:38:39 prey 小兵 x3 exp 29360 pot 75 kee 93/175 gin 100% water 74 force 61/61 sword 46 F 293600 parry 293601 room 293602
+07:38:43 
+07:38:45 07:38:43 prey 小兵 x3 exp 29362 pot 75 kee 93/175 gin 100% water 74 force 61/61 sword 46 F 293620 parry 293621 room 293622
+07:38:47 
+07:38:49 07:38:47 prey 小兵 x3 exp 29363 pot 75 kee 93/175 gin 100% water 74 force 61/61 sword 46 F 293630 parry 293631 room 293632
+07:38:51 
+07:38:53 07:38:51 prey 小兵 x3 exp 29364 pot 75 kee 93/175 gin 100% water 74 force 61/61 sword 46 F 293640 parry 293641 room 293642
+07:38:55 
+07:38:57 07:38:55 prey 小兵 x3 exp 29366 pot 75 kee 104/175 gin 100% water 73 force 61/61 sword 46 F 293660 parry 293661 room 293662
+07:38:59 
+07:39:01 07:38:59 prey 小兵 x3 exp 29369 pot 75 kee 104/175 gin 100% water 73 force 61/61 sword 46 F 293690 parry 293691 room 293692
+07:39:03 07:39:03 prey 小兵 x3 exp 29370 pot 75 kee 115/175 gin 100% water 72 force 61/61 sword 46 F 293700 parry 293701 room 293702
+07:39:05 07:39:03 prey 小兵 x3 exp 29370 pot 75 kee 115/175 gin 100% water 72 force 61/61 sword 46 F 293700 parry 293701 room 293702
+07:39:07 07:39:03 prey 小兵 x3 exp 29370 pot 75 kee 115/175 gin 100% water 72 force 61/61 sword 46 F 293700 parry 293701 room 293702
+07:39:09 07:39:03 prey 小兵 x3 exp 29370 pot 75 kee 115/175 gin 100% water 72 force 61/61 sword 46 F 293700 parry 293701 room 293702
+07:39:11 07:39:03 prey 小兵 x3 exp 29370 pot 75 kee 115/175 gin 100% water 72 force 61/61 sword 46 F 293700 parry 293701 room 293702
+07:39:13 07:39:03 prey 小兵 x3 exp 29370 pot 75 kee 115/175 gin 100% water 72 force 61/61 sword 46 F 293700 parry 293701 room 293702
+07:39:15 07:39:03 prey 小兵 x3 exp 29370 pot 75 kee 115/175 gin 100% water 72 force 61/61 sword 46 F 293700 parry 293701 room 293702
+07:39:17 07:39:17 prey 小兵 x3 exp 29370 pot 75 kee 150/175 gin 100% water 71 force 11/61 sword 46 F 293700 parry 293701 room 293702
+07:39:19 07:39:17 prey 小兵 x3 exp 29370 pot 75 kee 150/175 gin 100% water 71 force 11/61 sword 46 F 293700 parry 293701 room 293702
+07:39:21 07:39:21 prey 小兵 x3 exp 29372 pot 75 kee 150/175 gin 100% water 71 force 11/61 sword 46 F 293720 parry 293721 room 293722
+07:39:23 07:39:21 prey 小兵 x3 exp 29372 pot 75 kee 150/175 gin 100% water 71 force 11/61 sword 46 F 293720 parry 293721 room 293722
+07:39:26 07:39:25 prey 小兵 x3 exp 29372 pot 75 kee 156/175 gin 100% water 70 force 21/61 sword 46 F 293720 parry 293721 room 293722
+07:39:28 07:39:25 prey 小兵 x3 exp 29372 pot 75 kee 156/175 gin 100% water 70 force 21/61 sword 46 F 293720 parry 293721 room 293722
+07:39:30 07:39:29 prey 小兵 x3 exp 29374 pot 75 kee 156/175 gin 100% water 70 force 21/61 sword 46 F 293740 parry 293741 room 293742
+07:39:32 07:39:29 prey 小兵 x3 exp 29374 pot 75 kee 156/175 gin 100% water 70 force 21/61 sword 46 F 293740 parry 293741 room 293742
+07:39:34 07:39:33 prey 小兵 x3 exp 29379 pot 76 kee 115/175 gin 100% water 70 force 21/61 sword 46 F 293790 parry 293791 room 293792
+07:39:36 07:39:33 prey 小兵 x3 exp 29379 pot 76 kee 115/175 gin 100% water 70 force 21/61 sword 46 F 293790 parry 293791 room 293792
+07:39:38 07:39:33 prey 小兵 x3 exp 29379 pot 76 kee 115/175 gin 100% water 70 force 21/61 sword 46 F 293790 parry 293791 room 293792
+07:39:40 07:39:33 prey 小兵 x3 exp 29379 pot 76 kee 115/175 gin 100% water 70 force 21/61 sword 46 F 293790 parry 293791 room 293792
+07:39:42 07:39:41 prey 小兵 x3 exp 29379 pot 76 kee 122/175 gin 100% water 99 force 31/61 sword 46 F 293790 parry 293791 room 293792
+07:39:44 07:39:41 prey 小兵 x3 exp 29379 pot 76 kee 122/175 gin 100% water 99 force 31/61 sword 46 F 293790 parry 293791 room 293792
+07:39:46 07:39:45 prey 小兵 x3 exp 29380 pot 76 kee 122/175 gin 100% water 99 force 31/61 sword 46 F 293800 parry 293801 room 293802
+07:39:48 07:39:45 prey 小兵 x3 exp 29380 pot 76 kee 122/175 gin 100% water 99 force 31/61 sword 46 F 293800 parry 293801 room 293802
+07:39:50 07:39:48 prey 小兵 x3 exp 29380 pot 76 kee 122/175 gin 100% water 99 force 31/61 sword 46 F 293800 parry 293801 room 293802
+07:39:52 07:39:48 prey 小兵 x3 exp 29380 pot 76 kee 122/175 gin 100% water 99 force 31/61 sword 46 F 293800 parry 293801 room 293802
+07:39:54 07:39:53 prey 小兵 x3 exp 29381 pot 76 kee 130/175 gin 100% water 98 force 41/61 sword 46 F 293810 parry 293811 room 293812
+07:39:56 07:39:53 prey 小兵 x3 exp 29381 pot 76 kee 130/175 gin 100% water 98 force 41/61 sword 46 F 293810 parry 293811 room 293812
+07:39:58 07:39:53 prey 小兵 x3 exp 29381 pot 76 kee 130/175 gin 100% water 98 force 41/61 sword 46 F 293810 parry 293811 room 293812
+07:40:00 07:39:59 prey 小兵 x3 exp 29381 pot 76 kee 130/175 gin 100% water 98 force 41/61 sword 46 F 293810 parry 293811 room 293812
+07:40:02 07:39:59 prey 小兵 x3 exp 29381 pot 76 kee 130/175 gin 100% water 98 force 41/61 sword 46 F 293810 parry 293811 room 293812
+07:40:04 07:39:59 prey 小兵 x3 exp 29381 pot 76 kee 130/175 gin 100% water 98 force 41/61 sword 46 F 293810 parry 293811 room 293812
+07:40:06 07:40:04 prey 小兵 x3 exp 29382 pot 76 kee 157/175 gin 100% water 97 force 31/61 sword 46 F 293820 parry 293821 room 293822
+07:40:08 07:40:04 prey 小兵 x3 exp 29382 pot 76 kee 157/175 gin 100% water 97 force 31/61 sword 46 F 293820 parry 293821 room 293822
+07:40:10 07:40:08 prey 小兵 x3 exp 29385 pot 76 kee 157/175 gin 100% water 97 force 31/61 sword 46 F 293850 parry 293851 room 293852
+07:40:12 07:40:08 prey 小兵 x3 exp 29385 pot 76 kee 157/175 gin 100% water 97 force 31/61 sword 46 F 293850 parry 293851 room 293852
+07:40:14 07:40:12 prey 小兵 x3 exp 29388 pot 76 kee 157/175 gin 100% water 97 force 31/61 sword 46 F 293880 parry 293881 room 293882
+07:40:16 07:40:12 prey 小兵 x3 exp 29388 pot 76 kee 157/175 gin 100% water 97 force 31/61 sword 46 F 293880 parry 293881 room 293882
+07:40:18 07:40:16 prey 小兵 x3 exp 29391 pot 76 kee 165/175 gin 100% water 96 force 41/61 sword 46 F 293910 parry 293911 room 293912
+07:40:20 07:40:16 prey 小兵 x3 exp 29391 pot 76 kee 165/175 gin 100% water 96 force 41/61 sword 46 F 293910 parry 293911 room 293912
+07:40:22 07:40:20 prey 小兵 x3 exp 29392 pot 76 kee 174/175 gin 100% water 95 force 51/61 sword 46 F 293920 parry 293921 room 293922
+07:40:24 07:40:20 prey 小兵 x3 exp 29392 pot 76 kee 174/175 gin 100% water 95 force 51/61 sword 46 F 293920 parry 293921 room 293922
+07:40:26 07:40:24 prey 小兵 x3 exp 29392 pot 76 kee 174/175 gin 100% water 95 force 51/61 sword 46 F 293920 parry 293921 room 293922
+07:40:28 07:40:24 prey 小兵 x3 exp 29392 pot 76 kee 174/175 gin 100% water 95 force 51/61 sword 46 F 293920 parry 293921 room 293922
+07:40:30 07:40:28 prey 小兵 x3 exp 29393 pot 76 kee 146/175 gin 100% water 94 force 61/61 sword 46 F 293930 parry 293931 room 293932
+07:40:32 07:40:28 prey 小兵 x3 exp 29393 pot 76 kee 146/175 gin 100% water 94 force 61/61 sword 46 F 293930 parry 293931 room 293932
+07:40:34 07:40:32 prey 小兵 x3 exp 29395 pot 76 kee 146/175 gin 100% water 94 force 61/61 sword 46 F 293950 parry 293951 room 293952
+07:40:36 07:40:32 prey 小兵 x3 exp 29395 pot 76 kee 146/175 gin 100% water 94 force 61/61 sword 46 F 293950 parry 293951 room 293952
+07:40:38 07:40:36 prey 小兵 x3 exp 29397 pot 76 kee 135/175 gin 100% water 93 force 61/61 sword 46 F 293970 parry 293971 room 293972
+07:40:40 07:40:36 prey 小兵 x3 exp 29397 pot 76 kee 135/175 gin 100% water 93 force 61/61 sword 46 F 293970 parry 293971 room 293972
+07:40:42 07:40:40 prey 小兵 x3 exp 29401 pot 76 kee 135/175 gin 100% water 93 force 61/61 sword 46 F 294010 parry 294011 room 294012
+07:40:44 07:40:40 prey 小兵 x3 exp 29401 pot 76 kee 135/175 gin 100% water 93 force 61/61 sword 46 F 294010 parry 294011 room 294012
+07:40:46 07:40:44 prey 小兵 x3 exp 29403 pot 76 kee 135/175 gin 100% water 93 force 61/61 sword 46 F 294030 parry 294031 room 294032
+07:40:48 
+07:40:50 07:40:48 prey 小兵 x3 exp 29404 pot 76 kee 146/175 gin 100% water 92 force 61/61 sword 46 F 294040 parry 294041 room 294042
+07:40:52 07:40:52 prey 小兵 x3 exp 29406 pot 76 kee 146/175 gin 100% water 92 force 61/61 sword 46 F 294060 parry 294061 room 294062
+07:40:54 07:40:52 prey 小兵 x3 exp 29406 pot 76 kee 146/175 gin 100% water 92 force 61/61 sword 46 F 294060 parry 294061 room 294062
+07:40:57 07:40:56 prey 小兵 x3 exp 29406 pot 76 kee 146/175 gin 100% water 92 force 61/61 sword 46 F 294060 parry 294061 room 294062
+07:40:59 07:40:56 prey 小兵 x3 exp 29406 pot 76 kee 146/175 gin 100% water 92 force 61/61 sword 46 F 294060 parry 294061 room 294062
+07:41:01 07:41:00 prey 小兵 x3 exp 29406 pot 76 kee 157/175 gin 100% water 91 force 61/61 sword 46 F 294060 parry 294061 room 294062
+07:41:03 07:41:00 prey 小兵 x3 exp 29406 pot 76 kee 157/175 gin 100% water 91 force 61/61 sword 46 F 294060 parry 294061 room 294062
+07:41:05 
+07:41:07 07:41:04 prey 小兵 x3 exp 29409 pot 77 kee 127/175 gin 100% water 91 force 61/61 sword 46 F 294090 parry 294091 room 294092
+07:41:09 07:41:08 prey 小兵 x3 exp 29410 pot 77 kee 138/175 gin 100% water 90 force 61/61 sword 46 F 294100 parry 294101 room 294102
+07:41:11 07:41:08 prey 小兵 x3 exp 29410 pot 77 kee 138/175 gin 100% water 90 force 61/61 sword 46 F 294100 parry 294101 room 294102
+07:41:13 07:41:12 prey 小兵 x3 exp 29411 pot 77 kee 117/175 gin 100% water 90 force 61/61 sword 46 F 294110 parry 294111 room 294112
+07:41:15 07:41:12 prey 小兵 x3 exp 29411 pot 77 kee 117/175 gin 100% water 90 force 61/61 sword 46 F 294110 parry 294111 room 294112
+07:41:17 07:41:16 prey 小兵 x3 exp 29411 pot 77 kee 117/175 gin 100% water 90 force 61/61 sword 46 F 294110 parry 294111 room 294112
+07:41:19 07:41:16 prey 小兵 x3 exp 29411 pot 77 kee 117/175 gin 100% water 90 force 61/61 sword 46 F 294110 parry 294111 room 294112
+07:41:21 07:41:20 prey 小兵 x3 exp 29412 pot 77 kee 117/175 gin 100% water 90 force 61/61 sword 46 F 294120 parry 294121 room 294122
+07:41:23 07:41:20 prey 小兵 x3 exp 29412 pot 77 kee 117/175 gin 100% water 90 force 61/61 sword 46 F 294120 parry 294121 room 294122
+07:41:25 07:41:24 prey 小兵 x3 exp 29414 pot 77 kee 128/175 gin 100% water 89 force 61/61 sword 46 F 294140 parry 294141 room 294142
+07:41:27 07:41:24 prey 小兵 x3 exp 29414 pot 77 kee 128/175 gin 100% water 89 force 61/61 sword 46 F 294140 parry 294141 room 294142
+07:41:29 07:41:28 prey 小兵 x3 exp 29416 pot 77 kee 128/175 gin 100% water 89 force 61/61 sword 46 F 294160 parry 294161 room 294162
+07:41:31 07:41:28 prey 小兵 x3 exp 29416 pot 77 kee 128/175 gin 100% water 89 force 61/61 sword 46 F 294160 parry 294161 room 294162
+07:41:33 07:41:32 prey 小兵 x3 exp 29418 pot 77 kee 128/175 gin 100% water 89 force 61/61 sword 46 F 294180 parry 294181 room 294182
+07:41:35 07:41:32 prey 小兵 x3 exp 29418 pot 77 kee 128/175 gin 100% water 89 force 61/61 sword 46 F 294180 parry 294181 room 294182
+07:41:37 07:41:36 prey 小兵 x3 exp 29420 pot 77 kee 128/175 gin 100% water 89 force 61/61 sword 46 F 294200 parry 294201 room 294202
+07:41:39 07:41:36 prey 小兵 x3 exp 29420 pot 77 kee 128/175 gin 100% water 89 force 61/61 sword 46 F 294200 parry 294201 room 294202
+07:41:41 07:41:40 prey 小兵 x3 exp 29421 pot 77 kee 139/175 gin 100% water 88 force 61/61 sword 46 F 294210 parry 294211 room 294212
+07:41:43 07:41:40 prey 小兵 x3 exp 29421 pot 77 kee 139/175 gin 100% water 88 force 61/61 sword 46 F 294210 parry 294211 room 294212
+07:41:45 07:41:44 prey 小兵 x3 exp 29423 pot 77 kee 139/175 gin 100% water 88 force 61/61 sword 46 F 294230 parry 294231 room 294232
+07:41:47 07:41:44 prey 小兵 x3 exp 29423 pot 77 kee 139/175 gin 100% water 88 force 61/61 sword 46 F 294230 parry 294231 room 294232
+07:41:49 07:41:48 prey 小兵 x3 exp 29425 pot 77 kee 118/175 gin 100% water 88 force 61/61 sword 46 F 294250 parry 294251 room 294252
+07:41:51 07:41:48 prey 小兵 x3 exp 29425 pot 77 kee 118/175 gin 100% water 88 force 61/61 sword 46 F 294250 parry 294251 room 294252
+07:41:53 07:41:53 prey 小兵 x3 exp 29427 pot 77 kee 129/175 gin 100% water 87 force 61/61 sword 46 F 294270 parry 294271 room 294272
+07:41:55 07:41:53 prey 小兵 x3 exp 29427 pot 77 kee 129/175 gin 100% water 87 force 61/61 sword 46 F 294270 parry 294271 room 294272
+07:41:57 07:41:57 prey 小兵 x3 exp 29428 pot 77 kee 129/175 gin 100% water 87 force 61/61 sword 46 F 294280 parry 294281 room 294282
+07:41:59 07:41:57 prey 小兵 x3 exp 29428 pot 77 kee 129/175 gin 100% water 87 force 61/61 sword 46 F 294280 parry 294281 room 294282
+07:42:01 07:42:01 prey 小兵 x3 exp 29429 pot 77 kee 129/175 gin 100% water 87 force 61/61 sword 46 F 294290 parry 294291 room 294292
+07:42:03 07:42:01 prey 小兵 x3 exp 29429 pot 77 kee 129/175 gin 100% water 87 force 61/61 sword 46 F 294290 parry 294291 room 294292
+07:42:05 07:42:05 prey 小兵 x3 exp 29431 pot 77 kee 140/175 gin 100% water 86 force 61/61 sword 46 F 294310 parry 294311 room 294312
+07:42:07 07:42:05 prey 小兵 x3 exp 29431 pot 77 kee 140/175 gin 100% water 86 force 61/61 sword 46 F 294310 parry 294311 room 294312
+07:42:09 07:42:09 prey 小兵 x3 exp 29432 pot 77 kee 124/175 gin 100% water 86 force 61/61 sword 46 F 294320 parry 294321 room 294322
+07:42:11 07:42:09 prey 小兵 x3 exp 29432 pot 77 kee 124/175 gin 100% water 86 force 61/61 sword 46 F 294320 parry 294321 room 294322
+07:42:13 07:42:13 prey 小兵 x3 exp 29432 pot 77 kee 135/175 gin 100% water 85 force 61/61 sword 46 F 294320 parry 294321 room 294322
+07:42:15 07:42:13 prey 小兵 x3 exp 29432 pot 77 kee 135/175 gin 100% water 85 force 61/61 sword 46 F 294320 parry 294321 room 294322
+07:42:17 07:42:17 prey 小兵 x3 exp 29435 pot 77 kee 96/175 gin 100% water 84 force 61/61 sword 46 F 294350 parry 294351 room 294352
+07:42:19 07:42:17 prey 小兵 x3 exp 29435 pot 77 kee 96/175 gin 100% water 84 force 61/61 sword 46 F 294350 parry 294351 room 294352
+07:42:21 07:42:21 prey 小兵 x3 exp 29437 pot 77 kee 96/175 gin 100% water 84 force 61/61 sword 46 F 294370 parry 294371 room 294372
+07:42:23 07:42:21 prey 小兵 x3 exp 29437 pot 77 kee 96/175 gin 100% water 84 force 61/61 sword 46 F 294370 parry 294371 room 294372
+07:42:25 07:42:25 prey 小兵 x3 exp 29439 pot 77 kee 96/175 gin 100% water 84 force 61/61 sword 46 F 294390 parry 294391 room 294392
+07:42:27 07:42:25 prey 小兵 x3 exp 29439 pot 77 kee 96/175 gin 100% water 84 force 61/61 sword 46 F 294390 parry 294391 room 294392
+07:42:30 07:42:25 prey 小兵 x3 exp 29439 pot 77 kee 96/175 gin 100% water 84 force 61/61 sword 46 F 294390 parry 294391 room 294392
+07:42:32 07:42:25 prey 小兵 x3 exp 29439 pot 77 kee 96/175 gin 100% water 84 force 61/61 sword 46 F 294390 parry 294391 room 294392
+07:42:34 07:42:25 prey 小兵 x3 exp 29439 pot 77 kee 96/175 gin 100% water 84 force 61/61 sword 46 F 294390 parry 294391 room 294392
+07:42:36 07:42:25 prey 小兵 x3 exp 29439 pot 77 kee 96/175 gin 100% water 84 force 61/61 sword 46 F 294390 parry 294391 room 294392
+07:42:38 07:42:25 prey 小兵 x3 exp 29439 pot 77 kee 96/175 gin 100% water 84 force 61/61 sword 46 F 294390 parry 294391 room 294392
+07:42:40 07:42:25 prey 小兵 x3 exp 29439 pot 77 kee 96/175 gin 100% water 84 force 61/61 sword 46 F 294390 parry 294391 room 294392
+07:42:42 07:42:25 prey 小兵 x3 exp 29439 pot 77 kee 96/175 gin 100% water 84 force 61/61 sword 46 F 294390 parry 294391 room 294392
+07:42:44 07:42:25 prey 小兵 x3 exp 29439 pot 77 kee 96/175 gin 100% water 84 force 61/61 sword 46 F 294390 parry 294391 room 294392
+07:42:46 07:42:25 prey 小兵 x3 exp 29439 pot 77 kee 96/175 gin 100% water 84 force 61/61 sword 46 F 294390 parry 294391 room 294392
+07:42:48 07:42:25 prey 小兵 x3 exp 29439 pot 77 kee 96/175 gin 100% water 84 force 61/61 sword 46 F 294390 parry 294391 room 294392
+07:42:50 07:42:49 prey 小兵 x3 exp 29440 pot 77 kee 153/175 gin 100% water 81 force 21/61 sword 46 F 294400 parry 294401 room 294402
+07:42:52 07:42:49 prey 小兵 x3 exp 29440 pot 77 kee 153/175 gin 100% water 81 force 21/61 sword 46 F 294400 parry 294401 room 294402
+07:42:54 07:42:53 prey 小兵 x3 exp 29441 pot 77 kee 153/175 gin 100% water 81 force 21/61 sword 46 F 294410 parry 294411 room 294412
+07:42:56 07:42:53 prey 小兵 x3 exp 29441 pot 77 kee 153/175 gin 100% water 81 force 21/61 sword 46 F 294410 parry 294411 room 294412
+07:42:58 07:42:57 prey 小兵 x3 exp 29441 pot 77 kee 138/175 gin 100% water 81 force 21/61 sword 46 F 294410 parry 294411 room 294412
+07:43:00 07:42:57 prey 小兵 x3 exp 29441 pot 77 kee 138/175 gin 100% water 81 force 21/61 sword 46 F 294410 parry 294411 room 294412
+07:43:02 07:43:01 prey 小兵 x3 exp 29442 pot 77 kee 145/175 gin 100% water 80 force 31/61 sword 46 F 294420 parry 294421 room 294422
+07:43:04 07:43:01 prey 小兵 x3 exp 29442 pot 77 kee 145/175 gin 100% water 80 force 31/61 sword 46 F 294420 parry 294421 room 294422
+07:43:06 07:43:05 prey 小兵 x3 exp 29443 pot 77 kee 129/175 gin 100% water 80 force 31/61 sword 46 F 294430 parry 294431 room 294432
+07:43:08 07:43:05 prey 小兵 x3 exp 29443 pot 77 kee 129/175 gin 100% water 80 force 31/61 sword 46 F 294430 parry 294431 room 294432
+07:43:10 07:43:09 prey 小兵 x3 exp 29443 pot 77 kee 137/175 gin 100% water 79 force 41/61 sword 46 F 294430 parry 294431 room 294432
+07:43:12 07:43:09 prey 小兵 x3 exp 29443 pot 77 kee 137/175 gin 100% water 79 force 41/61 sword 46 F 294430 parry 294431 room 294432
+07:43:14 07:43:13 prey 小兵 x3 exp 29445 pot 77 kee 109/175 gin 100% water 79 force 41/61 sword 46 F 294450 parry 294451 room 294452
+07:43:16 07:43:13 prey 小兵 x3 exp 29445 pot 77 kee 109/175 gin 100% water 79 force 41/61 sword 46 F 294450 parry 294451 room 294452
+07:43:18 07:43:17 prey 小兵 x3 exp 29446 pot 77 kee 109/175 gin 100% water 79 force 41/61 sword 46 F 294460 parry 294461 room 294462
+07:43:20 07:43:17 prey 小兵 x3 exp 29446 pot 77 kee 109/175 gin 100% water 79 force 41/61 sword 46 F 294460 parry 294461 room 294462
+07:43:22 07:43:21 prey 小兵 x3 exp 29448 pot 77 kee 118/175 gin 100% water 78 force 51/61 sword 46 F 294480 parry 294481 room 294482
+07:43:24 07:43:21 prey 小兵 x3 exp 29448 pot 77 kee 118/175 gin 100% water 78 force 51/61 sword 46 F 294480 parry 294481 room 294482
+07:43:26 07:43:25 prey 小兵 x3 exp 29451 pot 77 kee 110/175 gin 100% water 77 force 61/61 sword 46 F 294510 parry 294511 room 294512
+07:43:28 07:43:25 prey 小兵 x3 exp 29451 pot 77 kee 110/175 gin 100% water 77 force 61/61 sword 46 F 294510 parry 294511 room 294512
+07:43:30 07:43:29 prey 小兵 x3 exp 29452 pot 77 kee 110/175 gin 100% water 77 force 61/61 sword 46 F 294520 parry 294521 room 294522
+07:43:32 07:43:29 prey 小兵 x3 exp 29452 pot 77 kee 110/175 gin 100% water 77 force 61/61 sword 46 F 294520 parry 294521 room 294522
+07:43:34 07:43:33 prey 小兵 x3 exp 29454 pot 77 kee 121/175 gin 100% water 76 force 61/61 sword 46 F 294540 parry 294541 room 294542
+07:43:36 07:43:33 prey 小兵 x3 exp 29454 pot 77 kee 121/175 gin 100% water 76 force 61/61 sword 46 F 294540 parry 294541 room 294542
+07:43:38 07:43:33 prey 小兵 x3 exp 29454 pot 77 kee 121/175 gin 100% water 76 force 61/61 sword 46 F 294540 parry 294541 room 294542
+07:43:40 07:43:33 prey 小兵 x3 exp 29454 pot 77 kee 121/175 gin 100% water 76 force 61/61 sword 46 F 294540 parry 294541 room 294542
+07:43:42 07:43:33 prey 小兵 x3 exp 29454 pot 77 kee 121/175 gin 100% water 76 force 61/61 sword 46 F 294540 parry 294541 room 294542
+07:43:44 07:43:33 prey 小兵 x3 exp 29454 pot 77 kee 121/175 gin 100% water 76 force 61/61 sword 46 F 294540 parry 294541 room 294542
+07:43:46 07:43:33 prey 小兵 x3 exp 29454 pot 77 kee 121/175 gin 100% water 76 force 61/61 sword 46 F 294540 parry 294541 room 294542
+07:43:48 07:43:33 prey 小兵 x3 exp 29454 pot 77 kee 121/175 gin 100% water 76 force 61/61 sword 46 F 294540 parry 294541 room 294542
+07:43:50 07:43:33 prey 小兵 x3 exp 29454 pot 77 kee 121/175 gin 100% water 76 force 61/61 sword 46 F 294540 parry 294541 room 294542
+07:43:52 07:43:33 prey 小兵 x3 exp 29454 pot 77 kee 121/175 gin 100% water 76 force 61/61 sword 46 F 294540 parry 294541 room 294542
+07:43:54 07:43:53 prey 小兵 x3 exp 29456 pot 77 kee 167/175 gin 100% water 74 force 1/61 sword 46 F 294560 parry 294561 room 294562
+07:43:56 07:43:53 prey 小兵 x3 exp 29456 pot 77 kee 167/175 gin 100% water 74 force 1/61 sword 46 F 294560 parry 294561 room 294562
+07:43:58 07:43:57 prey 小兵 x3 exp 29456 pot 77 kee 167/175 gin 100% water 74 force 1/61 sword 46 F 294560 parry 294561 room 294562
+07:44:00 07:43:57 prey 小兵 x3 exp 29456 pot 77 kee 167/175 gin 100% water 74 force 1/61 sword 46 F 294560 parry 294561 room 294562
+07:44:02 07:44:01 prey 小兵 x3 exp 29457 pot 77 kee 167/175 gin 100% water 74 force 1/61 sword 46 F 294570 parry 294571 room 294572
+07:44:04 07:44:01 prey 小兵 x3 exp 29457 pot 77 kee 167/175 gin 100% water 74 force 1/61 sword 46 F 294570 parry 294571 room 294572
+07:44:07 07:44:05 prey 小兵 x3 exp 29459 pot 77 kee 172/175 gin 100% water 73 force 11/61 sword 46 F 294590 parry 294591 room 294592
+07:44:09 07:44:05 prey 小兵 x3 exp 29459 pot 77 kee 172/175 gin 100% water 73 force 11/61 sword 46 F 294590 parry 294591 room 294592
+07:44:11 07:44:09 prey 小兵 x3 exp 29461 pot 77 kee 172/175 gin 100% water 73 force 11/61 sword 46 F 294610 parry 294611 room 294612
+07:44:13 07:44:09 prey 小兵 x3 exp 29461 pot 77 kee 172/175 gin 100% water 73 force 11/61 sword 46 F 294610 parry 294611 room 294612
+07:44:15 07:44:13 prey 小兵 x3 exp 29463 pot 77 kee 151/175 gin 100% water 73 force 11/61 sword 46 F 294630 parry 294631 room 294632
+07:44:17 07:44:13 prey 小兵 x3 exp 29463 pot 77 kee 151/175 gin 100% water 73 force 11/61 sword 46 F 294630 parry 294631 room 294632
+07:44:19 07:44:17 prey 小兵 x3 exp 29465 pot 77 kee 138/175 gin 100% water 72 force 21/61 sword 46 F 294650 parry 294651 room 294652
+07:44:21 07:44:17 prey 小兵 x3 exp 29465 pot 77 kee 138/175 gin 100% water 72 force 21/61 sword 46 F 294650 parry 294651 room 294652
+07:44:23 07:44:21 prey 小兵 x3 exp 29465 pot 77 kee 138/175 gin 100% water 72 force 21/61 sword 46 F 294650 parry 294651 room 294652
+07:44:25 07:44:21 prey 小兵 x3 exp 29465 pot 77 kee 138/175 gin 100% water 72 force 21/61 sword 46 F 294650 parry 294651 room 294652
+07:44:27 07:44:25 prey 小兵 x3 exp 29467 pot 77 kee 145/175 gin 100% water 71 force 31/61 sword 46 F 294670 parry 294671 room 294672
+07:44:29 07:44:25 prey 小兵 x3 exp 29467 pot 77 kee 145/175 gin 100% water 71 force 31/61 sword 46 F 294670 parry 294671 room 294672
+07:44:31 07:44:29 prey 小兵 x3 exp 29470 pot 78 kee 145/175 gin 100% water 71 force 31/61 sword 46 F 294700 parry 294701 room 294702
+07:44:33 07:44:29 prey 小兵 x3 exp 29470 pot 78 kee 145/175 gin 100% water 71 force 31/61 sword 46 F 294700 parry 294701 room 294702
+07:44:35 07:44:33 prey 小兵 x3 exp 29471 pot 78 kee 145/175 gin 100% water 71 force 31/61 sword 46 F 294710 parry 294711 room 294712
+07:44:37 07:44:33 prey 小兵 x3 exp 29471 pot 78 kee 145/175 gin 100% water 71 force 31/61 sword 46 F 294710 parry 294711 room 294712
+07:44:39 07:44:37 prey 小兵 x3 exp 29474 pot 78 kee 128/175 gin 100% water 70 force 41/61 sword 46 F 294740 parry 294741 room 294742
+07:44:41 07:44:37 prey 小兵 x3 exp 29474 pot 78 kee 128/175 gin 100% water 70 force 41/61 sword 46 F 294740 parry 294741 room 294742
+07:44:43 07:44:41 prey 小兵 x3 exp 29476 pot 78 kee 128/175 gin 100% water 70 force 41/61 sword 46 F 294760 parry 294761 room 294762
+07:44:45 07:44:41 prey 小兵 x3 exp 29476 pot 78 kee 128/175 gin 100% water 70 force 41/61 sword 46 F 294760 parry 294761 room 294762
+07:44:47 07:44:41 prey 小兵 x3 exp 29476 pot 78 kee 128/175 gin 100% water 70 force 41/61 sword 46 F 294760 parry 294761 room 294762
+07:44:49 07:44:41 prey 小兵 x3 exp 29476 pot 78 kee 128/175 gin 100% water 70 force 41/61 sword 46 F 294760 parry 294761 room 294762
+07:44:51 07:44:50 prey 小兵 x3 exp 29477 pot 78 kee 137/175 gin 100% water 99 force 51/61 sword 46 F 294770 parry 294771 room 294772
+07:44:53 
+07:44:55 07:44:53 prey 小兵 x3 exp 29479 pot 78 kee 147/175 gin 100% water 98 force 61/61 sword 46 F 294790 parry 294791 room 294792
+07:44:57 
+07:44:59 07:44:57 prey 小兵 x3 exp 29483 pot 78 kee 147/175 gin 100% water 98 force 61/61 sword 46 F 294830 parry 294831 room 294832
+07:45:01 
+07:45:03 07:45:01 prey 小兵 x3 exp 29484 pot 78 kee 122/175 gin 100% water 98 force 61/61 sword 46 F 294840 parry 294841 room 294842
+07:45:05 07:45:05 prey 小兵 x3 exp 29485 pot 78 kee 133/175 gin 100% water 97 force 61/61 sword 46 F 294850 parry 294851 room 294852
+07:45:07 07:45:05 prey 小兵 x3 exp 29485 pot 78 kee 133/175 gin 100% water 97 force 61/61 sword 46 F 294850 parry 294851 room 294852
+07:45:09 07:45:09 prey 小兵 x3 exp 29486 pot 78 kee 111/175 gin 100% water 97 force 61/61 sword 46 F 294860 parry 294861 room 294862
+07:45:11 07:45:09 prey 小兵 x3 exp 29486 pot 78 kee 111/175 gin 100% water 97 force 61/61 sword 46 F 294860 parry 294861 room 294862
+07:45:13 07:45:13 prey 小兵 x3 exp 29488 pot 79 kee 91/175 gin 100% water 97 force 61/61 sword 46 F 294880 parry 294881 room 294882
+07:45:15 07:45:13 prey 小兵 x3 exp 29488 pot 79 kee 91/175 gin 100% water 97 force 61/61 sword 46 F 294880 parry 294881 room 294882
+07:45:17 07:45:17 prey 小兵 x3 exp 29489 pot 79 kee 102/175 gin 100% water 96 force 61/61 sword 46 F 294890 parry 294891 room 294892
+07:45:19 07:45:17 prey 小兵 x3 exp 29489 pot 79 kee 102/175 gin 100% water 96 force 61/61 sword 46 F 294890 parry 294891 room 294892
+07:45:21 07:45:17 prey 小兵 x3 exp 29489 pot 79 kee 102/175 gin 100% water 96 force 61/61 sword 46 F 294890 parry 294891 room 294892
+07:45:23 07:45:17 prey 小兵 x3 exp 29489 pot 79 kee 102/175 gin 100% water 96 force 61/61 sword 46 F 294890 parry 294891 room 294892
+07:45:25 07:45:17 prey 小兵 x3 exp 29489 pot 79 kee 102/175 gin 100% water 96 force 61/61 sword 46 F 294890 parry 294891 room 294892
+07:45:27 07:45:17 prey 小兵 x3 exp 29489 pot 79 kee 102/175 gin 100% water 96 force 61/61 sword 46 F 294890 parry 294891 room 294892
+07:45:29 07:45:17 prey 小兵 x3 exp 29489 pot 79 kee 102/175 gin 100% water 96 force 61/61 sword 46 F 294890 parry 294891 room 294892
+07:45:31 07:45:17 prey 小兵 x3 exp 29489 pot 79 kee 102/175 gin 100% water 96 force 61/61 sword 46 F 294890 parry 294891 room 294892
+07:45:33 07:45:17 prey 小兵 x3 exp 29489 pot 79 kee 102/175 gin 100% water 96 force 61/61 sword 46 F 294890 parry 294891 room 294892
+07:45:35 07:45:17 prey 小兵 x3 exp 29489 pot 79 kee 102/175 gin 100% water 96 force 61/61 sword 46 F 294890 parry 294891 room 294892
+07:45:38 07:45:17 prey 小兵 x3 exp 29489 pot 79 kee 102/175 gin 100% water 96 force 61/61 sword 46 F 294890 parry 294891 room 294892
+07:45:40 07:45:17 prey 小兵 x3 exp 29489 pot 79 kee 102/175 gin 100% water 96 force 61/61 sword 46 F 294890 parry 294891 room 294892
+07:45:42 07:45:17 prey 小兵 x3 exp 29489 pot 79 kee 102/175 gin 100% water 96 force 61/61 sword 46 F 294890 parry 294891 room 294892
+07:45:44 07:45:42 prey 小兵 x3 exp 29492 pot 79 kee 163/175 gin 100% water 94 force 1/61 sword 46 F 294920 parry 294921 room 294922
+07:45:46 07:45:42 prey 小兵 x3 exp 29492 pot 79 kee 163/175 gin 100% water 94 force 1/61 sword 46 F 294920 parry 294921 room 294922
+07:45:48 07:45:47 prey 小兵 x3 exp 29493 pot 79 kee 168/175 gin 100% water 93 force 11/61 sword 46 F 294930 parry 294931 room 294932
+07:45:50 07:45:47 prey 小兵 x3 exp 29493 pot 79 kee 168/175 gin 100% water 93 force 11/61 sword 46 F 294930 parry 294931 room 294932
+07:45:52 07:45:51 prey 小兵 x3 exp 29494 pot 79 kee 152/175 gin 100% water 93 force 11/61 sword 46 F 294940 parry 294941 room 294942
+07:45:54 07:45:51 prey 小兵 x3 exp 29494 pot 79 kee 152/175 gin 100% water 93 force 11/61 sword 46 F 294940 parry 294941 room 294942
+07:45:56 07:45:55 prey 小兵 x3 exp 29495 pot 79 kee 152/175 gin 100% water 93 force 11/61 sword 46 F 294950 parry 294951 room 294952
+07:45:58 07:45:55 prey 小兵 x3 exp 29495 pot 79 kee 152/175 gin 100% water 93 force 11/61 sword 46 F 294950 parry 294951 room 294952
+07:46:00 07:45:59 prey 小兵 x3 exp 29496 pot 79 kee 139/175 gin 100% water 92 force 21/61 sword 46 F 294960 parry 294961 room 294962
+07:46:02 07:45:59 prey 小兵 x3 exp 29496 pot 79 kee 139/175 gin 100% water 92 force 21/61 sword 46 F 294960 parry 294961 room 294962
+07:46:04 07:45:59 prey 小兵 x3 exp 29496 pot 79 kee 139/175 gin 100% water 92 force 21/61 sword 46 F 294960 parry 294961 room 294962
+07:46:06 07:45:59 prey 小兵 x3 exp 29496 pot 79 kee 139/175 gin 100% water 92 force 21/61 sword 46 F 294960 parry 294961 room 294962
+07:46:08 07:46:07 prey 小兵 x3 exp 29500 pot 79 kee 109/175 gin 100% water 92 force 18/61 sword 46 F 295000 parry 295001 room 295002
+07:46:10 07:46:07 prey 小兵 x3 exp 29500 pot 79 kee 109/175 gin 100% water 92 force 18/61 sword 46 F 295000 parry 295001 room 295002
+07:46:12 07:46:07 prey 小兵 x3 exp 29500 pot 79 kee 109/175 gin 100% water 92 force 18/61 sword 46 F 295000 parry 295001 room 295002
+07:46:14 07:46:07 prey 小兵 x3 exp 29500 pot 79 kee 109/175 gin 100% water 92 force 18/61 sword 46 F 295000 parry 295001 room 295002
+07:46:16 07:46:07 prey 小兵 x3 exp 29500 pot 79 kee 109/175 gin 100% water 92 force 18/61 sword 46 F 295000 parry 295001 room 295002
+07:46:18 07:46:07 prey 小兵 x3 exp 29500 pot 79 kee 109/175 gin 100% water 92 force 18/61 sword 46 F 295000 parry 295001 room 295002
+07:46:20 07:46:07 prey 小兵 x3 exp 29500 pot 79 kee 109/175 gin 100% water 92 force 18/61 sword 46 F 295000 parry 295001 room 295002
+07:46:22 07:46:07 prey 小兵 x3 exp 29500 pot 79 kee 109/175 gin 100% water 92 force 18/61 sword 46 F 295000 parry 295001 room 295002
+07:46:24 07:46:07 prey 小兵 x3 exp 29500 pot 79 kee 109/175 gin 100% water 92 force 18/61 sword 46 F 295000 parry 295001 room 295002
+07:46:26 07:46:07 prey 小兵 x3 exp 29500 pot 79 kee 109/175 gin 100% water 92 force 18/61 sword 46 F 295000 parry 295001 room 295002
+07:46:28 07:46:07 prey 小兵 x3 exp 29500 pot 79 kee 109/175 gin 100% water 92 force 18/61 sword 46 F 295000 parry 295001 room 295002
+07:46:30 07:46:07 prey 小兵 x3 exp 29500 pot 79 kee 109/175 gin 100% water 92 force 18/61 sword 46 F 295000 parry 295001 room 295002
+07:46:32 07:46:07 prey 小兵 x3 exp 29500 pot 79 kee 109/175 gin 100% water 92 force 18/61 sword 46 F 295000 parry 295001 room 295002
+07:46:34 07:46:07 prey 小兵 x3 exp 29500 pot 79 kee 109/175 gin 100% water 92 force 18/61 sword 46 F 295000 parry 295001 room 295002
+07:46:36 07:46:07 prey 小兵 x3 exp 29500 pot 79 kee 109/175 gin 100% water 92 force 18/61 sword 46 F 295000 parry 295001 room 295002
+07:46:38 07:46:07 prey 小兵 x3 exp 29500 pot 79 kee 109/175 gin 100% water 92 force 18/61 sword 46 F 295000 parry 295001 room 295002
+07:46:40 07:46:07 prey 小兵 x3 exp 29500 pot 79 kee 109/175 gin 100% water 92 force 18/61 sword 46 F 295000 parry 295001 room 295002
+07:46:42 07:46:07 prey 小兵 x3 exp 29500 pot 79 kee 109/175 gin 100% water 92 force 18/61 sword 46 F 295000 parry 295001 room 295002
+07:46:44 07:46:07 prey 小兵 x3 exp 29500 pot 79 kee 109/175 gin 100% water 92 force 18/61 sword 46 F 295000 parry 295001 room 295002
+07:46:46 07:46:07 prey 小兵 x3 exp 29500 pot 79 kee 109/175 gin 100% water 92 force 18/61 sword 46 F 295000 parry 295001 room 295002
+07:46:48 07:46:07 prey 小兵 x3 exp 29500 pot 79 kee 109/175 gin 100% water 92 force 18/61 sword 46 F 295000 parry 295001 room 295002
+07:46:50 07:46:49 prey 小兵 x3 exp 29500 pot 79 kee 166/175 gin 100% water 89 force 8/61 sword 46 F 295000 parry 295001 room 295002
+07:46:52 07:46:49 prey 小兵 x3 exp 29500 pot 79 kee 166/175 gin 100% water 89 force 8/61 sword 46 F 295000 parry 295001 room 295002
+07:46:54 07:46:53 prey 小兵 x3 exp 29501 pot 79 kee 166/175 gin 100% water 89 force 8/61 sword 46 F 295010 parry 295011 room 295012
+07:46:56 07:46:53 prey 小兵 x3 exp 29501 pot 79 kee 166/175 gin 100% water 89 force 8/61 sword 46 F 295010 parry 295011 room 295012
+07:46:58 07:46:57 prey 小兵 x3 exp 29502 pot 79 kee 154/175 gin 100% water 88 force 18/61 sword 46 F 295020 parry 295021 room 295022
+07:47:00 07:46:57 prey 小兵 x3 exp 29502 pot 79 kee 154/175 gin 100% water 88 force 18/61 sword 46 F 295020 parry 295021 room 295022
+07:47:02 07:47:02 prey 小兵 x3 exp 29502 pot 79 kee 160/175 gin 100% water 87 force 28/61 sword 46 F 295020 parry 295021 room 295022
+07:47:04 07:47:02 prey 小兵 x3 exp 29502 pot 79 kee 160/175 gin 100% water 87 force 28/61 sword 46 F 295020 parry 295021 room 295022
+07:47:06 07:47:06 prey 小兵 x3 exp 29505 pot 79 kee 136/175 gin 100% water 87 force 28/61 sword 46 F 295050 parry 295051 room 295052
+07:47:09 07:47:06 prey 小兵 x3 exp 29505 pot 79 kee 136/175 gin 100% water 87 force 28/61 sword 46 F 295050 parry 295051 room 295052
+07:47:11 07:47:10 prey 小兵 x3 exp 29505 pot 79 kee 124/175 gin 100% water 86 force 38/61 sword 46 F 295050 parry 295051 room 295052
+07:47:13 07:47:10 prey 小兵 x3 exp 29505 pot 79 kee 124/175 gin 100% water 86 force 38/61 sword 46 F 295050 parry 295051 room 295052
+07:47:15 07:47:14 prey 小兵 x3 exp 29507 pot 79 kee 101/175 gin 100% water 86 force 38/61 sword 46 F 295070 parry 295071 room 295072
+07:47:17 07:47:14 prey 小兵 x3 exp 29507 pot 79 kee 101/175 gin 100% water 86 force 38/61 sword 46 F 295070 parry 295071 room 295072
+07:47:19 07:47:18 prey 小兵 x3 exp 29508 pot 79 kee 109/175 gin 100% water 85 force 48/61 sword 46 F 295080 parry 295081 room 295082
+07:47:21 07:47:18 prey 小兵 x3 exp 29508 pot 79 kee 109/175 gin 100% water 85 force 48/61 sword 46 F 295080 parry 295081 room 295082
+07:47:23 07:47:22 prey 小兵 x3 exp 29513 pot 79 kee 118/175 gin 100% water 84 force 58/61 sword 46 F 295130 parry 295131 room 295132
+07:47:25 07:47:22 prey 小兵 x3 exp 29513 pot 79 kee 118/175 gin 100% water 84 force 58/61 sword 46 F 295130 parry 295131 room 295132
+07:47:27 07:47:26 prey 小兵 x3 exp 29516 pot 79 kee 118/175 gin 100% water 84 force 58/61 sword 46 F 295160 parry 295161 room 295162
+07:47:29 07:47:26 prey 小兵 x3 exp 29516 pot 79 kee 118/175 gin 100% water 84 force 58/61 sword 46 F 295160 parry 295161 room 295162
+07:47:31 07:47:30 prey 小兵 x3 exp 29518 pot 79 kee 128/175 gin 100% water 83 force 61/61 sword 46 F 295180 parry 295181 room 295182
+07:47:33 07:47:30 prey 小兵 x3 exp 29518 pot 79 kee 128/175 gin 100% water 83 force 61/61 sword 46 F 295180 parry 295181 room 295182
+07:47:35 07:47:34 prey 小兵 x3 exp 29519 pot 79 kee 101/175 gin 100% water 83 force 61/61 sword 46 F 295190 parry 295191 room 295192
+07:47:37 07:47:34 prey 小兵 x3 exp 29519 pot 79 kee 101/175 gin 100% water 83 force 61/61 sword 46 F 295190 parry 295191 room 295192
+07:47:39 07:47:38 prey 小兵 x3 exp 29520 pot 79 kee 101/175 gin 100% water 83 force 61/61 sword 46 F 295200 parry 295201 room 295202
+07:47:41 07:47:38 prey 小兵 x3 exp 29520 pot 79 kee 101/175 gin 100% water 83 force 61/61 sword 46 F 295200 parry 295201 room 295202
+07:47:43 07:47:42 prey 小兵 x3 exp 29522 pot 80 kee 96/175 gin 100% water 82 force 61/61 sword 46 F 295220 parry 295221 room 295222
+07:47:45 07:47:42 prey 小兵 x3 exp 29522 pot 80 kee 96/175 gin 100% water 82 force 61/61 sword 46 F 295220 parry 295221 room 295222
+07:47:47 07:47:42 prey 小兵 x3 exp 29522 pot 80 kee 96/175 gin 100% water 82 force 61/61 sword 46 F 295220 parry 295221 room 295222
+07:47:49 07:47:42 prey 小兵 x3 exp 29522 pot 80 kee 96/175 gin 100% water 82 force 61/61 sword 46 F 295220 parry 295221 room 295222
+07:47:51 07:47:42 prey 小兵 x3 exp 29522 pot 80 kee 96/175 gin 100% water 82 force 61/61 sword 46 F 295220 parry 295221 room 295222
+07:47:53 07:47:42 prey 小兵 x3 exp 29522 pot 80 kee 96/175 gin 100% water 82 force 61/61 sword 46 F 295220 parry 295221 room 295222
+07:47:55 07:47:42 prey 小兵 x3 exp 29522 pot 80 kee 96/175 gin 100% water 82 force 61/61 sword 46 F 295220 parry 295221 room 295222
+07:47:57 07:47:42 prey 小兵 x3 exp 29522 pot 80 kee 96/175 gin 100% water 82 force 61/61 sword 46 F 295220 parry 295221 room 295222
+07:47:59 07:47:42 prey 小兵 x3 exp 29522 pot 80 kee 96/175 gin 100% water 82 force 61/61 sword 46 F 295220 parry 295221 room 295222
+07:48:01 07:47:42 prey 小兵 x3 exp 29522 pot 80 kee 96/175 gin 100% water 82 force 61/61 sword 46 F 295220 parry 295221 room 295222
+07:48:03 07:47:42 prey 小兵 x3 exp 29522 pot 80 kee 96/175 gin 100% water 82 force 61/61 sword 46 F 295220 parry 295221 room 295222
+07:48:05 07:47:42 prey 小兵 x3 exp 29522 pot 80 kee 96/175 gin 100% water 82 force 61/61 sword 46 F 295220 parry 295221 room 295222
+07:48:07 07:47:42 prey 小兵 x3 exp 29522 pot 80 kee 96/175 gin 100% water 82 force 61/61 sword 46 F 295220 parry 295221 room 295222
+07:48:09 07:47:42 prey 小兵 x3 exp 29522 pot 80 kee 96/175 gin 100% water 82 force 61/61 sword 46 F 295220 parry 295221 room 295222
+07:48:11 07:47:42 prey 小兵 x3 exp 29522 pot 80 kee 96/175 gin 100% water 82 force 61/61 sword 46 F 295220 parry 295221 room 295222
+07:48:13 07:48:12 prey 小兵 x3 exp 29525 pot 80 kee 160/175 gin 100% water 80 force 1/61 sword 46 F 295250 parry 295251 room 295252
+07:48:15 07:48:12 prey 小兵 x3 exp 29525 pot 80 kee 160/175 gin 100% water 80 force 1/61 sword 46 F 295250 parry 295251 room 295252
+07:48:17 07:48:16 prey 小兵 x3 exp 29525 pot 80 kee 160/175 gin 100% water 80 force 1/61 sword 46 F 295250 parry 295251 room 295252
+07:48:19 07:48:16 prey 小兵 x3 exp 29525 pot 80 kee 160/175 gin 100% water 80 force 1/61 sword 46 F 295250 parry 295251 room 295252
+07:48:21 07:48:20 prey 小兵 x3 exp 29525 pot 80 kee 165/175 gin 100% water 79 force 11/61 sword 46 F 295250 parry 295251 room 295252
+07:48:23 07:48:20 prey 小兵 x3 exp 29525 pot 80 kee 165/175 gin 100% water 79 force 11/61 sword 46 F 295250 parry 295251 room 295252
+07:48:25 07:48:24 prey 小兵 x3 exp 29526 pot 80 kee 165/175 gin 100% water 79 force 11/61 sword 46 F 295260 parry 295261 room 295262
+07:48:27 07:48:24 prey 小兵 x3 exp 29526 pot 80 kee 165/175 gin 100% water 79 force 11/61 sword 46 F 295260 parry 295261 room 295262
+07:48:29 07:48:28 prey 小兵 x3 exp 29527 pot 80 kee 148/175 gin 100% water 79 force 11/61 sword 46 F 295270 parry 295271 room 295272
+07:48:31 07:48:28 prey 小兵 x3 exp 29527 pot 80 kee 148/175 gin 100% water 79 force 11/61 sword 46 F 295270 parry 295271 room 295272
+07:48:33 07:48:32 prey 小兵 x3 exp 29529 pot 80 kee 154/175 gin 100% water 78 force 21/61 sword 46 F 295290 parry 295291 room 295292
+07:48:35 07:48:32 prey 小兵 x3 exp 29529 pot 80 kee 154/175 gin 100% water 78 force 21/61 sword 46 F 295290 parry 295291 room 295292
+07:48:38 07:48:36 prey 小兵 x3 exp 29530 pot 80 kee 127/175 gin 100% water 78 force 21/61 sword 46 F 295300 parry 295301 room 295302
+07:48:40 07:48:36 prey 小兵 x3 exp 29530 pot 80 kee 127/175 gin 100% water 78 force 21/61 sword 46 F 295300 parry 295301 room 295302
+07:48:42 07:48:40 prey 小兵 x3 exp 29531 pot 80 kee 127/175 gin 100% water 78 force 21/61 sword 46 F 295310 parry 295311 room 295312
+07:48:44 07:48:40 prey 小兵 x3 exp 29531 pot 80 kee 127/175 gin 100% water 78 force 21/61 sword 46 F 295310 parry 295311 room 295312
+07:48:46 07:48:44 prey 小兵 x3 exp 29535 pot 80 kee 134/175 gin 100% water 77 force 31/61 sword 46 F 295350 parry 295351 room 295352
+07:48:48 07:48:44 prey 小兵 x3 exp 29535 pot 80 kee 134/175 gin 100% water 77 force 31/61 sword 46 F 295350 parry 295351 room 295352
+07:48:50 07:48:48 prey 小兵 x3 exp 29536 pot 80 kee 116/175 gin 100% water 77 force 31/61 sword 46 F 295360 parry 295361 room 295362
+07:48:52 07:48:48 prey 小兵 x3 exp 29536 pot 80 kee 116/175 gin 100% water 77 force 31/61 sword 46 F 295360 parry 295361 room 295362
+07:48:54 07:48:52 prey 小兵 x3 exp 29538 pot 80 kee 124/175 gin 100% water 76 force 41/61 sword 46 F 295380 parry 295381 room 295382
+07:48:56 07:48:52 prey 小兵 x3 exp 29538 pot 80 kee 124/175 gin 100% water 76 force 41/61 sword 46 F 295380 parry 295381 room 295382
+07:48:58 07:48:56 prey 小兵 x3 exp 29538 pot 80 kee 124/175 gin 100% water 76 force 41/61 sword 46 F 295380 parry 295381 room 295382
+07:49:00 07:48:56 prey 小兵 x3 exp 29538 pot 80 kee 124/175 gin 100% water 76 force 41/61 sword 46 F 295380 parry 295381 room 295382
+07:49:02 07:49:00 prey 小兵 x3 exp 29539 pot 80 kee 133/175 gin 100% water 75 force 51/61 sword 46 F 295390 parry 295391 room 295392
+07:49:04 07:49:00 prey 小兵 x3 exp 29539 pot 80 kee 133/175 gin 100% water 75 force 51/61 sword 46 F 295390 parry 295391 room 295392
+07:49:06 07:49:04 prey 小兵 x3 exp 29539 pot 80 kee 133/175 gin 100% water 75 force 51/61 sword 46 F 295390 parry 295391 room 295392
+07:49:08 07:49:04 prey 小兵 x3 exp 29539 pot 80 kee 133/175 gin 100% water 75 force 51/61 sword 46 F 295390 parry 295391 room 295392
+07:49:10 07:49:08 prey 小兵 x3 exp 29540 pot 80 kee 143/175 gin 100% water 74 force 61/61 sword 46 F 295400 parry 295401 room 295402
+07:49:12 
+07:49:14 07:49:12 prey 小兵 x3 exp 29541 pot 80 kee 143/175 gin 100% water 74 force 61/61 sword 46 F 295410 parry 295411 room 295412
+07:49:16 07:49:12 prey 小兵 x3 exp 29541 pot 80 kee 143/175 gin 100% water 74 force 61/61 sword 46 F 295410 parry 295411 room 295412
+07:49:18 07:49:16 prey 小兵 x3 exp 29543 pot 80 kee 154/175 gin 100% water 73 force 61/61 sword 46 F 295430 parry 295431 room 295432
+07:49:20 07:49:16 prey 小兵 x3 exp 29543 pot 80 kee 154/175 gin 100% water 73 force 61/61 sword 46 F 295430 parry 295431 room 295432
+07:49:22 07:49:20 prey 小兵 x3 exp 29544 pot 80 kee 132/175 gin 100% water 73 force 61/61 sword 46 F 295440 parry 295441 room 295442
+07:49:24 07:49:20 prey 小兵 x3 exp 29544 pot 80 kee 132/175 gin 100% water 73 force 61/61 sword 46 F 295440 parry 295441 room 295442
+07:49:26 07:49:24 prey 小兵 x3 exp 29545 pot 80 kee 143/175 gin 100% water 72 force 61/61 sword 46 F 295450 parry 295451 room 295452
+07:49:28 
+07:49:30 07:49:28 prey 小兵 x3 exp 29547 pot 80 kee 143/175 gin 100% water 72 force 61/61 sword 46 F 295470 parry 295471 room 295472
+07:49:32 
+07:49:34 07:49:32 prey 小兵 x3 exp 29551 pot 80 kee 154/175 gin 100% water 71 force 61/61 sword 46 F 295510 parry 295511 room 295512
+07:49:36 
+07:49:38 07:49:36 prey 小兵 x3 exp 29552 pot 80 kee 154/175 gin 100% water 71 force 61/61 sword 46 F 295520 parry 295521 room 295522
+07:49:40 07:49:40 prey 小兵 x3 exp 29553 pot 80 kee 154/175 gin 100% water 71 force 61/61 sword 46 F 295530 parry 295531 room 295532
+07:49:42 07:49:40 prey 小兵 x3 exp 29553 pot 80 kee 154/175 gin 100% water 71 force 61/61 sword 46 F 295530 parry 295531 room 295532
+07:49:44 07:49:44 prey 小兵 x3 exp 29553 pot 80 kee 165/175 gin 100% water 70 force 61/61 sword 46 F 295530 parry 295531 room 295532
+07:49:46 07:49:44 prey 小兵 x3 exp 29553 pot 80 kee 165/175 gin 100% water 70 force 61/61 sword 46 F 295530 parry 295531 room 295532
+07:49:48 
+07:49:50 07:49:48 prey 小兵 x3 exp 29554 pot 80 kee 165/175 gin 100% water 70 force 61/61 sword 46 F 295540 parry 295541 room 295542
+07:49:52 07:49:52 prey 小兵 x3 exp 29554 pot 80 kee 165/175 gin 100% water 70 force 61/61 sword 46 F 295540 parry 295541 room 295542
+07:49:54 07:49:52 prey 小兵 x3 exp 29554 pot 80 kee 165/175 gin 100% water 70 force 61/61 sword 46 F 295540 parry 295541 room 295542
+07:49:56 07:49:56 prey 小兵 x3 exp 29554 pot 80 kee 150/175 gin 100% water 70 force 61/61 sword 46 F 295540 parry 295541 room 295542
+07:49:58 07:49:56 prey 小兵 x3 exp 29554 pot 80 kee 150/175 gin 100% water 70 force 61/61 sword 46 F 295540 parry 295541 room 295542
+07:50:00 07:49:56 prey 小兵 x3 exp 29554 pot 80 kee 150/175 gin 100% water 70 force 61/61 sword 46 F 295540 parry 295541 room 295542
+07:50:02 07:49:56 prey 小兵 x3 exp 29554 pot 80 kee 150/175 gin 100% water 70 force 61/61 sword 46 F 295540 parry 295541 room 295542
+07:50:04 07:50:04 prey 小兵 x3 exp 29554 pot 80 kee 161/175 gin 100% water 99 force 61/61 sword 46 F 295540 parry 295541 room 295542
+07:50:06 07:50:04 prey 小兵 x3 exp 29554 pot 80 kee 161/175 gin 100% water 99 force 61/61 sword 46 F 295540 parry 295541 room 295542
+07:50:08 07:50:07 prey 小兵 x3 exp 29554 pot 80 kee 161/175 gin 100% water 99 force 61/61 sword 46 F 295540 parry 295541 room 295542
+07:50:11 07:50:07 prey 小兵 x3 exp 29554 pot 80 kee 161/175 gin 100% water 99 force 61/61 sword 46 F 295540 parry 295541 room 295542
+07:50:13 07:50:12 prey 小兵 x3 exp 29555 pot 80 kee 172/175 gin 100% water 98 force 61/61 sword 46 F 295550 parry 295551 room 295552
+07:50:15 07:50:12 prey 小兵 x3 exp 29555 pot 80 kee 172/175 gin 100% water 98 force 61/61 sword 46 F 295550 parry 295551 room 295552
+07:50:17 07:50:16 prey 小兵 x3 exp 29555 pot 80 kee 147/175 gin 100% water 98 force 61/61 sword 46 F 295550 parry 295551 room 295552
+07:50:19 07:50:16 prey 小兵 x3 exp 29555 pot 80 kee 147/175 gin 100% water 98 force 61/61 sword 46 F 295550 parry 295551 room 295552
+07:50:21 07:50:20 prey 小兵 x3 exp 29555 pot 80 kee 134/175 gin 100% water 97 force 61/61 sword 46 F 295550 parry 295551 room 295552
+07:50:23 07:50:20 prey 小兵 x3 exp 29555 pot 80 kee 134/175 gin 100% water 97 force 61/61 sword 46 F 295550 parry 295551 room 295552
+07:50:25 07:50:24 prey 小兵 x3 exp 29556 pot 80 kee 110/175 gin 100% water 97 force 61/61 sword 46 F 295560 parry 295561 room 295562
+07:50:27 07:50:24 prey 小兵 x3 exp 29556 pot 80 kee 110/175 gin 100% water 97 force 61/61 sword 46 F 295560 parry 295561 room 295562
+07:50:29 07:50:27 prey 小兵 x3 exp 29556 pot 80 kee 121/175 gin 100% water 96 force 61/61 sword 46 F 295560 parry 295561 room 295562
+07:50:31 07:50:27 prey 小兵 x3 exp 29556 pot 80 kee 121/175 gin 100% water 96 force 61/61 sword 46 F 295560 parry 295561 room 295562
+07:50:33 07:50:31 prey 小兵 x3 exp 29557 pot 80 kee 121/175 gin 100% water 96 force 61/61 sword 46 F 295570 parry 295571 room 295572
+07:50:35 07:50:31 prey 小兵 x3 exp 29557 pot 80 kee 121/175 gin 100% water 96 force 61/61 sword 46 F 295570 parry 295571 room 295572
+07:50:37 07:50:36 prey 小兵 x3 exp 29559 pot 80 kee 121/175 gin 100% water 96 force 61/61 sword 46 F 295590 parry 295591 room 295592
+07:50:39 07:50:36 prey 小兵 x3 exp 29559 pot 80 kee 121/175 gin 100% water 96 force 61/61 sword 46 F 295590 parry 295591 room 295592
+07:50:41 07:50:40 prey 小兵 x3 exp 29560 pot 80 kee 103/175 gin 100% water 95 force 61/61 sword 46 F 295600 parry 295601 room 295602
+07:50:43 07:50:40 prey 小兵 x3 exp 29560 pot 80 kee 103/175 gin 100% water 95 force 61/61 sword 46 F 295600 parry 295601 room 295602
+07:50:45 07:50:43 prey 小兵 x3 exp 29561 pot 80 kee 103/175 gin 100% water 95 force 61/61 sword 46 F 295610 parry 295611 room 295612
+07:50:47 07:50:43 prey 小兵 x3 exp 29561 pot 80 kee 103/175 gin 100% water 95 force 61/61 sword 46 F 295610 parry 295611 room 295612
+07:50:49 07:50:48 prey 小兵 x3 exp 29561 pot 80 kee 114/175 gin 100% water 94 force 61/61 sword 46 F 295610 parry 295611 room 295612
+07:50:51 07:50:48 prey 小兵 x3 exp 29561 pot 80 kee 114/175 gin 100% water 94 force 61/61 sword 46 F 295610 parry 295611 room 295612
+07:50:53 07:50:52 prey 小兵 x3 exp 29562 pot 80 kee 114/175 gin 100% water 94 force 61/61 sword 46 F 295620 parry 295621 room 295622
+07:50:55 07:50:52 prey 小兵 x3 exp 29562 pot 80 kee 114/175 gin 100% water 94 force 61/61 sword 46 F 295620 parry 295621 room 295622
+07:50:57 07:50:56 prey 小兵 x3 exp 29562 pot 80 kee 125/175 gin 100% water 93 force 61/61 sword 46 F 295620 parry 295621 room 295622
+07:50:59 07:50:56 prey 小兵 x3 exp 29562 pot 80 kee 125/175 gin 100% water 93 force 61/61 sword 46 F 295620 parry 295621 room 295622
+07:51:01 07:51:00 prey 小兵 x3 exp 29564 pot 80 kee 103/175 gin 100% water 93 force 61/61 sword 46 F 295640 parry 295641 room 295642
+07:51:03 07:51:00 prey 小兵 x3 exp 29564 pot 80 kee 103/175 gin 100% water 93 force 61/61 sword 46 F 295640 parry 295641 room 295642
+07:51:05 07:51:04 prey 小兵 x3 exp 29567 pot 80 kee 114/175 gin 100% water 92 force 61/61 sword 46 F 295670 parry 295671 room 295672
+07:51:07 07:51:04 prey 小兵 x3 exp 29567 pot 80 kee 114/175 gin 100% water 92 force 61/61 sword 46 F 295670 parry 295671 room 295672
+07:51:09 07:51:08 prey 小兵 x3 exp 29571 pot 80 kee 114/175 gin 100% water 92 force 61/61 sword 46 F 295710 parry 295711 room 295712
+07:51:11 07:51:08 prey 小兵 x3 exp 29571 pot 80 kee 114/175 gin 100% water 92 force 61/61 sword 46 F 295710 parry 295711 room 295712
+07:51:13 07:51:12 prey 小兵 x3 exp 29572 pot 80 kee 114/175 gin 100% water 92 force 61/61 sword 46 F 295720 parry 295721 room 295722
+07:51:15 07:51:12 prey 小兵 x3 exp 29572 pot 80 kee 114/175 gin 100% water 92 force 61/61 sword 46 F 295720 parry 295721 room 295722
+07:51:17 07:51:16 prey 小兵 x3 exp 29572 pot 80 kee 96/175 gin 100% water 91 force 61/61 sword 46 F 295720 parry 295721 room 295722
+07:51:19 07:51:16 prey 小兵 x3 exp 29572 pot 80 kee 96/175 gin 100% water 91 force 61/61 sword 46 F 295720 parry 295721 room 295722
+07:51:21 07:51:20 prey 小兵 x3 exp 29574 pot 80 kee 107/175 gin 100% water 90 force 61/61 sword 46 F 295740 parry 295741 room 295742
+07:51:23 07:51:20 prey 小兵 x3 exp 29574 pot 80 kee 107/175 gin 100% water 90 force 61/61 sword 46 F 295740 parry 295741 room 295742
+07:51:25 07:51:24 prey 小兵 x3 exp 29577 pot 80 kee 107/175 gin 100% water 90 force 61/61 sword 46 F 295770 parry 295771 room 295772
+07:51:27 07:51:24 prey 小兵 x3 exp 29577 pot 80 kee 107/175 gin 100% water 90 force 61/61 sword 46 F 295770 parry 295771 room 295772
+07:51:29 07:51:28 prey 小兵 x3 exp 29577 pot 80 kee 107/175 gin 100% water 90 force 61/61 sword 46 F 295770 parry 295771 room 295772
+07:51:31 
+07:51:33 07:51:31 prey 小兵 x3 exp 29578 pot 80 kee 118/175 gin 100% water 89 force 61/61 sword 46 F 295780 parry 295781 room 295782
+07:51:36 07:51:31 prey 小兵 x3 exp 29578 pot 80 kee 118/175 gin 100% water 89 force 61/61 sword 46 F 295780 parry 295781 room 295782
+07:51:38 07:51:36 prey 小兵 x3 exp 29581 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295810 parry 295811 room 295812
+07:51:40 07:51:36 prey 小兵 x3 exp 29581 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295810 parry 295811 room 295812
+07:51:42 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:51:44 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:51:46 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:51:48 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:51:50 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:51:52 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:51:54 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:51:56 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:51:58 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:52:00 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:52:02 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:52:04 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:52:06 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:52:08 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:52:10 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:52:12 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:52:14 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:52:16 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:52:18 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:52:20 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:52:22 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:52:24 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:52:26 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:52:28 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:52:30 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:52:32 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:52:34 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:52:36 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:52:38 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:52:40 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:52:42 07:51:40 prey 小兵 x3 exp 29583 pot 80 kee 106/175 gin 100% water 88 force 61/61 sword 46 F 295830 parry 295831 room 295832
+07:52:44 07:52:43 prey 渔夫 x3 exp 29585 pot 80 kee 91/175 gin 75% water 85 force 31/61 sword 46 F 295850 parry 295851 room 295852
+07:52:46 07:52:43 prey 渔夫 x3 exp 29585 pot 80 kee 91/175 gin 75% water 85 force 31/61 sword 46 F 295850 parry 295851 room 295852
+07:52:48 07:52:43 prey 渔夫 x3 exp 29585 pot 80 kee 91/175 gin 75% water 85 force 31/61 sword 46 F 295850 parry 295851 room 295852
+07:52:50 07:52:43 prey 渔夫 x3 exp 29585 pot 80 kee 91/175 gin 75% water 85 force 31/61 sword 46 F 295850 parry 295851 room 295852
+07:52:52 07:52:43 prey 渔夫 x3 exp 29585 pot 80 kee 91/175 gin 75% water 85 force 31/61 sword 46 F 295850 parry 295851 room 295852
+07:52:54 07:52:43 prey 渔夫 x3 exp 29585 pot 80 kee 91/175 gin 75% water 85 force 31/61 sword 46 F 295850 parry 295851 room 295852
+07:52:56 07:52:43 prey 渔夫 x3 exp 29585 pot 80 kee 91/175 gin 75% water 85 force 31/61 sword 46 F 295850 parry 295851 room 295852
+07:52:58 07:52:43 prey 渔夫 x3 exp 29585 pot 80 kee 91/175 gin 75% water 85 force 31/61 sword 46 F 295850 parry 295851 room 295852
+07:53:00 07:52:43 prey 渔夫 x3 exp 29585 pot 80 kee 91/175 gin 75% water 85 force 31/61 sword 46 F 295850 parry 295851 room 295852
+07:53:02 07:52:43 prey 渔夫 x3 exp 29585 pot 80 kee 91/175 gin 75% water 85 force 31/61 sword 46 F 295850 parry 295851 room 295852
+07:53:04 07:52:43 prey 渔夫 x3 exp 29585 pot 80 kee 91/175 gin 75% water 85 force 31/61 sword 46 F 295850 parry 295851 room 295852
+07:53:06 07:52:43 prey 渔夫 x3 exp 29585 pot 80 kee 91/175 gin 75% water 85 force 31/61 sword 46 F 295850 parry 295851 room 295852
+07:53:08 07:52:43 prey 渔夫 x3 exp 29585 pot 80 kee 91/175 gin 75% water 85 force 31/61 sword 46 F 295850 parry 295851 room 295852
+07:53:10 07:52:43 prey 渔夫 x3 exp 29585 pot 80 kee 91/175 gin 75% water 85 force 31/61 sword 46 F 295850 parry 295851 room 295852
+07:53:12 07:52:43 prey 渔夫 x3 exp 29585 pot 80 kee 91/175 gin 75% water 85 force 31/61 sword 46 F 295850 parry 295851 room 295852
+07:53:14 07:52:43 prey 渔夫 x3 exp 29585 pot 80 kee 91/175 gin 75% water 85 force 31/61 sword 46 F 295850 parry 295851 room 295852
+07:53:16 07:53:15 prey 渔夫 x3 exp 29585 pot 80 kee 162/175 gin 84% water 82 force 1/61 sword 46 F 295850 parry 295851 room 295852
+07:53:18 07:53:15 prey 渔夫 x3 exp 29585 pot 80 kee 162/175 gin 84% water 82 force 1/61 sword 46 F 295850 parry 295851 room 295852
+07:53:20 07:53:19 prey 渔夫 x3 exp 29585 pot 80 kee 131/175 gin 84% water 82 force 1/61 sword 46 F 295850 parry 295851 room 295852
+07:53:23 07:53:19 prey 渔夫 x3 exp 29585 pot 80 kee 131/175 gin 84% water 82 force 1/61 sword 46 F 295850 parry 295851 room 295852
+07:53:25 07:53:23 prey 渔夫 x3 exp 29589 pot 80 kee 114/175 gin 87% water 81 force 11/61 sword 46 F 295890 parry 295891 room 295892
+07:53:27 07:53:23 prey 渔夫 x3 exp 29589 pot 80 kee 114/175 gin 87% water 81 force 11/61 sword 46 F 295890 parry 295891 room 295892
+07:53:29 07:53:27 prey 渔夫 x3 exp 29589 pot 80 kee 114/175 gin 87% water 81 force 11/61 sword 46 F 295890 parry 295891 room 295892
+07:53:31 07:53:27 prey 渔夫 x3 exp 29589 pot 80 kee 114/175 gin 87% water 81 force 11/61 sword 46 F 295890 parry 295891 room 295892
+07:53:33 07:53:31 prey 渔夫 x3 exp 29592 pot 80 kee 99/175 gin 87% water 81 force 11/61 sword 46 F 295920 parry 295921 room 295922
+07:53:35 07:53:31 prey 渔夫 x3 exp 29592 pot 80 kee 99/175 gin 87% water 81 force 11/61 sword 46 F 295920 parry 295921 room 295922
+07:53:37 07:53:31 prey 渔夫 x3 exp 29592 pot 80 kee 99/175 gin 87% water 81 force 11/61 sword 46 F 295920 parry 295921 room 295922
+07:53:39 07:53:31 prey 渔夫 x3 exp 29592 pot 80 kee 99/175 gin 87% water 81 force 11/61 sword 46 F 295920 parry 295921 room 295922
+07:53:41 07:53:31 prey 渔夫 x3 exp 29592 pot 80 kee 99/175 gin 87% water 81 force 11/61 sword 46 F 295920 parry 295921 room 295922
+07:53:43 07:53:31 prey 渔夫 x3 exp 29592 pot 80 kee 99/175 gin 87% water 81 force 11/61 sword 46 F 295920 parry 295921 room 295922
+07:53:45 07:53:31 prey 渔夫 x3 exp 29592 pot 80 kee 99/175 gin 87% water 81 force 11/61 sword 46 F 295920 parry 295921 room 295922
+07:53:47 07:53:31 prey 渔夫 x3 exp 29592 pot 80 kee 99/175 gin 87% water 81 force 11/61 sword 46 F 295920 parry 295921 room 295922
+07:53:49 07:53:31 prey 渔夫 x3 exp 29592 pot 80 kee 99/175 gin 87% water 81 force 11/61 sword 46 F 295920 parry 295921 room 295922
+07:53:51 07:53:31 prey 渔夫 x3 exp 29592 pot 80 kee 99/175 gin 87% water 81 force 11/61 sword 46 F 295920 parry 295921 room 295922
+07:53:53 07:53:31 prey 渔夫 x3 exp 29592 pot 80 kee 99/175 gin 87% water 81 force 11/61 sword 46 F 295920 parry 295921 room 295922
+07:53:55 07:53:31 prey 渔夫 x3 exp 29592 pot 80 kee 99/175 gin 87% water 81 force 11/61 sword 46 F 295920 parry 295921 room 295922
+07:53:57 07:53:31 prey 渔夫 x3 exp 29592 pot 80 kee 99/175 gin 87% water 81 force 11/61 sword 46 F 295920 parry 295921 room 295922
+07:53:59 07:53:31 prey 渔夫 x3 exp 29592 pot 80 kee 99/175 gin 87% water 81 force 11/61 sword 46 F 295920 parry 295921 room 295922
+07:54:01 07:53:31 prey 渔夫 x3 exp 29592 pot 80 kee 99/175 gin 87% water 81 force 11/61 sword 46 F 295920 parry 295921 room 295922
+07:54:03 07:53:31 prey 渔夫 x3 exp 29592 pot 80 kee 99/175 gin 87% water 81 force 11/61 sword 46 F 295920 parry 295921 room 295922
+07:54:05 07:53:31 prey 渔夫 x3 exp 29592 pot 80 kee 99/175 gin 87% water 81 force 11/61 sword 46 F 295920 parry 295921 room 295922
+07:54:07 07:53:31 prey 渔夫 x3 exp 29592 pot 80 kee 99/175 gin 87% water 81 force 11/61 sword 46 F 295920 parry 295921 room 295922
+07:54:09 07:53:31 prey 渔夫 x3 exp 29592 pot 80 kee 99/175 gin 87% water 81 force 11/61 sword 46 F 295920 parry 295921 room 295922
+07:54:11 
+07:54:13 07:54:11 prey 渔夫 x3 exp 29593 pot 80 kee 161/175 gin 100% water 76 force 1/61 sword 46 F 295930 parry 295931 room 295932
+07:54:15 07:54:11 prey 渔夫 x3 exp 29593 pot 80 kee 161/175 gin 100% water 76 force 1/61 sword 46 F 295930 parry 295931 room 295932
+07:54:17 07:54:15 prey 渔夫 x3 exp 29593 pot 80 kee 149/175 gin 100% water 76 force 1/61 sword 46 F 295930 parry 295931 room 295932
+07:54:19 07:54:15 prey 渔夫 x3 exp 29593 pot 80 kee 149/175 gin 100% water 76 force 1/61 sword 46 F 295930 parry 295931 room 295932
+07:54:21 07:54:19 prey 渔夫 x3 exp 29593 pot 80 kee 136/175 gin 100% water 75 force 11/61 sword 46 F 295930 parry 295931 room 295932
+07:54:23 07:54:19 prey 渔夫 x3 exp 29593 pot 80 kee 136/175 gin 100% water 75 force 11/61 sword 46 F 295930 parry 295931 room 295932
+07:54:25 07:54:23 prey 渔夫 x3 exp 29594 pot 80 kee 136/175 gin 100% water 75 force 11/61 sword 46 F 295940 parry 295941 room 295942
+07:54:27 07:54:23 prey 渔夫 x3 exp 29594 pot 80 kee 136/175 gin 100% water 75 force 11/61 sword 46 F 295940 parry 295941 room 295942
+07:54:29 07:54:27 prey 渔夫 x3 exp 29596 pot 80 kee 128/175 gin 100% water 75 force 11/61 sword 46 F 295960 parry 295961 room 295962
+07:54:31 07:54:27 prey 渔夫 x3 exp 29596 pot 80 kee 128/175 gin 100% water 75 force 11/61 sword 46 F 295960 parry 295961 room 295962
+07:54:33 07:54:31 prey 渔夫 x3 exp 29597 pot 80 kee 112/175 gin 100% water 74 force 21/61 sword 46 F 295970 parry 295971 room 295972
+07:54:35 07:54:31 prey 渔夫 x3 exp 29597 pot 80 kee 112/175 gin 100% water 74 force 21/61 sword 46 F 295970 parry 295971 room 295972
+07:54:37 07:54:35 prey 渔夫 x3 exp 29597 pot 80 kee 103/175 gin 100% water 74 force 21/61 sword 46 F 295970 parry 295971 room 295972
+07:54:39 07:54:35 prey 渔夫 x3 exp 29597 pot 80 kee 103/175 gin 100% water 74 force 21/61 sword 46 F 295970 parry 295971 room 295972
+07:54:41 07:54:39 prey 渔夫 x3 exp 29599 pot 80 kee 90/175 gin 100% water 73 force 31/61 sword 46 F 295990 parry 295991 room 295992
+07:54:43 07:54:39 prey 渔夫 x3 exp 29599 pot 80 kee 90/175 gin 100% water 73 force 31/61 sword 46 F 295990 parry 295991 room 295992
+07:54:45 07:54:39 prey 渔夫 x3 exp 29599 pot 80 kee 90/175 gin 100% water 73 force 31/61 sword 46 F 295990 parry 295991 room 295992
+07:54:47 07:54:39 prey 渔夫 x3 exp 29599 pot 80 kee 90/175 gin 100% water 73 force 31/61 sword 46 F 295990 parry 295991 room 295992
+07:54:49 07:54:39 prey 渔夫 x3 exp 29599 pot 80 kee 90/175 gin 100% water 73 force 31/61 sword 46 F 295990 parry 295991 room 295992
+07:54:51 07:54:39 prey 渔夫 x3 exp 29599 pot 80 kee 90/175 gin 100% water 73 force 31/61 sword 46 F 295990 parry 295991 room 295992
+07:54:53 07:54:39 prey 渔夫 x3 exp 29599 pot 80 kee 90/175 gin 100% water 73 force 31/61 sword 46 F 295990 parry 295991 room 295992
+07:54:55 07:54:39 prey 渔夫 x3 exp 29599 pot 80 kee 90/175 gin 100% water 73 force 31/61 sword 46 F 295990 parry 295991 room 295992
+07:54:58 07:54:39 prey 渔夫 x3 exp 29599 pot 80 kee 90/175 gin 100% water 73 force 31/61 sword 46 F 295990 parry 295991 room 295992
+07:55:00 07:54:39 prey 渔夫 x3 exp 29599 pot 80 kee 90/175 gin 100% water 73 force 31/61 sword 46 F 295990 parry 295991 room 295992
+07:55:02 07:54:39 prey 渔夫 x3 exp 29599 pot 80 kee 90/175 gin 100% water 73 force 31/61 sword 46 F 295990 parry 295991 room 295992
+07:55:04 07:54:39 prey 渔夫 x3 exp 29599 pot 80 kee 90/175 gin 100% water 73 force 31/61 sword 46 F 295990 parry 295991 room 295992
+07:55:06 07:54:39 prey 渔夫 x3 exp 29599 pot 80 kee 90/175 gin 100% water 73 force 31/61 sword 46 F 295990 parry 295991 room 295992
+07:55:08 07:54:39 prey 渔夫 x3 exp 29599 pot 80 kee 90/175 gin 100% water 73 force 31/61 sword 46 F 295990 parry 295991 room 295992
+07:55:10 07:54:39 prey 渔夫 x3 exp 29599 pot 80 kee 90/175 gin 100% water 73 force 31/61 sword 46 F 295990 parry 295991 room 295992
+07:55:12 07:54:39 prey 渔夫 x3 exp 29599 pot 80 kee 90/175 gin 100% water 73 force 31/61 sword 46 F 295990 parry 295991 room 295992
+07:55:14 07:54:39 prey 渔夫 x3 exp 29599 pot 80 kee 90/175 gin 100% water 73 force 31/61 sword 46 F 295990 parry 295991 room 295992
+07:55:16 07:54:39 prey 渔夫 x3 exp 29599 pot 80 kee 90/175 gin 100% water 73 force 31/61 sword 46 F 295990 parry 295991 room 295992
+07:55:18 07:54:39 prey 渔夫 x3 exp 29599 pot 80 kee 90/175 gin 100% water 73 force 31/61 sword 46 F 295990 parry 295991 room 295992
+07:55:20 07:55:19 prey 渔夫 x3 exp 29599 pot 80 kee 157/175 gin 100% water 70 force 1/61 sword 46 F 295990 parry 295991 room 295992
+07:55:22 07:55:19 prey 渔夫 x3 exp 29599 pot 80 kee 157/175 gin 100% water 70 force 1/61 sword 46 F 295990 parry 295991 room 295992
+07:55:24 07:55:24 prey 渔夫 x3 exp 29599 pot 80 kee 157/175 gin 100% water 70 force 1/61 sword 46 F 295990 parry 295991 room 295992
+07:55:26 07:55:24 prey 渔夫 x3 exp 29599 pot 80 kee 157/175 gin 100% water 70 force 1/61 sword 46 F 295990 parry 295991 room 295992
+07:55:28 07:55:24 prey 渔夫 x3 exp 29599 pot 80 kee 157/175 gin 100% water 70 force 1/61 sword 46 F 295990 parry 295991 room 295992
+07:55:30 07:55:24 prey 渔夫 x3 exp 29599 pot 80 kee 157/175 gin 100% water 70 force 1/61 sword 46 F 295990 parry 295991 room 295992
+07:55:32 07:55:32 prey 渔夫 x3 exp 29602 pot 80 kee 141/175 gin 100% water 99 force 11/61 sword 46 F 296020 parry 296021 room 296022
+07:55:34 07:55:32 prey 渔夫 x3 exp 29602 pot 80 kee 141/175 gin 100% water 99 force 11/61 sword 46 F 296020 parry 296021 room 296022
+07:55:36 07:55:35 prey 渔夫 x3 exp 29603 pot 80 kee 141/175 gin 100% water 99 force 11/61 sword 46 F 296030 parry 296031 room 296032
+07:55:38 07:55:35 prey 渔夫 x3 exp 29603 pot 80 kee 141/175 gin 100% water 99 force 11/61 sword 46 F 296030 parry 296031 room 296032
+07:55:40 07:55:39 prey 渔夫 x3 exp 29607 pot 80 kee 141/175 gin 100% water 99 force 11/61 sword 46 F 296070 parry 296071 room 296072
+07:55:42 07:55:39 prey 渔夫 x3 exp 29607 pot 80 kee 141/175 gin 100% water 99 force 11/61 sword 46 F 296070 parry 296071 room 296072
+07:55:44 07:55:43 prey 渔夫 x3 exp 29609 pot 80 kee 121/175 gin 100% water 98 force 21/61 sword 46 F 296090 parry 296091 room 296092
+07:55:46 07:55:43 prey 渔夫 x3 exp 29609 pot 80 kee 121/175 gin 100% water 98 force 21/61 sword 46 F 296090 parry 296091 room 296092
+07:55:48 07:55:47 prey 渔夫 x3 exp 29610 pot 80 kee 121/175 gin 100% water 98 force 21/61 sword 46 F 296100 parry 296101 room 296102
+07:55:50 07:55:47 prey 渔夫 x3 exp 29610 pot 80 kee 121/175 gin 100% water 98 force 21/61 sword 46 F 296100 parry 296101 room 296102
+07:55:52 07:55:51 prey 渔夫 x3 exp 29612 pot 80 kee 100/175 gin 100% water 98 force 21/61 sword 46 F 296120 parry 296121 room 296122
+07:55:54 07:55:51 prey 渔夫 x3 exp 29612 pot 80 kee 100/175 gin 100% water 98 force 21/61 sword 46 F 296120 parry 296121 room 296122
+07:55:56 07:55:51 prey 渔夫 x3 exp 29612 pot 80 kee 100/175 gin 100% water 98 force 21/61 sword 46 F 296120 parry 296121 room 296122
+07:55:58 07:55:51 prey 渔夫 x3 exp 29612 pot 80 kee 100/175 gin 100% water 98 force 21/61 sword 46 F 296120 parry 296121 room 296122
+07:56:00 07:55:51 prey 渔夫 x3 exp 29612 pot 80 kee 100/175 gin 100% water 98 force 21/61 sword 46 F 296120 parry 296121 room 296122
+07:56:02 07:55:51 prey 渔夫 x3 exp 29612 pot 80 kee 100/175 gin 100% water 98 force 21/61 sword 46 F 296120 parry 296121 room 296122
+07:56:04 07:55:51 prey 渔夫 x3 exp 29612 pot 80 kee 100/175 gin 100% water 98 force 21/61 sword 46 F 296120 parry 296121 room 296122
+07:56:06 07:55:51 prey 渔夫 x3 exp 29612 pot 80 kee 100/175 gin 100% water 98 force 21/61 sword 46 F 296120 parry 296121 room 296122
+07:56:08 07:55:51 prey 渔夫 x3 exp 29612 pot 80 kee 100/175 gin 100% water 98 force 21/61 sword 46 F 296120 parry 296121 room 296122
+07:56:10 07:55:51 prey 渔夫 x3 exp 29612 pot 80 kee 100/175 gin 100% water 98 force 21/61 sword 46 F 296120 parry 296121 room 296122
+07:56:12 07:55:51 prey 渔夫 x3 exp 29612 pot 80 kee 100/175 gin 100% water 98 force 21/61 sword 46 F 296120 parry 296121 room 296122
+07:56:14 07:55:51 prey 渔夫 x3 exp 29612 pot 80 kee 100/175 gin 100% water 98 force 21/61 sword 46 F 296120 parry 296121 room 296122
+07:56:16 07:55:51 prey 渔夫 x3 exp 29612 pot 80 kee 100/175 gin 100% water 98 force 21/61 sword 46 F 296120 parry 296121 room 296122
+07:56:18 07:55:51 prey 渔夫 x3 exp 29612 pot 80 kee 100/175 gin 100% water 98 force 21/61 sword 46 F 296120 parry 296121 room 296122
+07:56:20 07:55:51 prey 渔夫 x3 exp 29612 pot 80 kee 100/175 gin 100% water 98 force 21/61 sword 46 F 296120 parry 296121 room 296122
+07:56:22 07:55:51 prey 渔夫 x3 exp 29612 pot 80 kee 100/175 gin 100% water 98 force 21/61 sword 46 F 296120 parry 296121 room 296122
+07:56:24 07:55:51 prey 渔夫 x3 exp 29612 pot 80 kee 100/175 gin 100% water 98 force 21/61 sword 46 F 296120 parry 296121 room 296122
+07:56:26 07:56:26 prey 渔夫 x3 exp 29614 pot 81 kee 157/175 gin 100% water 94 force 1/61 sword 46 F 296140 parry 296141 room 296142
+07:56:28 07:56:26 prey 渔夫 x3 exp 29614 pot 81 kee 157/175 gin 100% water 94 force 1/61 sword 46 F 296140 parry 296141 room 296142
+07:56:30 07:56:26 prey 渔夫 x3 exp 29614 pot 81 kee 157/175 gin 100% water 94 force 1/61 sword 46 F 296140 parry 296141 room 296142
+07:56:33 07:56:31 prey 渔夫 x3 exp 29615 pot 81 kee 155/175 gin 100% water 93 force 11/61 sword 46 F 296150 parry 296151 room 296152
+07:56:35 07:56:31 prey 渔夫 x3 exp 29615 pot 81 kee 155/175 gin 100% water 93 force 11/61 sword 46 F 296150 parry 296151 room 296152
+07:56:37 07:56:35 prey 渔夫 x3 exp 29616 pot 81 kee 133/175 gin 100% water 93 force 11/61 sword 46 F 296160 parry 296161 room 296162
+07:56:39 07:56:35 prey 渔夫 x3 exp 29616 pot 81 kee 133/175 gin 100% water 93 force 11/61 sword 46 F 296160 parry 296161 room 296162
+07:56:41 07:56:39 prey 渔夫 x3 exp 29619 pot 81 kee 133/175 gin 100% water 93 force 11/61 sword 46 F 296190 parry 296191 room 296192
+07:56:43 
+07:56:45 07:56:43 prey 渔夫 x3 exp 29622 pot 81 kee 115/175 gin 100% water 93 force 11/61 sword 46 F 296220 parry 296221 room 296222
+07:56:47 07:56:43 prey 渔夫 x3 exp 29622 pot 81 kee 115/175 gin 100% water 93 force 11/61 sword 46 F 296220 parry 296221 room 296222
+07:56:49 07:56:43 prey 渔夫 x3 exp 29622 pot 81 kee 115/175 gin 100% water 93 force 11/61 sword 46 F 296220 parry 296221 room 296222
+07:56:51 07:56:43 prey 渔夫 x3 exp 29622 pot 81 kee 115/175 gin 100% water 93 force 11/61 sword 46 F 296220 parry 296221 room 296222
+07:56:53 07:56:43 prey 渔夫 x3 exp 29622 pot 81 kee 115/175 gin 100% water 93 force 11/61 sword 46 F 296220 parry 296221 room 296222
+07:56:55 07:56:43 prey 渔夫 x3 exp 29622 pot 81 kee 115/175 gin 100% water 93 force 11/61 sword 46 F 296220 parry 296221 room 296222
+07:56:57 07:56:43 prey 渔夫 x3 exp 29622 pot 81 kee 115/175 gin 100% water 93 force 11/61 sword 46 F 296220 parry 296221 room 296222
+07:56:59 07:56:43 prey 渔夫 x3 exp 29622 pot 81 kee 115/175 gin 100% water 93 force 11/61 sword 46 F 296220 parry 296221 room 296222
+07:57:01 07:56:43 prey 渔夫 x3 exp 29622 pot 81 kee 115/175 gin 100% water 93 force 11/61 sword 46 F 296220 parry 296221 room 296222
+07:57:03 07:56:43 prey 渔夫 x3 exp 29622 pot 81 kee 115/175 gin 100% water 93 force 11/61 sword 46 F 296220 parry 296221 room 296222
+07:57:05 07:56:43 prey 渔夫 x3 exp 29622 pot 81 kee 115/175 gin 100% water 93 force 11/61 sword 46 F 296220 parry 296221 room 296222
+07:57:07 07:56:43 prey 渔夫 x3 exp 29622 pot 81 kee 115/175 gin 100% water 93 force 11/61 sword 46 F 296220 parry 296221 room 296222
+07:57:09 07:56:43 prey 渔夫 x3 exp 29622 pot 81 kee 115/175 gin 100% water 93 force 11/61 sword 46 F 296220 parry 296221 room 296222
+07:57:11 07:56:43 prey 渔夫 x3 exp 29622 pot 81 kee 115/175 gin 100% water 93 force 11/61 sword 46 F 296220 parry 296221 room 296222
+07:57:13 07:56:43 prey 渔夫 x3 exp 29622 pot 81 kee 115/175 gin 100% water 93 force 11/61 sword 46 F 296220 parry 296221 room 296222
+07:57:15 07:56:43 prey 渔夫 x3 exp 29622 pot 81 kee 115/175 gin 100% water 93 force 11/61 sword 46 F 296220 parry 296221 room 296222
+07:57:17 07:56:43 prey 渔夫 x3 exp 29622 pot 81 kee 115/175 gin 100% water 93 force 11/61 sword 46 F 296220 parry 296221 room 296222
+07:57:19 07:56:43 prey 渔夫 x3 exp 29622 pot 81 kee 115/175 gin 100% water 93 force 11/61 sword 46 F 296220 parry 296221 room 296222
+07:57:21 07:56:43 prey 渔夫 x3 exp 29622 pot 81 kee 115/175 gin 100% water 93 force 11/61 sword 46 F 296220 parry 296221 room 296222
+07:57:23 07:57:22 prey 渔夫 x3 exp 29623 pot 81 kee 163/175 gin 100% water 88 force 1/61 sword 46 F 296230 parry 296231 room 296232
+07:57:25 07:57:22 prey 渔夫 x3 exp 29623 pot 81 kee 163/175 gin 100% water 88 force 1/61 sword 46 F 296230 parry 296231 room 296232
+07:57:27 07:57:27 prey 渔夫 x3 exp 29624 pot 81 kee 163/175 gin 100% water 88 force 1/61 sword 46 F 296240 parry 296241 room 296242
+07:57:29 07:57:27 prey 渔夫 x3 exp 29624 pot 81 kee 163/175 gin 100% water 88 force 1/61 sword 46 F 296240 parry 296241 room 296242
+07:57:31 07:57:31 prey 渔夫 x3 exp 29626 pot 82 kee 157/175 gin 100% water 87 force 11/61 sword 46 F 296260 parry 296261 room 296262
+07:57:33 07:57:31 prey 渔夫 x3 exp 29626 pot 82 kee 157/175 gin 100% water 87 force 11/61 sword 46 F 296260 parry 296261 room 296262
+07:57:35 07:57:35 prey 渔夫 x3 exp 29628 pot 82 kee 110/175 gin 100% water 87 force 11/61 sword 46 F 296280 parry 296281 room 296282
+07:57:37 07:57:35 prey 渔夫 x3 exp 29628 pot 82 kee 110/175 gin 100% water 87 force 11/61 sword 46 F 296280 parry 296281 room 296282
+07:57:39 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:57:41 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:57:43 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:57:45 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:57:47 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:57:49 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:57:51 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:57:53 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:57:55 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:57:57 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:58:00 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:58:02 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:58:04 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:58:06 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:58:08 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:58:10 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:58:12 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:58:14 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:58:16 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:58:18 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:58:20 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:58:22 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:58:24 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:58:26 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:58:28 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:58:30 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:58:32 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:58:34 07:57:39 prey 渔夫 x3 exp 29630 pot 82 kee 90/175 gin 100% water 86 force 21/61 sword 46 F 296300 parry 296301 room 296302
+07:58:36 07:58:34 prey 渔夫 x3 exp 29631 pot 82 kee 157/175 gin 100% water 82 force 1/61 sword 46 F 296310 parry 296311 room 296312
+07:58:38 07:58:34 prey 渔夫 x3 exp 29631 pot 82 kee 157/175 gin 100% water 82 force 1/61 sword 46 F 296310 parry 296311 room 296312
+07:58:40 07:58:38 prey 渔夫 x3 exp 29632 pot 82 kee 162/175 gin 100% water 81 force 11/61 sword 46 F 296320 parry 296321 room 296322
+07:58:42 07:58:38 prey 渔夫 x3 exp 29632 pot 82 kee 162/175 gin 100% water 81 force 11/61 sword 46 F 296320 parry 296321 room 296322
+07:58:44 07:58:42 prey 渔夫 x3 exp 29635 pot 82 kee 150/175 gin 100% water 81 force 11/61 sword 46 F 296350 parry 296351 room 296352
+07:58:46 07:58:42 prey 渔夫 x3 exp 29635 pot 82 kee 150/175 gin 100% water 81 force 11/61 sword 46 F 296350 parry 296351 room 296352
+07:58:48 07:58:46 prey 渔夫 x3 exp 29638 pot 82 kee 144/175 gin 100% water 81 force 11/61 sword 46 F 296380 parry 296381 room 296382
+07:58:50 07:58:46 prey 渔夫 x3 exp 29638 pot 82 kee 144/175 gin 100% water 81 force 11/61 sword 46 F 296380 parry 296381 room 296382
+07:58:52 07:58:50 prey 渔夫 x3 exp 29640 pot 82 kee 125/175 gin 100% water 80 force 21/61 sword 46 F 296400 parry 296401 room 296402
+07:58:54 07:58:50 prey 渔夫 x3 exp 29640 pot 82 kee 125/175 gin 100% water 80 force 21/61 sword 46 F 296400 parry 296401 room 296402
+07:58:56 07:58:54 prey 渔夫 x3 exp 29643 pot 82 kee 125/175 gin 100% water 80 force 21/61 sword 46 F 296430 parry 296431 room 296432
+07:58:58 07:58:54 prey 渔夫 x3 exp 29643 pot 82 kee 125/175 gin 100% water 80 force 21/61 sword 46 F 296430 parry 296431 room 296432
+07:59:00 07:58:58 prey 渔夫 x3 exp 29643 pot 82 kee 88/175 gin 100% water 80 force 21/61 sword 46 F 296430 parry 296431 room 296432
+07:59:02 07:58:58 prey 渔夫 x3 exp 29643 pot 82 kee 88/175 gin 100% water 80 force 21/61 sword 46 F 296430 parry 296431 room 296432
+07:59:04 07:58:58 prey 渔夫 x3 exp 29643 pot 82 kee 88/175 gin 100% water 80 force 21/61 sword 46 F 296430 parry 296431 room 296432
+07:59:06 07:58:58 prey 渔夫 x3 exp 29643 pot 82 kee 88/175 gin 100% water 80 force 21/61 sword 46 F 296430 parry 296431 room 296432
+07:59:08 07:58:58 prey 渔夫 x3 exp 29643 pot 82 kee 88/175 gin 100% water 80 force 21/61 sword 46 F 296430 parry 296431 room 296432
+07:59:10 07:58:58 prey 渔夫 x3 exp 29643 pot 82 kee 88/175 gin 100% water 80 force 21/61 sword 46 F 296430 parry 296431 room 296432
+07:59:12 07:58:58 prey 渔夫 x3 exp 29643 pot 82 kee 88/175 gin 100% water 80 force 21/61 sword 46 F 296430 parry 296431 room 296432
+07:59:14 07:58:58 prey 渔夫 x3 exp 29643 pot 82 kee 88/175 gin 100% water 80 force 21/61 sword 46 F 296430 parry 296431 room 296432
+07:59:16 07:58:58 prey 渔夫 x3 exp 29643 pot 82 kee 88/175 gin 100% water 80 force 21/61 sword 46 F 296430 parry 296431 room 296432
+07:59:18 07:58:58 prey 渔夫 x3 exp 29643 pot 82 kee 88/175 gin 100% water 80 force 21/61 sword 46 F 296430 parry 296431 room 296432
+07:59:20 07:58:58 prey 渔夫 x3 exp 29643 pot 82 kee 88/175 gin 100% water 80 force 21/61 sword 46 F 296430 parry 296431 room 296432
+07:59:22 07:58:58 prey 渔夫 x3 exp 29643 pot 82 kee 88/175 gin 100% water 80 force 21/61 sword 46 F 296430 parry 296431 room 296432
+07:59:24 07:58:58 prey 渔夫 x3 exp 29643 pot 82 kee 88/175 gin 100% water 80 force 21/61 sword 46 F 296430 parry 296431 room 296432
+07:59:26 07:58:58 prey 渔夫 x3 exp 29643 pot 82 kee 88/175 gin 100% water 80 force 21/61 sword 46 F 296430 parry 296431 room 296432
+07:59:29 07:58:58 prey 渔夫 x3 exp 29643 pot 82 kee 88/175 gin 100% water 80 force 21/61 sword 46 F 296430 parry 296431 room 296432
+07:59:31 07:58:58 prey 渔夫 x3 exp 29643 pot 82 kee 88/175 gin 100% water 80 force 21/61 sword 46 F 296430 parry 296431 room 296432
+07:59:33 07:58:58 prey 渔夫 x3 exp 29643 pot 82 kee 88/175 gin 100% water 80 force 21/61 sword 46 F 296430 parry 296431 room 296432
+07:59:35 07:58:58 prey 渔夫 x3 exp 29643 pot 82 kee 88/175 gin 100% water 80 force 21/61 sword 46 F 296430 parry 296431 room 296432
+07:59:37 07:58:58 prey 渔夫 x3 exp 29643 pot 82 kee 88/175 gin 100% water 80 force 21/61 sword 46 F 296430 parry 296431 room 296432
+07:59:39 07:59:38 prey 渔夫 x3 exp 29645 pot 83 kee 150/175 gin 100% water 76 force 1/61 sword 46 F 296450 parry 296451 room 296452
+07:59:41 07:59:38 prey 渔夫 x3 exp 29645 pot 83 kee 150/175 gin 100% water 76 force 1/61 sword 46 F 296450 parry 296451 room 296452
+07:59:43 
+07:59:45 07:59:42 prey 渔夫 x3 exp 29645 pot 83 kee 138/175 gin 100% water 76 force 1/61 sword 46 F 296450 parry 296451 room 296452
+07:59:47 
+07:59:49 07:59:46 prey 渔夫 x3 exp 29646 pot 83 kee 143/175 gin 100% water 75 force 11/61 sword 46 F 296460 parry 296461 room 296462
+07:59:51 
+07:59:53 07:59:50 prey 渔夫 x3 exp 29647 pot 83 kee 109/175 gin 100% water 75 force 11/61 sword 46 F 296470 parry 296471 room 296472
+07:59:55 07:59:54 prey 渔夫 x3 exp 29649 pot 83 kee 109/175 gin 100% water 75 force 11/61 sword 46 F 296490 parry 296491 room 296492
+07:59:57 07:59:54 prey 渔夫 x3 exp 29649 pot 83 kee 109/175 gin 100% water 75 force 11/61 sword 46 F 296490 parry 296491 room 296492
+07:59:59 
+08:00:01 07:59:58 prey 渔夫 x3 exp 29650 pot 83 kee 101/175 gin 100% water 74 force 21/61 sword 46 F 296500 parry 296501 room 296502
+08:00:03 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:00:05 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:00:07 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:00:09 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:00:11 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:00:13 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:00:15 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:00:17 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:00:19 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:00:21 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:00:23 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:00:25 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:00:27 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:00:29 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:00:31 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:00:33 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:00:35 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:00:37 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:00:39 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:00:41 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:00:43 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:00:45 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:00:47 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:00:49 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:00:51 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:00:53 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:00:55 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:00:58 08:00:02 prey 渔夫 x3 exp 29653 pot 83 kee 91/175 gin 100% water 74 force 21/61 sword 46 F 296530 parry 296531 room 296532
+08:01:00 08:00:59 prey 渔夫 x3 exp 29654 pot 83 kee 153/175 gin 100% water 67 force 11/61 sword 46 F 296540 parry 296541 room 296542
+08:01:02 08:00:59 prey 渔夫 x3 exp 29654 pot 83 kee 153/175 gin 100% water 67 force 11/61 sword 46 F 296540 parry 296541 room 296542
+08:01:04 08:00:59 prey 渔夫 x3 exp 29654 pot 83 kee 153/175 gin 100% water 67 force 11/61 sword 46 F 296540 parry 296541 room 296542
+08:01:06 08:00:59 prey 渔夫 x3 exp 29654 pot 83 kee 153/175 gin 100% water 67 force 11/61 sword 46 F 296540 parry 296541 room 296542
+08:01:08 08:01:07 prey 渔夫 x3 exp 29655 pot 83 kee 129/175 gin 100% water 66 force 18/61 sword 46 F 296550 parry 296551 room 296552
+08:01:10 08:01:07 prey 渔夫 x3 exp 29655 pot 83 kee 129/175 gin 100% water 66 force 18/61 sword 46 F 296550 parry 296551 room 296552
+08:01:12 08:01:07 prey 渔夫 x3 exp 29655 pot 83 kee 129/175 gin 100% water 66 force 18/61 sword 46 F 296550 parry 296551 room 296552
+08:01:14 08:01:07 prey 渔夫 x3 exp 29655 pot 83 kee 129/175 gin 100% water 66 force 18/61 sword 46 F 296550 parry 296551 room 296552
+08:01:16 08:01:07 prey 渔夫 x3 exp 29655 pot 83 kee 129/175 gin 100% water 66 force 18/61 sword 46 F 296550 parry 296551 room 296552
+08:01:18 08:01:07 prey 渔夫 x3 exp 29655 pot 83 kee 129/175 gin 100% water 66 force 18/61 sword 46 F 296550 parry 296551 room 296552
+08:01:20 08:01:07 prey 渔夫 x3 exp 29655 pot 83 kee 129/175 gin 100% water 66 force 18/61 sword 46 F 296550 parry 296551 room 296552
+08:01:22 08:01:07 prey 渔夫 x3 exp 29655 pot 83 kee 129/175 gin 100% water 66 force 18/61 sword 46 F 296550 parry 296551 room 296552
+08:01:24 08:01:22 prey 渔夫 x3 exp 29656 pot 83 kee 160/175 gin 100% water 94 force 18/61 sword 46 F 296560 parry 296561 room 296562
+08:01:26 08:01:25 prey 渔夫 x3 exp 29657 pot 83 kee 149/175 gin 100% water 94 force 18/61 sword 46 F 296570 parry 296571 room 296572
+08:01:28 08:01:25 prey 渔夫 x3 exp 29657 pot 83 kee 149/175 gin 100% water 94 force 18/61 sword 46 F 296570 parry 296571 room 296572
+08:01:30 08:01:29 prey 渔夫 x3 exp 29660 pot 83 kee 143/175 gin 100% water 93 force 28/61 sword 46 F 296600 parry 296601 room 296602
+08:01:32 08:01:29 prey 渔夫 x3 exp 29660 pot 83 kee 143/175 gin 100% water 93 force 28/61 sword 46 F 296600 parry 296601 room 296602
+08:01:34 08:01:33 prey 渔夫 x3 exp 29661 pot 83 kee 131/175 gin 100% water 93 force 28/61 sword 46 F 296610 parry 296611 room 296612
+08:01:36 08:01:33 prey 渔夫 x3 exp 29661 pot 83 kee 131/175 gin 100% water 93 force 28/61 sword 46 F 296610 parry 296611 room 296612
+08:01:38 08:01:37 prey 渔夫 x3 exp 29662 pot 83 kee 131/175 gin 100% water 93 force 28/61 sword 46 F 296620 parry 296621 room 296622
+08:01:40 08:01:37 prey 渔夫 x3 exp 29662 pot 83 kee 131/175 gin 100% water 93 force 28/61 sword 46 F 296620 parry 296621 room 296622
+08:01:42 08:01:41 prey 渔夫 x3 exp 29665 pot 83 kee 120/175 gin 100% water 92 force 38/61 sword 46 F 296650 parry 296651 room 296652
+08:01:44 08:01:41 prey 渔夫 x3 exp 29665 pot 83 kee 120/175 gin 100% water 92 force 38/61 sword 46 F 296650 parry 296651 room 296652
+08:01:46 08:01:45 prey 渔夫 x3 exp 29666 pot 83 kee 120/175 gin 100% water 92 force 38/61 sword 46 F 296660 parry 296661 room 296662
+08:01:48 08:01:45 prey 渔夫 x3 exp 29666 pot 83 kee 120/175 gin 100% water 92 force 38/61 sword 46 F 296660 parry 296661 room 296662
+08:01:50 08:01:49 prey 渔夫 x3 exp 29667 pot 83 kee 113/175 gin 100% water 91 force 48/61 sword 46 F 296670 parry 296671 room 296672
+08:01:52 08:01:49 prey 渔夫 x3 exp 29667 pot 83 kee 113/175 gin 100% water 91 force 48/61 sword 46 F 296670 parry 296671 room 296672
+08:01:54 08:01:53 prey 渔夫 x3 exp 29668 pot 83 kee 113/175 gin 100% water 91 force 48/61 sword 46 F 296680 parry 296681 room 296682
+08:01:56 08:01:53 prey 渔夫 x3 exp 29668 pot 83 kee 113/175 gin 100% water 91 force 48/61 sword 46 F 296680 parry 296681 room 296682
+08:01:58 08:01:57 prey 渔夫 x3 exp 29670 pot 83 kee 100/175 gin 100% water 91 force 48/61 sword 46 F 296700 parry 296701 room 296702
+08:02:00 08:01:57 prey 渔夫 x3 exp 29670 pot 83 kee 100/175 gin 100% water 91 force 48/61 sword 46 F 296700 parry 296701 room 296702
+08:02:02 08:02:01 prey 渔夫 x3 exp 29671 pot 83 kee 92/175 gin 100% water 90 force 58/61 sword 46 F 296710 parry 296711 room 296712
+08:02:04 08:02:01 prey 渔夫 x3 exp 29671 pot 83 kee 92/175 gin 100% water 90 force 58/61 sword 46 F 296710 parry 296711 room 296712
+08:02:06 08:02:05 prey 渔夫 x3 exp 29673 pot 83 kee 92/175 gin 100% water 90 force 58/61 sword 46 F 296730 parry 296731 room 296732
+08:02:08 08:02:05 prey 渔夫 x3 exp 29673 pot 83 kee 92/175 gin 100% water 90 force 58/61 sword 46 F 296730 parry 296731 room 296732
+08:02:10 08:02:05 prey 渔夫 x3 exp 29673 pot 83 kee 92/175 gin 100% water 90 force 58/61 sword 46 F 296730 parry 296731 room 296732
+08:02:12 08:02:05 prey 渔夫 x3 exp 29673 pot 83 kee 92/175 gin 100% water 90 force 58/61 sword 46 F 296730 parry 296731 room 296732
+08:02:14 08:02:05 prey 渔夫 x3 exp 29673 pot 83 kee 92/175 gin 100% water 90 force 58/61 sword 46 F 296730 parry 296731 room 296732
+08:02:16 08:02:05 prey 渔夫 x3 exp 29673 pot 83 kee 92/175 gin 100% water 90 force 58/61 sword 46 F 296730 parry 296731 room 296732
+08:02:18 08:02:05 prey 渔夫 x3 exp 29673 pot 83 kee 92/175 gin 100% water 90 force 58/61 sword 46 F 296730 parry 296731 room 296732
+08:02:20 08:02:05 prey 渔夫 x3 exp 29673 pot 83 kee 92/175 gin 100% water 90 force 58/61 sword 46 F 296730 parry 296731 room 296732
+08:02:22 08:02:05 prey 渔夫 x3 exp 29673 pot 83 kee 92/175 gin 100% water 90 force 58/61 sword 46 F 296730 parry 296731 room 296732
+08:02:24 08:02:05 prey 渔夫 x3 exp 29673 pot 83 kee 92/175 gin 100% water 90 force 58/61 sword 46 F 296730 parry 296731 room 296732
+08:02:26 08:02:05 prey 渔夫 x3 exp 29673 pot 83 kee 92/175 gin 100% water 90 force 58/61 sword 46 F 296730 parry 296731 room 296732
+08:02:28 08:02:05 prey 渔夫 x3 exp 29673 pot 83 kee 92/175 gin 100% water 90 force 58/61 sword 46 F 296730 parry 296731 room 296732
+08:02:31 08:02:05 prey 渔夫 x3 exp 29673 pot 83 kee 92/175 gin 100% water 90 force 58/61 sword 46 F 296730 parry 296731 room 296732
+08:02:33 08:02:05 prey 渔夫 x3 exp 29673 pot 83 kee 92/175 gin 100% water 90 force 58/61 sword 46 F 296730 parry 296731 room 296732
+08:02:35 08:02:05 prey 渔夫 x3 exp 29673 pot 83 kee 92/175 gin 100% water 90 force 58/61 sword 46 F 296730 parry 296731 room 296732
+08:02:37 08:02:05 prey 渔夫 x3 exp 29673 pot 83 kee 92/175 gin 100% water 90 force 58/61 sword 46 F 296730 parry 296731 room 296732
+08:02:39 08:02:05 prey 渔夫 x3 exp 29673 pot 83 kee 92/175 gin 100% water 90 force 58/61 sword 46 F 296730 parry 296731 room 296732
+08:02:41 08:02:40 prey 渔夫 x3 exp 29678 pot 83 kee 154/175 gin 100% water 87 force 28/61 sword 46 F 296780 parry 296781 room 296782
+08:02:43 08:02:40 prey 渔夫 x3 exp 29678 pot 83 kee 154/175 gin 100% water 87 force 28/61 sword 46 F 296780 parry 296781 room 296782
+08:02:45 
+08:02:47 08:02:44 prey 渔夫 x3 exp 29679 pot 83 kee 143/175 gin 100% water 87 force 28/61 sword 46 F 296790 parry 296791 room 296792
+08:02:49 08:02:48 prey 渔夫 x3 exp 29684 pot 83 kee 133/175 gin 100% water 86 force 38/61 sword 46 F 296840 parry 296841 room 296842
+08:02:51 08:02:48 prey 渔夫 x3 exp 29684 pot 83 kee 133/175 gin 100% water 86 force 38/61 sword 46 F 296840 parry 296841 room 296842
+08:02:53 
+08:02:55 08:02:53 prey 渔夫 x3 exp 29684 pot 83 kee 127/175 gin 100% water 86 force 38/61 sword 46 F 296840 parry 296841 room 296842
+08:02:57 
+08:02:59 08:02:57 prey 渔夫 x3 exp 29685 pot 83 kee 127/175 gin 100% water 86 force 38/61 sword 46 F 296850 parry 296851 room 296852
+08:03:01 
+08:03:03 08:03:01 prey 渔夫 x3 exp 29686 pot 83 kee 135/175 gin 100% water 85 force 48/61 sword 46 F 296860 parry 296861 room 296862
+08:03:05 
+08:03:07 08:03:05 prey 渔夫 x3 exp 29687 pot 83 kee 135/175 gin 100% water 85 force 48/61 sword 46 F 296870 parry 296871 room 296872
+08:03:09 
+08:03:11 08:03:09 prey 渔夫 x3 exp 29688 pot 83 kee 144/175 gin 100% water 84 force 58/61 sword 46 F 296880 parry 296881 room 296882
+08:03:13 
+08:03:15 08:03:13 prey 渔夫 x3 exp 29690 pot 83 kee 144/175 gin 100% water 84 force 58/61 sword 46 F 296900 parry 296901 room 296902
+08:03:17 
+08:03:19 08:03:17 prey 渔夫 x3 exp 29690 pot 83 kee 154/175 gin 100% water 83 force 61/61 sword 46 F 296900 parry 296901 room 296902
+08:03:21 
+08:03:23 08:03:21 prey 渔夫 x3 exp 29692 pot 83 kee 135/175 gin 100% water 83 force 61/61 sword 46 F 296920 parry 296921 room 296922
+08:03:25 08:03:25 prey 渔夫 x3 exp 29694 pot 83 kee 121/175 gin 100% water 82 force 61/61 sword 46 F 296940 parry 296941 room 296942
+08:03:27 08:03:25 prey 渔夫 x3 exp 29694 pot 83 kee 121/175 gin 100% water 82 force 61/61 sword 46 F 296940 parry 296941 room 296942
+08:03:29 08:03:29 prey 渔夫 x3 exp 29696 pot 83 kee 113/175 gin 100% water 82 force 61/61 sword 46 F 296960 parry 296961 room 296962
+08:03:31 08:03:29 prey 渔夫 x3 exp 29696 pot 83 kee 113/175 gin 100% water 82 force 61/61 sword 46 F 296960 parry 296961 room 296962
+08:03:33 08:03:33 prey 渔夫 x3 exp 29697 pot 83 kee 110/175 gin 100% water 81 force 61/61 sword 46 F 296970 parry 296971 room 296972
+08:03:35 08:03:33 prey 渔夫 x3 exp 29697 pot 83 kee 110/175 gin 100% water 81 force 61/61 sword 46 F 296970 parry 296971 room 296972
+08:03:37 08:03:37 prey 渔夫 x3 exp 29697 pot 83 kee 100/175 gin 100% water 81 force 61/61 sword 46 F 296970 parry 296971 room 296972
+08:03:39 08:03:37 prey 渔夫 x3 exp 29697 pot 83 kee 100/175 gin 100% water 81 force 61/61 sword 46 F 296970 parry 296971 room 296972
+08:03:41 08:03:41 prey 渔夫 x3 exp 29698 pot 83 kee 98/175 gin 100% water 80 force 61/61 sword 46 F 296980 parry 296981 room 296982
+08:03:43 08:03:41 prey 渔夫 x3 exp 29698 pot 83 kee 98/175 gin 100% water 80 force 61/61 sword 46 F 296980 parry 296981 room 296982
+08:03:45 08:03:45 prey 渔夫 x3 exp 29702 pot 83 kee 98/175 gin 100% water 80 force 61/61 sword 46 F 297020 parry 297021 room 297022
+08:03:47 08:03:45 prey 渔夫 x3 exp 29702 pot 83 kee 98/175 gin 100% water 80 force 61/61 sword 46 F 297020 parry 297021 room 297022
+08:03:49 08:03:49 prey 渔夫 x3 exp 29705 pot 83 kee 88/175 gin 100% water 80 force 61/61 sword 46 F 297050 parry 297051 room 297052
+08:03:51 08:03:49 prey 渔夫 x3 exp 29705 pot 83 kee 88/175 gin 100% water 80 force 61/61 sword 46 F 297050 parry 297051 room 297052
+08:03:53 08:03:53 prey 渔夫 x3 exp 29706 pot 83 kee 88/175 gin 100% water 80 force 61/61 sword 46 F 297060 parry 297061 room 297062
+08:03:55 08:03:53 prey 渔夫 x3 exp 29706 pot 83 kee 88/175 gin 100% water 80 force 61/61 sword 46 F 297060 parry 297061 room 297062
+08:03:57 08:03:53 prey 渔夫 x3 exp 29706 pot 83 kee 88/175 gin 100% water 80 force 61/61 sword 46 F 297060 parry 297061 room 297062
+08:04:00 08:03:53 prey 渔夫 x3 exp 29706 pot 83 kee 88/175 gin 100% water 80 force 61/61 sword 46 F 297060 parry 297061 room 297062
+08:04:02 08:03:53 prey 渔夫 x3 exp 29706 pot 83 kee 88/175 gin 100% water 80 force 61/61 sword 46 F 297060 parry 297061 room 297062
+08:04:04 08:03:53 prey 渔夫 x3 exp 29706 pot 83 kee 88/175 gin 100% water 80 force 61/61 sword 46 F 297060 parry 297061 room 297062
+08:04:06 08:03:53 prey 渔夫 x3 exp 29706 pot 83 kee 88/175 gin 100% water 80 force 61/61 sword 46 F 297060 parry 297061 room 297062
+08:04:08 08:04:07 prey 渔夫 x3 exp 29707 pot 83 kee 150/175 gin 100% water 78 force 11/61 sword 46 F 297070 parry 297071 room 297072
+08:04:10 08:04:07 prey 渔夫 x3 exp 29707 pot 83 kee 150/175 gin 100% water 78 force 11/61 sword 46 F 297070 parry 297071 room 297072
+08:04:12 08:04:11 prey 渔夫 x3 exp 29707 pot 83 kee 140/175 gin 100% water 78 force 11/61 sword 46 F 297070 parry 297071 room 297072
+08:04:14 08:04:11 prey 渔夫 x3 exp 29707 pot 83 kee 140/175 gin 100% water 78 force 11/61 sword 46 F 297070 parry 297071 room 297072
+08:04:16 08:04:15 prey 渔夫 x3 exp 29709 pot 83 kee 133/175 gin 100% water 77 force 21/61 sword 46 F 297090 parry 297091 room 297092
+08:04:18 08:04:15 prey 渔夫 x3 exp 29709 pot 83 kee 133/175 gin 100% water 77 force 21/61 sword 46 F 297090 parry 297091 room 297092
+08:04:20 08:04:19 prey 渔夫 x3 exp 29713 pot 83 kee 133/175 gin 100% water 77 force 21/61 sword 46 F 297130 parry 297131 room 297132
+08:04:22 08:04:19 prey 渔夫 x3 exp 29713 pot 83 kee 133/175 gin 100% water 77 force 21/61 sword 46 F 297130 parry 297131 room 297132
+08:04:24 08:04:23 prey 渔夫 x3 exp 29713 pot 83 kee 98/175 gin 100% water 77 force 21/61 sword 46 F 297130 parry 297131 room 297132
+08:04:26 08:04:23 prey 渔夫 x3 exp 29713 pot 83 kee 98/175 gin 100% water 77 force 21/61 sword 46 F 297130 parry 297131 room 297132
+08:04:28 08:04:27 prey 渔夫 x3 exp 29716 pot 83 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297160 parry 297161 room 297162
+08:04:30 08:04:27 prey 渔夫 x3 exp 29716 pot 83 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297160 parry 297161 room 297162
+08:04:32 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:04:34 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:04:36 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:04:38 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:04:40 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:04:42 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:04:44 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:04:46 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:04:48 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:04:50 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:04:52 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:04:54 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:04:56 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:04:58 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:05:00 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:05:02 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:05:04 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:05:06 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:05:08 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:05:10 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:05:12 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:05:14 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:05:16 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:05:18 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:05:20 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:05:22 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:05:24 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:05:26 08:04:31 prey 渔夫 x3 exp 29719 pot 84 kee 95/175 gin 100% water 76 force 31/61 sword 46 F 297190 parry 297191 room 297192
+08:05:28 08:05:27 prey 衙役 exp 29720 pot 84 kee 104/175 gin 93% water 71 force 61/61 sword 46 F 297200 parry 297201 room 297202
+08:05:30 08:05:27 prey 衙役 exp 29720 pot 84 kee 104/175 gin 93% water 71 force 61/61 sword 46 F 297200 parry 297201 room 297202
+08:05:32 08:05:27 prey 衙役 exp 29720 pot 84 kee 104/175 gin 93% water 71 force 61/61 sword 46 F 297200 parry 297201 room 297202
+08:05:35 08:05:33 prey 衙役 exp 29720 pot 84 kee 164/175 gin 93% water 71 force 1/61 sword 46 F 297200 parry 297201 room 297202
+08:05:37 08:05:33 prey 衙役 exp 29720 pot 84 kee 164/175 gin 93% water 71 force 1/61 sword 46 F 297200 parry 297201 room 297202
+08:05:39 08:05:37 prey 衙役 exp 29720 pot 84 kee 169/175 gin 96% water 70 force 11/61 sword 46 F 297200 parry 297201 room 297202
+08:05:41 08:05:37 prey 衙役 exp 29720 pot 84 kee 169/175 gin 96% water 70 force 11/61 sword 46 F 297200 parry 297201 room 297202
+08:05:43 08:05:41 prey 衙役 exp 29720 pot 84 kee 169/175 gin 96% water 70 force 11/61 sword 46 F 297200 parry 297201 room 297202
+08:05:45 08:05:41 prey 衙役 exp 29720 pot 84 kee 169/175 gin 96% water 70 force 11/61 sword 46 F 297200 parry 297201 room 297202
+08:05:47 08:05:41 prey 衙役 exp 29720 pot 84 kee 169/175 gin 96% water 70 force 11/61 sword 46 F 297200 parry 297201 room 297202
+08:05:49 08:05:41 prey 衙役 exp 29720 pot 84 kee 169/175 gin 96% water 70 force 11/61 sword 46 F 297200 parry 297201 room 297202
+08:05:51 08:05:49 prey 衙役 exp 29722 pot 84 kee 175/175 gin 100% water 99 force 21/61 sword 46 F 297220 parry 297221 room 297222
+08:05:53 08:05:51 prey 衙役 exp 29722 pot 84 kee 167/175 gin 100% water 99 force 21/61 sword 46 F 297220 parry 297221 room 297222
+08:05:55 08:05:51 prey 衙役 exp 29722 pot 84 kee 167/175 gin 100% water 99 force 21/61 sword 46 F 297220 parry 297221 room 297222
+08:05:57 08:05:56 prey 衙役 exp 29722 pot 84 kee 174/175 gin 100% water 98 force 31/61 sword 46 F 297220 parry 297221 room 297222
+08:05:59 08:05:56 prey 衙役 exp 29722 pot 84 kee 174/175 gin 100% water 98 force 31/61 sword 46 F 297220 parry 297221 room 297222
+08:06:01 08:06:00 prey 衙役 exp 29722 pot 84 kee 174/175 gin 100% water 98 force 31/61 sword 46 F 297220 parry 297221 room 297222
+08:06:03 08:06:00 prey 衙役 exp 29722 pot 84 kee 174/175 gin 100% water 98 force 31/61 sword 46 F 297220 parry 297221 room 297222
+08:06:05 08:06:04 prey 衙役 exp 29722 pot 84 kee 174/175 gin 100% water 98 force 31/61 sword 46 F 297220 parry 297221 room 297222
+08:06:07 08:06:04 prey 衙役 exp 29722 pot 84 kee 174/175 gin 100% water 98 force 31/61 sword 46 F 297220 parry 297221 room 297222
+08:06:09 08:06:08 prey 衙役 exp 29722 pot 84 kee 175/175 gin 100% water 97 force 41/61 sword 46 F 297220 parry 297221 room 297222
+08:06:11 08:06:08 prey 衙役 exp 29722 pot 84 kee 175/175 gin 100% water 97 force 41/61 sword 46 F 297220 parry 297221 room 297222
+08:06:13 08:06:12 prey 衙役 exp 29722 pot 84 kee 175/175 gin 100% water 97 force 41/61 sword 46 F 297220 parry 297221 room 297222
+08:06:15 08:06:12 prey 衙役 exp 29722 pot 84 kee 175/175 gin 100% water 97 force 41/61 sword 46 F 297220 parry 297221 room 297222
+08:06:17 08:06:16 prey 衙役 exp 29722 pot 84 kee 175/175 gin 100% water 96 force 51/61 sword 46 F 297220 parry 297221 room 297222
+08:06:19 08:06:16 prey 衙役 exp 29722 pot 84 kee 175/175 gin 100% water 96 force 51/61 sword 46 F 297220 parry 297221 room 297222
+08:06:21 08:06:20 prey 衙役 exp 29722 pot 84 kee 175/175 gin 100% water 96 force 51/61 sword 46 F 297220 parry 297221 room 297222
+08:06:23 08:06:20 prey 衙役 exp 29722 pot 84 kee 175/175 gin 100% water 96 force 51/61 sword 46 F 297220 parry 297221 room 297222
+08:06:25 08:06:24 prey 衙役 exp 29722 pot 84 kee 175/175 gin 100% water 96 force 51/61 sword 46 F 297220 parry 297221 room 297222
+08:06:27 08:06:24 prey 衙役 exp 29722 pot 84 kee 175/175 gin 100% water 96 force 51/61 sword 46 F 297220 parry 297221 room 297222
+08:06:29 08:06:28 prey 衙役 exp 29722 pot 84 kee 170/175 gin 100% water 96 force 51/61 sword 46 F 297220 parry 297221 room 297222
+08:06:31 08:06:28 prey 衙役 exp 29722 pot 84 kee 170/175 gin 100% water 96 force 51/61 sword 46 F 297220 parry 297221 room 297222
+08:06:33 08:06:32 prey 衙役 exp 29722 pot 84 kee 163/175 gin 100% water 95 force 61/61 sword 46 F 297220 parry 297221 room 297222
+08:06:35 08:06:32 prey 衙役 exp 29722 pot 84 kee 163/175 gin 100% water 95 force 61/61 sword 46 F 297220 parry 297221 room 297222
+08:06:37 08:06:36 prey 衙役 exp 29722 pot 84 kee 163/175 gin 100% water 95 force 61/61 sword 46 F 297220 parry 297221 room 297222
+08:06:39 08:06:36 prey 衙役 exp 29722 pot 84 kee 163/175 gin 100% water 95 force 61/61 sword 46 F 297220 parry 297221 room 297222
+08:06:41 08:06:40 prey 衙役 exp 29722 pot 84 kee 174/175 gin 100% water 94 force 61/61 sword 46 F 297220 parry 297221 room 297222
+08:06:43 08:06:40 prey 衙役 exp 29722 pot 84 kee 174/175 gin 100% water 94 force 61/61 sword 46 F 297220 parry 297221 room 297222
+08:06:45 08:06:44 prey 衙役 exp 29722 pot 84 kee 161/175 gin 100% water 94 force 61/61 sword 46 F 297220 parry 297221 room 297222
+08:06:47 08:06:44 prey 衙役 exp 29722 pot 84 kee 161/175 gin 100% water 94 force 61/61 sword 46 F 297220 parry 297221 room 297222
+08:06:49 08:06:48 prey 衙役 exp 29723 pot 84 kee 172/175 gin 100% water 93 force 61/61 sword 46 F 297230 parry 297231 room 297232
+08:06:51 08:06:48 prey 衙役 exp 29723 pot 84 kee 172/175 gin 100% water 93 force 61/61 sword 46 F 297230 parry 297231 room 297232
+08:06:53 08:06:52 prey 衙役 exp 29723 pot 84 kee 151/175 gin 100% water 93 force 61/61 sword 46 F 297230 parry 297231 room 297232
+08:06:55 08:06:52 prey 衙役 exp 29723 pot 84 kee 151/175 gin 100% water 93 force 61/61 sword 46 F 297230 parry 297231 room 297232
+08:06:57 08:06:56 prey 衙役 exp 29724 pot 84 kee 162/175 gin 100% water 92 force 61/61 sword 46 F 297240 parry 297241 room 297242
+08:06:59 08:06:56 prey 衙役 exp 29724 pot 84 kee 162/175 gin 100% water 92 force 61/61 sword 46 F 297240 parry 297241 room 297242
+08:07:02 08:07:00 prey 衙役 exp 29724 pot 84 kee 162/175 gin 100% water 92 force 61/61 sword 46 F 297240 parry 297241 room 297242
+08:07:04 08:07:00 prey 衙役 exp 29724 pot 84 kee 162/175 gin 100% water 92 force 61/61 sword 46 F 297240 parry 297241 room 297242
+08:07:06 08:07:04 prey 衙役 exp 29724 pot 84 kee 173/175 gin 100% water 91 force 61/61 sword 46 F 297240 parry 297241 room 297242
+08:07:08 08:07:04 prey 衙役 exp 29724 pot 84 kee 173/175 gin 100% water 91 force 61/61 sword 46 F 297240 parry 297241 room 297242
+08:07:10 08:07:09 prey 衙役 exp 29725 pot 85 kee 145/175 gin 100% water 91 force 61/61 sword 46 F 297250 parry 297251 room 297252
+08:07:12 08:07:09 prey 衙役 exp 29725 pot 85 kee 145/175 gin 100% water 91 force 61/61 sword 46 F 297250 parry 297251 room 297252
+08:07:14 08:07:13 prey 衙役 exp 29725 pot 85 kee 156/175 gin 100% water 90 force 61/61 sword 46 F 297250 parry 297251 room 297252
+08:07:16 08:07:13 prey 衙役 exp 29725 pot 85 kee 156/175 gin 100% water 90 force 61/61 sword 46 F 297250 parry 297251 room 297252
+08:07:18 08:07:17 prey 衙役 exp 29725 pot 85 kee 148/175 gin 100% water 90 force 61/61 sword 46 F 297250 parry 297251 room 297252
+08:07:20 08:07:17 prey 衙役 exp 29725 pot 85 kee 148/175 gin 100% water 90 force 61/61 sword 46 F 297250 parry 297251 room 297252
+08:07:22 08:07:21 prey 衙役 exp 29726 pot 85 kee 146/175 gin 100% water 89 force 61/61 sword 46 F 297260 parry 297261 room 297262
+08:07:24 08:07:21 prey 衙役 exp 29726 pot 85 kee 146/175 gin 100% water 89 force 61/61 sword 46 F 297260 parry 297261 room 297262
+08:07:26 08:07:24 prey 衙役 exp 29726 pot 85 kee 146/175 gin 100% water 89 force 61/61 sword 46 F 297260 parry 297261 room 297262
+08:07:28 08:07:24 prey 衙役 exp 29726 pot 85 kee 146/175 gin 100% water 89 force 61/61 sword 46 F 297260 parry 297261 room 297262
+08:07:30 08:07:29 prey 衙役 exp 29727 pot 85 kee 157/175 gin 100% water 88 force 61/61 sword 46 F 297270 parry 297271 room 297272
+08:07:32 08:07:29 prey 衙役 exp 29727 pot 85 kee 157/175 gin 100% water 88 force 61/61 sword 46 F 297270 parry 297271 room 297272
+08:07:34 08:07:33 prey 衙役 exp 29727 pot 85 kee 146/175 gin 100% water 88 force 61/61 sword 46 F 297270 parry 297271 room 297272
+08:07:36 08:07:33 prey 衙役 exp 29727 pot 85 kee 146/175 gin 100% water 88 force 61/61 sword 46 F 297270 parry 297271 room 297272
+08:07:38 08:07:37 prey 衙役 exp 29727 pot 85 kee 149/175 gin 100% water 87 force 61/61 sword 46 F 297270 parry 297271 room 297272
+08:07:40 08:07:37 prey 衙役 exp 29727 pot 85 kee 149/175 gin 100% water 87 force 61/61 sword 46 F 297270 parry 297271 room 297272
+08:07:42 08:07:41 prey 衙役 exp 29728 pot 85 kee 137/175 gin 100% water 87 force 61/61 sword 46 F 297280 parry 297281 room 297282
+08:07:44 08:07:41 prey 衙役 exp 29728 pot 85 kee 137/175 gin 100% water 87 force 61/61 sword 46 F 297280 parry 297281 room 297282
+08:07:46 08:07:44 prey 衙役 exp 29728 pot 85 kee 140/175 gin 100% water 86 force 61/61 sword 46 F 297280 parry 297281 room 297282
+08:07:48 08:07:44 prey 衙役 exp 29728 pot 85 kee 140/175 gin 100% water 86 force 61/61 sword 46 F 297280 parry 297281 room 297282
+08:07:50 08:07:49 prey 衙役 exp 29729 pot 85 kee 140/175 gin 100% water 86 force 61/61 sword 46 F 297290 parry 297291 room 297292
+08:07:52 08:07:49 prey 衙役 exp 29729 pot 85 kee 140/175 gin 100% water 86 force 61/61 sword 46 F 297290 parry 297291 room 297292
+08:07:54 08:07:53 prey 衙役 exp 29729 pot 85 kee 151/175 gin 100% water 85 force 61/61 sword 46 F 297290 parry 297291 room 297292
+08:07:56 08:07:53 prey 衙役 exp 29729 pot 85 kee 151/175 gin 100% water 85 force 61/61 sword 46 F 297290 parry 297291 room 297292
+08:07:58 08:07:56 prey 衙役 exp 29729 pot 85 kee 151/175 gin 100% water 85 force 61/61 sword 46 F 297290 parry 297291 room 297292
+08:08:00 08:07:56 prey 衙役 exp 29729 pot 85 kee 151/175 gin 100% water 85 force 61/61 sword 46 F 297290 parry 297291 room 297292
+08:08:02 08:08:00 prey 衙役 exp 29729 pot 85 kee 162/175 gin 100% water 84 force 61/61 sword 46 F 297290 parry 297291 room 297292
+08:08:04 08:08:00 prey 衙役 exp 29729 pot 85 kee 162/175 gin 100% water 84 force 61/61 sword 46 F 297290 parry 297291 room 297292
+08:08:06 08:08:04 prey 衙役 exp 29729 pot 85 kee 162/175 gin 100% water 84 force 61/61 sword 46 F 297290 parry 297291 room 297292
+08:08:08 08:08:04 prey 衙役 exp 29729 pot 85 kee 162/175 gin 100% water 84 force 61/61 sword 46 F 297290 parry 297291 room 297292
+08:08:10 08:08:09 prey 衙役 exp 29729 pot 85 kee 165/175 gin 100% water 83 force 61/61 sword 46 F 297290 parry 297291 room 297292
+08:08:12 08:08:09 prey 衙役 exp 29729 pot 85 kee 165/175 gin 100% water 83 force 61/61 sword 46 F 297290 parry 297291 room 297292
+08:08:14 08:08:12 prey 衙役 exp 29729 pot 85 kee 148/175 gin 100% water 83 force 61/61 sword 46 F 297290 parry 297291 room 297292
+08:08:16 08:08:12 prey 衙役 exp 29729 pot 85 kee 148/175 gin 100% water 83 force 61/61 sword 46 F 297290 parry 297291 room 297292
+08:08:18 08:08:17 prey 衙役 exp 29730 pot 85 kee 141/175 gin 100% water 82 force 61/61 sword 46 F 297300 parry 297301 room 297302
+08:08:20 08:08:17 prey 衙役 exp 29730 pot 85 kee 141/175 gin 100% water 82 force 61/61 sword 46 F 297300 parry 297301 room 297302
+08:08:22 08:08:21 prey 衙役 exp 29730 pot 85 kee 137/175 gin 100% water 82 force 61/61 sword 46 F 297300 parry 297301 room 297302
+08:08:24 08:08:21 prey 衙役 exp 29730 pot 85 kee 137/175 gin 100% water 82 force 61/61 sword 46 F 297300 parry 297301 room 297302
+08:08:26 08:08:25 prey 衙役 exp 29730 pot 85 kee 140/175 gin 100% water 81 force 61/61 sword 46 F 297300 parry 297301 room 297302
+08:08:28 08:08:25 prey 衙役 exp 29730 pot 85 kee 140/175 gin 100% water 81 force 61/61 sword 46 F 297300 parry 297301 room 297302
+08:08:30 08:08:29 prey 衙役 exp 29730 pot 85 kee 140/175 gin 100% water 81 force 61/61 sword 46 F 297300 parry 297301 room 297302
+08:08:32 08:08:29 prey 衙役 exp 29730 pot 85 kee 140/175 gin 100% water 81 force 61/61 sword 46 F 297300 parry 297301 room 297302
+08:08:34 08:08:33 prey 衙役 exp 29731 pot 85 kee 133/175 gin 100% water 81 force 61/61 sword 46 F 297310 parry 297311 room 297312
+08:08:36 08:08:33 prey 衙役 exp 29731 pot 85 kee 133/175 gin 100% water 81 force 61/61 sword 46 F 297310 parry 297311 room 297312
+08:08:38 08:08:37 prey 衙役 exp 29731 pot 85 kee 132/175 gin 100% water 80 force 61/61 sword 46 F 297310 parry 297311 room 297312
+08:08:41 08:08:37 prey 衙役 exp 29731 pot 85 kee 132/175 gin 100% water 80 force 61/61 sword 46 F 297310 parry 297311 room 297312
+08:08:43 08:08:41 prey 衙役 exp 29731 pot 85 kee 122/175 gin 100% water 80 force 61/61 sword 46 F 297310 parry 297311 room 297312
+08:08:45 08:08:41 prey 衙役 exp 29731 pot 85 kee 122/175 gin 100% water 80 force 61/61 sword 46 F 297310 parry 297311 room 297312
+08:08:47 08:08:45 prey 衙役 exp 29731 pot 85 kee 117/175 gin 100% water 79 force 61/61 sword 46 F 297310 parry 297311 room 297312
+08:08:49 08:08:45 prey 衙役 exp 29731 pot 85 kee 117/175 gin 100% water 79 force 61/61 sword 46 F 297310 parry 297311 room 297312
+08:08:51 08:08:49 prey 衙役 exp 29731 pot 85 kee 128/175 gin 100% water 78 force 61/61 sword 46 F 297310 parry 297311 room 297312
+08:08:53 08:08:49 prey 衙役 exp 29731 pot 85 kee 128/175 gin 100% water 78 force 61/61 sword 46 F 297310 parry 297311 room 297312
+08:08:55 08:08:53 prey 衙役 exp 29731 pot 85 kee 128/175 gin 100% water 78 force 61/61 sword 46 F 297310 parry 297311 room 297312
+08:08:57 08:08:53 prey 衙役 exp 29731 pot 85 kee 128/175 gin 100% water 78 force 61/61 sword 46 F 297310 parry 297311 room 297312
+08:08:59 08:08:57 prey 衙役 exp 29732 pot 85 kee 128/175 gin 100% water 77 force 61/61 sword 46 F 297320 parry 297321 room 297322
+08:09:01 08:08:57 prey 衙役 exp 29732 pot 85 kee 128/175 gin 100% water 77 force 61/61 sword 46 F 297320 parry 297321 room 297322
+08:09:03 08:09:01 prey 衙役 exp 29732 pot 85 kee 128/175 gin 100% water 77 force 61/61 sword 46 F 297320 parry 297321 room 297322
+08:09:05 08:09:01 prey 衙役 exp 29732 pot 85 kee 128/175 gin 100% water 77 force 61/61 sword 46 F 297320 parry 297321 room 297322
+08:09:07 08:09:05 prey 衙役 exp 29732 pot 85 kee 128/175 gin 100% water 77 force 61/61 sword 46 F 297320 parry 297321 room 297322
+08:09:09 08:09:05 prey 衙役 exp 29732 pot 85 kee 128/175 gin 100% water 77 force 61/61 sword 46 F 297320 parry 297321 room 297322
+08:09:11 08:09:09 prey 衙役 exp 29733 pot 85 kee 116/175 gin 100% water 77 force 61/61 sword 46 F 297330 parry 297331 room 297332
+08:09:13 08:09:09 prey 衙役 exp 29733 pot 85 kee 116/175 gin 100% water 77 force 61/61 sword 46 F 297330 parry 297331 room 297332
+08:09:15 08:09:13 prey 衙役 exp 29733 pot 85 kee 127/175 gin 100% water 76 force 61/61 sword 46 F 297330 parry 297331 room 297332
+08:09:17 08:09:13 prey 衙役 exp 29733 pot 85 kee 127/175 gin 100% water 76 force 61/61 sword 46 F 297330 parry 297331 room 297332
+08:09:19 08:09:17 prey 衙役 exp 29733 pot 85 kee 127/175 gin 100% water 76 force 61/61 sword 46 F 297330 parry 297331 room 297332
+08:09:21 08:09:17 prey 衙役 exp 29733 pot 85 kee 127/175 gin 100% water 76 force 61/61 sword 46 F 297330 parry 297331 room 297332
+08:09:23 08:09:21 prey 衙役 exp 29733 pot 85 kee 127/175 gin 100% water 76 force 61/61 sword 46 F 297330 parry 297331 room 297332
+08:09:25 08:09:21 prey 衙役 exp 29733 pot 85 kee 127/175 gin 100% water 76 force 61/61 sword 46 F 297330 parry 297331 room 297332
+08:09:27 08:09:25 prey 衙役 exp 29733 pot 85 kee 131/175 gin 100% water 75 force 61/61 sword 46 F 297330 parry 297331 room 297332
+08:09:29 08:09:25 prey 衙役 exp 29733 pot 85 kee 131/175 gin 100% water 75 force 61/61 sword 46 F 297330 parry 297331 room 297332
+08:09:31 08:09:29 prey 衙役 exp 29734 pot 85 kee 122/175 gin 100% water 75 force 61/61 sword 46 F 297340 parry 297341 room 297342
+08:09:33 08:09:29 prey 衙役 exp 29734 pot 85 kee 122/175 gin 100% water 75 force 61/61 sword 46 F 297340 parry 297341 room 297342
+08:09:35 08:09:33 prey 衙役 exp 29734 pot 85 kee 118/175 gin 100% water 75 force 61/61 sword 46 F 297340 parry 297341 room 297342
+08:09:37 08:09:33 prey 衙役 exp 29734 pot 85 kee 118/175 gin 100% water 75 force 61/61 sword 46 F 297340 parry 297341 room 297342
+08:09:39 08:09:37 prey 衙役 exp 29735 pot 85 kee 113/175 gin 100% water 74 force 61/61 sword 46 F 297350 parry 297351 room 297352
+08:09:41 08:09:37 prey 衙役 exp 29735 pot 85 kee 113/175 gin 100% water 74 force 61/61 sword 46 F 297350 parry 297351 room 297352
+08:09:43 08:09:37 prey 衙役 exp 29735 pot 85 kee 113/175 gin 100% water 74 force 61/61 sword 46 F 297350 parry 297351 room 297352
+08:09:45 08:09:37 prey 衙役 exp 29735 pot 85 kee 113/175 gin 100% water 74 force 61/61 sword 46 F 297350 parry 297351 room 297352
+08:09:47 08:09:46 prey 衙役 exp 29736 pot 85 kee 166/175 gin 100% water 73 force 11/61 sword 46 F 297360 parry 297361 room 297362
+08:09:49 
+08:09:51 08:09:49 prey 衙役 exp 29736 pot 85 kee 166/175 gin 100% water 73 force 11/61 sword 46 F 297360 parry 297361 room 297362
+08:09:53 08:09:49 prey 衙役 exp 29736 pot 85 kee 166/175 gin 100% water 73 force 11/61 sword 46 F 297360 parry 297361 room 297362
+08:09:55 08:09:53 prey 衙役 exp 29736 pot 85 kee 151/175 gin 100% water 73 force 11/61 sword 46 F 297360 parry 297361 room 297362
+08:09:57 08:09:53 prey 衙役 exp 29736 pot 85 kee 151/175 gin 100% water 73 force 11/61 sword 46 F 297360 parry 297361 room 297362
+08:09:59 08:09:58 prey 衙役 exp 29736 pot 85 kee 151/175 gin 100% water 73 force 11/61 sword 46 F 297360 parry 297361 room 297362
+08:10:01 08:09:58 prey 衙役 exp 29736 pot 85 kee 151/175 gin 100% water 73 force 11/61 sword 46 F 297360 parry 297361 room 297362
+08:10:03 08:10:01 prey 衙役 exp 29736 pot 85 kee 146/175 gin 100% water 72 force 21/61 sword 46 F 297360 parry 297361 room 297362
+08:10:05 08:10:01 prey 衙役 exp 29736 pot 85 kee 146/175 gin 100% water 72 force 21/61 sword 46 F 297360 parry 297361 room 297362
+08:10:07 08:10:05 prey 衙役 exp 29738 pot 86 kee 137/175 gin 100% water 72 force 21/61 sword 46 F 297380 parry 297381 room 297382
+08:10:09 08:10:05 prey 衙役 exp 29738 pot 86 kee 137/175 gin 100% water 72 force 21/61 sword 46 F 297380 parry 297381 room 297382
+08:10:11 08:10:10 prey 衙役 exp 29739 pot 86 kee 130/175 gin 100% water 72 force 21/61 sword 46 F 297390 parry 297391 room 297392
+08:10:14 
+08:10:16 08:10:13 prey 衙役 exp 29739 pot 86 kee 121/175 gin 100% water 72 force 21/61 sword 46 F 297390 parry 297391 room 297392
+08:10:18 08:10:13 prey 衙役 exp 29739 pot 86 kee 121/175 gin 100% water 72 force 21/61 sword 46 F 297390 parry 297391 room 297392
+08:10:20 08:10:13 prey 衙役 exp 29739 pot 86 kee 121/175 gin 100% water 72 force 21/61 sword 46 F 297390 parry 297391 room 297392
+08:10:22 08:10:13 prey 衙役 exp 29739 pot 86 kee 121/175 gin 100% water 72 force 21/61 sword 46 F 297390 parry 297391 room 297392
+08:10:24 08:10:13 prey 衙役 exp 29739 pot 86 kee 121/175 gin 100% water 72 force 21/61 sword 46 F 297390 parry 297391 room 297392
+08:10:26 08:10:13 prey 衙役 exp 29739 pot 86 kee 121/175 gin 100% water 72 force 21/61 sword 46 F 297390 parry 297391 room 297392
+08:10:28 08:10:13 prey 衙役 exp 29739 pot 86 kee 121/175 gin 100% water 72 force 21/61 sword 46 F 297390 parry 297391 room 297392
+08:10:30 08:10:13 prey 衙役 exp 29739 pot 86 kee 121/175 gin 100% water 72 force 21/61 sword 46 F 297390 parry 297391 room 297392
+08:10:32 08:10:13 prey 衙役 exp 29739 pot 86 kee 121/175 gin 100% water 72 force 21/61 sword 46 F 297390 parry 297391 room 297392
+08:10:34 08:10:13 prey 衙役 exp 29739 pot 86 kee 121/175 gin 100% water 72 force 21/61 sword 46 F 297390 parry 297391 room 297392
+08:10:36 08:10:13 prey 衙役 exp 29739 pot 86 kee 121/175 gin 100% water 72 force 21/61 sword 46 F 297390 parry 297391 room 297392
+08:10:38 08:10:37 prey 衙役 exp 29739 pot 86 kee 150/175 gin 100% water 69 force 11/61 sword 46 F 297390 parry 297391 room 297392
+08:10:40 08:10:37 prey 衙役 exp 29739 pot 86 kee 150/175 gin 100% water 69 force 11/61 sword 46 F 297390 parry 297391 room 297392
+08:10:42 08:10:37 prey 衙役 exp 29739 pot 86 kee 150/175 gin 100% water 69 force 11/61 sword 46 F 297390 parry 297391 room 297392
+08:10:44 08:10:37 prey 衙役 exp 29739 pot 86 kee 150/175 gin 100% water 69 force 11/61 sword 46 F 297390 parry 297391 room 297392
+08:10:46 08:10:45 prey 衙役 exp 29739 pot 86 kee 151/175 gin 100% water 98 force 21/61 sword 46 F 297390 parry 297391 room 297392
+08:10:48 08:10:47 prey 衙役 exp 29739 pot 86 kee 151/175 gin 100% water 98 force 21/61 sword 46 F 297390 parry 297391 room 297392
+08:10:50 08:10:47 prey 衙役 exp 29739 pot 86 kee 151/175 gin 100% water 98 force 21/61 sword 46 F 297390 parry 297391 room 297392
+08:10:52 08:10:51 prey 衙役 exp 29739 pot 86 kee 151/175 gin 100% water 98 force 21/61 sword 46 F 297390 parry 297391 room 297392
+08:10:54 08:10:51 prey 衙役 exp 29739 pot 86 kee 151/175 gin 100% water 98 force 21/61 sword 46 F 297390 parry 297391 room 297392
+08:10:56 08:10:55 prey 衙役 exp 29739 pot 86 kee 140/175 gin 100% water 97 force 31/61 sword 46 F 297390 parry 297391 room 297392
+08:10:58 08:10:55 prey 衙役 exp 29739 pot 86 kee 140/175 gin 100% water 97 force 31/61 sword 46 F 297390 parry 297391 room 297392
+08:11:00 08:10:59 prey 衙役 exp 29739 pot 86 kee 131/175 gin 100% water 97 force 31/61 sword 46 F 297390 parry 297391 room 297392
+08:11:02 08:10:59 prey 衙役 exp 29739 pot 86 kee 131/175 gin 100% water 97 force 31/61 sword 46 F 297390 parry 297391 room 297392
+08:11:04 08:11:03 prey 衙役 exp 29739 pot 86 kee 120/175 gin 100% water 97 force 31/61 sword 46 F 297390 parry 297391 room 297392
+08:11:06 08:11:03 prey 衙役 exp 29739 pot 86 kee 120/175 gin 100% water 97 force 31/61 sword 46 F 297390 parry 297391 room 297392
+08:11:08 08:11:07 prey 衙役 exp 29739 pot 86 kee 128/175 gin 100% water 96 force 41/61 sword 46 F 297390 parry 297391 room 297392
+08:11:10 08:11:07 prey 衙役 exp 29739 pot 86 kee 128/175 gin 100% water 96 force 41/61 sword 46 F 297390 parry 297391 room 297392
+08:11:12 08:11:11 prey 衙役 exp 29739 pot 86 kee 128/175 gin 100% water 96 force 41/61 sword 46 F 297390 parry 297391 room 297392
+08:11:14 08:11:11 prey 衙役 exp 29739 pot 86 kee 128/175 gin 100% water 96 force 41/61 sword 46 F 297390 parry 297391 room 297392
+08:11:16 08:11:15 prey 衙役 exp 29740 pot 86 kee 137/175 gin 100% water 95 force 51/61 sword 46 F 297400 parry 297401 room 297402
+08:11:18 08:11:15 prey 衙役 exp 29740 pot 86 kee 137/175 gin 100% water 95 force 51/61 sword 46 F 297400 parry 297401 room 297402
+08:11:20 08:11:19 prey 衙役 exp 29741 pot 86 kee 119/175 gin 100% water 95 force 51/61 sword 46 F 297410 parry 297411 room 297412
+08:11:22 08:11:19 prey 衙役 exp 29741 pot 86 kee 119/175 gin 100% water 95 force 51/61 sword 46 F 297410 parry 297411 room 297412
+08:11:24 08:11:23 prey 衙役 exp 29742 pot 86 kee 119/175 gin 100% water 95 force 51/61 sword 46 F 297420 parry 297421 room 297422
+08:11:26 08:11:23 prey 衙役 exp 29742 pot 86 kee 119/175 gin 100% water 95 force 51/61 sword 46 F 297420 parry 297421 room 297422
+08:11:28 08:11:27 prey 衙役 exp 29742 pot 86 kee 121/175 gin 100% water 94 force 61/61 sword 46 F 297420 parry 297421 room 297422
+08:11:30 08:11:27 prey 衙役 exp 29742 pot 86 kee 121/175 gin 100% water 94 force 61/61 sword 46 F 297420 parry 297421 room 297422
+08:11:32 08:11:31 prey 衙役 exp 29742 pot 86 kee 132/175 gin 100% water 93 force 61/61 sword 46 F 297420 parry 297421 room 297422
+08:11:34 08:11:31 prey 衙役 exp 29742 pot 86 kee 132/175 gin 100% water 93 force 61/61 sword 46 F 297420 parry 297421 room 297422
+08:11:36 08:11:35 prey 衙役 exp 29742 pot 86 kee 132/175 gin 100% water 93 force 61/61 sword 46 F 297420 parry 297421 room 297422
+08:11:38 08:11:35 prey 衙役 exp 29742 pot 86 kee 132/175 gin 100% water 93 force 61/61 sword 46 F 297420 parry 297421 room 297422
+08:11:40 08:11:39 prey 衙役 exp 29743 pot 86 kee 143/175 gin 100% water 92 force 61/61 sword 46 F 297430 parry 297431 room 297432
+08:11:42 08:11:39 prey 衙役 exp 29743 pot 86 kee 143/175 gin 100% water 92 force 61/61 sword 46 F 297430 parry 297431 room 297432
+08:11:44 08:11:43 prey 衙役 exp 29743 pot 86 kee 143/175 gin 100% water 92 force 61/61 sword 46 F 297430 parry 297431 room 297432
+08:11:47 08:11:43 prey 衙役 exp 29743 pot 86 kee 143/175 gin 100% water 92 force 61/61 sword 46 F 297430 parry 297431 room 297432
+08:11:49 08:11:47 prey 衙役 exp 29743 pot 86 kee 144/175 gin 100% water 91 force 61/61 sword 46 F 297430 parry 297431 room 297432
+08:11:51 08:11:47 prey 衙役 exp 29743 pot 86 kee 144/175 gin 100% water 91 force 61/61 sword 46 F 297430 parry 297431 room 297432
+08:11:53 08:11:51 prey 衙役 exp 29743 pot 86 kee 144/175 gin 100% water 91 force 61/61 sword 46 F 297430 parry 297431 room 297432
+08:11:55 08:11:51 prey 衙役 exp 29743 pot 86 kee 144/175 gin 100% water 91 force 61/61 sword 46 F 297430 parry 297431 room 297432
+08:11:57 08:11:55 prey 衙役 exp 29743 pot 86 kee 117/175 gin 100% water 91 force 61/61 sword 46 F 297430 parry 297431 room 297432
+08:11:59 08:11:55 prey 衙役 exp 29743 pot 86 kee 117/175 gin 100% water 91 force 61/61 sword 46 F 297430 parry 297431 room 297432
+08:12:01 08:11:59 prey 衙役 exp 29743 pot 86 kee 117/175 gin 100% water 91 force 61/61 sword 46 F 297430 parry 297431 room 297432
+08:12:03 08:11:59 prey 衙役 exp 29743 pot 86 kee 117/175 gin 100% water 91 force 61/61 sword 46 F 297430 parry 297431 room 297432
+08:12:05 08:12:03 prey 衙役 exp 29743 pot 86 kee 128/175 gin 100% water 90 force 61/61 sword 46 F 297430 parry 297431 room 297432
+08:12:07 08:12:03 prey 衙役 exp 29743 pot 86 kee 128/175 gin 100% water 90 force 61/61 sword 46 F 297430 parry 297431 room 297432
+08:12:09 08:12:07 prey 衙役 exp 29743 pot 86 kee 111/175 gin 100% water 90 force 61/61 sword 46 F 297430 parry 297431 room 297432
+08:12:11 08:12:07 prey 衙役 exp 29743 pot 86 kee 111/175 gin 100% water 90 force 61/61 sword 46 F 297430 parry 297431 room 297432
+08:12:13 08:12:11 prey 衙役 exp 29743 pot 86 kee 111/175 gin 100% water 90 force 61/61 sword 46 F 297430 parry 297431 room 297432
+08:12:15 08:12:11 prey 衙役 exp 29743 pot 86 kee 111/175 gin 100% water 90 force 61/61 sword 46 F 297430 parry 297431 room 297432
+08:12:17 08:12:15 prey 衙役 exp 29743 pot 86 kee 118/175 gin 100% water 89 force 61/61 sword 46 F 297430 parry 297431 room 297432
+08:12:19 08:12:15 prey 衙役 exp 29743 pot 86 kee 118/175 gin 100% water 89 force 61/61 sword 46 F 297430 parry 297431 room 297432
+08:12:21 08:12:19 prey 衙役 exp 29744 pot 86 kee 118/175 gin 100% water 89 force 61/61 sword 46 F 297440 parry 297441 room 297442
+08:12:23 08:12:19 prey 衙役 exp 29744 pot 86 kee 118/175 gin 100% water 89 force 61/61 sword 46 F 297440 parry 297441 room 297442
+08:12:25 08:12:19 prey 衙役 exp 29744 pot 86 kee 118/175 gin 100% water 89 force 61/61 sword 46 F 297440 parry 297441 room 297442
+08:12:27 08:12:19 prey 衙役 exp 29744 pot 86 kee 118/175 gin 100% water 89 force 61/61 sword 46 F 297440 parry 297441 room 297442
+08:12:29 08:12:27 prey 衙役 exp 29744 pot 86 kee 155/175 gin 100% water 88 force 21/61 sword 46 F 297440 parry 297441 room 297442
+08:12:31 08:12:31 prey 衙役 exp 29744 pot 86 kee 155/175 gin 100% water 88 force 21/61 sword 46 F 297440 parry 297441 room 297442
+08:12:33 08:12:31 prey 衙役 exp 29744 pot 86 kee 155/175 gin 100% water 88 force 21/61 sword 46 F 297440 parry 297441 room 297442
+08:12:35 08:12:35 prey 衙役 exp 29744 pot 86 kee 157/175 gin 100% water 87 force 31/61 sword 46 F 297440 parry 297441 room 297442
+08:12:37 08:12:35 prey 衙役 exp 29744 pot 86 kee 157/175 gin 100% water 87 force 31/61 sword 46 F 297440 parry 297441 room 297442
+08:12:39 08:12:39 prey 衙役 exp 29744 pot 86 kee 157/175 gin 100% water 87 force 31/61 sword 46 F 297440 parry 297441 room 297442
+08:12:41 08:12:39 prey 衙役 exp 29744 pot 86 kee 157/175 gin 100% water 87 force 31/61 sword 46 F 297440 parry 297441 room 297442
+08:12:43 08:12:43 prey 衙役 exp 29744 pot 86 kee 157/175 gin 100% water 87 force 31/61 sword 46 F 297440 parry 297441 room 297442
+08:12:45 08:12:43 prey 衙役 exp 29744 pot 86 kee 157/175 gin 100% water 87 force 31/61 sword 46 F 297440 parry 297441 room 297442
+08:12:47 
+08:12:49 08:12:47 prey 衙役 exp 29745 pot 86 kee 165/175 gin 100% water 86 force 41/61 sword 46 F 297450 parry 297451 room 297452
+08:12:51 
+08:12:53 08:12:51 prey 衙役 exp 29745 pot 86 kee 141/175 gin 100% water 86 force 41/61 sword 46 F 297450 parry 297451 room 297452
+08:12:55 
+08:12:57 08:12:55 prey 衙役 exp 29745 pot 86 kee 139/175 gin 100% water 85 force 51/61 sword 46 F 297450 parry 297451 room 297452
+08:12:59 08:12:59 prey 衙役 exp 29746 pot 86 kee 139/175 gin 100% water 85 force 51/61 sword 46 F 297460 parry 297461 room 297462
+08:13:01 08:12:59 prey 衙役 exp 29746 pot 86 kee 139/175 gin 100% water 85 force 51/61 sword 46 F 297460 parry 297461 room 297462
+08:13:03 
+08:13:05 08:13:03 prey 衙役 exp 29746 pot 86 kee 141/175 gin 100% water 84 force 61/61 sword 46 F 297460 parry 297461 room 297462
+08:13:07 08:13:07 prey 衙役 exp 29746 pot 86 kee 141/175 gin 100% water 84 force 61/61 sword 46 F 297460 parry 297461 room 297462
+08:13:09 08:13:07 prey 衙役 exp 29746 pot 86 kee 141/175 gin 100% water 84 force 61/61 sword 46 F 297460 parry 297461 room 297462
+08:13:11 08:13:11 prey 衙役 exp 29746 pot 86 kee 126/175 gin 100% water 84 force 61/61 sword 46 F 297460 parry 297461 room 297462
+08:13:14 08:13:11 prey 衙役 exp 29746 pot 86 kee 126/175 gin 100% water 84 force 61/61 sword 46 F 297460 parry 297461 room 297462
+08:13:16 08:13:11 prey 衙役 exp 29746 pot 86 kee 126/175 gin 100% water 84 force 61/61 sword 46 F 297460 parry 297461 room 297462
+08:13:18 08:13:11 prey 衙役 exp 29746 pot 86 kee 126/175 gin 100% water 84 force 61/61 sword 46 F 297460 parry 297461 room 297462
+08:13:20 08:13:11 prey 衙役 exp 29746 pot 86 kee 126/175 gin 100% water 84 force 61/61 sword 46 F 297460 parry 297461 room 297462
+08:13:22 08:13:11 prey 衙役 exp 29746 pot 86 kee 126/175 gin 100% water 84 force 61/61 sword 46 F 297460 parry 297461 room 297462
+08:13:24 08:13:11 prey 衙役 exp 29746 pot 86 kee 126/175 gin 100% water 84 force 61/61 sword 46 F 297460 parry 297461 room 297462
+08:13:26 08:13:11 prey 衙役 exp 29746 pot 86 kee 126/175 gin 100% water 84 force 61/61 sword 46 F 297460 parry 297461 room 297462
+08:13:28 08:13:11 prey 衙役 exp 29746 pot 86 kee 126/175 gin 100% water 84 force 61/61 sword 46 F 297460 parry 297461 room 297462
+08:13:30 08:13:11 prey 衙役 exp 29746 pot 86 kee 126/175 gin 100% water 84 force 61/61 sword 46 F 297460 parry 297461 room 297462
+08:13:32 08:13:11 prey 衙役 exp 29746 pot 86 kee 126/175 gin 100% water 84 force 61/61 sword 46 F 297460 parry 297461 room 297462
+08:13:34 08:13:11 prey 衙役 exp 29746 pot 86 kee 126/175 gin 100% water 84 force 61/61 sword 46 F 297460 parry 297461 room 297462
+08:13:36 08:13:11 prey 衙役 exp 29746 pot 86 kee 126/175 gin 100% water 84 force 61/61 sword 46 F 297460 parry 297461 room 297462
+08:13:38 08:13:11 prey 衙役 exp 29746 pot 86 kee 126/175 gin 100% water 84 force 61/61 sword 46 F 297460 parry 297461 room 297462
+08:13:40 08:13:11 prey 衙役 exp 29746 pot 86 kee 126/175 gin 100% water 84 force 61/61 sword 46 F 297460 parry 297461 room 297462
+08:13:42 08:13:11 prey 衙役 exp 29746 pot 86 kee 126/175 gin 100% water 84 force 61/61 sword 46 F 297460 parry 297461 room 297462

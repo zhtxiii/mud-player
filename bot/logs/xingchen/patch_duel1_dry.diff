@@ -1,0 +1,81 @@
+--- /home/user/project/mud_player/mud-migration-20261130/bot/tx_duel.py
++++ /home/user/project/mud_player/mud-migration-20261130/bot/tx_duel.py (patched)
+@@ -59,2 +59,5 @@
+ WINDOW = 3.0                                         # seconds after his power-up line: then the bout is given up
++NONE_AFTER = 60.0                                    # seconds without a decision: the bout is given up
++LISTEN = 0.15                                        # seconds of one stretch of listening in a bout (patch_duel1): the
++                                                     # surrender after a power-up is sent at 3.0 .. 3.0 + LISTEN s
+ 
+@@ -190,2 +193,11 @@
+ 
++def clean(s):
++    """A line as Events gives it, without the prompt: the driver prints '> ' after a command and the first line
++    the game sends after that is glued to it ('> 看起来卧龙岗强盗想杀死你！', '> 你深深地吸了口气…' - the raw logs
++    of 12-10).  What a line begins with matters here: who won (X.watch), his power-up line, the counts."""
++    while s.startswith('>'):
++        s = s[1:].lstrip()
++    return s
++
++
+ def counts(text):
+@@ -195,2 +207,3 @@
+     for s in text:
++        s = clean(s)
+         if s.startswith('你') and any(w in s for w in MY_BLOWS):
+@@ -206,2 +219,16 @@
+ 
++def outcome(w):
++    """What X.watch made of the lines of a bout: the outcome of the bout, or None."""
++    if w is None:
++        return None
++    if w in ('down', 'fled', 'won'):
++        return 'hit'                                  # knocked out, fled, a kill paid: no win of ours
++    return 'win' if w[1] else 'hit'
++
++
++def powered_up(got):
++    """Whether his power-up line is among these lines (cleaned)."""
++    return any(POWER in s and HIM in s for s in got)
++
++
+ def bout(p, lines):
+@@ -211,19 +238,25 @@
+     'window' (his power-up came, three sure strikes, none landed: surrendered), 'refused'
+-    (he did not take the fight), or 'none' (nothing decided in 60 s: surrendered)."""
+-    r = X.ask(p, 'fight %s' % HID, 0.3, 2.0)
+-    lines += r.split('\n')
++    (he did not take the fight), or 'none' (nothing decided in NONE_AFTER s: surrendered).
++    Every line is read, the prompt taken off it first (patch_duel1, E record 十八.qq (14)):
++    a bout decided in the first heartbeat after the command was waited out as 'none' until
++    now, and a power-up line glued to the prompt was not surrendered after."""
++    t_send = time.time()
++    r = X.ask(p, 'fight %s' % HID, 0.05, 2.0)       # heard to the prompt and 50 ms on: the rest comes through the loop
++    first = [clean(x) for x in r.split('\n')]
++    lines += first
+     if not any(x in r for x in X.ACCEPT):
+         return 'hit' if any(x in r for x in X.END_WORDS) else 'refused'
+-    t0, powered = time.time(), None
+-    while time.time() - t0 < 60:
+-        got = X.EV.drain(0.1, 0.4)
++    powered = t_send if powered_up(first) else None   # in the answer: it came at the earliest with the command
++    w = outcome(X.watch(first))                       # raises Dead on 你死了
++    if w is not None:
++        return w
++    t0 = time.time()
++    while time.time() - t0 < NONE_AFTER:
++        got = [clean(x) for x in X.EV.drain(0.1, LISTEN)]
+         lines += got
+-        w = X.watch(got)                              # raises Dead on 你死了
+-        for s in got:
+-            if s.startswith(HIM) and POWER in s:
+-                powered = time.time()
+-        if w and w[0] == 'end':
+-            return 'win' if w[1] else 'hit'
+-        if w == 'down':
+-            return 'hit'
++        if powered is None and powered_up(got):
++            powered = X.EV.last                       # when this text came in: his line, or at most LISTEN s after it
++        w = outcome(X.watch(got))                     # raises Dead on 你死了
++        if w is not None:
++            return w
+         # start_busy(3) is counted down in his next three heartbeats (feature/action.c

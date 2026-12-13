@@ -1,0 +1,31 @@
+check-in after 55 minutes
+progress: (('F', '23'), ('base_force', '19'), ('exp', '2568'), ('farm', '1672/1684'), ('force', '0/61'), ('pot', '52'))
+1:33:19 supervisor: exit=0 after 346 s
+2026-11-29 21:33:19 supervisor: STOP file present ('hold: quest recovery gate 21:30:35'): waiting up to 45 minutes
+2026-11-29 21:33:19 supervisor: STOP is final ('hold: quest recovery') - not relaunching
+2026-11-29 21:33:19 supervisor: exit=stopped
+2026-11-29 21:33:22 supervisor: launch 1
+21:33:27 >> quest  (exp 2832 pot 100 kee 2 force 0/61 sword 29 F 24 parry 15 base_force 20 cel 0 attack 21032 punch 5432 | lesson None | fist 芳绫 0.18 | brawl 伙计 x8 D 0.78 k 1 44/h dagger)
+21:51:13 quest: 化缘和尚 not in the table - waiting 210 s for the expiry
+21:54:53 quest block: 0 done, 0 skipped, 0 failed, +0 exp in 21 min (0/h)
+21:54:56 >> quest  (exp 2832 pot 100 kee 133 force 0/61 sword 29 F 24 parry 15 base_force 20 cel 0 attack 21032 punch 5432 | lesson None | fist 芳绫 0.18 | brawl 伙计 x8 D 0.78 k 1 44/h dagger)
+21:55:18 quest: 化缘和尚 not in the table - waiting 240 s for the expiry
+21:59:29 quest: 化缘和尚 not in the table - waiting 4 s for the expiry
+22:01:10 quest: pot at the cap - off to the lessons
+22:01:11 quest block: 0 done, 0 skipped, 1 failed, +0 exp in 6 min (0/h)
+22:01:13 >> quest  (exp 2832 pot 100 kee 103 force 0/61 sword 29 F 24 parry 15 base_force 20 cel 0 attack 21032 punch 5432 | lesson None | fist 芳绫 0.18 | brawl 伙计 x8 D 0.78 k 1 44/h dagger)
+22:02:32 quest: pot at the cap - off to the lessons
+22:02:33 quest block: 1 done, 0 skipped, 0 failed, +19 exp in 2 min (570/h)
+22:02:35 >> quest  (exp 2851 pot 100 kee 135 force 0/61 sword 29 F 24 parry 15 base_force 20 cel 0 attack 21051 punch 5451 | lesson None | fist 芳绫 0.18 | brawl 伙计 x8 D 0.78 k 1 44/h dagger)
+22:02:45 quest: 蜘蛛 not in the table - waiting 210 s for the expiry
+22:07:55 quest: 药僧 not in the table - waiting 0 s for the expiry
+22:08:06 quest: 化缘和尚 not in the table - waiting 210 s for the expiry
+22:11:47 quest: 化缘和尚 not in the table - waiting 240 s for the expiry
+22:15:58 quest: 化缘和尚 not in the table - waiting 0 s for the expiry
+22:16:10 quest: 化缘和尚 not in the table - waiting 0 s for the expiry
+22:16:21 quest: 化缘和尚 not in the table - waiting 5 s for the expiry
+22:16:37 quest: 农夫 not in the table - waiting 210 s for the expiry
+22:20:18 quest: 农夫 not in the table - waiting 360 s for the expiry
+22:26:28 quest block: 0 done, 0 skipped, 1 failed, -283 exp in 24 min (-711/h)
+22:26:30 >> quest  (exp 2568 pot 52 kee 68 force 0/61 sword 28 F 23 parry 15 base_force 19 cel 0 attack 19368 punch 4768 | lesson ('force', 20) | fist 芳绫 0.16 | brawl 伙计 x8 D 0.76 k 1 40/h dagger)
+

@@ -1,0 +1,24 @@
+18. 读书识字 in the shuttle: result 'time' in 12.6 game-min; fights 110, landed 90, learns 35, exercises 8 (levels 1), regens 0, capped 35; pot 90 gin 81 kee 164 pool 97/63; room hall
+    an hour of the game: 430 landed, 167 lessons (potential spent), 38 exercises; at the hall (pot, gin %): [(94, 74), (100, 97), (100, 89)]
+    event: shuttle bag: 3 legs, +90 exp, +20 pot, 35 lessons, 8 exercises (1 levels), inner strength 62 -> 63 in 4.2 min (time)
+    log: literacy: 魏无极 has taken the fee of five silver
+    after what (the bag's own lines left out): fee lit lit lit lit lit lit lesson lesson lesson lesson shuttle
+    OK
+19. the jade quest, then studies: result 'time' in 10.4 game-min; fights 78, landed 66, learns 26, exercises 5 (levels 0), regens 0, capped 22; pot 88 gin 82 kee 235 pool 118/62; room hall
+    an hour of the game: 382 landed, 151 lessons (potential spent), 29 exercises; at the hall (pot, gin %): [(98, 100), (100, 100), (90, 45)]
+    event: shuttle bag: 3 legs, +66 exp, +18 pot, 26 lessons, 5 exercises (0 levels), inner strength 62 -> 62 in 3.4 min (time)
+    after what (the bag's own lines left out): jade study? study study? study study? study study? study study? study lesson study? study study? study study? study study? study lesson study? study lesson shuttle
+    OK
+22. the drunk has wine of his own: result 'time' in 6.4 game-min; fights 50, landed 42, learns 17, exercises 4 (levels 0), regens 0, capped 0; pot 95 gin 81 kee 235 pool 116/62; room hall
+    an hour of the game: 395 landed, 160 lessons (potential spent), 38 exercises; at the hall (pot, gin %): [(100, 100), (100, 61)]
+    event: shuttle bag: 2 legs, +42 exp, +25 pot, 17 lessons, 4 exercises (0 levels), inner strength 62 -> 62 in 2.1 min (time)
+    log: jade: the drunk still has wine of his own - again in 10 min
+    after what (the bag's own lines left out): lesson lesson shuttle
+    OK
+23. no way to 书院: result 'lost' in 3.6 game-min; fights 37, landed 31, learns 0, exercises 4 (levels 0), regens 0, capped 1; pot 100 gin 220 kee 94 pool 114/62; room bag
+    event: shuttle bag: 1 legs, +31 exp, +30 pot, 0 lessons, 4 exercises (0 levels), inner strength 62 -> 62 in 1.2 min (lost)
+    log: literacy: no way to 书院 (in 客房6) - ten minutes
+    after what (the bag's own lines left out): shuttle
+    OK
+ALL OK (4 checks run)
+rc 0

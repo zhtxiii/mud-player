@@ -1,0 +1,7 @@
+04:12:51 --- session start (test lesson, 0 min): exp by save 11622
+04:12:56 gear: ['你身上带著下列这些东西(负重 5%)：', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  五两银子(Silver)', '  一百零九文钱(Coin)']
+04:12:58 start: exp 11622 pot 85 kee 125/155 gin 107/140 sword 36 F 29 parry 25 | powers (46222, 11922, 34522) | 十六岁, bellicosity 285, 287 kills
+04:12:58 model (tx_duel.py, his inner strength 3000): exp 11622, 剑法 36, 封山剑法 29, 招架 25, 有效气上限 155, 内力上限 61 -> 胜 0.005 一场, 死 0.752 一场, 分出胜负的场次中我方 0.006
+04:12:59 CRASH: Traceback (most recent call last): |   File "/home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py", line 2292, in main |     lesson_visit(p, sk, st, cfg(), out) |     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^ |   File "/home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py", line 755, in lesson_visit |     lessons_here(p, sk, st, c, out, deadline) |     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |   File "/home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py", line 707, in lessons_here |     if st['gin'][0] < 0.38 * st['gin']['1']: |                              ~~~~~~~~~^^^^^ | TypeError: tuple indices must be integers or slices, not str | 
+04:13:05 snapshot R11622 训练暂停（在淳风武馆大厅）：经验 11622 exp=11622
+04:13:07 saved and quit (淳风武馆大厅)

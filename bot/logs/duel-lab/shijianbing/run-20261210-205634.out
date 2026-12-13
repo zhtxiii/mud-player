@@ -1,0 +1,10 @@
+2026-12-10 20:56:34 lab: the save of make put back before the login
+20:56:45 gear: no sword to be found
+20:56:49 gear: ['你身上带著下列这些东西(负重 42%)：', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '□紫铜战盔(Armor)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '□布衣(Cloth)', '  四百三十文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+20:56:49 gear: armor 31
+21:01:36 lab: the storage room was not made anew: 'somebody is in the room: shijianyi, shijianyi'
+21:01:36 lab: 0 bouts, {}
+21:01:36 lab: 0 bouts: {}
+21:01:37 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.648 一场, 死 0.087 一场, 分出胜负的场次中我方 0.882
+21:01:44 snapshot R215000 训练暂停（在城隍庙）：经验 215000 exp=215000
+21:01:45 saved and quit (城隍庙)

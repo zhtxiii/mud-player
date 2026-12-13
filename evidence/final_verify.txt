@@ -1,0 +1,6 @@
+final verification 2026-11-26 01:06:45
+exp shown by hp before quitting: 10003
+save file after the ordinary quit command: C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+SHA-256: 6b0ad2201045903c89cebdb2fc3deef5aee8b61793e1f5955ec5de4d22a72dcb
+fields: {'potential': 777, 'max_kee': 100, 'MKS': 1, 'combat_exp': 10003, 'score': 0, 'learned_points': 770, 'bellicosity': 1, 'age': 14, 'family': '(["enter_time":1795567802,"title":"弟子","privs":0,"master_id":"master guardman","family_name":"振远镖局","master_name":"陈剑秋","generation":2,])'}
+copy: C:\Users\project\mud\evidence\save-snapshots\FINAL_QUIT_20261126-010645_yunwuxin.o

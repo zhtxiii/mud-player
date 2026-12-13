@@ -1,0 +1,20 @@
+2026-12-11 09:25:52 lab: the save of make put back before the login
+09:26:08 gear: ['你身上带著下列这些东西(负重 94%)：', '□牛皮盾(Leather shield)', '  牛皮盾(Leather shield)', '□紫铜战盔(Armor)', '  紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  象皮战靴(Elephant boots)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  五百文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+09:26:08 gear: armor 51
+09:26:16 lab: shield trip 'worn'; armor 51; in 城隍庙
+09:26:16 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 187, 内力上限 350 -> 胜 0.641 一场, 死 0.241 一场, 分出胜负的场次中我方 0.727
+09:26:16 duel: visit - exp 215000, sword 56 F 129 parry 84, kee 187/187, bellicosity 749, inner strength 350 | model (his 4000): win 0.641, dead 0.241, won of the decided 0.727
+09:26:32 snapshot D215000 挑战於兰天武之前：经验 215000 exp=215000
+09:26:39 duel: bout 1: killed (my strikes 0, after his power-up 0; his 1; power-ups 0; exp 215000 before)
+09:26:39 death: 顾星尘 died in 水烟阁正厅
+09:26:42 death: back to life by the 小店
+09:26:54 salvage: all of it back in 水烟阁正厅; armor 51
+09:26:54 salvage: 水烟阁正厅: all of it back; armor 51
+09:27:05 snapshot R-death5 死亡：经验 193501 exp=193501
+09:27:06 duel: killed in bout 1 - back from the dead with exp 193501; the visit is over
+09:27:06 lab: visit -> 'died'
+09:27:06 lab: 0 bouts, {'killed': 1}
+09:27:06 lab: 0 bouts: {'killed': 1}
+09:27:07 lab: at the end model (tx_duel.py, his inner strength 4000): exp 193501, 剑法 55, 封山剑法 128, 招架 83, 有效气上限 187, 内力上限 350 -> 胜 0.622 一场, 死 0.251 一场, 分出胜负的场次中我方 0.713
+09:27:14 snapshot R193501 训练暂停（在城隍庙）：经验 193501 exp=193501
+09:27:15 saved and quit (城隍庙)

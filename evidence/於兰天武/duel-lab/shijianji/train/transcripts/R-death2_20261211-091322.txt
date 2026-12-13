@@ -1,0 +1,40 @@
+里程碑 R-death2：死亡：经验 193503
+记录时间（本机时钟）：2026-12-11 09:13:22
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：试剑己（id: shijianji）
+
+> uptime
+东方故事Ⅱ已经执行了四天十八小时十分二十三秒
+
+> 
+> hp
+▼ 【 剑  士 】封山剑派第十四代弟子 试剑己(Shijianji)
+ 精：  11/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  81/ 187 (100%)  内力： 350/ 350 (+0)
+ 神：  11/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：  13/  340      潜能： 150
+ 饮水：  70/  340      经验： 193503
+> 庙祝说道：这位小老弟，捐点香火钱积点阴德吧。
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 出类拔萃 51/0
+  fonxanforce (fonxanforce)    - 马马虎虎 39/0
+  fonxansword (fonxansword)    - 深不可测 128/0
+  force (force)                - 半生不熟 24/0
+  liuh-ken (liuh-ken)          - 初学乍练 8/0
+  parry (parry)                - 登峰造极 83/0
+  spring-blade (spring-blade)  - 粗通皮毛 12/0
+  sword (sword)                - 出类拔萃 55/2
+  unarmed (unarmed)            - 马马虎虎 34/0
+
+> 
+> save
+档案储存完毕。
+> 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：/home/user/project/mud_player/mud-migration-20261130/MUD-ES2/mudlib/data/user/s/shijianji.o
+副本：/home/user/project/mud_player/mud-migration-20261130/evidence/於兰天武/duel-lab/shijianji/train/save-snapshots/R-death2_20261211-091322_shijianji.o
+SHA-256：cae28690aab5b54642f82e8526d0a5547d6df79abbb747971247c16037b02cbc
+关键字段：{'combat_exp': 193503, 'potential': 150, 'learned_points': 0, 'bellicosity': 0, 'betrayer': 1, 'max_force': 350, 'force': 350, 'max_kee': 187, 'eff_kee': 187, 'kee': 81, 'sen': 11, 'gin': 11, 'water': 70, 'MKS': 751, 'score': 10, 'mud_age': 662096, 'age': 11, 'family': '(["enter_time":1795754550,"title":"弟子","privs":0,"master_id":"master swordsman","family_name":"封山剑派","master_name":"柳淳风","generation":14,])'}

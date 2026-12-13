@@ -1,0 +1,6 @@
+12:42:30 snapshot F0 改投封山剑派之前 exp=915
+12:42:32 now a disciple of 封山剑派
+12:42:39 snapshot F1 成为封山剑派弟子（背离振远镖局） exp=915
+12:42:39 CRASH: Traceback (most recent call last): |   File "C:\Users\project\mud\bot\tx_sched.py", line 498, in main |     log('>> %s  (exp %d pot %d kee %d force %d/%d sword %d F %d parry %d unarmed %d base_force %d | lesson %s | farm %s)' % ( |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~ |         act, st['exp'], st['pot'], st['kee'], st['force'][0], st['force'][1], lv(sk, 'sword'), |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ |         lv(sk, 'fonxansword'), lv(sk, 'parry'), lv(sk, 'unarmed'), lv(sk, 'force'), lesson, |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ |         '%s %.2f' % (farm[1][2], farm[0]) if farm else None)) |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ | TypeError: %d format: a real number is required, not tuple | 
+12:42:54 snapshot S0 第一阶段暂停：经验 0 exp=915
+exit=2

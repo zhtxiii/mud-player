@@ -1,0 +1,40 @@
+--- /home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py
++++ /home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py (patched)
+@@ -166,2 +166,8 @@
+     prey_back=85,            # ... and to come back from
++    prey_wimpy=50,           # the body's own flee line while it fights prey (`set wimpy`, for the block only): what the
++                             # prey can land in ONE heartbeat must stay below it.  heart_beat looks at kee, sen or gin
++                             # every second before anything else; a body knocked below zero in a KILL fight is dead
++                             # (feature/attack.c remove_enemy refuses while it is killing us; COMBAT_D->fight hits an
++                             # unconscious victim every beat).  2026-12-07 08:17: six blows of the camp in fourteen
++                             # seconds took the kee from 153 to 29 - the line of 25 held by 16.
+     prey_only=[],            # the prey that may be chosen, by name (游客, 小兵, 瓜农, 渔夫, 衙役); empty: all of PREY.
+@@ -2076,4 +2082,9 @@
+         # is what the model says for that experience; nothing else was measured.
++        # Measured 2026-12-07 07:52-08:04 at 29.6k (`--test prey 12 渔夫`): 320 blows, 26.6 % got through (the model
++        # 25.9), 26 .. 35 seconds of fight for 80 .. 90 of kee, 675 an hour over the block - too hard there; from about
++        # 42k (a sixth get through) the better rung.  wimpy 40: its three can land at most 3 x 29 x 0.62 = 54 in one
++        # heartbeat, below 40 % of 175 - and its room has a second exit (玉螺湖), so the line is kept lower than the
++        # camp's and the walk (keep 60) is what ends the fights.
+         dict(room='玉螺湖畔', id='fisher', name='渔夫', k=3, copies=3, A=92000, exp=20000, cor=20, hit=20,
+-             out='east', back='west', recover='青石小路6', chain=True, eat=True, minutes=30),
++             out='east', back='west', recover='青石小路6', chain=True, eat=True, minutes=30, wimpy=40),
+         # 县府衙门 (d/choyin/court1), the north end of 十字路口3, four rooms from the water of 南门广场 (乔阴县): four
+@@ -2129,3 +2140,4 @@
+                              # lands (do_attack: random(damage) > apply/armor), his are 19 at most
+-PREY_GIN = 0.40                # the room of prey is entered with prey_back of the kee and this share of the gin, never
++PREY_GIN = 0.55                # the room of prey is entered with prey_back of the kee and this share of the gin, never
++                             # (0.55 since 2026-12-07 08:30: above prey_wimpy, or the body would flee at the first beat; 0.40 before)
+                              # with less: the body flees from a fight at a quarter of either (env/wimpy, std/char.c
+@@ -2221,2 +2233,4 @@
+     p.rushing = True                 # the prey attacks to kill by design: "想杀死你" must not raise Danger
++    # the body leaves by itself at this share of kee, sen or gin: the entry's line, or prey_wimpy
++    ask(p, 'set wimpy %d' % pt.get('wimpy', c.get('prey_wimpy', 50)), 0.2, 1.0)
+     try:
+@@ -2225,2 +2239,6 @@
+         p.rushing = was
++        try:
++            ask(p, 'set wimpy %d' % c['wimpy'], 0.2, 1.0)      # the line of the bouts and of the road again
++        except Exception:
++            pass                                   # the connection is gone: the session start sets the line anew
+ 

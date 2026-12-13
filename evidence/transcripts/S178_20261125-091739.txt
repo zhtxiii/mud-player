@@ -1,0 +1,36 @@
+里程碑 S178：阶段结束：经验 178
+记录时间（本机时钟）：2026-11-25 09:17:39
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+> uptime
+东方故事Ⅱ已经执行了一小时四十七分四十三秒
+
+> 
+> hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  51/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 4
+ 饮水：  67/  400      经验： 178
+> 
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 6/30
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 初学乍练 9/11
+□spring-blade (spring-blade)  - 初学乍练 8/73
+  unarmed (unarmed)            - 初学乍练 7/0
+
+> 
+> save
+档案储存完毕。
+> 你目不转睛地盯著家丁的动作，寻找进攻的最佳时机。
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S178_20261125-091739_yunwuxin.o
+SHA-256：8c01179d1fa3a34e1e553032deea861ece89facceda06144fa07393781074ade
+关键字段：{'potential': 76, 'max_kee': 100, 'combat_exp': 178, 'score': 0, 'learned_points': 72, 'bellicosity': 0, 'age': 14, 'family': '(["enter_time":1795567802,"privs":0,"title":"弟子","master_id":"master guardman","family_name":"振远镖局","master_name":"陈剑秋","generation":2,])'}

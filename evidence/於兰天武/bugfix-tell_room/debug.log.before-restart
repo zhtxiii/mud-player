@@ -1,0 +1,343 @@
+========================================================================
+Full Command Line: C:\Users\project\mud\_downloads\fluffos-2026.1101\extracted\driver.exe C:\Users\project\mud\run\config.win 
+Boot Time: Fri Nov 27 09:14:18 2026
+Version: fluffos unknown (Microsoft Windows)
+jemalloc Version: 5.4.0-0-g7a34f18502e7b222724097cdcd499b437d189acc
+ICU Version: 78.3
+Backtrace support: none (libdw or libbfd not found, you will only get very limited crash stacktrace).
+========================================================================
+Final Debug Level: 0
+Processing config file: C:\Users\project\mud\run\config.win
+*Warning: obsolete line in config file, please delete:
+	binary directory 
+*Warning: obsolete line in config file, please delete:
+	swap file 
+*Warning: obsolete line in config file, please delete:
+	wombles 
+*Warning: obsolete line in config file, please delete:
+	warn tab 
+New Debug log location: "log/debug.log".
+Execution root: C:/Users/project/mud/MUD-ES2/mudlib
+Initializing internal stuff ....
+Event backend in use: win32
+WARNING: Platform doesn't support eval limit!
+==== Runtime Config Table ====
+time to clean up : 1200 # default: 600
+time to reset : 800 # default: 900
+time to swap : 600 # default: 300
+evaluator stack size : 6000 # default: 65536
+inherit chain size : 30
+maximum evaluation cost : 300000000 # default: 30000000
+maximum call depth : 150
+maximum array size : 15000
+maximum buffer size : 400000 # default: 1048576
+maximum mapping size : 150000
+maximum string length : 200000 # default: 1048576
+maximum bits in a bitfield : 12000
+maximum byte transfer : 200000 # default: 262144
+maximum read file size : 200000 # default: 262144
+hash table size : 8192 # default: 65536
+object table size : 1501 # default: 4096
+living hash table size : 256
+gametick msec : 1000
+heartbeat interval msec : 1000
+sane explode string : 1
+reversible explode string : 0
+sane sorting : 1
+call other type check : 0
+call other warn : 0
+mudlib error handler : 1
+no resets : 0
+lazy resets : 0
+randomized resets : 1
+no ansi : 1
+strip before process input : 0 # default: 1
+this_player in call_out : 1
+trace : 1
+trace code : 0
+interactive catch tell : 0
+receive snoop : 1
+snoop shadowed : 0
+reverse defer : 0
+has console : 1
+noninteractive stderr write : 0
+trap crashes : 1
+old type behavior : 0
+old range behavior : 0
+warn old range behavior : 1
+suppress argument warnings : 1
+enable_commands call init : 1
+sprintf add_justified ignore ANSI colors : 1
+call_out(0) nest level : 1000
+max suspended async functions : 10000
+async drain eval budget : 0
+max pending promise deliveries : 100000
+trace lpc execution context : 0
+trace lpc instructions : 0
+display preload progress : 1
+enable mxp : 0
+enable gmcp : 0
+enable zmp : 0
+enable mssp : 1
+enable msp : 1
+enable msdp : 0
+hooks enabled : 1
+hook eval cost : 0
+hook max errors : 10
+hook max attachments : 10000
+hook max rows : 10000
+hook max deferred : 1024
+==============================
+==== LPC Predefines ====
+#define FLUFFOS 
+#define HAS_DEBUG_LEVEL 
+#define HAS_ED 
+#define HAS_PRINTF 
+#define MAX_FLOAT 179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368.000000
+#define MAX_INT 9223372036854775807
+#define MIN_FLOAT 0.000000
+#define MIN_INT -9223372036854775808
+#define MUDOS 
+#define MUD_NAME "东方故事II"
+#define SIZEOFINT 8
+#define __ARCH__ "Microsoft Windows"
+#define __ARGUMENTS_IN_TRACEBACK__ 
+#define __ARRAY_STATS__ 
+#define __AUTO_SETEUID__ 
+#define __CACHE_STATS__ 
+#define __CALLOUT_HANDLES__ 
+#define __CFG_COMPILER_STACK_SIZE__ 600
+#define __CFG_EVALUATOR_STACK_SIZE__ 65536
+#define __CFG_MAX_CALL_DEPTH__ 150
+#define __CFG_MAX_GLOBAL_VARIABLES__ 65536
+#define __CLASS_STATS__ 
+#define __COMMAND_BUF_SIZE__ 2000
+#define __COMPILER__ "D:/a/_temp/msys64/mingw64/bin/c++.exe"
+#define __CXXFLAGS__ "Broken"
+#define __DEBUG_MACRO__ 
+#define __DEFAULT_DB__ 1
+#define __DEFAULT_PRAGMAS__ PRAGMA_WARNINGS + PRAGMA_SAVE_TYPES + PRAGMA_ERROR_CONTEXT + PRAGMA_OPTIMIZE
+#define __DSLIB__ 
+#define __ED_INDENT_SPACES__ 4
+#define __ED_TAB_WIDTH__ 8
+#define __GET_CHAR_IS_BUFFERED__ 
+#define __HAS_CONSOLE__ 
+#define __HAVE_DIRENT_H__ 1
+#define __HAVE_JEMALLOC__ 1
+#define __HAVE_SIGNAL_H__ 1
+#define __HAVE_SYS_STAT_H__ 1
+#define __HAVE_SYS_TIME_H__ 1
+#define __HAVE_TIME_H__ 1
+#define __LARGEST_PRINTABLE_STRING__ 65535
+#define __LARGE_STRING_SIZE__ 1000
+#define __LOCALS_IN_TRACEBACK__ 
+#define __MAX_SAVE_SVALUE_DEPTH__ 100
+#define __MUDLIB_ERROR_HANDLER__ 
+#define __OLD_ED__ 
+#define __PACKAGES_PACKAGES_H__ 
+#define __PACKAGE_ASYNC__ 
+#define __PACKAGE_COMPRESS__ 
+#define __PACKAGE_CONTRIB__ 
+#define __PACKAGE_CORE__ 
+#define __PACKAGE_DB__ 
+#define __PACKAGE_DEVELOP__ 
+#define __PACKAGE_EXTERNAL__ 
+#define __PACKAGE_FFI__ 
+#define __PACKAGE_MATH__ 
+#define __PACKAGE_MATRIX__ 
+#define __PACKAGE_MUDLIB_STATS__ 
+#define __PACKAGE_OPS__ 
+#define __PACKAGE_PARSER__ 
+#define __PACKAGE_PCRE__ 
+#define __PACKAGE_SHA1__ 
+#define __PACKAGE_SOCKETS__ 
+#define __PACKAGE_TRIM__ 
+#define __PACKAGE_UIDS__ 
+#define __PARSE_DEBUG__ 
+#define __PORT__ 4000
+#define __PRIVS__ 
+#define __PROJECT_VERSION__ "fluffos unknown"
+#define __RANDOMIZED_RESETS__ 
+#define __RECEIVE_SNOOP__ 
+#define __REF_RESERVED_WORD__ 
+#define __RESTRICTED_ED__ 
+#define __SANE_EXPLODE_STRING__ 
+#define __SANE_SORTING__ 
+#define __SAVE_EXTENSION__ ".o"
+#define __SAVE_GZ_EXTENSION__ ".o.gz"
+#define __SENSIBLE_MODIFIERS__ 
+#define __SMALL_STRING_SIZE__ 100
+#define __STRING_STATS__ 
+#define __STRUCT_CLASS__ 
+#define __STRUCT_STRUCT__ 
+#define __SUPPRESS_ARGUMENT_WARNINGS__ 
+#define __THIS_PLAYER_IN_CALL_OUT__ 
+#define __TIME_WITH_SYS_TIME__ 1
+#define __TRACE__ 
+#define __TRAP_CRASHES__ 
+#define __USE_32BIT_ADDRESSES__ 
+#define __USE_SQLITE3__ 1
+#define __VERSION__ "fluffos unknown"
+#define __WARN_OLD_RANGE_BEHAVIOR__ 
+========================
+Loading simul_efun file : /adm/obj/simul_efun
+In file included from /adm/obj/simul_efun.c:8:
+/adm/simul_efun/path.c:48:1: warning: Unused local variable 't2'
+   48 | }
+      | ^
+In file included from /adm/obj/simul_efun.c:8:
+/adm/simul_efun/path.c:48:1: warning: Unused local variable 't3'
+   48 | }
+      | ^
+In file included from /adm/obj/simul_efun.c:8:
+/adm/simul_efun/path.c:48:1: warning: Unused local variable 't4'
+   48 | }
+      | ^
+Loading master file: /adm/obj/master
+
+Loading preload files ...
+/adm/daemons/securityd...
+/adm/daemons/virtuald...
+/adm/daemons/logind...
+/adm/daemons/logind.c:425:1: warning: Unused local variable 'room'
+  425 | }
+      | ^
+/adm/daemons/cmd_d...
+/adm/daemons/chinesed...
+/adm/daemons/emoted...
+/adm/daemons/aliasd...
+/adm/daemons/fingerd...
+/adm/daemons/channeld...
+/adm/daemons/natured...
+错误讯息被拦截: 
+执行时段错误：*Value being indexed is zero.
+
+程式：/adm/daemons/natured.c 第 32 行
+物件: /adm/daemons/natured
+呼叫来自：/adm/obj/master.c 的 preload() 第 98 行，物件： /adm/obj/master
+呼叫来自：/adm/obj/master.c 的 CATCH() 第 98 行，物件： /adm/obj/master
+呼叫来自：/adm/daemons/natured.c 的 create() 第 22 行，物件： /adm/daemons/natured
+呼叫来自：/adm/daemons/natured.c 的 init_day_phase() 第 32 行，物件： /adm/daemons/natured
+/adm/daemons/ftpd...
+In file included from /adm/daemons/ftpd.c:307:
+/include/net/ftpdsupp.h:66:1: warning: Unused local variable 'file'
+   66 | }
+      | ^
+/adm/daemons/ftpd.c:1904:1: warning: Unused local variable 'j'
+ 1904 | }
+      | ^
+Accepting telnet connections on 127.0.0.1:4000.
+Accepting binary connections on 127.0.0.1:4001.
+Initializations complete.
+
+/std/weapon/sword.c:22:20: warning: Expression has no side effects, and the value is unused
+   22 |   action_func = (: WEAPON_D, "query_action" :);
+      |                    ^
+/include/globals.h:33:9: note: expanded from macro 'WEAPON_D'
+   33 | #define WEAPON_D  "/adm/daemons/weapond"
+      |         ^
+  note: while loading '/std/weapon/sword' inherited by '/obj/longsword'
+/std/weapon/throwing.c:25:21: warning: Expression has no side effects, and the value is unused
+   25 |   set("actions", (: WEAPON_D, "query_action" :));
+      |                     ^
+/include/globals.h:33:9: note: expanded from macro 'WEAPON_D'
+   33 | #define WEAPON_D  "/adm/daemons/weapond"
+      |         ^
+  note: while loading '/std/weapon/throwing' inherited by '/d/snow/npc/obj/throwing_knife'
+/adm/daemons/combatd.c:463:1: warning: Unused local variable 'cost'
+  463 | }
+      | ^
+/adm/daemons/combatd.c:500:1: warning: Unused local variable 'ob'
+  500 | }
+      | ^
+/adm/daemons/combatd.c:754:1: warning: Unused local variable 'test'
+  754 | }
+      | ^
+/daemon/class/fighter/champion.c:119:1: warning: Unused local variable 'guild'
+  119 | }
+      | ^
+/std/weapon/blade.c:19:21: warning: Expression has no side effects, and the value is unused
+   19 |   set("actions", (: WEAPON_D, "query_action" :) );
+      |                     ^
+/include/globals.h:33:9: note: expanded from macro 'WEAPON_D'
+   33 | #define WEAPON_D  "/adm/daemons/weapond"
+      |         ^
+  note: while loading '/std/weapon/blade' inherited by '/daemon/class/fighter/houndbane'
+/cmds/std/apprentice.c:87:1: warning: Unused local variable 'skills'
+   87 | }
+      | ^
+/cmds/std/apprentice.c:87:1: warning: Unused local variable 'i'
+   87 | }
+      | ^
+/cmds/std/apprentice.c:87:1: warning: Unused local variable 'skname'
+   87 | }
+      | ^
+/cmds/std/recruit.c:94:1: warning: Unused local variable 'i'
+   94 | }
+      | ^
+/cmds/std/learn.c:132:1: warning: Unused local variable 'master'
+  132 | }
+      | ^
+/cmds/std/enable.c:115:1: warning: Unused local variable 'types'
+  115 | }
+      | ^
+/cmds/std/get.c:111:1: warning: Unused local variable 'enemy'
+  111 | }
+      | ^
+/cmds/usr/inventory.c:32:1: warning: Unused local variable 'i'
+   32 | }
+      | ^
+d/snow/school1.c: cannot replace a program with function references, ignored.
+d/snow/school2.c: cannot replace a program with function references, ignored.
+/d/choyin/npc/cityguard.c:11:61: warning: Unknown escape sequence '\�'.
+   11 |   "这是个正在这里站岗的守城官兵，虽然和许\多武林人物比起来，官兵\n"
+      |                                                             ^
+      |                                                             �
+/d/choyin/npc/cityguard.c:12:16: warning: Unknown escape sequence '\�'.
+   12 |   "们的武功\实在稀松平常，但是他们是有组织、有纪律的战士，谁也不\n"
+      |                ^
+      |                �
+/d/choyin/npc/obj/cloth_piece.c:14:80: warning: Unknown escape sequence '\�'.
+   14 |    "这条布条是从一件寿衣上撕下来的，上面密密麻麻写了许\多字。\n");
+      |                                                                                ^
+      |                                                                                �
+/std/weapon/dagger.c:19:21: warning: Expression has no side effects, and the value is unused
+   19 |   set("actions", (: WEAPON_D, "query_action" :) );
+      |                     ^
+/include/globals.h:33:9: note: expanded from macro 'WEAPON_D'
+   33 | #define WEAPON_D  "/adm/daemons/weapond"
+      |         ^
+  note: while loading '/std/weapon/dagger' inherited by '/obj/example/dagger'
+/cmds/std/unwield.c:26:1: warning: Unused local variable 'inv'
+   26 | }
+      | ^
+/cmds/std/unwield.c:26:1: warning: Unused local variable 'i'
+   26 | }
+      | ^
+/d/snow/weapon_storage.c:55:108: warning: Unknown escape sequence '\�'.
+   55 |  message("vision", "地板忽然发出轧轧的声音，一块地面缓缓移动著，将向下的通道盖\住了。\n",
+      |                                                                                                            ^
+      |                                                                                                            �
+/d/snow/weapon_storage.c:81:1: warning: Unused local variable 'dir'
+   81 | }
+      | ^
+/std/weapon/sword.c:22:20: warning: Expression has no side effects, and the value is unused
+   22 |   action_func = (: WEAPON_D, "query_action" :);
+      |                    ^
+/include/globals.h:33:9: note: expanded from macro 'WEAPON_D'
+   33 | #define WEAPON_D  "/adm/daemons/weapond"
+      |         ^
+
+执行时段错误：*Bad argument 4 to EFUN message()
+Expected: object, array,  Got: int(0).
+
+程式：/adm/obj/simul_efun.c 第 38 行
+物件: /adm/obj/simul_efun
+呼叫来自：/obj/user.c 的 user_dump() 第 77 行，物件： /obj/user#439 ("顾星尘")
+呼叫来自：/adm/obj/simul_efun.c 的 tell_room() 第 38 行，物件： /adm/obj/simul_efun
+/cmds/usr/inventory.c:32:1: warning: Unused local variable 'i'
+   32 | }
+      | ^
+/cmds/std/enable.c:115:1: warning: Unused local variable 'types'
+  115 | }
+      | ^

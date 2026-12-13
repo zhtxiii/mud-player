@@ -1,0 +1,20 @@
+check-in after 55 minutes
+progress: (('F', '7'), ('base_force', '13'), ('exp', '1258'), ('farm', '178/190'), ('force', '108/54'), ('pot', '75'))
+oot.py", line 320, in ready |     if not opening(p): |            ~~~~~~~^^^ |   File "C:\Users\project\mud\bot\tx_boot.py", line 291, in opening |     if coins(p) >= need: |        ~~~~~^^^ |   File "C:\Users\project\mud\bot\tx_boot.py", line 276, in coins |     cur = CN_DIGIT[ch] |           ~~~~~~~~^^^^ | KeyError: '零' | 
+14:16:30 snapshot F1124 训练暂停（在饮风客栈）：经验 1124 exp=1124
+14:16:32 saved and quit (饮风客栈)
+2026-11-28 14:16:32 supervisor: exit=2 after 93 s
+2026-11-28 14:16:47 supervisor: launch 20
+14:18:13 buy dagger from waiter -> bought
+14:18:13 buy wineskin from waiter -> bought
+14:18:13 buy dumpling from waiter -> bought
+14:18:14 buy dumpling from waiter -> bought
+14:18:14 inventory after shopping: ['你身上带著下列这些东西(负重 3%)：', '包子(Dumpling)', '包子(Dumpling)', '牛皮酒袋(Wineskin)', '匕首(Dagger)', '三文钱(Coin)', '□布衣(Cloth)']
+14:18:17 >> spar  (exp 1124 pot 45 kee 66 force 108/54 sword 2 F 7 parry 14 base_force 13 cel 0 attack 1224 punch 1124 | lesson ('fonxansword', 22) | fist 玄真 0.10 | brawl 玄和 x1 D 0.92 k 1 162/h dagger)
+14:18:26 brawl in 天井2 vs 玄和 x1: D 0.92, k 1, about 162/h, dagger; {'gin': (100, 100, 100, 100), 'kee': (66, 67, 98, 59), 'sen': (100, 100, 100, 100), 'force': (108, 54, 0), 'water': (44, 400), 'food': (60, 400), 'pot': (45,), 'exp': (1124,)}
+14:43:27 brawl block in 天井2 vs 玄和 x1 (D 0.92, k 1, dagger): 0 hits, 18 blows taken, 0 refused, 0 strikes in 25 min; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (108, 54, 0), 'water': (81, 400), 'food': (0, 400), 'pot': (49,), 'exp': (1234,)}
+14:43:29 >> farm  (exp 1234 pot 49 kee 113 force 108/54 sword 2 F 7 parry 14 base_force 13 cel 0 attack 1334 punch 1234 | lesson ('fonxansword', 23) | fist 玄真 0.12 | brawl 玄和 x1 D 0.93 k 1 163/h dagger)
+15:03:34 farm block in 石英岩石阶2 vs 玄真 (chance 0.12): 33 hits in 313 strikes (15/min), 0 refused, 20 min; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (108, 54, 0), 'water': (85, 400), 'food': (0, 400), 'pot': (75,), 'exp': (1258,)}
+15:03:36 >> spar  (exp 1258 pot 75 kee 113 force 108/54 sword 2 F 7 parry 14 base_force 13 cel 0 attack 1358 punch 1258 | lesson ('fonxansword', 23) | fist 玄真 0.12 | brawl 玄和 x1 D 0.93 k 1 163/h dagger)
+15:03:40 brawl in 天井2 vs 玄和 x1: D 0.93, k 1, about 163/h, dagger; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (108, 54, 0), 'water': (85, 400), 'food': (60, 400), 'pot': (75,), 'exp': (1258,)}
+

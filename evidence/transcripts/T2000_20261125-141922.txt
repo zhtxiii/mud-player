@@ -1,0 +1,61 @@
+里程碑 T2000：转场：经验 2000，改到后厅练招架
+记录时间（本机时钟）：2026-11-25 14:19:22
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+> uptime
+东方故事Ⅱ已经执行了六小时四十九分二十六秒
+
+> 
+> hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 12
+ 饮水：  65/  400      经验： 2000
+> 阁下! 这里是庄内后厅厢房。不方便男客进入哦! 
+请随手关门，并保持安静! 谢谢! 
+> skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 1/0
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 15/61
+□spring-blade (spring-blade)  - 粗通皮毛 16/145
+  unarmed (unarmed)            - 初学乍练 7/47
+
+> 
+> i
+编译时段错误：/cmds/usr/inventory.c:32:1: warning: Unused local variable 'i'
+   32 | }
+      | ^
+
+你身上带著下列这些东西(负重 8%)：
+  牛皮酒袋(Wineskin)
+□单刀(Blade)
+  布衣(Cloth)
+  十两银子(Silver)
+  五文钱(Coin)
+  包子(Dumpling)
+  包子(Dumpling)
+  竹剑(Bamboo sword)
+  牛皮酒袋(Wineskin)
+□布衣(Cloth)
+> 
+> enable
+以下是你目前使用中的特殊技能。
+  刀法 (blade)        ： spring-blade          有效等级： 16
+  拳脚 (unarmed)      ： liuh-ken              有效等级：  8
+  轻功 (dodge)        ： 无                    有效等级： -1
+  招架 (parry)        ： spring-blade          有效等级： 23
+> 
+> save
+档案储存完毕。
+> 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\T2000_20261125-141922_yunwuxin.o
+SHA-256：7dcbaaea05216317f27732fd7eb27d184039b72833262ee8fda446f3cbeab802
+关键字段：{'potential': 179, 'max_kee': 100, 'MKS': 1, 'combat_exp': 2000, 'score': 0, 'learned_points': 167, 'bellicosity': 1, 'age': 14, 'family': '(["enter_time":1795567802,"title":"弟子","privs":0,"master_id":"master guardman","family_name":"振远镖局","master_name":"陈剑秋","generation":2,])'}

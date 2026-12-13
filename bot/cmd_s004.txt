@@ -1,0 +1,23 @@
+west
+north
+look
+get sword
+wield sword
+i
+south
+west
+west
+south
+look
+hp
+fight traveller
+@20
+hp
+fight traveller 2
+@20
+hp
+fight traveller 3
+@30
+hp
+skills
+stop

@@ -1,0 +1,4 @@
+RUN LOG SHOWS 'SAFE IDLE'
+ect\mud\bot\tx_sched.py", line 1373, in quest_block |     room, tid = tgt |     ^^^^^^^^^ | ValueError: too many values to unpack (expected 2, got 3) | 
+21:26:48 SAFE IDLE until the STOP file (the body stays online)
+

@@ -1,0 +1,687 @@
+#!/usr/bin/env python3
+r"""duel_lab.py - disposable characters against 於兰天武: the model and the duel code checked before 顾星尘 goes.
+
+    cd bot
+    python3 -X utf8 tools/duel_lab.py check  <id>                       # where everything of this character would go - no connection
+    python3 -X utf8 tools/duel_lab.py new    <id> <中文名>               # the character, through the game's own prompts; save, quit
+    python3 -X utf8 tools/duel_lab.py make   <id> <profile> [--dry]     # its save from a read-only copy of 顾星尘's + the profile
+    python3 -X utf8 tools/duel_lab.py show   <id>
+    python3 -X utf8 tools/duel_lab.py run    <id> <bouts> <minutes>    # login, gear, the hall, bout after bout: the figures of the model
+    python3 -X utf8 tools/duel_lab.py visit  <id> <minutes> [--dry]    # the real tx_duel.visit(): bouts until the first win; --dry: no bout
+    python3 -X utf8 tools/duel_lab.py stats  <id>                       # what came out, and what the model says of the same figures
+    python3 -X utf8 tools/duel_lab.py restore <id>                      # the save of `make` back (the character must be offline)
+    bash tools/duel_lab_run.sh <id> <bouts> <minutes> <sessions>        # run, in sessions one after the other; restores after each
+
+Why (2026-12-10 17:10, E record 十八.qq (18)).  The character had never fought him, so nothing of bout() had ever run live
+and the gate (first >= 0.90, dead <= 0.08) rested on a model nobody had checked.  The user then allowed (verbatim):
+“为保证不出问题，允许你自由创建新角色，修改他的属性、参数、技能，然后和於兰天武实际对战，从而判断你练的角色到时候靠谱。”
+So a character is created the ordinary way, its save is replaced by a copy of 顾星尘's save with other numbers in it (the
+user's permission: attributes, parameters, skills of the NEW character), and it fights the champion with the same
+tx_duel.bout(), wait_whole(), pause(), keep() and after_death() that 顾星尘 will use.
+
+What stays untouched: 顾星尘's save and skills, the mudlib, and everything that is 顾星尘's.  A lab character lives in
+its own directories (bind(): txlib's constants are pointed at it BEFORE tx_boot / tx_run / tx_duel are imported - they copy
+them at import), logs in in 城隍庙 (startroom of its save; never in 淳风武馆大厅, where 顾星尘's gear lies between two
+sessions and gear_up would hand it to whoever logs in) and quits there.
+
+The save (data/user/<letter>/<id>.o) is FluffOS's own text: a dbase line, then skills, learned, skill_map, autoload.
+Numbers are changed in place; the structure is the game's.  obj/user.c setup() recomputes max_kee from max_force at every
+login (CHAR_D->setup_char: 220 + max_force / 4), so only max_force is set.  Only money is autoload (std/money.c): the gear is
+bought and fetched by gear_up / armor_trip at the start of a session, with the coins of the save.
+
+A death costs the lab character exp and skill levels (killer_reward): the run ends after it - after_death() has run for
+real - and tools/duel_lab_run.sh puts the save of `make` back.  It does so after every session: each one then begins
+with exactly the figures of the profile (the bouts pay an experience point per blow landed or taken, combatd.c (7)).
+
+What a bout can end in (tx_duel.bout): 'win' (a blow of ours landed: the game declares us the winner), 'hit' (one of his
+landed: lost), 'window' (his power-up came, the three sure strikes were surrendered before), 'refused' (he was not whole
+yet: std/char/npc.c accept_fight wants 90 percent of his gin, kee and sen), 'none', or the character's death.
+He keeps nothing of a bout (daemon/class/fighter/champion.c: no state at all), so the bouts of a lab character change
+nothing of what 顾星尘 will meet.
+
+To stop a run: write its STOP file (logs/duel-lab/<id>/STOP) - the paths print `check`.  A new run removes the file first
+(a won `visit` leaves it there).
+"""
+import collections
+import glob
+import io
+import json
+import os
+import re
+import shutil
+import sys
+import time
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+BOT = os.path.dirname(HERE)
+ROOT = os.path.dirname(BOT)
+sys.path.insert(0, BOT)
+
+DATA = os.path.join(ROOT, 'MUD-ES2', 'mudlib', 'data')
+LAB = os.path.join(BOT, 'logs', 'duel-lab')
+ACCOUNTS = os.path.join(LAB, 'accounts.json')
+EV = os.path.join(ROOT, 'evidence', '於兰天武', 'duel-lab')
+TEMPLATE = os.path.join(ROOT, 'evidence', '於兰天武', 'train', 'save-snapshots', '*_xingchen.o')
+LAB_HOME = '城隍庙'                      # where a lab character starts and quits: no_fight, and never on 顾星尘's ways
+DUEL_HALL = '水烟阁正厅'
+HALL_LOCK = os.path.join(LAB, 'hall.lock')             # one bout at a time, and none while his power-up lasts (hall_take)
+XINGCHEN_SAVE = os.path.join(DATA, 'user', 'x', 'xingchen.o')
+
+PROFILES = {                             # what is changed in the copy; None = left as 顾星尘 has it
+    'end': dict(note='the figures of the plan: exp 215k, 封山剑法 129, parry 84, max_force 350',
+                exp=215000, fonxansword=129, sword=56, parry=84, dodge=52, max_force=350),
+    'end_p55': dict(note='the same with the parry 顾星尘 has now',
+                    exp=215000, fonxansword=129, sword=56, parry=55, dodge=52, max_force=350),
+    'end_f300': dict(note='the same with max_force 300',
+                     exp=215000, fonxansword=129, sword=56, parry=84, dodge=52, max_force=300),
+    'mid': dict(note='half way: exp 160k, 封山剑法 115, parry 70, max_force 250',
+                exp=160000, fonxansword=115, sword=56, parry=70, dodge=52, max_force=250),
+}
+MONEY = {'/obj/money/gold': 2, '/obj/money/silver': 100, '/obj/money/coin': 500}
+# what gear_up and armor_trip need of the purse (tx_boot.coins counts the 文钱): 115 for the dagger, the water bag and
+# three buns; the boots and the helmet 22000 - armor_trip goes to the bank for small money only below 2000 of it
+
+
+# ---- files ------------------------------------------------------------------------------------------
+
+def user_file(cid):
+    return os.path.join(DATA, 'user', cid[0], cid + '.o')
+
+
+def login_file(cid):
+    return os.path.join(DATA, 'login', cid[0], cid + '.o')
+
+
+def lab_dir(cid):
+    return os.path.join(LAB, cid)
+
+
+def pristine(cid):
+    return os.path.join(lab_dir(cid), cid + '.pristine.o')
+
+
+def lock_file(cid):
+    """The pid of the session that is on - one connection to a character."""
+    return os.path.join(lab_dir(cid), 'session.pid')
+
+
+def accounts():
+    try:
+        return json.load(io.open(ACCOUNTS, encoding='utf-8'))
+    except (OSError, ValueError):
+        return {}
+
+
+def save_accounts(d):
+    os.makedirs(LAB, exist_ok=True)
+    with io.open(ACCOUNTS, 'w', encoding='utf-8') as fh:
+        json.dump(d, fh, ensure_ascii=False, indent=1)
+
+
+# ---- the save as text --------------------------------------------------------------------------------
+
+NAMES = ('dbase', 'skills', 'learned', 'skill_map', 'autoload')
+
+
+def sections(text):
+    """What is inside the five lines of a user .o after its header - the lines look like
+    `dbase (["key":value,……,])` and `autoload ({"/obj/money/gold:1",})`: dbase, skills, learned, skill_map, autoload."""
+    lines = text.split('\n')
+    assert lines[0] == '#/obj/user.c' and len(lines) == 7 and lines[6] == '', lines[0] + ' / %d lines' % len(lines)
+    out = {}
+    for i, name in enumerate(NAMES, 1):
+        pre, suf = (name + ' ({', ',})') if name == 'autoload' else (name + ' ([', ',])')
+        assert lines[i].startswith(pre) and lines[i].endswith(suf), lines[i][:40] + ' ... ' + lines[i][-12:]
+        out[name] = lines[i][len(pre):-len(suf)]
+    return out
+
+
+def join_sections(s):
+    return '#/obj/user.c\n' + ''.join('%s ([%s,])\n' % (n, s[n]) for n in NAMES[:-1]) + 'autoload ({%s,})\n' % s['autoload']
+
+
+def set_key(sec, key, value):
+    """A number in the dbase line: "key":<old> -> "key":<value>."""
+    pat = re.compile(r'("%s":)(-?\d+)([,}]|$)' % re.escape(key))      # the last one of the line has no comma left
+    assert len(pat.findall(sec)) == 1, key
+    return pat.sub(lambda m: m.group(1) + str(value) + m.group(3), sec)
+
+
+def set_str(sec, key, value):
+    assert '"' not in value and '\\' not in value
+    pat = re.compile(r'("%s":)"([^"]*)"' % re.escape(key))
+    assert len(pat.findall(sec)) == 1, key
+    return pat.sub(lambda m: m.group(1) + '"' + value + '"', sec)
+
+
+def pairs(sec):
+    """{"force": 25, …} of a mapping body like "force":25,"dodge":52 (order kept)."""
+    return [(m.group(1), int(m.group(2))) for m in re.finditer(r'"([^"]+)":(-?\d+)', sec)]
+
+
+def get_key(sec, key):
+    m = re.search(r'"%s":(-?\d+)' % re.escape(key), sec)
+    return int(m.group(1)) if m else None
+
+
+def get_str(sec, key):
+    m = re.search(r'"%s":"([^"]*)"' % re.escape(key), sec)
+    return m.group(1) if m else None
+
+
+def figure(text):
+    s = sections(text)
+    d = dict(pairs(s['skills']))
+    return dict(id=get_str(s['dbase'], 'id'), name=get_str(s['dbase'], 'name'), exp=get_key(s['dbase'], 'combat_exp'),
+                sword=d.get('sword'), fonxansword=d.get('fonxansword'), parry=d.get('parry'), dodge=d.get('dodge'),
+                force=d.get('force'), fonxanforce=d.get('fonxanforce'), max_force=get_key(s['dbase'], 'max_force'),
+                bel=get_key(s['dbase'], 'bellicosity'), startroom=get_str(s['dbase'], 'startroom'), autoload=s['autoload'])
+
+
+def build(template, cid, name, prof):
+    """The save text of the lab character: the template with the profile's numbers in it."""
+    assert re.match(r'^[a-z]+$', cid) and cid != 'xingchen'
+    s = sections(template)
+    d = s['dbase']
+    d = set_str(d, 'id', cid)
+    d = set_str(d, 'name', name)
+    d = set_str(d, 'startroom', '/d/snow/temple')
+    d = set_key(d, 'potential', 300)
+    d = set_key(d, 'learned_points', 0)
+    for k, v in prof.items():
+        if k in ('note',) or v is None:
+            continue
+        if k in ('exp', 'max_force'):
+            continue
+        assert k in ('sword', 'fonxansword', 'parry', 'dodge', 'force', 'fonxanforce'), k
+        sk = [list(x) for x in pairs(s['skills'])]
+        hit = [x for x in sk if x[0] == k]
+        assert len(hit) == 1, k
+        hit[0][1] = v
+        s['skills'] = ','.join('"%s":%d' % tuple(x) for x in sk)
+    if prof.get('exp') is not None:
+        d = set_key(d, 'combat_exp', prof['exp'])
+    mf = prof.get('max_force')
+    if mf is not None:
+        d = set_key(d, 'max_force', mf)
+        d = set_key(d, 'force', mf)
+        for k in ('max_kee', 'eff_kee', 'kee'):
+            d = set_key(d, k, 220 + mf // 4)
+    for k, v in (('gin', 'max_gin'), ('eff_gin', 'max_gin'), ('sen', 'max_sen'), ('eff_sen', 'max_sen')):
+        d = set_key(d, k, get_key(d, v))
+    s['dbase'] = d
+    s['learned'] = ','.join('"%s":0' % x[0] for x in pairs(s['learned']))
+    s['autoload'] = ','.join('"%s:%d"' % (f, n) for f, n in MONEY.items())
+    return join_sections(s)
+
+
+def template_text():
+    """The newest copy of 顾星尘's save that the scheduler made after a `save` of the game (read-only, never the live file)."""
+    files = sorted(glob.glob(TEMPLATE), key=os.path.getmtime)
+    assert files, TEMPLATE
+    text = io.open(files[-1], encoding='utf-8').read()
+    assert get_str(sections(text)['dbase'], 'id') == 'xingchen'
+    return files[-1], text
+
+
+# ---- binding the scheduler to a lab character --------------------------------------------------------
+
+def bind(cid, pw, name):
+    """txlib's constants are what tx_boot / tx_run / tx_duel copy at import: they are pointed at the lab character first."""
+    import txlib
+    txlib.CID, txlib.PW, txlib.CNAME = cid, pw, name
+    txlib.MYLOG = lab_dir(cid)
+    txlib.SAVE = user_file(cid)
+    txlib.EV = os.path.join(EV, cid)
+    os.makedirs(txlib.MYLOG, exist_ok=True)
+    os.makedirs(txlib.EV, exist_ok=True)
+    cfg = os.path.join(txlib.MYLOG, 'run_cfg.json')
+    if not os.path.exists(cfg):
+        shutil.copyfile(os.path.join(BOT, 'logs', 'xingchen', 'run_cfg.json'), cfg)      # the same settings as 顾星尘's
+    import bot
+    bot.LOG_DIR = txlib.MYLOG                           # bot.log
+    import tx_boot
+    import tx_sched
+    import tx_run
+    import tx_duel
+    return txlib, tx_boot, tx_sched, tx_run, tx_duel
+
+
+def paths(cid):
+    txlib, tx_boot, tx_sched, tx_run, tx_duel = bind(cid, 'x', 'x')
+    mine = [txlib.MYLOG, txlib.SAVE, txlib.EV, tx_boot.STOP_FILE, tx_boot.JOINED, tx_boot.GEAR_FILE, tx_boot.JOINED_TX,
+            tx_sched.STATE_FILE, tx_sched.CFG_FILE, tx_sched.MARKS, tx_run.CFG_FILE, tx_run.STATE_FILE, tx_run.EVENTS,
+            tx_duel.DUEL]
+    return txlib, tx_run, tx_duel, mine
+
+
+def fetch_sword(X, p):
+    """The bamboo sword out of 兵器储藏室 - also when a dagger is carried (tx_boot.fetch_bamboo is content with
+    any weapon, and the loop needs the sword: the art is practiced with it)."""
+    if not X.go_to(p, '兵器储藏室'):
+        X.log('lab: cannot reach 兵器储藏室 (in %s)' % p.room())
+        return False
+    for _ in range(2):
+        X.ask(p, 'get sword', 0.3, 1.5)
+    return any('剑' in l for l in X.carried(p).splitlines())
+
+
+# ---- the hall, shared by the lab characters -----------------------------------------------------------
+
+def hall_take(until, stopped):
+    """The hall for one bout: waited for until no other lab character is fighting him and his power-up of
+    the bout before is over (the lock file holds the moment it is: POWERED_FOR heartbeats, d/skill/celestial/
+    powerup.c - during it he attacks with 75 levels and 75 damage points more).  A file handle to give back
+    by hall_release, or None when the time ran out or STOP was written."""
+    import fcntl
+    fh = open(HALL_LOCK, 'a+')
+    while True:
+        if stopped() or time.time() >= until:
+            fh.close()
+            return None
+        try:
+            fcntl.flock(fh, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except OSError:                              # another lab character's bout is on
+            time.sleep(1.0)
+            continue
+        fh.seek(0)
+        closed = float(fh.read().strip() or 0)       # read under the lock only
+        if closed <= time.time():
+            return fh
+        fcntl.flock(fh, fcntl.LOCK_UN)
+        time.sleep(min(5.0, max(1.0, closed - time.time())))
+
+
+def hall_release(fh, closed_for=0):
+    """The bout is over.  `closed_for`: seconds in which his power-up is still on - no bout is begun in them."""
+    import fcntl
+    if closed_for > 0:
+        fh.seek(0)
+        fh.truncate()
+        fh.write(str(time.time() + closed_for))
+        fh.flush()
+    fcntl.flock(fh, fcntl.LOCK_UN)
+    fh.close()
+
+
+# ---- the commands ------------------------------------------------------------------------------------
+
+def cmd_new(cid, name, pw):
+    from login import enter
+    os.makedirs(lab_dir(cid), exist_ok=True)
+    assert not os.path.exists(login_file(cid)), 'the character exists already'
+    c = enter(cid, pw, newname=name, logfile=os.path.join(lab_dir(cid), 'create-%s.raw.log' % time.strftime('%Y%m%d-%H%M%S')))
+    c.send('score')
+    t = c.drain(quiet=1.0, max_wait=4)
+    c.send('quit')
+    t += c.drain(quiet=1.5, max_wait=4)
+    c.close()
+    print(t[-1500:])
+    acc = accounts()
+    acc.setdefault(cid, dict(password=pw, name=name))
+    save_accounts(acc)
+    print('user file: %s (%d bytes); login file: %s' % (user_file(cid), os.path.getsize(user_file(cid)),
+                                                       os.path.getsize(login_file(cid))))
+
+
+def cmd_make(cid, profile, dry):
+    acc = accounts()
+    assert cid in acc, 'new first'
+    prof = PROFILES[profile]
+    src, template = template_text()
+    new = build(template, cid, acc[cid]['name'], prof)
+    fig = figure(new)
+    print('template %s\nprofile %s: %s' % (os.path.basename(src), profile, prof['note']))
+    print(json.dumps(fig, ensure_ascii=False))
+    t_fig = figure(template)
+    assert [k for k in fig if fig[k] != t_fig[k]] <= ['id', 'name', 'exp', 'sword', 'fonxansword', 'parry', 'dodge',
+                                                      'force', 'fonxanforce', 'max_force', 'startroom', 'autoload'], 'more changed than meant to'
+    if dry:
+        old = io.open(user_file(cid), encoding='utf-8').read() if os.path.exists(user_file(cid)) else ''
+        import difflib
+        for a, b in zip(old.split('\n'), new.split('\n')):
+            if a != b:
+                sys.stdout.writelines(difflib.unified_diff([a + '\n'], [b + '\n'], 'now', 'new', n=0))
+        return
+    assert os.path.exists(login_file(cid)), 'the character does not exist'
+    if os.path.exists(user_file(cid)):
+        shutil.copyfile(user_file(cid), os.path.join(lab_dir(cid), cid + '.before-make-%s.o' % time.strftime('%Y%m%d-%H%M%S')))
+    with io.open(user_file(cid), 'w', encoding='utf-8') as fh:
+        fh.write(new)
+    with io.open(pristine(cid), 'w', encoding='utf-8') as fh:
+        fh.write(new)
+    print('written %s and %s' % (user_file(cid), pristine(cid)))
+
+
+def cmd_show(cid):
+    path = user_file(cid)
+    if not os.path.exists(path):
+        print('no such character')
+        return
+    text = io.open(path, encoding='utf-8').read()
+    print(json.dumps(figure(text), ensure_ascii=False))
+    print(sections(text)['dbase'][:2000])
+
+
+def cmd_restore(cid):
+    assert os.path.exists(pristine(cid)), 'make first'
+    shutil.copyfile(pristine(cid), user_file(cid))
+    print('restored %s' % user_file(cid))
+
+
+def cmd_run(cid, bouts, minutes, mode='run', dry=False):
+    """One session of the lab character: what main() does at the start of a session of 顾星尘 (overrides,
+    the state, the robot check, the login), then gear_up and the armor; mode 'visit': the real
+    tx_duel.visit() from its model line to its STOP file; mode 'run': the bouts of visit() in a loop
+    that goes on after a win - the figures of the model, bout after bout."""
+    acc = accounts()[cid]
+    txlib, tx_boot, T, X, D = bind(cid, acc['password'], acc['name'])
+    sys.stdout.reconfigure(encoding='utf-8', errors='replace')
+    assert os.path.exists(pristine(cid)), 'make first'
+    # one connection to a character: a session that is still on keeps its pid here
+    lock = lock_file(cid)
+    if os.path.exists(lock):                      # one connection to a character: the session that is on keeps its pid here
+        old = io.open(lock).read().strip()
+        assert not (old.isdigit() and os.path.exists('/proc/%s' % old)), \
+            'a session of %s is still running (pid %s)' % (cid, old)
+    with io.open(lock, 'w') as fh:
+        fh.write(str(os.getpid()))
+    # every session begins with the figures of `make`, whatever the last one made of them (a death: exp -10 %,
+    # a level off every skill) or however it ended (killed: a link-dead body saves over the file when it goes)
+    if io.open(user_file(cid), encoding='utf-8').read() != io.open(pristine(cid), encoding='utf-8').read():
+        shutil.copyfile(pristine(cid), user_file(cid))
+        print('%s lab: the save of make put back before the login' % txlib.now())
+    if os.path.exists(tx_boot.STOP_FILE):          # left there by a won visit(): this session must not stop at once
+        os.remove(tx_boot.STOP_FILE)
+    tx_boot.overrides()
+    T.load_state()
+    X.load_state()
+    T.lesson_plan = X.next_lesson                # as main() does
+    for k in ('stance', 'sword_mapped', 'parry_mapped', 'fist_mapped', 'force_map'):
+        T.S[k] = None
+    X.HALL = LAB_HOME                              # where this character goes home to and quits
+    import bot
+    bot.Player.cmd0 = X.cmd0
+    p = X.Player2()
+    p.pt, p.plan = None, None
+    os.makedirs(txlib.MYLOG, exist_ok=True)
+    p.session_log = os.path.join(txlib.MYLOG, 'session-%s.raw.log' % time.strftime('%Y%m%d-%H%M%S'))
+    p.c = X.connect(logfile=p.session_log)
+    X.EV = X.Events(p.c)
+    out = ['记录：比武实验室——用完即弃的角色 %s，和顾星尘同一套比武代码' % acc['name'], '记录时间：%s' % txlib.now(), '']
+    counts = collections.Counter()
+    n = died = 0
+    after_done = False                             # after_death() has run for the death of this session
+    code = 0
+    c = X.cfg()
+    try:
+        p.cmd('set wimpy %d' % c['wimpy'], 2.0)
+        X.gear_up(p, c)
+        for attempt in range(4):                     # the bamboo sword is the only sword for the art (d/snow/weapon_storage.c
+            if any('剑' in l for l in X.carried(p).splitlines()):   # has one - for whoever comes first; it is not made
+                break                                # again while that one exists: only when the room itself was made anew,
+            if attempt:                              # twenty minutes after its last visitor (feature/clean_up.c)
+                X.log('lab: no bamboo sword in 兵器储藏室 - it is made anew twenty minutes after the room\'s last '
+                      'visitor: waiting 21 minutes')
+                t_wait, t_hp = time.time() + 21 * 60, 0.0
+                while time.time() < t_wait and not X.stopped():
+                    time.sleep(min(30.0, max(1.0, t_wait - time.time())))
+                    if time.time() >= t_hp:           # IDLE_TIMEOUT is 20 minutes (include/user.h): a reading now and then
+                        txlib.hp(p)
+                        t_hp = time.time() + 5 * 60
+            if X.stopped() or fetch_sword(X, p):
+                break
+        X.read_force_map(p)
+        st = T.sync(p)
+        sk = X.skills(p)
+        X.read_score(p)
+        if X.R['armor'] < X.PREY_ARMOR:
+            r = X.armor_trip(p, sk, st, c, out, time.time() + 1800)
+            have = X.carried(p)
+            X.R['armor'] = 1 + sum(pts for name, pts in X.WORN if any(
+                name in l and l.strip().startswith('□') for l in have.splitlines()))
+            X.log('lab: armor trip %r; armor %d' % (r, X.R['armor']))
+            st = T.sync(p)
+            sk = X.skills(p)
+        st = T.sync(p)
+        X.log('lab: at the start ' + X.duel_model_line(sk, st, c))
+        if mode == 'visit':
+            try:                                   # the real thing: model line, wimpy, walk, bouts, STOP file, after_death
+                r = D.visit(p, sk, st, c, out, dry=dry)
+                after_done = r == 'died'           # visit() ran after_death() for that death itself
+            except X.Dead:                         # raised through visit(): the ghost must not be left unattended
+                r, after_done = 'died', False
+            died = 1 if str(r).startswith('died') else 0
+            counts['killed'] += died
+            X.log('lab: visit -> %r' % (r,))
+        else:
+            p.cmd('set wimpy 0', 2.0)
+            X.DIED_IN[0] = (DUEL_HALL, X.carried(p))
+            try:
+                if p.room() != DUEL_HALL:
+                    T.bare_stance(p)
+                    if not X.go_to(p, DUEL_HALL):
+                        X.log('lab: cannot reach %s (in %s)' % (DUEL_HALL, p.room()))
+                        raise SystemExit(2)
+                if not T.sword_stance(p, sk, force=True):
+                    X.log('lab: the sword art cannot be readied in the hall')
+                    raise SystemExit(2)
+                t = X.ask(p, 'look', 0.3, 2.0)
+                if D.HIM not in t:
+                    X.log('lab: %s is not in the hall' % D.HIM)
+                    raise SystemExit(2)
+                t_end = time.time() + minutes * 60
+                wounds = open(os.path.join(txlib.MYLOG, 'bouts.tsv'), 'a', encoding='utf-8')   # every bout: a line
+                while n < bouts and time.time() < t_end and not X.stopped():
+                    t_w = time.time()
+                    st = D.wait_whole(p, sk, t_end, c)
+                    if st is None:
+                        X.log('lab: not whole any more within the time')
+                        break
+                    hall = hall_take(t_end, X.stopped)    # one bout at a time, and none while his power-up lasts
+                    if hall is None:
+                        X.log('lab: the hall was not to be had within the time')
+                        break
+                    lines = []
+                    t0 = time.time()
+                    try:
+                        outcome = D.bout(p, lines)
+                    except X.Dead:
+                        outcome = 'killed'
+                    powered = D.powered_up(lines)         # he stays powered for POWERED_FOR heartbeats after his line
+                    hall_release(hall, D.POWERED_FOR if powered else 0)
+                    n += 1
+                    if outcome == 'killed':
+                        died += 1
+                        time.sleep(3)
+                        lines += X.EV.drain(0.5, 3.0)
+                    D.keep(out, n, outcome, st, lines)
+                    mine, mine_w, his, pow = D.counts(lines)
+                    eff_after = ''
+                    if outcome == 'killed':
+                        txlib.write_record('D-阵亡-第%02d场.txt' % died, ['第 %d 场被於兰天武击中，角色死亡。%s' % (n, txlib.now()), '',
+                                                                         '游戏输出见 duel/ 目录。'])
+                        counts['killed'] += 1
+                        X.log('lab: killed in bout %d - %s' % (n, dict(counts)))
+                    else:
+                        counts[outcome] += 1
+                        try:                               # the wound the bout left (effective kee before -> after)
+                            eff_after = txlib.hp(p)['kee'][1]
+                        except Exception as e:
+                            X.log('lab: hp after the bout unreadable (%r)' % (e,))
+                    wounds.write('%s\t%d\t%s\tpowered %d\texp %d\teff %d -> %s\tmy strikes %d (%d)\this %d\t'
+                                 'power-ups %d\t%.1f s\twaited %.1f s\n' % (
+                                     txlib.now(), n, outcome, 1 if powered else 0, st['exp'][0], st['kee'][1], eff_after,
+                                     mine, mine_w, his, pow, time.time() - t0, t0 - t_w))
+                    wounds.flush()
+                    X.log('lab: bout %d %s%s: %.1f s in the bout, %.1f s waiting before it; effective kee %d -> %s - %s' % (
+                        n, outcome, ' (in his power-up)' if powered else '', time.time() - t0, t0 - t_w, st['kee'][1],
+                        eff_after, dict(counts)))
+                    if outcome == 'killed':
+                        break
+                    if outcome == 'window' or powered:
+                        D.pause(p, sk, D.POWERED_FOR, c)   # his power-up: no bout in it, not for the others either
+                    elif outcome == 'refused':
+                        D.pause(p, sk, 20, c)
+                    else:
+                        time.sleep(2)
+                wounds.close()
+            finally:
+                p.cmd('set wimpy %d' % c['wimpy'], 2.0)
+        code = 3 if died else 0
+    except SystemExit as e:
+        code = e.code if isinstance(e.code, int) else 2
+    except Exception:
+        import traceback
+        X.log('LAB CRASH: ' + traceback.format_exc().replace('\n', ' | '))
+        code = 2
+    finally:
+        X.log('lab: %d bouts, %s' % (n, dict(counts)))
+        X.event('lab', '%d bouts: %s' % (n, dict(counts)))
+        if died and not after_done:
+            X.log('lab: after_death() now - what it logs says 顾星尘, the text being fixed in tx_run.py; it is %s'
+                  % acc['name'])
+            try:
+                X.after_death(p, out)              # the real thing: wait for the ghost, salvage, home
+            except Exception:
+                import traceback
+                X.log('LAB after death: ' + traceback.format_exc().replace('\n', ' | '))
+                code = 2
+        try:                                       # what the bouts made of the figures (combatd.c (7): exp by ones)
+            X.log('lab: at the end ' + X.duel_model_line(X.skills(p), txlib.hp(p), c))
+        except Exception as e:
+            X.log('lab: the figures at the end are unreadable (%r)' % (e,))
+        try:
+            X.end_session(p, out)
+        except Exception:
+            import traceback
+            X.log('LAB end_session: ' + traceback.format_exc().replace('\n', ' | '))
+            try:
+                p.c.close()
+            except Exception:
+                pass
+        txlib.write_record('R-实验室.txt', out)
+        os.remove(lock)                             # the session is over: the next may begin
+    return code
+
+
+def bout_rows():
+    """Every bout of every lab character, in the order of time: dict(time, cid, n, outcome, mine, mine_w, his, pow,
+    exp, kee, eff, eff_pct, recovers, powered)."""
+    rows = []
+    for path in sorted(glob.glob(os.path.join(EV, '*', 'duel', 'bout_*.txt'))):
+        text = io.open(path, encoding='utf-8').read()
+        head, _, body = text.partition('\n')
+        m = re.search(r'第 (\d+) 场 (\d{4}-\d\d-\d\d \d\d:\d\d:\d\d)：结果 (\w+)；我方出招 (\d+)（他运功后 (\d+)），他出招 (\d+)，'
+                      r'他运功 (\d+) 次；此前经验 (\d+)，气 (\d+)/(\d+)（有效 (\d+)%）', head)
+        if not m:
+            continue
+        g = m.groups()
+        rows.append(dict(time=time.mktime(time.strptime(g[1], '%Y-%m-%d %H:%M:%S')), t=g[1][5:], cid=path.split(os.sep)[-3],
+                         n=int(g[0]), outcome=g[2], mine=int(g[3]), mine_w=int(g[4]), his=int(g[5]), pow=int(g[6]),
+                         exp=int(g[7]), kee=int(g[8]), eff=int(g[9]), eff_pct=int(g[10]),
+                         recovers=body.count('深深吸了几口气'), powered='运起天邪神功' in body))   # his recover, his power-up
+    return sorted(rows, key=lambda r: r['time'])
+
+
+def his_force_rows(rows):
+    """His inner strength at the start of every bout, estimated: 4000 when he is made (champion.c), less 100 a
+    power-up, 30 a blow of ours that lands, 20 a recover of his, and never below his maximum of 2200 (heal_up).
+    He is made anew with 4000 whenever the hall was twenty minutes without a player (feature/clean_up.c)."""
+    force, last = 4000.0, None
+    for r in rows:
+        if last is not None and r['time'] - last > 25 * 60:
+            force = 4000.0
+        r['his_force'] = force
+        force = max(2200.0, force - 100 * r['pow'] - (30 if r['outcome'] == 'win' else 0) - 20 * r['recovers'])
+        last = r['time']
+    return rows
+
+
+def cmd_stats(cid):
+    ids = sorted(accounts()) if cid == 'all' else [cid]
+    txlib, X, D, mine = paths(ids[0])
+    rows = his_force_rows(bout_rows())
+    if cid != 'all':
+        rows = [r for r in rows if r['cid'] == cid]
+    print('%s: %d bouts, %s .. %s' % (cid, len(rows), rows[0]['t'] if rows else '-', rows[-1]['t'] if rows else '-'))
+    for lo, hi, name in ((0, 10 ** 9, 'all'), (3500, 10 ** 9, 'his inner strength 3500 .. 4000 (as he is made)'),
+                         (2200, 3500, 'his inner strength 2200 .. 3500 (spent by the bouts before)')):
+        part = [r for r in rows if lo <= r['his_force'] < hi]
+        if not part:
+            continue
+        n = len(part)
+        c = collections.Counter(r['outcome'] for r in part)
+        w, d, lost = c['win'], c['killed'], c['hit']
+        v = D.verdict(sum(r['exp'] for r in part) / n, 56, 129, 84, dodge=52, bel=749,
+                      eff_kee=round(sum(r['eff'] for r in part) / n), armor=46, force=350,
+                      his_force=round(sum(r['his_force'] for r in part) / n / 100.0) * 100)
+        print('  %s: %d bouts' % (name, n))
+        print('    win %4d (%.3f)   lost alive %4d (%.3f)   dead %3d (%.3f)   window %3d (%.3f)   none %d   refused %d' % (
+            w, w / n, lost, lost / n, d, d / n, c['window'], c['window'] / n, c['none'], c['refused']))
+        print('    decided: won %d of %d = %.3f   (the model of the same figures: win %.3f, lost alive %.3f, dead %.3f, '
+              'window %.3f, won of the decided %.3f)' % (w, w + d, w / float(w + d) if w + d else 0, v['win'],
+                                                         1 - v['win'] - v['dead'] - v['window'], v['dead'], v['window'],
+                                                         v['first']))
+        pw = [r for r in part if r['powered']]
+        print('    his power-up in the bout: %d of %d (%.3f); a bout: %.2f strikes of ours, %.2f of his, %.2f power-ups' % (
+            len(pw), n, len(pw) / n, sum(r['mine'] for r in part) / n, sum(r['his'] for r in part) / n,
+            sum(r['pow'] for r in part) / n))
+    # the wounds: what a blow of his that we survived took off the effective kee
+    wounds = []
+    for i in ids:
+        try:
+            for line in io.open(os.path.join(lab_dir(i), 'bouts.tsv'), encoding='utf-8'):
+                f = line.rstrip('\n').split('\t')
+                m = re.search(r'eff (\d+) -> (\S+)', f[5])
+                if m and f[2] == 'hit' and m.group(2).isdigit():
+                    wounds.append((int(m.group(1)), int(m.group(1)) - int(m.group(2)), f[0]))
+        except OSError:
+            pass
+    if wounds or any(r['outcome'] == 'killed' for r in rows):
+        wounds.sort(key=lambda x: x[1])
+        print('  wounds of the %d lost bouts survived (effective kee before the bout, lost): %s' % (
+            len(wounds), ', '.join('%d:%d' % (e, w) for e, w, _ in wounds)))
+        full = [w for e, w, _ in wounds if e >= 0.95 * 307]
+        print('  at an effective kee of 95 % or more: %d wounds; the median %d, the largest %d; above 307 (what kills a '
+              'whole body of 350 inner strength): %d' % (len(full), sorted(w for w in full)[len(full) // 2] if full else 0,
+                                                        max(full) if full else 0, sum(w > 307 for w in full)))
+    print('  per character: %s' % ', '.join('%s %d' % (i, sum(r['cid'] == i for r in rows)) for i in ids))
+
+
+def main(argv):
+    sys.stdout.reconfigure(encoding='utf-8', errors='replace')
+    if not argv:
+        print(__doc__)
+        return 0
+    cmd, cid = argv[0], (argv[1] if len(argv) > 1 else '')
+    assert cid != 'xingchen', 'never the character that is being trained'
+    if cmd == 'stats' and cid == 'all':             # pooled: not the name of a character
+        return cmd_stats('all') or 0
+    if cmd == 'check':
+        txlib, X, D, mine = paths(cid)
+        for x in mine:
+            assert 'xingchen' not in x, x
+            print(x)
+    elif cmd == 'new':
+        cmd_new(cid, argv[2], argv[3] if len(argv) > 3 else '<PASSWORD-lab-password>')
+    elif cmd == 'make':
+        cmd_make(cid, argv[2], '--dry' in argv)
+    elif cmd == 'show':
+        cmd_show(cid)
+    elif cmd == 'restore':
+        cmd_restore(cid)
+    elif cmd == 'run':
+        return cmd_run(cid, int(argv[2]), float(argv[3]))
+    elif cmd == 'visit':
+        return cmd_run(cid, 0, float(argv[2]), mode='visit', dry='--dry' in argv)
+    elif cmd == 'stats':
+        cmd_stats(cid)                              # `stats all`: every lab character pooled
+    else:
+        print(__doc__)
+        return 1
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv[1:]))

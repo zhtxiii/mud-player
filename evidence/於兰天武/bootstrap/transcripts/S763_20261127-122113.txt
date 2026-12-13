@@ -1,0 +1,45 @@
+里程碑 S763：第一阶段暂停：经验 763
+记录时间（本机时钟）：2026-11-27 12:21:13
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：顾星尘（id: xingchen）
+
+> uptime
+东方故事Ⅱ已经执行了十二分十五秒
+
+> 
+> hp
+▼ 【 平  民 】振远镖局第二代弟子 顾星尘(Xingchen)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：   7/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 14
+ 饮水：   0/  400      经验： 763
+> 
+> skills
+你目前所学过的技能：
+
+  parry (parry)                - 粗通皮毛 14/1
+□spring-blade (spring-blade)  - 粗通皮毛 12/134
+
+> 
+> i
+你身上带著下列这些东西(负重 3%)：
+  匕首(Dagger)
+□匕首(Dagger)
+  四文钱(Coin)
+□布衣(Cloth)
+> 
+> enable
+以下是你目前使用中的特殊技能。
+  招架 (parry)        ： spring-blade          有效等级： 19
+> 
+> save
+当你下次连线进来时，会从这里开始。
+档案储存完毕。
+> 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\x\xingchen.o
+副本：C:\Users\project\mud\evidence\於兰天武\bootstrap\save-snapshots\S763_20261127-122113_xingchen.o
+SHA-256：4a0b074e6a30d22f0ba7d80c784b60ea5fb90435b315e7bdaf84250f3a8d32de
+关键字段：{'combat_exp': 763, 'potential': 129, 'learned_points': 115, 'max_kee': 100, 'eff_kee': 100, 'kee': 7, 'sen': 100, 'gin': 100, 'water': 0, 'score': 0, 'mud_age': 9301, 'age': 14, 'family': '(["enter_time":1795742948,"privs":0,"title":"弟子","master_id":"master guardman","family_name":"振远镖局","master_name":"陈剑秋","generation":2,])'}

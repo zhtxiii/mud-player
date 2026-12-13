@@ -1,0 +1,11 @@
+E=109681 sword=54 F=46 parry=55 dodge=52 bel=749 eff_kee=218 armor=46 force=62 his_force=3000: win 0.088  lost-alive 0.327  dead 0.363  surrendered 0.221 | won of the decided 0.196
+E=200000 sword=54 F=123 parry=55 dodge=52 bel=749 eff_kee=285 armor=46 force=200 his_force=3000: win 0.555  lost-alive 0.310  dead 0.060  surrendered 0.074 | won of the decided 0.902
+E=200000 sword=54 F=123 parry=80 dodge=52 bel=749 eff_kee=285 armor=46 force=200 his_force=3000: win 0.587  lost-alive 0.282  dead 0.054  surrendered 0.077 | won of the decided 0.916
+E=133000 sword=54 F=110 parry=55 dodge=52 bel=749 eff_kee=285 armor=46 force=200 his_force=3000: win 0.450  lost-alive 0.376  dead 0.071  surrendered 0.103 | won of the decided 0.863
+E=133000 sword=54 F=110 parry=80 dodge=52 bel=749 eff_kee=285 armor=46 force=200 his_force=3000: win 0.477  lost-alive 0.347  dead 0.066  surrendered 0.110 | won of the decided 0.879
+E=133000 sword=54 F=110 parry=55 dodge=52 bel=749 eff_kee=295 armor=46 force=220 his_force=3000: win 0.450  lost-alive 0.385  dead 0.062  surrendered 0.103 | won of the decided 0.879
+E=138000 sword=54 F=120 parry=55 dodge=52 bel=749 eff_kee=289 armor=46 force=218 his_force=3000: win 0.511  lost-alive 0.345  dead 0.062  surrendered 0.083 | won of the decided 0.892
+E=133000 sword=54 F=116 parry=55 dodge=52 bel=749 eff_kee=285 armor=46 force=200 his_force=3000: win 0.484  lost-alive 0.356  dead 0.068  surrendered 0.091 | won of the decided 0.877
+E=133000 sword=54 F=110 parry=55 dodge=52 bel=749 eff_kee=265 armor=46 force=120 his_force=3000: win 0.449  lost-alive 0.339  dead 0.110  surrendered 0.102 | won of the decided 0.803
+E=133000 sword=54 F=110 parry=55 dodge=52 bel=749 eff_kee=285 armor=46 force=200 his_force=4000: win 0.445  lost-alive 0.292  dead 0.158  surrendered 0.106 | won of the decided 0.738
+E=200000 sword=54 F=123 parry=55 dodge=52 bel=749 eff_kee=285 armor=46 force=200 his_force=4000: win 0.558  lost-alive 0.236  dead 0.133  surrendered 0.073 | won of the decided 0.808

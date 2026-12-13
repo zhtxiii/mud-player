@@ -1,0 +1,21 @@
+10. lesson paused: result 'none', fights 0, event ['-: 0 legs, +0 exp, +0 pot, 0 lessons, 0 exercises (0 levels), inner strength 62 -> 62 in 0.0 min (none)']
+    OK
+13. the plan, sword 53 / 封山剑法 54 with lesson_sword True then False; 54 with the base sword; 40 with the art; 102 and 103 (the cap by cap_raw: 103): (('sword', 54), ('fonxansword', 55), ('fonxansword', 55), ('fonxansword', 103), ('fonxansword', 103), None)
+    OK
+14. routine, key on, at the cap: result 'spar-stub' in 0.0 game-min; fights 0, landed 0, learns 0, exercises 0 (levels 0), regens 0, capped 0; pot 70 gin 150 kee 230 pool 40/62; room bag
+    OK
+15. routine, key on, a level below the cap: result 'spar-stub' in 3.4 game-min; fights 35, landed 28, learns 12, exercises 3 (levels 0), regens 0, capped 0; pot 86 gin 81 kee 112 pool 98/62; room hall
+    an hour of the game: 488 landed, 209 lessons (potential spent), 52 exercises; at the hall (pot, gin %): [(98, 100)]
+    event: shuttle bag: 1 legs, +28 exp, +16 pot, 12 lessons, 3 exercises (0 levels), inner strength 62 -> 62 in 1.1 min (none)
+    after what (the bag's own lines left out): lesson shuttle
+    FAIL
+16. the cap reached in the round: result 'none' in 3.4 game-min; fights 35, landed 28, learns 12, exercises 3 (levels 0), regens 0, capped 0; pot 86 gin 81 kee 112 pool 98/62; room hall
+    an hour of the game: 488 landed, 209 lessons (potential spent), 52 exercises; at the hall (pot, gin %): [(98, 100)]
+    event: shuttle bag: 1 legs, +28 exp, +16 pot, 12 lessons, 3 exercises (0 levels), inner strength 62 -> 62 in 1.1 min (none)
+    after what (the bag's own lines left out): lesson shuttle
+    OK
+17. a teacher that answers nothing: result 'time' in 10.3 game-min; fights 35, landed 28, learns 0, exercises 9 (levels 1), regens 0, capped 0; pot 98 gin 220 kee 112 pool 80/63; room hall
+    event: shuttle bag: 13 legs, +28 exp, +28 pot, 0 lessons, 9 exercises (1 levels), inner strength 62 -> 63 in 3.4 min (time)
+    after what (the bag's own lines left out): lesson lesson lesson lesson lesson lesson lesson lesson lesson lesson lesson lesson lesson shuttle
+    FAIL
+SOMETHING FAILED (6 checks run)

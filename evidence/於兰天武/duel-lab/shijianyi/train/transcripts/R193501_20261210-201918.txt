@@ -1,0 +1,60 @@
+里程碑 R193501：训练暂停（在城隍庙）：经验 193501
+记录时间（本机时钟）：2026-12-10 20:19:18
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：试剑乙（id: shijianyi）
+
+> uptime
+东方故事Ⅱ已经执行了四天五小时十六分十九秒
+
+> 
+> hp
+▼ 【 剑  士 】封山剑派第十四代弟子 试剑乙(Shijianyi)
+ 精：   3/ 220 (100%)  灵力：   0/   0 (+0)
+ 气：   3/ 307 (100%)  内力： 350/ 350 (+0)
+ 神：   3/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  340      潜能： 150
+ 饮水：  76/  340      经验： 193501
+> 
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 出类拔萃 51/0
+  fonxanforce (fonxanforce)    - 马马虎虎 39/0
+  fonxansword (fonxansword)    - 深不可测 128/0
+  force (force)                - 半生不熟 24/0
+  liuh-ken (liuh-ken)          - 初学乍练 8/0
+  parry (parry)                - 登峰造极 83/0
+  spring-blade (spring-blade)  - 粗通皮毛 12/0
+  sword (sword)                - 出类拔萃 55/0
+  unarmed (unarmed)            - 半生不熟 28/0
+
+> 
+> i
+目前你身上没有任何东西。
+> 
+> enable
+你现在没有使用任何特殊技能。
+> 
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 出类拔萃 51/0
+  fonxanforce (fonxanforce)    - 马马虎虎 39/0
+  fonxansword (fonxansword)    - 深不可测 128/0
+  force (force)                - 半生不熟 24/0
+  liuh-ken (liuh-ken)          - 初学乍练 8/0
+  parry (parry)                - 登峰造极 83/0
+  spring-blade (spring-blade)  - 粗通皮毛 12/0
+  sword (sword)                - 出类拔萃 55/0
+  unarmed (unarmed)            - 半生不熟 28/0
+
+> 
+> save
+档案储存完毕。
+> 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：/home/user/project/mud_player/mud-migration-20261130/MUD-ES2/mudlib/data/user/s/shijianyi.o
+副本：/home/user/project/mud_player/mud-migration-20261130/evidence/於兰天武/duel-lab/shijianyi/train/save-snapshots/R193501_20261210-201918_shijianyi.o
+SHA-256：472441ae112c78a0342017bb891f7a3d3f6b16e06c80e9e7573cc5762e740e0c
+关键字段：{'combat_exp': 193501, 'potential': 150, 'learned_points': 0, 'bellicosity': 0, 'betrayer': 1, 'max_force': 350, 'force': 350, 'max_kee': 307, 'eff_kee': 307, 'kee': 43, 'sen': 8, 'gin': 8, 'water': 75, 'MKS': 751, 'score': 10, 'mud_age': 604472, 'age': 20, 'family': '(["enter_time":1795754550,"title":"弟子","privs":0,"master_id":"master swordsman","family_name":"封山剑派","master_name":"柳淳风","generation":14,])'}

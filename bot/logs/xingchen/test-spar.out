@@ -1,0 +1,8 @@
+14:38:03 --- session start (test spar, 8 min): exp by save 2861
+14:38:09 gear: ['你身上带著下列这些东西(负重 4%)：', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  三十三文钱(Coin)']
+14:38:24 start: exp 2861 pot 48 kee 140/141 gin 125/126 sword 29 F 23 parry 15 | powers (19661, 2861, 11861)
+14:40:36 spar: not in 棺材铺 any more (西市场) - back
+14:42:59 spar: no end of the bout for 150 s - surrender
+14:46:24 spar: 伙计: 29 bouts, 27 lost, 0 refused, +61 exp in 8 min (467/h)
+14:46:37 snapshot R2926 训练暂停（在淳风武馆大厅）：经验 2926 exp=2926
+14:46:38 saved and quit (淳风武馆大厅)

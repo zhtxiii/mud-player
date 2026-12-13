@@ -1,0 +1,8 @@
+RUN ENDED
+12:48:10 >> base  (exp 948 pot 7 kee 100 force 0/0 sword 0 F 0 parry 14 unarmed 0 base_force 0 | lesson ('fonxanforce', 1) | farm 玄真 0.03)
+12:52:20 base block: 181 exercises, 7 lessons; {'gin': (100, 100, 100), 'kee': (100, 100, 100), 'sen': (100, 100, 100), 'force': (0, 0, 0), 'water': (85, 400), 'pot': (0,), 'exp': (948,)}
+12:52:22 scheduler finished: {'gin': (100, 100, 100), 'kee': (100, 100, 100), 'sen': (100, 100, 100), 'force': (0, 0, 0), 'water': (85, 400), 'pot': (0,), 'exp': (948,)}
+12:52:28 snapshot F948 封山剑派阶段暂停：经验 948 exp=948
+12:52:43 snapshot S948 第一阶段暂停：经验 948 exp=948
+exit=0
+

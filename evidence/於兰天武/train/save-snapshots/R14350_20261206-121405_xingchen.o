@@ -1,0 +1,6 @@
+#/obj/user.c
+dbase (["quest":(["exp_bonus":30,"quest":"跛僧人","pot_bonus":20,"quest_type":"杀","score":10,"time":300,]),"sen":100,"title":"封山剑派第十四代弟子","water":74,"channels":({"chat",}),"per":25,"birthday":1795742914,"default_actions":,"class":"swordsman","race":"人类","env":(["wimpy":25,]),"kee":155,"startroom":"/d/snow/schoolhall","gender":"男性","con":17,"betrayer":1,"max_gin":140,"cor":18,"potential":3240,"spi":13,"max_kee":155,"name":"顾星尘","mud_age":251268,"int":24,"eff_gin":140,"id":"xingchen","MKS":725,"actions":,"combat_exp":14350,"cps":22,"score":0,"food":9,"tfinished":0,"learned_points":3154,"kar":10,"force":61,"bellicosity":723,"eff_sen":100,"max_force":61,"quest_factor":10,"age":16,"disable_type":" <昏迷不醒>","eff_kee":155,"str":24,"task_time":1796478422,"family":(["enter_time":1795754550,"privs":0,"title":"弟子","master_id":"master swordsman","family_name":"封山剑派","master_name":"柳淳风","generation":14,]),"max_sen":100,"gin":140,])
+skills (["fonxanforce":20,"force":21,"liuh-ken":9,"unarmed":21,"dodge":23,"spring-blade":13,"sword":43,"fonxansword":36,"parry":26,])
+learned (["fonxanforce":0,"force":98,"liuh-ken":0,"unarmed":419,"dodge":129,"sword":1084,"fonxansword":81,"parry":468,])
+skill_map (["force":"fonxanforce","unarmed":"liuh-ken","sword":"fonxansword","parry":"fonxansword",])
+autoload ({"/obj/money/silver:85","/obj/money/gold:1","/obj/money/coin:43",})

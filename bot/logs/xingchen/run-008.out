@@ -1,0 +1,16 @@
+12:45:36 >> spar  (exp 915 pot 6 kee 100 force 0/0 sword 0 F 0 parry 14 unarmed 0 base_force 0 | lesson ('fonxanforce', 1) | farm 玄真 0.03)
+12:45:45 starting: 福林酒楼2(servant x3) exp=915 lp=0 sb=0: rate~0.193/hb pot~0.006 sword k=2 def=0.82 dmg=15.0 thr=0.55 skills={}
+12:45:46 plan 福林酒楼2(servant x3) exp=915 lp=20 sb=13: rate~0.336/hb pot~0.002 sword k=3 def=0.97 dmg=15.0 thr=0.55  [福林酒楼2:0.342 内书房2:0.130 后厅:0.050 内书房2:0.038 棺材铺:0.050 天井2:0.131 后院书房:0.095] skills={'parry': (14, 71), 'spring-blade': (13, 106)} pot=6 gin=100
+12:45:57 plan 福林酒楼2(servant x3) exp=916 lp=20 sb=13: rate~0.336/hb pot~0.002 sword k=3 def=0.97 dmg=15.0 thr=0.55  [福林酒楼2:0.342 内书房2:0.130 后厅:0.050 内书房2:0.038 棺材铺:0.050 天井2:0.131 后院书房:0.095] skills={'parry': (14, 72), 'spring-blade': (13, 106), 'dodge': (0, 1)} pot=6 gin=100
+12:46:09 plan 福林酒楼2(servant x3) exp=920 lp=20 sb=13: rate~0.336/hb pot~0.002 sword k=3 def=0.97 dmg=15.0 thr=0.55  [福林酒楼2:0.342 内书房2:0.130 后厅:0.050 内书房2:0.038 棺材铺:0.050 天井2:0.131 后院书房:0.096] skills={'parry': (14, 75), 'spring-blade': (13, 106), 'dodge': (0, 1)} pot=6 gin=100
+12:46:19 plan 福林酒楼2(servant x3) exp=923 lp=20 sb=13: rate~0.336/hb pot~0.002 sword k=3 def=0.97 dmg=15.0 thr=0.55  [福林酒楼2:0.342 内书房2:0.130 后厅:0.050 内书房2:0.038 棺材铺:0.050 天井2:0.131 后院书房:0.096] skills={'parry': (14, 77), 'spring-blade': (13, 106), 'dodge': (0, 1)} pot=6 gin=100
+12:46:30 plan 福林酒楼2(servant x3) exp=925 lp=20 sb=13: rate~0.336/hb pot~0.002 sword k=3 def=0.97 dmg=15.0 thr=0.55  [福林酒楼2:0.342 内书房2:0.130 后厅:0.050 内书房2:0.038 棺材铺:0.050 天井2:0.131 后院书房:0.096] skills={'parry': (14, 77), 'spring-blade': (13, 106), 'dodge': (1, 0)} pot=6 gin=100
+12:46:41 plan 福林酒楼2(servant x3) exp=927 lp=20 sb=13: rate~0.336/hb pot~0.002 sword k=3 def=0.97 dmg=15.0 thr=0.55  [福林酒楼2:0.342 内书房2:0.130 后厅:0.050 内书房2:0.038 棺材铺:0.050 天井2:0.131 后院书房:0.096] skills={'parry': (14, 79), 'spring-blade': (13, 106), 'dodge': (0, 1)} pot=6 gin=100
+12:46:52 plan 福林酒楼2(servant x3) exp=932 lp=20 sb=13: rate~0.336/hb pot~0.002 sword k=3 def=0.97 dmg=15.0 thr=0.54  [福林酒楼2:0.342 内书房2:0.130 后厅:0.050 内书房2:0.038 棺材铺:0.050 天井2:0.131 后院书房:0.096] skills={'parry': (14, 81), 'spring-blade': (13, 106), 'dodge': (0, 1)} pot=7 gin=100
+12:47:04 plan 福林酒楼2(servant x3) exp=940 lp=20 sb=13: rate~0.336/hb pot~0.002 sword k=3 def=0.97 dmg=15.0 thr=0.54  [福林酒楼2:0.342 内书房2:0.130 后厅:0.050 内书房2:0.038 棺材铺:0.050 天井2:0.131 后院书房:0.096] skills={'parry': (14, 86), 'spring-blade': (13, 106), 'dodge': (1, 2)} pot=7 gin=100
+12:47:14 plan 福林酒楼2(servant x3) exp=944 lp=20 sb=13: rate~0.336/hb pot~0.002 sword k=3 def=0.97 dmg=15.0 thr=0.54  [福林酒楼2:0.342 内书房2:0.130 后厅:0.050 内书房2:0.038 棺材铺:0.050 天井2:0.131 后院书房:0.096] skills={'parry': (14, 86), 'spring-blade': (13, 106), 'dodge': (1, 1)} pot=7 gin=100
+12:47:23 loop finished (paused): {'gin': 100, 'kee': 92, 'eff_kee': 100, 'sen': 100, 'water': 81, 'pot': 7, 'exp': 946}
+12:47:25 scheduler finished: {'gin': (100, 100, 100), 'kee': (92, 100, 100), 'sen': (100, 100, 100), 'force': (0, 0, 0), 'water': (81, 400), 'pot': (7,), 'exp': (947,)}
+12:47:33 snapshot F946 封山剑派阶段暂停：经验 946 exp=947
+12:47:47 snapshot S948 第一阶段暂停：经验 948 exp=948
+exit=0

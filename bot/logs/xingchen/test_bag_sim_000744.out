@@ -1,0 +1,30 @@
+bag: result 'time', fights asked 100, drains 198, practices 0
+    event: bag 芙云: 100 bouts, 99 landed (59400/h), 0 refused, 0 practices, +99 exp +99 pot in 0.1 min (time)
+    OK
+absent: result 'lost', fights asked 1, drains 1, practices 0
+    event: bag 芙云: 0 bouts, 0 landed (0/h), 0 refused, 0 practices, +0 exp +0 pot in 0.0 min (lost)
+    log: bag: 芙云 not in 客房6 (你想攻击谁？)
+    OK
+strikes: result 'lost', fights asked 1, drains 2, practices 0
+    event: bag 芙云: 1 bouts, 0 landed (0/h), 0 refused, 0 practices, +0 exp +0 pot in 0.0 min (lost)
+    log: bag: 芙云 landed a blow - it is no bag, left alone (客房6)
+    OK
+tired (below 90 % first): result 'time', fights asked 6, drains 199, practices 0
+    event: bag 芙云: 4 bouts, 3 landed (900/h), 2 refused, 0 practices, +3 exp +3 pot in 0.2 min (time)
+    OK
+pot at the cap: result 'pot', fights asked 0, drains 1, practices 0
+    event: bag 芙云: 0 bouts, 0 landed (0/h), 0 refused, 0 practices, +0 exp +38 pot in 0.0 min (pot)
+    OK
+practice: result 'time', fights asked 0, drains 15, practices 15
+    event: bag 芙云: 0 bouts, 0 landed (0/h), 0 refused, 15 practices, +0 exp +0 pot in 0.0 min (time)
+    OK
+exp  11600: 芙云 8, 昭蓉 1 -> None
+exp  44000: 芙云 57, 昭蓉 7 -> 芙云
+exp  72000: 芙云 108, 昭蓉 17 -> 芙云
+exp 100000: 芙云 158, 昭蓉 28 -> 芙云
+exp 130000: 芙云 206, 昭蓉 42 -> 芙云
+exp 160000: 芙云 0, 昭蓉 58 -> 昭蓉
+exp 200000: 芙云 0, 昭蓉 79 -> 昭蓉
+exp 250000: 芙云 0, 昭蓉 105 -> 昭蓉
+at 72k the best bag is 芙云
+ALL OK

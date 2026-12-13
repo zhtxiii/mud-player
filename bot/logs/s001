@@ -1,0 +1,85 @@
+
+
+               新 东 方 故 事 Ⅱ
+                     之
+                 天 朝 帝 国
+
+ [1;33mＴ H E   Ｃ E L E S T I A N   Ｅ M P I R E[2;37;0m
+
+新东方故事Ⅱ 是所有中文 MUD 的鼻祖，感谢 Annihilator（张民欣）的卓越贡献。
+
+[37;40m[0m东方故事Ⅱ已经执行了十七分二十秒
+
+目前共有 0 位巫师、0 位玩家在线上，以及 1 位使用者尝试连线中。
+
+您的英文名字：请输入密码：
+重新连线完毕。
+> 东方故事Ⅱ已经执行了十七分二十一秒
+
+> ▼ [1m【 平  民 】[2;37;0m普通百姓 云无心(Yunwuxin)
+ 精：[1;32m 100/ 100 [1;32m(100%)[2;37;0m  灵力：[1;32m   0/   0 (+0)
+[2;37;0m 气：[1;32m 100/ 100 [1;32m(100%)[2;37;0m  内力：[1;32m   0/   0 (+0)
+[2;37;0m 神：[1;32m 100/ 100 [1;32m(100%)[2;37;0m  法力：[1;32m   0/   0 (+0)
+[2;37;0m 食物：[31m   0/  400   [2;37;0m   潜能： [1;33m100
+[2;37;0m 饮水：[31m   0/  400   [2;37;0m   经验： [1;35m0
+[2;37;0m> 你目前并没有学会任何技能。
+> 当你下次连线进来时，会从这里开始。
+档案储存完毕。
+> 编译时段错误：/std/weapon/dagger.c:19:21: warning: Expression has no side effects, and the value is unused
+   19 |   set("actions", (: WEAPON_D, "query_action" :) );
+      |                     ^
+/include/globals.h:33:9: note: expanded from macro 'WEAPON_D'
+   33 | #define WEAPON_D  "/adm/daemons/weapond"
+      |         ^
+  note: while loading '/std/weapon/dagger' inherited by '/obj/example/dagger'
+
+你可以购买下列这些东西：
+烤鸡腿(chicken leg)：    30文钱
+匕首(dagger)：    50文钱
+牛皮酒袋(wineskin)：    20文钱
+包子(dumpling)：    15文钱
+> 编译时段错误：/cmds/std/get.c:111:1: warning: Unused local variable 'enemy'
+  111 | }
+      | ^
+
+你捡起一些钱。
+> 你捡起一些钱。
+> 编译时段错误：/cmds/usr/inventory.c:32:1: warning: Unused local variable 'i'
+   32 | }
+      | ^
+
+你身上带著下列这些东西(负重 2%)：
+  二文钱(Coin)
+[1;36m□[2;37;0m布衣(Cloth)
+> ▼ [1m【 平  民 】[2;37;0m普通百姓 云无心(Yunwuxin)
+ 精：[1;32m 100/ 100 [1;32m(100%)[2;37;0m  灵力：[1;32m   0/   0 (+0)
+[2;37;0m 气：[1;32m 100/ 100 [1;32m(100%)[2;37;0m  内力：[1;32m   0/   0 (+0)
+[2;37;0m 神：[1;32m 100/ 100 [1;32m(100%)[2;37;0m  法力：[1;32m   0/   0 (+0)
+[2;37;0m 食物：[31m   0/  400   [2;37;0m   潜能： [1;33m100
+[2;37;0m 饮水：[31m   0/  400   [2;37;0m   经验： [1;35m0
+[2;37;0m> 编译时段错误：/adm/daemons/combatd.c:463:1: warning: Unused local variable 'cost'
+  463 | }
+      | ^
+
+编译时段错误：/adm/daemons/combatd.c:500:1: warning: Unused local variable 'ob'
+  500 | }
+      | ^
+
+编译时段错误：/adm/daemons/combatd.c:754:1: warning: Unused local variable 'test'
+  754 | }
+      | ^
+
+
+▼ 店小二(Waiter)
+这位店小二正笑咪咪地忙著，还不时拿起挂在脖子上的抹布擦脸。
+他看起来约二十多岁。
+他五官端正，相貌平常。
+他[1;32m看起来气血充盈，并没有受伤。[2;37;0m
+你可以购买下列这些东西：
+烤鸡腿(chicken leg)：    30文钱
+匕首(dagger)：    50文钱
+牛皮酒袋(wineskin)：    20文钱
+包子(dumpling)：    15文钱
+> 你丢下一件布衣。
+因为这样东西并不值钱，所以人们并不会注意到它的存在。
+欢迎下次再来！

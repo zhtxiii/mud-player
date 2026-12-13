@@ -1,0 +1,14 @@
+picture	log	first line	last line	window sha256	screen
+01-birth.png	tx-setup-20261127-092833.raw.log	3	13	46a34afa9866	74 cols x 11 rows
+02-first-hp.png	tx-setup-20261127-092833.raw.log	245	251	5054e6f545d6	72 cols x 7 rows
+03-join-school.png	session-20261127-124208.raw.log	328	341	3b3cd03be531	72 cols x 14 rows
+04-robot-check.png	session-20261205-152201.raw.log	966	988	8b276a0ab560	72 cols x 23 rows
+05-quest.png	session-20261205-184850.raw.log	9776	9788	1652284c5e00	72 cols x 13 rows
+06-bodyguard.png	session-20261213-083830.raw.log	650	673	b0cabf2df2fe	72 cols x 24 rows
+07-old-man.png	session-20261213-083830.raw.log	14244	14269	2ed5bc55c856	72 cols x 26 rows
+08-shield.png	session-20261211-163614.raw.log	388	397	5eb837c16f95	100 cols x 12 rows
+09-hall.png	session-20261213-083830.raw.log	296515	296526	7b72589a5130	100 cols x 14 rows
+10-the-bout.png	session-20261213-083830.raw.log	296595	296623	25c287fecd4d	78 cols x 29 rows
+11-after-win-a.png	session-20261213-083830.raw.log	296625	296649	3eb9f39aa394	72 cols x 25 rows
+11-after-win-b.png	session-20261213-083830.raw.log	296651	296671	dce47728db9c	72 cols x 21 rows
+12-score.png	session-20261213-083830.raw.log	404	415	7fcbb289bb02	72 cols x 12 rows

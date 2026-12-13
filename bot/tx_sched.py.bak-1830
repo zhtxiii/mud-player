@@ -1,0 +1,1050 @@
+"""tx_sched.py - the long training of 顾星晨 for the bout against 於兰天武 (from 2026-11-27).
+
+No time limit: the character is trained until one three-strike window of the champion is
+enough (about 封山剑法 110, see the docstring of tx_duel.py for the arithmetic).  One
+priority list decides what to do next; after every block the state the game reports
+(`hp`, `skills`) is read again and the most urgent activity runs:
+
+  base    at a teacher's room: lessons (gin + potential), and whenever kee allows
+          `exercise` (inner-strength capacity: 50 unlocks 封山剑法, more raises the kee
+          regeneration by force/10 per tick) or `practice sword` (封山剑法 up to the base
+          skill, for kee instead of potential);
+  farm    `fight` on NPCs that hold a weapon they have no mapped skill for (the weapon
+          daemon finds no `verbs` on the attacker and returns no action, so they never
+          strike): every landed blow is +1 potential and +1 experience (COMBAT_D->do_attack)
+          as long as their dodge power is above our attack power.  Bare-handed until
+          封山剑法 is mapped, then with the free bamboo sword; several targets at once so
+          that the strikes do not wait for a new bout to be accepted;
+  spar    the proven loop of tx_boot.py: dagger in hand (a weapon without a mapped art
+          gives a void attack), parry mapped, experience for every blow of the partners
+          that is deflected, and +1 parry point for every blow parried.  The partners
+          are chosen by the old model: the waiters 伙计 x8 while they still "out-skill"
+          us (their attack power 10,000 above our dodge power = experience / 2, i.e. up
+          to 20,000 experience), later the body-guards 保镖 x5 (attack power 343,000,
+          experience 10,000 so their blows are cut down by the experience rule).
+
+Lesson plan: 基本内功 1, 封山内功 1, 基本拳脚 2, 基本内功 20, 基本剑法 1, then by cost per
+unit of value - 封山剑法 (weight 1) against 基本剑法 (weight 1.4: half an attack level and
+room for practice) against 基本招架 (weight 1.4: half a parry level) - cheapest first.
+A weapon whose art is not mapped NEVER lands a blow, so the sword is only used once
+封山剑法 exists.
+
+The gift stats: a new character has all eight stats at 30 until it has been online for
+24 hours; the next FRESH login after that re-rolls them to 10 + random(21) each
+(adm/daemons/logind.c enter_world).  So from 22 h 35 m of online time on this program
+never sends `quit`: it saves, closes the socket and leaves the body link-dead for the
+next process to re-attach (the game's reconnect path), which the supervisor starts at
+once.  Run it under run_long.sh, never on its own after that point.
+
+Usage:  python -X utf8 tx_sched.py [minutes]
+Settings that may be changed while it runs: logs/xingchen/sched_cfg.json.
+Ends with the STOP file or the time limit.
+"""
+import json
+import os
+import re
+import sys
+import time
+import traceback
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import bot
+import bot2 as b
+import bot3 as B
+import tx_boot
+import txlib
+from tx_boot import ready
+from txlib import (ANSI, CNAME, MYLOG, Player2, connect, go_to, hp, log, may_quit, mud_age, now, skills,
+                   snapshot, write_record)
+
+STOP_FILE = tx_boot.STOP_FILE
+STATE_FILE = os.path.join(MYLOG, 'sched_state.json')
+STATUS = os.path.join(MYLOG, 'status.txt')
+CFG_FILE = os.path.join(MYLOG, 'sched_cfg.json')
+FLAG_FS = os.path.join(MYLOG, 'joined_fengshan.txt')
+FLAG_TX = os.path.join(MYLOG, 'joined_tianxie.txt')
+HALL_S, STORAGE, HALL_T = '淳风武馆大厅', '兵器储藏室', '水烟阁正厅'   # 柳淳风; the sword; 萧辟尘
+FORCE_GATE = 50                                   # 封山剑法 needs this inner-strength capacity
+LOST_WORDS = ('佩服', '果然高明', '算我输了')         # what the LOSER of a bout says
+ACCEPTED = ('奉陪', '出招吧')
+REFUSALS = ('不愿意教你', '没有办法学习', '潜能已经发挥到极限', '必须找别人学', '太客气', '无法领会',
+            '内力不够', '必须配合', '必须先找一把剑', '不愿意', '只能教你这些', '能教你的都教了',
+            '杀气不够', '内力太弱')
+MARKS = os.path.join(MYLOG, 'milestones')
+DEFAULT_CFG = dict(max_force_goal=200, f_target=110, sword_target=80, parry_target=70,
+                   base=25, spar=30, farm=15, farm_min=0.03, farm_k=2,
+                   tianxie=0, bel_goal=0)
+S = dict(bel=0, farm_bouts=0, farm_hits=0, last='spar', power_at=0.0, power_until=0.0, force_map=None)
+
+
+def cfg():
+    c = dict(DEFAULT_CFG)
+    try:
+        c.update(json.load(open(CFG_FILE, encoding='utf-8')))
+    except (OSError, ValueError):
+        pass
+    return c
+
+
+# ---- targets of the farm: room title, id, name, dodge power, parry power against an ARMED
+# attacker, copies.  None of them has the base skill of the weapon it holds mapped.
+FARM = [
+    ('石英岩石阶2', 'xuan', '玄真', 1600, 1700, 1),             # broom, 灵心观
+    ('福林酒楼2', 'youngman', '贵公子', 5100, 5100, 1),          # long sword
+    ('禁闭房', 'funlin', '芳绫', 16200, 1000, 1),                # whip
+    ('碎石小径', 'girl', '彩衣少女', 73000, 1300, 2),            # whip MAPPED: weak real blows (str 18)
+    ('石板大道', 'monk', '独眼头陀', 81300, 30000, 1),           # blade
+    ('小队长营帐', 'leader', '小队长', 89000, 89000, 2),         # swords
+    ('军营入口', 'guard', '小兵', 65200, 69000, 2),              # blades
+    ('乔阴县城北门', 'garrison', '官兵', 114200, 114200, 2),     # long swords
+    ('中市场', 'garrison', '官兵', 114200, 114200, 2),
+    ('小队长营帐2', 'leader', '老队长', 89000, 89000, 1),
+    ('小队长营帐2', 'captain', '大队长', 134200, 134200, 1),
+    ('客房6', 'fuyun', '芙云', 141500, 25000, 1),                # sword
+    ('膳房', 'cook', '厨子', 143100, 44100, 1),                  # knives
+    ('福林酒楼', 'sergeant', '武官', 264200, 264200, 1),         # long sword
+    ('将军营帐', 'adviser', '赫造基', 302600, 301600, 1),        # fan sword
+    ('内厅2', 'zauron', '昭蓉', 443000, 100000, 1),              # bamboo sword
+    ('内厅3', 'shaowei', '蓝筱薇', 443000, 100000, 1),           # bamboo sword
+]
+# further sparring partners for the old model (bot3.Partner: room, id, copies, attack power, exp,
+# bare damage, attacks per heartbeat, dodge power, parry power, kee)
+EXTRA_PARTNERS = [
+    ('碎石小径', 'girl', 2, 42666, 1000, 13.5, 0.20, 73000, 1300, 220),      # 彩衣少女 x2, whip mapped (weak)
+    ('镇北肉铺', 'butcher', 1, 44166, 2500, 21.5, 0.33, 44166, 44166, 220),  # 郑屠夫, bare hands
+    ('张百万家2', 'guard', 5, 343300, 10000, 21.5, 0.62, 453600, 343300, 800),  # 保镖 x5, bare hands
+]   # (衙役 x4 in 县府衙门 would be as good as the body-guards, but no route leads there)
+
+
+def load_state():
+    try:
+        S.update(json.load(open(STATE_FILE, encoding='utf-8')))
+    except (OSError, ValueError):
+        pass
+
+
+def save_state():
+    json.dump(S, open(STATE_FILE, 'w', encoding='utf-8'))
+
+
+def lv(sk, name):
+    return sk.get(name, (0, 0))[0]
+
+
+def cap_raw(E):
+    r = 0
+    while (r + 1) ** 3 // 10 <= E:
+        r += 1
+    return r
+
+
+def family(p):
+    t = ANSI.sub('', p.cmd0('hp', 2.5))
+    p.c.consume()
+    head = t.split('\n')[0]
+    for f in ('封山剑派', '天邪派', '振远镖局'):
+        if f in head:
+            return f
+    return head[-30:]
+
+
+def sync(p):
+    """`hp` in this module's form, and the sparring loop's own figures (p.st) brought up to date.
+    Raises when the game does not answer `hp` (the connection is gone)."""
+    st = hp(p)
+    if 'kee' not in st or 'exp' not in st or 'gin' not in st:
+        raise ConnectionError('hp not answered: %r' % (st,))
+    p.st.update(gin=st['gin'][0], kee=st['kee'][0], eff_kee=st['kee'][1], sen=st['sen'][0],
+               water=st['water'][0], pot=st['pot'][0], exp=st['exp'][0])
+    return st
+
+
+def exercise_ok(sk):
+    """`exercise` needs a mapped inner art, and `enable force <art>` needs the base skill."""
+    return lv(sk, 'force') >= 1 and (lv(sk, 'fonxanforce') >= 1 or lv(sk, 'celestial') >= 1)
+
+
+def default_art(sk):
+    """The inner art to keep mapped: 天邪神功 once it exists, else 封山内功."""
+    if os.path.exists(FLAG_TX) and lv(sk, 'celestial') >= 1:
+        return 'celestial'
+    return 'fonxanforce'
+
+
+def read_force_map(p):
+    """Which inner art is mapped, from the `enable` listing ("基本内功 (force)： 封山内功 …")."""
+    t = say(p, 'enable', 0.3, 1.5)
+    m = re.search(r'\(force\)：\s*(\S+)', t)        # the listing names the art by its id
+    if not m or '无' in m.group(1):
+        S['force_map'] = None
+    elif 'celestial' in m.group(1) or '天邪神功' in m.group(1):
+        S['force_map'] = 'celestial'
+    else:
+        S['force_map'] = 'fonxanforce'
+    save_state()
+    return S['force_map']
+
+
+def map_force(p, sk, art):
+    """Map an inner art - only when it is not mapped already: every `enable force`, even
+    with the same art, sets the inner strength back to zero (cmds/std/enable.c)."""
+    if S.get('force_map') == art:
+        return True
+    if lv(sk, art) < 1 or lv(sk, 'force') < 1:
+        return False
+    t = say(p, 'enable force %s' % art, 0.3, 1.5)
+    S['force_map'] = art if 'Ok' in t else None
+    log('inner art mapped: %s (%s)' % (art, 'Ok' if 'Ok' in t else t.strip()[:40]))
+    save_state()
+    return 'Ok' in t
+
+
+def sword_mode(sk):
+    return lv(sk, 'fonxansword') >= 1 and lv(sk, 'sword') >= 1
+
+
+def attack_power(E, sk):
+    """COMBAT_D->skill_power(me, <attack skill>, SKILL_USAGE_ATTACK) with sen = max_sen = 100."""
+    L = lv(sk, 'sword') // 2 + lv(sk, 'fonxansword') if sword_mode(sk) else lv(sk, 'unarmed') // 2
+    return E // 2 if L <= 0 else E + (L ** 3 // 3 // 100) * 100
+
+
+def best_target(sk, E, c=None):
+    """(chance to land a blow, target): only targets whose dodge power is above our attack
+    power are worth potential.  A bare-handed attacker faces the doubled parry (do_attack)."""
+    c = c or cfg()
+    a = attack_power(E, sk)
+    best = None
+    for t in FARM:
+        if t[0] in BAD_ROOMS:
+            continue
+        dp, pp = t[3], t[4] * (1 if sword_mode(sk) else 2)
+        if dp <= a:
+            continue
+        hit = a / float(a + dp) * a / float(a + pp)
+        if best is None or hit > best[0]:
+            best = (hit, t)
+    return best if best is None or best[0] >= c['farm_min'] else None
+
+
+def won(text, tname):
+    """Did the game declare the character the winner?  The winner says "承让", the loser
+    "佩服" - and what the character itself says is shown to it as "你…", not by name."""
+    for line in text.split('\n'):
+        s = line.strip()
+        if s.startswith('你') and '承让' in s:
+            return True
+        if s.startswith(tname) and any(w in s for w in LOST_WORDS):
+            return True
+    return False
+
+
+def say(p, cmd, quiet=0.3, max_wait=2.0):
+    t = p.cmd(cmd, 2.5)
+    p.c.consume()
+    t += p.c.drain(quiet=quiet, max_wait=max_wait)
+    return ANSI.sub('', t)
+
+
+def read(p, seconds):
+    c = p.c
+    end = time.time() + seconds
+    t = ''
+    while time.time() < end:
+        c._pump()
+        u = c.unread()
+        if u:
+            c.consume()
+            t += u
+        time.sleep(0.01)
+    return ANSI.sub('', t)
+
+
+def route_len(p, a, b_):
+    """Steps from a to b_ with the bandit hill 卧龙岗 passable (its bandits never strike)."""
+    H = b.HAZARD
+    b.HAZARD = H - {'卧龙岗'}
+    try:
+        r = p.route(a, b_)
+        return len(r) if r else None
+    finally:
+        b.HAZARD = H
+
+
+def refill(p, back):
+    """Walk to the nearest water room, fill the bag, come back."""
+    cur = p.room()
+    if cur is None:
+        return False
+    best = None
+    for room in b.WATER_ROOMS:
+        n = route_len(p, cur, room)
+        if n is not None and (best is None or n < best[0]):
+            best = (n, room)
+    if best is None:
+        log('refill: no water room reachable from %s' % cur)
+        return False
+    if not go_to(p, best[1]):
+        return False
+    t = say(p, 'fill wineskin', 0.5, 3.0)
+    ok = '清水' in t or '装满' in t or '满满的' in t
+    if not ok:
+        log('fill -> %r' % t.strip()[:60])
+    say(p, 'drink wineskin', 0.3, 2.0)
+    return go_to(p, back) and ok
+
+
+def water(p, back):
+    """Drink; refill the bag at a water room when it is empty; come back to `back`."""
+    r = txlib.drink(p)
+    if r == 'none':
+        tx_boot.recover(p)
+        r = txlib.drink(p)
+    if r == 'empty':
+        if not refill(p, back):
+            raise RuntimeError('cannot refill the water bag')
+    return p.room() == back or go_to(p, back)
+
+
+# ---- the lesson plan -------------------------------------------------------------------------------
+def lesson_plan(sk, st, c=None):
+    """(skill, goal) of the cheapest open lesson, or None.  Fixed steps first: 基本内功 1
+    (an art can only be enabled on a known base skill), 封山内功 1, 基本拳脚 2 (the bare-handed
+    attack power is the whole experience then, not half), 基本内功 13 (4 points of inner
+    strength per exercise instead of 3, for 42 lessons), 基本剑法 1, 封山剑法 to the cap of
+    the experience, 基本内功 20 (5 points); then by cost per unit of value."""
+    c = c or cfg()
+    E = st['exp'][0]
+    cap = cap_raw(E)
+    F, S_, P = lv(sk, 'fonxansword'), lv(sk, 'sword'), lv(sk, 'parry')
+    fo = lv(sk, 'force')
+    if fo < 1:
+        return 'force', 1
+    if lv(sk, 'fonxanforce') < 1:
+        return 'fonxanforce', 1
+    if lv(sk, 'unarmed') < 2:
+        return 'unarmed', 2
+    if fo < min(13, cap):
+        return 'force', min(13, cap)
+    if S_ < 1:
+        return 'sword', 1
+    gate = st['force'][1] >= FORCE_GATE
+    if gate and F < min(cap, c['f_target']):
+        return 'fonxansword', min(cap, c['f_target'])
+    if fo < min(20, cap):
+        return 'force', min(20, cap)
+    cands = []
+    if gate and F < min(cap, c['f_target']):
+        cands.append(((F + 1) ** 2, 'fonxansword', min(cap, c['f_target'])))
+    if S_ < min(cap, c['sword_target']):
+        # the sword base is worth half an attack level itself and gives `practice` room for
+        # one more level of 封山剑法 (for kee instead of potential): it leads the art a little
+        cands.append(((0.7 if S_ < F + 5 else 1.4) * (S_ + 1) ** 2, 'sword', min(cap, c['sword_target'])))
+    if P < min(cap, c['parry_target']):
+        cands.append((1.4 * (P + 1) ** 2, 'parry', min(cap, c['parry_target'])))
+    if not cands:
+        return None
+    cands.sort()
+    return cands[0][1], cands[0][2]
+
+
+def teacher(skill):
+    return (HALL_T, 'fighter') if skill in ('celestial',) or (skill == 'force' and os.path.exists(FLAG_TX)) \
+        else (HALL_S, 'swordsman')
+
+
+def do_lessons(p, sk, st, out, deadline):
+    """At a teacher's room: lessons while potential, gin and the plan allow.
+
+    A lesson costs 150/teacher int + 150/own int gin (11 with 柳淳风), the first one of a
+    skill twice as much (cmds/std/learn.c), and burns ALL the gin that is left when it is
+    refused as "太累" - so it is only asked for with enough gin."""
+    n = 0
+    c = cfg()
+    while time.time() < deadline:
+        st = hp(p)
+        if st['pot'][0] < 1:
+            break
+        need = lesson_plan(sk, st, c)
+        if not need or teacher(need[0])[0] != p.room():
+            break
+        skill = need[0]
+        if st['gin'][0] < (24 if lv(sk, skill) < 1 else 12):
+            break
+        if skill == 'fonxansword':
+            map_force(p, sk, 'fonxanforce')     # "封山剑法必须配合封山派内功才能练"
+            p.cmd('wield sword', 2.0)           # "你必须先找一把剑才能练剑法"
+        t = say(p, 'learn %s from %s' % (skill, teacher(skill)[1]))
+        if '有些心得' in t:
+            n += 1
+            if n % 10 == 1:
+                out.extend(['', '> learn %s from %s' % (skill, teacher(skill)[1]), t.strip()])
+            if '进步了' in t:
+                sk[skill] = (lv(sk, skill) + 1, 0)
+                st = hp(p)                      # a new level may change the plan
+        else:
+            out.extend(['', '> learn %s from %s' % (skill, teacher(skill)[1]), t.strip()])
+            if '请教有关' in t:
+                log('lesson %s not taught: %r' % (skill, t.strip()[:80]))
+            break                               # refused, too tired, or no lesson offered
+    p.c.consume()
+    return n
+
+
+# ---- stances ----------------------------------------------------------------------------------------
+def parry_art(p, sk):
+    """Parry with the better of the arts we know (the dagger is only a shield)."""
+    art = 'fonxansword' if lv(sk, 'fonxansword') >= max(1, lv(sk, 'spring-blade')) else 'spring-blade'
+    if lv(sk, 'parry') >= 1 and lv(sk, art) >= 1:
+        p.cmd('enable parry %s' % art, 2.0)
+
+
+def sword_stance(p, sk, force=False):
+    """Sword in hand with 封山剑法 on it: the attack for the farm, practice and the duel.
+    The game keeps the stance, so the commands are only sent when it changes."""
+    if S.get('stance') == 'sword' and not force:
+        return True
+    if lv(sk, 'fonxansword') < 1 or lv(sk, 'sword') < 1:
+        return False
+    if S.get('force_map') != 'fonxanforce':
+        map_force(p, sk, 'fonxanforce')
+    p.cmd('unwield dagger', 1.0)
+    p.cmd('wield sword', 1.5)
+    if S.get('sword_mapped') != 'fonxansword':
+        p.cmd('enable sword fonxansword', 1.5)
+        S['sword_mapped'] = 'fonxansword'
+    if S.get('parry_mapped') != 'fonxansword':
+        parry_art(p, sk)
+        S['parry_mapped'] = 'fonxansword'
+    p.c.consume()
+    S['stance'] = 'sword'
+    return True
+
+
+def bare_stance(p):
+    if S.get('stance') == 'bare':
+        return
+    p.cmd('unwield dagger', 1.0)
+    p.cmd('unwield sword', 1.0)
+    p.c.consume()
+    S['stance'] = 'bare'
+
+
+def spar_stance(p, sk):
+    """Dagger in hand, parry mapped, sword art mapped (it only acts with a sword in hand)."""
+    if exercise_ok(sk):
+        map_force(p, sk, default_art(sk))
+    if lv(sk, 'fonxansword') >= 1 and S.get('sword_mapped') != 'fonxansword':
+        p.cmd('enable sword fonxansword', 1.5)
+        S['sword_mapped'] = 'fonxansword'
+    if S.get('stance') != 'dagger':
+        p.cmd('unwield sword', 1.0)
+        p.cmd('wield dagger', 1.5)
+        S['stance'] = 'dagger'
+    parry_art(p, sk)
+    S['parry_mapped'] = 'fonxansword' if lv(sk, 'fonxansword') >= max(1, lv(sk, 'spring-blade')) else 'spring-blade'
+
+
+def parry_level2(p):
+    sk = p.skills
+    return sk.get('parry', (0, 0))[0] // 2 + max(sk.get('spring-blade', (0, 0))[0], sk.get('fonxansword', (0, 0))[0])
+
+
+def apply_build2(p):
+    """bot2.apply_build for this build (called by the sparring loop at every replan)."""
+    spar_stance(p, p.skills)
+
+
+def no_lessons(p):
+    return []                                   # the plan here decides about potential
+
+
+# ---- kee: exercise and practice -----------------------------------------------------------------------
+def one_exercise(p, out, goal, st=None, big=True):
+    """`exercise 100` at full kee, else `exercise 30`.  'done', 'refused' (gin/sen/kee too
+    low, or the art not mapped) - only a done exercise answers "你坐下来运气用功…"; the
+    refusal "你现在精力不够，无法控制内息的流动！" contains the same word 流动."""
+    st = st or hp(p)
+    n = 100 if big and st['kee'][0] >= 100 else 30
+    t = say(p, 'exercise %d' % n, 0.2, 1.5)
+    if '坐下来' not in t:                      # only a done exercise begins with "你坐下来运气用功"
+        if '必须先用' in t:
+            sk = skills(p)
+            map_force(p, sk, default_art(sk))
+        elif not any(w in t for w in ('不够', '太差')):
+            log('exercise -> %r' % t.strip()[:60])
+        return 'refused'
+    if '内力增强了' in t:
+        st = hp(p)
+        for mark in (50, 100, 150, 200):
+            if st['force'][1] >= mark and not os.path.exists(os.path.join(MARKS, 'force%d' % mark)):
+                open(os.path.join(MARKS, 'force%d' % mark), 'w').write(now())
+                log('inner-strength capacity %d' % st['force'][1])
+                snapshot(p.c, 'F-force%d' % mark, '内力上限达到 %d' % mark, extra_cmds=('enable', 'hp'), phase='train')
+    return 'done'
+
+
+def practice_base(sk):
+    """The higher of the two base skills `practice` can draw on for 封山剑法."""
+    if lv(sk, 'fonxansword') < 1:
+        return 0
+    return max(lv(sk, 'sword'), lv(sk, 'parry'))
+
+
+def practice_open(sk, st):
+    """Can `practice` raise 封山剑法 just now?  (It needs the capacity of 50, a sword in
+    hand, 封山内功 mapped, 30 kee and 3 force; see cmds/std/practice.c and fonxansword.c.)"""
+    return lv(sk, 'sword') >= 1 and lv(sk, 'fonxansword') >= 1 and lv(sk, 'fonxansword') < practice_base(sk) \
+        and st['force'][1] >= FORCE_GATE
+
+
+def one_practice(p, sk, out, st=None):
+    """One `practice sword` / `practice parry`: 封山剑法 towards the base skill, for 30 kee
+    and 3 force.  'done', 'refused', or None when it cannot apply.  The game prints
+    "你的封山剑法进步了！" for every practice that was done; whether that was a level is
+    read from `skills` later."""
+    if not practice_open(sk, st or hp(p)) or lv(sk, 'force') < 1 or p.room() is None:
+        return None
+    st = st or hp(p)
+    if st['kee'][0] < 30 or st['force'][0] < 3:
+        return 'refused'
+    if not sword_stance(p, sk):
+        return None
+    base = 'sword' if lv(sk, 'sword') >= lv(sk, 'parry') else 'parry'
+    t = say(p, 'practice %s' % base, 0.2, 1.5)
+    if '进步了' in t:
+        return 'done'
+    if not any(w in t for w in ('不够', '战斗中')):
+        log('practice -> %r' % t.strip()[:70])
+    return 'refused'
+
+
+def kee_turn(p, sk, st, out, c, big=True):
+    """Spare kee, one action: practice while 封山剑法 is below its base skill (for kee
+    instead of potential), otherwise the inner-strength capacity up to its goal.
+    'done', 'refused' (wait a little), or None when nothing applies."""
+    if not exercise_ok(sk) or st['kee'][0] < 31 or st['sen'][2] < 71 or st['gin'][2] < 71:
+        return None
+    if S.get('force_map') is None and not map_force(p, sk, default_art(sk)):
+        return None
+    if practice_open(sk, st):
+        r = one_practice(p, sk, out, st)
+        if r:
+            return r
+    if st['force'][1] < c['max_force_goal']:
+        return one_exercise(p, out, c['max_force_goal'], st, big)
+    return None
+
+
+def kee_now(st=None):
+    """Kee as tracked since the last reading.  heal_up() (feature/damage.c) adds
+    con/3 + force/10 every 6..15 heartbeats; con/3 alone is 10 per ~10.5 s, so the track
+    counts 0.9 a second and never more than the effective kee - a low guess only skips a
+    turn, a high one could take kee below the flee threshold.  A reading passed in resets
+    the track."""
+    if st is not None:
+        S['kee0'], S['kee_t'], S['kee_eff'] = st['kee'][0], time.time(), st['kee'][1]
+        return st['kee'][0]
+    k = S.get('kee0', 0.0) + 0.9 * (time.time() - S.get('kee_t', time.time()))
+    return min(k, float(S.get('kee_eff', k)))
+
+
+def kee_spend(n):
+    S['kee0'], S['kee_t'] = kee_now() - n, time.time()
+
+
+def kee_burst(p, sk, st, out, c, name, limit):
+    """Up to `limit` kee turns between the bouts of the farm, without an `hp` before each:
+    the kee is tracked.  Kee is never taken below the flee threshold: the character flees a
+    fight automatically at 25 % of its kee (`set wimpy 25`), which would throw it out of
+    the room in the middle of the farm.  Returns the number of turns done."""
+    floor = 31 if name in HARMLESS else 60        # the few that hit back: keep 40 after the turn
+    kee_now(st)
+    done = 0
+    for _ in range(limit):
+        k = kee_now()
+        if k - 30 < floor:
+            break
+        est = dict(st)
+        eff = st['kee'][1] or k
+        est['kee'] = (int(k), eff, int(k) * 100 // eff, st['kee'][3])
+        r = kee_turn(p, sk, est, out, c, big=False)
+        if r != 'done':
+            break
+        kee_spend(30)
+        done += 1
+    return done
+
+
+# ---- stage: join 封山剑派 ----------------------------------------------------------------------------
+def join_swordsman(p, out):
+    """The free bamboo sword, then 柳淳风: `apprentice` (he recruits at once)."""
+    if not go_to(p, STORAGE):
+        return False
+    for _ in range(4):
+        t = say(p, 'get sword', 0.5, 2.0)
+        if '竹剑' in t:
+            break
+    t = ANSI.sub('', p.cmd0('i', 2.5))
+    p.c.consume()
+    if 'Bamboo sword' not in t and '竹剑' not in t:
+        log('no bamboo sword in %s: %r' % (STORAGE, t.strip()[:120]))
+        return False
+    if not go_to(p, HALL_S):
+        return False
+    snapshot(p.c, 'F0', '改投封山剑派之前', extra_cmds=('i', 'skills', 'hp'), phase='train')
+    fam = ''
+    for i in range(4):
+        out.extend(['', '> apprentice master swordsman', say(p, 'apprentice master swordsman', 0.8, 4.0).strip()])
+        time.sleep(1.0)
+        fam = family(p)
+        if fam == '封山剑派':
+            open(FLAG_FS, 'w').write('joined %s\n' % now())
+            log('now a disciple of 封山剑派')
+            snapshot(p.c, 'F1', '成为封山剑派弟子（背离振远镖局）', extra_cmds=('i', 'skills', 'hp'), phase='train')
+            return True
+    log('could not join 封山剑派 (hp head: %s)' % fam)
+    return False
+
+
+def join_tianxie(p, out):
+    """Second change of sect (天邪派): the power-up of 天邪神功, and 天邪神功 / 基本内功 to 33
+    from 萧辟尘 as a non-disciple.  柳淳风 then teaches nothing more above 49 (non-disciple
+    rule), so this is done only once 封山剑法 is where it should be."""
+    if not go_to(p, HALL_T):
+        return False
+    snapshot(p.c, 'T0', '改投天邪派之前（封山剑派弟子）', extra_cmds=('i', 'skills', 'hp'), phase='train')
+    t = say(p, 'apprentice master fighter', 1.5, 5.0)
+    out.extend(['', '> apprentice master fighter', t.strip()])
+    if '请安' not in t:
+        t = say(p, 'swear 守门规', 1.5, 5.0)
+        out.extend(['', '> swear 守门规', t.strip()])
+    time.sleep(1.0)
+    if family(p) != '天邪派':
+        log('could not join 天邪派 (hp head: %s)' % family(p))
+        return False
+    for _ in range(6):
+        t = say(p, 'learn celestial from fighter', 0.5, 2.5)
+        out.extend(['', '> learn celestial from fighter', t.strip()])
+        if '请教有关' in t:
+            break
+        if any(w in t for w in REFUSALS):
+            return False
+        time.sleep(6)
+    t = say(p, 'enable', 0.5, 2.0)
+    out.extend(['', '> enable', t.strip()])
+    read_force_map(p)
+    open(FLAG_TX, 'w').write('joined %s\n' % now())
+    log('now a disciple of 天邪派 (inner art mapped: %s)' % S.get('force_map'))
+    snapshot(p.c, 'T1', '改投天邪派（向萧辟尘立誓），天邪神功可运', extra_cmds=('i', 'skills', 'hp'), phase='train')
+    return True
+
+
+def power_up(p, sk, st):
+    """One power-up of 天邪神功 if the moment is right (bellicosity: attacks every heartbeat)."""
+    if not os.path.exists(FLAG_TX) or lv(sk, 'celestial') < 1 or S['bel'] >= cfg()['bel_goal']:
+        return False
+    if st['force'][0] < 100 or time.time() < S['power_until']:
+        return False
+    if not map_force(p, sk, 'celestial'):         # only force built up with this art mapped counts
+        return False
+    t = say(p, 'exert powerup', 0.2, 1.5)
+    skill = lv(sk, 'force') // 2 + lv(sk, 'celestial')
+    if '运起天邪神功' in t:
+        S['bel'] += 100 + skill // 2
+        S['power_until'] = time.time() + skill + 2
+        log('power-up: bellicosity about %d' % S['bel'])
+        return True
+    if '内力不够' in t:
+        time.sleep(2)
+    else:
+        S['power_until'] = time.time() + 8
+    return False
+
+
+# ---- blocks -----------------------------------------------------------------------------------------
+def base_block(p, minutes, out, c):
+    """Lessons at a teacher's room, and whatever kee allows besides."""
+    t0 = time.time()
+    idle0 = None
+    exercises = lessons = 0
+    while time.time() < t0 + minutes * 60 and not os.path.exists(STOP_FILE):
+        if not p.alive():
+            raise ConnectionError('closed')
+        c = cfg()
+        st = hp(p)
+        sk = skills(p)
+        if st['water'][0] < 60:
+            if not water(p, p.room()):
+                break
+            continue
+        busy = False
+        n = do_lessons(p, sk, st, out, min(time.time() + 60, t0 + minutes * 60))
+        lessons += n
+        if n:
+            busy = True
+            sk = skills(p)                     # the lessons changed the levels
+            map_force(p, sk, default_art(sk))
+            st = hp(p)                         # and the gin
+        r = kee_turn(p, sk, st, out, c)
+        if r == 'done':
+            busy = True
+            exercises += 1
+        elif r == 'refused':
+            time.sleep(5)                      # gin, sen or kee are coming back
+        if busy:
+            idle0 = None
+        else:
+            if power_up(p, sk, st):
+                continue
+            if idle0 is None:
+                idle0 = time.time()
+            if time.time() - idle0 > 90:
+                break                          # nothing to learn and no kee: the next activity's turn
+            time.sleep(4)
+    sk = skills(p)
+    log('base block in %s: %d kee turns (exercise/practice), %d lessons; %s' % (p.room(), exercises, lessons, hp(p)))
+    spar_stance(p, sk)
+
+
+def farm_block(p, minutes, out, c):
+    """Bouts on NPCs that never (or hardly) strike back: every landed blow of ours ends
+    one bout and is +1 potential, +1 experience.  Up to `farm_k` targets are in a bout at
+    the same time, so that the strikes do not wait for a new bout to be accepted; the
+    spare kee is spent in between.  All text read goes through one buffer: a win that
+    arrives while another target is being asked is not missed."""
+    sk = skills(p)
+    st = hp(p)
+    b_ = best_target(sk, st['exp'][0], c)
+    if b_ is None:
+        return 'no target'
+    chance, t = b_
+    room, tid, name, dp, pp, copies = t
+    if p.room() != room and not go_to(p, room):
+        BAD_ROOMS.add(room)
+        log('farm: cannot reach %s' % room)
+        return 'unreachable'
+    if sword_mode(sk):
+        sword_stance(p, sk)
+    else:
+        bare_stance(p)
+    if exercise_ok(sk) and S.get('force_map') is None:
+        map_force(p, sk, default_art(sk))
+    t0 = time.time()
+    hits = bouts = turns = 0
+    active, rest, buf = [], {}, ''
+    last_check = time.time()
+    last_win = time.time()
+    # with a single target no other bout runs when one has just been won: that is the
+    # moment for `practice` / `exercise` (both are refused while fighting)
+    kmax = 1 if practice_open(sk, st) else min(c['farm_k'], copies)
+    desert = st['force'][1] < FORCE_GATE      # the capacity is the first goal; then the bouts are
+    while time.time() < t0 + minutes * 60 and not os.path.exists(STOP_FILE):
+        if not p.alive():
+            raise ConnectionError('closed')
+        now_ = time.time()
+        if now_ - last_check > 60:
+            last_check = now_
+            sk = skills(p)
+            st = hp(p)
+            if st['water'][0] < 60 and not water(p, room):
+                break
+            if st['pot'][0] >= 97:
+                log('farm: the unspent potential is at its cap of 100 - off to the lessons')
+                break
+            if now_ - S.get('last_kee', 0) > 20:
+                S['last_kee'] = time.time()
+                turns += kee_burst(p, sk, st, out, c, name, 5 if desert else 2)
+                if sword_mode(sk):
+                    sword_stance(p, sk, force=True)
+            now_ = time.time()
+        order = [i % copies + 1 for i in range(copies)]
+        for k in order:
+            if len(active) >= kmax:
+                break
+            if k in active or rest.get(k, 0) > now_:
+                continue
+            text = start_bout(p, tid, k)
+            buf += text
+            if any(w in text for w in ACCEPTED) or '加油' in text:
+                active.append(k)
+            else:
+                rest[k] = now_ + 40
+                if any(w in text for w in ('这里没有这个人', '你想攻击谁', '无法战斗', '不是对手')):
+                    rest[k] = now_ + 10 ** 9
+        if won(buf, name):
+            hits += 1
+            bouts += 1
+            last_win = time.time()
+            buf = ''
+            if hits % 10 == 1:
+                out.extend(['', '> fight %s %d (several at once) in %s' % (tid, order[0], room), text.strip()[-400:]])
+            active = []                          # one of the bouts is over: ask them all again
+            # nobody to fight for a moment: a practice (it needs no bout-free kee reading);
+            # while the capacity is still below 50 also an exercise, every 22 s
+            practice = practice_open(sk, st)
+            if kmax == 1 and (practice or desert) and time.time() - S.get('last_kee', 0) > (22 if not practice else 8):
+                k = kee_now()
+                if practice or k >= 61:
+                    eff = st['kee'][1] or k
+                    est = dict(st)
+                    est['kee'] = (int(k), eff, int(k) * 100 // eff, st['kee'][3])
+                    S['last_kee'] = time.time()
+                    if practice:
+                        if one_practice(p, sk, out, est) == 'done':
+                            kee_spend(30)
+                            turns += 1
+                    elif kee_turn(p, sk, est, out, c, big=False) == 'done':
+                        kee_spend(30)
+                        turns += 1
+                    if sword_mode(sk):
+                        sword_stance(p, sk, force=True)
+            continue
+        if '眼前一黑' in buf or '你死了' in buf:
+            log('farm: knocked out in %s: %r' % (room, buf.strip()[-120:]))
+            buf, active = '', []
+            t1 = time.time()
+            while time.time() - t1 < 240 and p.room() is None:
+                time.sleep(5)
+            last_check = 0
+            continue
+        if not active:
+            if time.time() - last_win > 120 and len(rest) >= copies and all(v > 10 ** 8 for v in rest.values()):
+                break                              # nobody here to fight
+            time.sleep(2)
+            continue
+        text = read(p, 1.0)
+        buf += text
+        if len(buf) > 6000:
+            buf = buf[-3000:]
+        if time.time() - last_win > 240:
+            p.c.send('surrender')                  # nothing lands: a fresh start
+            read(p, 1.0)
+            active, buf = [], ''
+            last_win = time.time()
+    S['farm_bouts'] += bouts
+    S['farm_hits'] += hits
+    save_state()
+    st = hp(p)
+    log('farm block in %s vs %s (chance %.2f): %d hits in %d min, %d kee turns; %s' % (
+        room, name, chance, hits, (time.time() - t0) / 60, turns, st))
+    return 'ok'
+
+
+HARMLESS = tuple(t[2] for t in FARM if t[2] != '彩衣少女')
+
+
+def start_bout(p, tid, k):
+    """`fight <id> <n>` and its answer (the acceptance, "加油" when already fighting, or the
+    refusal).  With a single copy the short form alternates with the long one: the game
+    kicks a player after 31 identical inputs in a row (feature/alias.c)."""
+    c = p.c
+    c.consume()
+    S['bouts'] = S.get('bouts', 0) + 1
+    c.send('fight %s %d' % (tid, k) if k > 1 or S['bouts'] % 2 else 'fight %s' % tid)
+    return read(p, 1.2)
+
+
+def spar_block(p, minutes, target, c):
+    spar_stance(p, skills(p))
+    ok = tx_boot.start_loop(p, minutes, target)
+    return 'sparred' if ok else 'no partner'
+
+
+def status(p, note, sk=None):
+    try:
+        st = hp(p)
+        sk = sk or skills(p)
+        a = attack_power(st['exp'][0], sk)
+        with open(STATUS, 'w', encoding='utf-8') as fh:
+            fh.write('%s %s\nexp=%d pot=%d kee=%d/%d gin=%d%% water=%d force=%d/%d sword=%d F=%d parry=%d '
+                     'base_force=%d celestial=%d attack_level=%d attack_power=%d cap=%d farm=%d/%d '
+                     'online=%.1fh room=%s\n' % (
+                         time.strftime('%H:%M:%S'), note, st['exp'][0], st['pot'][0], st['kee'][0], st['kee'][1],
+                         st['gin'][2], st['water'][0], st['force'][0], st['force'][1], lv(sk, 'sword'),
+                         lv(sk, 'fonxansword'), lv(sk, 'parry'), lv(sk, 'force'), lv(sk, 'celestial'),
+                         lv(sk, 'sword') // 2 + lv(sk, 'fonxansword'), a, cap_raw(st['exp'][0]),
+                         S['farm_hits'], S['farm_bouts'], mud_age() / 3600.0, p.room()))
+    except Exception as e:
+        log('status: %r' % e)
+
+
+BAD_ROOMS = set()
+
+
+def spar_viable(p, sk, st):
+    """Does the old model see a sparring partner worth the time?"""
+    try:
+        best, vals = B.choose_partner(p)
+    except Exception:
+        return False
+    return best is not None and vals.get(best, 0.0) > 0
+
+
+def choose(p, st, sk, last_act, c):
+    """The next activity.
+
+    Lessons whenever potential allows - but while 封山剑法 has reached the cap the
+    experience allows and a sparring partner is worth the time, only from 60 potential
+    on: then experience comes first, because it raises the cap and the points every
+    lesson gives.  Before the capacity of 50 exists the sparring serves it as well (the
+    old loop exercises in its gaps, and the partners of that stage cost almost no kee).
+    The farm runs for the potential of an open lesson and after every sparring block."""
+    lesson = lesson_plan(sk, st, c)
+    farm = best_target(sk, st['exp'][0], c)
+    pot = st['pot'][0]
+    spar = spar_viable(p, sk, st)
+    F_ = lv(sk, 'fonxansword')
+    f_capped = st['force'][1] >= FORCE_GATE and F_ >= min(cap_raw(st['exp'][0]), c['f_target'])
+    lessons_now = lesson and pot >= 12 and st['gin'][0] >= 40 and (
+        pot >= 60 or (last_act != 'base' and not (f_capped and spar)))
+    if lessons_now:
+        return 'base', lesson, farm
+    if farm and (pot < 12 or last_act == 'spar'):
+        return 'farm', lesson, farm
+    if spar and last_act != 'spar':
+        return 'spar', lesson, farm
+    return ('farm' if farm else 'base'), lesson, farm
+
+
+def end_session(p, out):
+    """Save and either quit (a fresh login is still harmless) or only close the socket."""
+    try:
+        p.cmd('surrender', 2.0)
+        room = p.room()
+        try:
+            sync(p)
+        except Exception as e:
+            log('end_session: hp unreadable (%r)' % (e,))
+        snapshot(p.c, 'F%s' % p.st.get('exp', '?'), '训练暂停（在%s）：经验 %s' % (room, p.st.get('exp', '?')),
+                 extra_cmds=('i', 'enable', 'skills'), phase='train')
+        if may_quit():
+            if room and room not in ('镖局', '饮风客栈'):
+                with open(tx_boot.GEAR_FILE, 'a', encoding='utf-8') as fh:
+                    fh.write(room + '\n')
+            p.cmd('quit', 3.0)
+            time.sleep(1.5)
+            log('saved and quit (%s)' % room)
+        else:
+            log('saved; NOT quitting (online %.2f h: a fresh login would re-roll the gift stats) - reconnect!'
+                % (mud_age() / 3600.0))
+    except Exception as e:
+        log('end_session: %r' % e)
+    p.c.close()
+
+
+def safe_idle(p):
+    """After an error: stay connected and harmless until the STOP file comes."""
+    cmds = ['hp', 'skills', 'i']
+    i = 0
+    log('SAFE IDLE until the STOP file (the body stays online)')
+    while not os.path.exists(STOP_FILE):
+        try:
+            p.cmd0(cmds[i % len(cmds)], 2.0)
+            p.c.consume()
+        except Exception:
+            return False
+        i += 1
+        time.sleep(25)
+    return True
+
+
+def main():
+    sys.stdout.reconfigure(encoding='utf-8', errors='replace')
+    tx_boot.overrides()
+    load_state()
+    os.makedirs(MARKS, exist_ok=True)
+    tx_boot.B.learn_targets = no_lessons             # the plan here decides about potential
+    tx_boot.learn_targets2 = no_lessons
+    B.learn_targets = no_lessons
+    B.learn_skills = lambda p: False
+    tx_boot.learn_skills2 = lambda p: False
+    B.parry_level = parry_level2
+    tx_boot.parry_level = parry_level2
+    B.apply_build = apply_build2
+    tx_boot.apply_build = apply_build2
+    tx_boot.refill_water = lambda p: refill(p, p.pt.room if getattr(p, 'pt', None) else p.room())
+    for room, pid, n, ap, exp, dmg, q, dp, pp, kee in EXTRA_PARTNERS:
+        if not any(x.room == room for x in B.PARTNERS):
+            B.PARTNERS.append(B.Partner(room, pid, n, ap, exp, dmg, q, dp, pp, kee=kee))
+    minutes = float(sys.argv[1]) if len(sys.argv) > 1 else 0
+    p = Player2()
+    p.pt, p.plan = None, None
+    p.session_log = os.path.join(MYLOG, time.strftime('session-%Y%m%d-%H%M%S.raw.log'))
+    p.c = connect(logfile=p.session_log)
+    out = ['记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）', '记录时间（本机时钟）：%s' % now(),
+           '角色：%s。以下是游戏指令和游戏的回答（节选）。' % CNAME]
+    t0 = time.time()
+    code = 0
+    try:
+        p.cmd('set wimpy 25', 2.0)
+        if not ready(p):
+            log('could not get ready')
+            code = 1
+            return code
+        read_force_map(p)
+        S['stance'], S['sword_mapped'], S['parry_mapped'] = None, None, None   # a new body or reconnect
+        if not os.path.exists(FLAG_FS) or family(p) not in ('封山剑派', '天邪派'):
+            if not join_swordsman(p, out):
+                code = 2
+                return code
+        act = S.get('last', 'spar')
+        crashes = 0
+        while time.time() < t0 + minutes * 60 and not os.path.exists(STOP_FILE):
+            c = cfg()
+            if not p.alive():
+                raise ConnectionError('closed')
+            st = sync(p)
+            sk = skills(p)
+            tx_boot.EX['on'] = exercise_ok(sk)          # the sparring loop's own exercise in the gaps
+            if tx_boot.EX['on']:
+                st = tx_boot.force_refresh(p)
+                tx_boot.EXERCISE_GOAL = c['max_force_goal']
+            if c['tianxie'] and not os.path.exists(FLAG_TX) and lv(sk, 'fonxansword') >= c['tianxie']:
+                if not join_tianxie(p, out):
+                    code = 2
+                    return code
+                st, sk = sync(p), skills(p)
+            act, lesson, farm = choose(p, st, sk, act, c)
+            log('>> %s  (exp %d pot %d kee %d force %d/%d sword %d F %d parry %d base_force %d cel %d '
+                'attack %d | lesson %s | farm %s)' % (
+                act, st['exp'][0], st['pot'][0], st['kee'][0], st['force'][0], st['force'][1], lv(sk, 'sword'),
+                lv(sk, 'fonxansword'), lv(sk, 'parry'), lv(sk, 'force'), lv(sk, 'celestial'),
+                attack_power(st['exp'][0], sk), lesson,
+                '%s %.2f' % (farm[1][2], farm[0]) if farm else None))
+            if act == 'base':
+                room = teacher(lesson[0])[0] if lesson and st['pot'][0] >= 1 else p.room()
+                if p.room() != room:
+                    go_to(p, room)
+                base_block(p, c['base'], out, c)
+            elif act == 'farm':
+                r = farm_block(p, c['farm'], out, c)
+                if r != 'ok':
+                    act = 'farm-failed'
+            else:
+                spar_block(p, c['spar'], 10 ** 9, c)
+            S['last'] = act
+            save_state()
+            status(p, act, skills(p))
+            txlib.save_game(p)
+            crashes = 0
+    except Exception:
+        log('CRASH: ' + traceback.format_exc().replace('\n', ' | '))
+        code = 2
+    finally:
+        write_record('F-训练阶段.txt', out)
+        if code and not may_quit():
+            # never leave a body that must not be logged in afresh: stay online until told otherwise
+            try:
+                txlib.save_game(p)
+            except Exception:
+                pass
+            safe_idle(p)
+        else:
+            end_session(p, out)
+    return code
+
+
+if __name__ == '__main__':
+    sys.exit(main())

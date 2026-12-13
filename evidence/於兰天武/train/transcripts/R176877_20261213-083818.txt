@@ -1,0 +1,79 @@
+里程碑 R176877：训练暂停（在淳风武馆大厅）：经验 176877
+记录时间（本机时钟）：2026-12-13 08:38:18
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：顾星尘（id: xingchen）
+
+> uptime
+东方故事Ⅱ已经执行了六天十七小时三十五分十九秒
+
+> 
+> hp
+▼ 【 剑  士 】封山剑派第十四代弟子 顾星尘(Xingchen)
+ 精： 220/ 220 (100%)  灵力：   0/   0 (+0)
+ 气： 302/ 307 (100%)  内力：  29/ 350 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：  24/  340      潜能： 59
+ 饮水：  73/  340      经验： 176877
+> 
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 出类拔萃 57/611
+□fonxanforce (fonxanforce)    - 驾轻就熟 40/0
+□fonxansword (fonxansword)    - 深不可测 119/11959
+  force (force)                - 半生不熟 26/648
+□liuh-ken (liuh-ken)          - 初学乍练 9/0
+  parry (parry)                - 神乎其技 63/2547
+  spring-blade (spring-blade)  - 粗通皮毛 13/0
+  sword (sword)                - 出神入化 78/377
+  unarmed (unarmed)            - 驾轻就熟 41/409
+
+> 
+> i
+你身上带著下列这些东西(负重 48%)：
+  包子(Dumpling)
+  包子(Dumpling)
+  九文钱(Coin)
+  山药蛋(Tomatoo)
+□牛皮盾(Leather shield)
+□紫铜战盔(Armor)
+□象皮战靴(Elephant boots)
+  牛皮酒袋(Wineskin)
+□匕首(Dagger)
+  竹剑(Bamboo sword)
+□布衣(Cloth)
+  六十一两银子(Silver)
+  一两黄金(Gold)
+> 
+> enable
+以下是你目前使用中的特殊技能。
+  内功 (force)        ： fonxanforce           有效等级： 53
+  拳脚 (unarmed)      ： liuh-ken              有效等级： 29
+  轻功 (dodge)        ： 无                    有效等级： 17
+  剑法 (sword)        ： fonxansword           有效等级：158
+  招架 (parry)        ： fonxansword           有效等级：150
+> 
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 出类拔萃 57/611
+□fonxanforce (fonxanforce)    - 驾轻就熟 40/0
+□fonxansword (fonxansword)    - 深不可测 119/11959
+  force (force)                - 半生不熟 26/648
+□liuh-ken (liuh-ken)          - 初学乍练 9/0
+  parry (parry)                - 神乎其技 63/2547
+  spring-blade (spring-blade)  - 粗通皮毛 13/0
+  sword (sword)                - 出神入化 78/377
+  unarmed (unarmed)            - 驾轻就熟 41/409
+
+> 
+> save
+当你下次连线进来时，会从这里开始。
+档案储存完毕。
+> 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：/home/user/project/mud_player/mud-migration-20261130/MUD-ES2/mudlib/data/user/x/xingchen.o
+副本：/home/user/project/mud_player/mud-migration-20261130/evidence/於兰天武/train/save-snapshots/R176877_20261213-083818_xingchen.o
+SHA-256：b4759d15f2211847c6b2f83419049266ea2fa3770834cac9889be9ee303b1356
+关键字段：{'combat_exp': 176877, 'potential': 13758, 'learned_points': 13699, 'bellicosity': 749, 'betrayer': 1, 'max_force': 350, 'force': 29, 'max_kee': 307, 'eff_kee': 307, 'kee': 302, 'sen': 100, 'gin': 220, 'water': 73, 'MKS': 751, 'score': 10, 'mud_age': 834869, 'age': 23, 'family': '(["enter_time":1795754550,"privs":0,"title":"弟子","master_id":"master swordsman","family_name":"封山剑派","master_name":"柳淳风","generation":14,])'}

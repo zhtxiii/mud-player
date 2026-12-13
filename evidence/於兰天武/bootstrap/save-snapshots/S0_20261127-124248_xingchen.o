@@ -1,0 +1,6 @@
+#/obj/user.c
+dbase (["sen":100,"title":"封山剑派第十四代弟子","gift_tag":1,"water":63,"channels":({"chat",}),"per":30,"birthday":1795742914,"default_actions":,"class":"swordsman","race":"人类","env":(["wimpy":25,]),"kee":100,"startroom":"/u/cloud/biaoju","gender":"男性","con":30,"betrayer":1,"max_gin":100,"cor":30,"potential":130,"spi":30,"max_kee":100,"name":"顾星尘","mud_age":10217,"int":30,"eff_gin":100,"id":"xingchen","MKS":1,"actions":,"combat_exp":915,"cps":30,"score":0,"food":0,"learned_points":124,"kar":30,"bellicosity":1,"eff_sen":100,"age":14,"eff_kee":100,"str":30,"family":(["enter_time":1795754550,"privs":0,"title":"弟子","master_id":"master swordsman","family_name":"封山剑派","master_name":"柳淳风","generation":14,]),"max_sen":100,"gin":100,])
+skills (["spring-blade":13,"parry":14,])
+learned (["spring-blade":106,"parry":71,])
+skill_map (["parry":"spring-blade",])
+autoload ({"/obj/money/coin:4",})

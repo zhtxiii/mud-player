@@ -1,0 +1,41 @@
+里程碑 S2070：阶段结束：经验 2070
+记录时间（本机时钟）：2026-11-25 15:02:16
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+> uptime
+东方故事Ⅱ已经执行了七小时三十二分二十秒
+
+> 
+玄和提起拳头往你的左肩捶去！
+结果被你挡开了。
+> hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 21
+ 饮水：  69/  400      经验： 2070
+> 你目不转睛地盯著玄和的动作，寻找进攻的最佳时机。
+玄和正盯著你的一举一动，随时准备发动攻势。
+> skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 2/6
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 15/95
+□spring-blade (spring-blade)  - 粗通皮毛 17/14
+  unarmed (unarmed)            - 初学乍练 7/47
+
+> 
+> save
+档案储存完毕。
+> 
+玄和挥拳攻击你的左脚！
+结果被你挡开了。
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S2070_20261125-150216_yunwuxin.o
+SHA-256：7edcebf52aed9ae65d1248aa51c5fdff3dd717346034304d0ec18ee020891921
+关键字段：{'potential': 197, 'max_kee': 100, 'MKS': 1, 'combat_exp': 2070, 'score': 0, 'learned_points': 176, 'bellicosity': 1, 'age': 14, 'family': '(["enter_time":1795567802,"title":"弟子","privs":0,"master_id":"master guardman","family_name":"振远镖局","master_name":"陈剑秋","generation":2,])'}

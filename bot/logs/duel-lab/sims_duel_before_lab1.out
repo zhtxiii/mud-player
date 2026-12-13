@@ -1,0 +1,29 @@
+OK   A  his power-up 0.5 s after the command, glued to the prompt, our three strikes miss: window, surrendered 3.0 .. 3.4 s after his line
+     outcome 'window', the surrender 3.10 s after his line, 3.8 s in all, delivered [(0.5, 'line'), (1.2, 'line'), (2.2, 'line'), (3.2, 'line')]; his line in the record without the prompt: ['於兰天武微一凝神，运起天邪神功，全身骨节发出一阵爆豆般的声响！']
+OK      counts() on the lines of bout A: 3 strikes of ours, all after his power-up; 1 power-up (it was glued)
+     ours 3 (after his power-up 3), his 0, power-ups 1
+OK   G  his power-up in the answer to `fight` (glued to the prompt): window, surrendered 3.0 .. 3.4 s after the command
+     outcome 'window', the surrender 3.01 s after the command was sent
+OK   H  his power-up, our blow lands in the window: win, no surrender
+     outcome 'win', sent ['fight champion']
+OK   B1 our blow lands in the answer to `fight`, the line glued to the prompt: win
+     outcome 'win', first lines ['你对著於兰天武说道：在下顾星尘，领教前辈的高招！', '於兰天武说道：既然壮士赐教，老夫只好奉陪。', '', '你使一招「空山鸟语」，手中竹剑向於兰天武的右臂刺去！']
+OK   B2 our blow lands in the first heartbeat the loop reads: win
+     outcome 'win'
+OK   C2 we win, he says the loser's words (这场比试算我输了，佩服，佩服), glued to the prompt: win
+     outcome 'win'
+OK   C  his blow lands, he says 承让: hit
+     outcome 'hit'
+OK   C3 his blow lands, we say the loser's words (你脸色微变…佩服，佩服): hit
+     outcome 'hit'
+OK   C4 his blow knocks us out (眼前一黑): hit
+     outcome 'hit'
+OK   D1 killed in the loop: Dead is raised, the lines kept
+     outcome 'dead'
+OK   D2 killed in the answer to `fight`: Dead is raised
+     outcome 'dead'
+OK   E  he does not take the fight: refused
+     outcome 'refused'
+OK   F  nothing decided: none, surrendered
+     outcome 'none'
+ALL OK

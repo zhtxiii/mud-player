@@ -1,0 +1,42 @@
+1 fight: 'time'; starts 9; kills ['kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3']; restocks [None]; visits ['军营入口', '小兵营帐2', '小兵营帐2', '小兵营帐2']; exp 23380; kee 110; in 军营入口
+    event: prey 小兵 x3: 9 fights, 1.3 min in the fight of 1.3, out 3 times, kee low 45 %, 0 practices, +380 exp (17573/h in the fight; time)
+    log: prey: kee 71, food 30 - out to recover
+    log: prey: kee 71, food 90 - out to recover
+OK   three at once, stop, bite outside the room, again
+1b from beside it: 'time'; restocks []; visits ['小兵营帐2']; kills ['kill guard 1', 'kill guard 2', 'kill guard 3']
+OK   no walk to the inn from beyond the chain
+2 one missing: 'time'; kills ['kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3']; on []; log ['prey: guard 3 not in 小兵营帐2 (这里没有这个人。)', 'prey: 2 of 3 小兵 set on us (kee 120)', 'prey: guard 3 not in 小兵营帐2 (这里没有这个人。)', 'prey: 2 of 3 小兵 set on us (kee 120)']
+OK   a body missing: the others
+3 nobody: 'lost'; kills asked 9; in 军营入口; log ['prey: guard 3 not in 小兵营帐2 (这里没有这个人。)', "prey: kill -> '这里没有这个人。'"]
+OK   nobody there
+4 a stranger: 'lost'; in 军营入口; on []; log ['prey: "看起来樵夫" - someone else sets on us: out']
+OK   a stranger
+5 the 老兵 hurt: 'lost'; in 军营入口; on []; log ['prey: 小兵 x3 hurt by a blow of ours - out']
+OK   the prey hurt (老兵)
+6 lesson due: 'gin'; in 军营入口; on []
+OK   lesson due
+6b knocked out: 'lost'; kills 3
+OK   knocked out
+6c fled: 'time'; kills ['kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3']; log ['prey: not in 小兵营帐2 but 隘口中道 (kee 110) - back', 'prey: not in 小兵营帐2 but 隘口中道 (kee 116) - back', 'prey: not in 小兵营帐2 but 隘口中道 (kee 110) - back', 'prey: not in 小兵营帐2 but 隘口中道 (kee 116) - back']
+OK   fled by the body
+6d no pay: 'lost'; in 军营入口; on []; log ['prey: 小兵 x3 pays no more: +0 exp in 0.3 min of the fight (0/h; the model 491/h; experience 23000, dodge power 23000) - out']
+OK   the pay is over: out after the watch
+7 no bun: 'time'; tried in ['军营入口']; log ["prey: eat -> '你身上没有这样的东西。' (in 军营入口)"]
+OK   no bun: tried once
+exp 22000: visitor 4817/h | camp  474/h (kee need 11526, have 7197) | bouts 483/h | chosen 游客
+exp 23000: visitor 5098/h | camp  491/h (kee need 11207, have 7197) | bouts 487/h | chosen 游客
+exp 24000: visitor   15/h | camp  507/h (kee need 10901, have 7197) | bouts 491/h | chosen 瓜农
+exp 30000: visitor   15/h | camp  613/h (kee need 9302, have 7197) | bouts 512/h | chosen None
+exp 40000: visitor   15/h | camp  806/h (kee need 7325, have 7197) | bouts 538/h | chosen 渔夫
+exp 42800: visitor   15/h | camp    0/h (kee need 0, have 0) | bouts 544/h | chosen 渔夫
+exp 44000: visitor   15/h | camp    0/h (kee need 0, have 0) | bouts 544/h | chosen 渔夫
+FAIL the numbers
+OK   the dodge power is the experience itself: the camp pays at 42,500 and not at 42,666
+OK   rooms without a route are not chosen
+OK   a camp left alone for some hours is not chosen
+OK   ... the melon growers of the village are taken instead
+OK   ... and with every other room left alone too: the calibrated camp does not oust the bouts
+9 refill: [('营火区',), ('南门广场', '傍厅')]; after: ('南门广场', '傍厅')
+OK   water rooms by the side of the chain
+OK   stranger: 小兵 and 老兵 are the prey
+SOMETHING FAILED

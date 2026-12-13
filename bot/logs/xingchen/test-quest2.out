@@ -1,0 +1,19 @@
+15:10:17 --- session start (test quest, 15 min): exp by save 3049
+15:10:27 gear: ['你身上带著下列这些东西(负重 5%)：', '  包子(Dumpling)', '  八十七文钱(Coin)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)']
+15:10:40 start: exp 3049 pot 54 kee 108/155 gin 140/140 sword 29 F 23 parry 15 | powers (19849, 3049, 12049)
+15:10:51 quest: the old one had expired - kee halved, the tier back by one
+15:10:51 quest: 樵夫 skipped (holds a grudge) - 500 s
+15:19:02 spar: 伙计: 55 bouts, 32 lost, 0 refused, +67 exp in 8 min (493/h)
+15:19:02 quest test: 'skipped' (3049 exp, 54 pot)
+15:19:05 quest: 樵夫 skipped (holds a grudge) - 6 s
+15:19:05 quest test: 'skipped' (3116 exp, 59 pot)
+15:19:07 quest: 樵夫 skipped (holds a grudge) - 4 s
+15:19:07 quest test: 'skipped' (3116 exp, 59 pot)
+15:19:08 quest: 樵夫 skipped (holds a grudge) - 2 s
+15:19:08 quest test: 'skipped' (3116 exp, 59 pot)
+15:19:10 quest: 樵夫 skipped (holds a grudge) - 1 s
+15:19:10 quest test: 'skipped' (3116 exp, 59 pot)
+15:19:11 quest: the old one had expired - kee halved, the tier back by one
+15:19:12 CRASH: Traceback (most recent call last): |   File "/home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py", line 1136, in main |     if test == 'quest': |                 ^^^^^^^ |   File "/home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py", line 942, in quest_cycle |     return 'none' |               ^^^ |   File "/home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py", line 729, in nearest |     if cur is None: |         ^^^^^^^^ | ValueError: too many values to unpack (expected 2) | 
+15:19:25 snapshot R3116 训练暂停（在淳风武馆大厅）：经验 3116 exp=3116
+15:19:27 saved and quit (淳风武馆大厅)

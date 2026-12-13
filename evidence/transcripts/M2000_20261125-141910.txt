@@ -1,0 +1,40 @@
+里程碑 M2000：经验达到 2000
+记录时间（本机时钟）：2026-11-25 14:19:10
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+> uptime
+你缓缓地移动脚步，想要找出婢女的破绽。
+婢女缓缓地移动脚步，想要找出你的破绽。
+东方故事Ⅱ已经执行了六小时四十九分十四秒
+
+> 
+> hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 12
+ 饮水：  66/  400      经验： 2000
+> 
+婢女提起拳头往你的右腿捶去！
+但是被你及时避开。
+> skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 1/0
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 15/61
+□spring-blade (spring-blade)  - 粗通皮毛 16/145
+  unarmed (unarmed)            - 初学乍练 7/47
+
+> 婢女缓缓地移动脚步，想要找出你的破绽。
+> save
+档案储存完毕。
+> 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\M2000_20261125-141910_yunwuxin.o
+SHA-256：412aa597ef762d50bd9e195f5a1a8261a5ae540e6cbe3434c72c3438b51847c8
+关键字段：{'potential': 179, 'max_kee': 100, 'MKS': 1, 'combat_exp': 2000, 'score': 0, 'learned_points': 167, 'bellicosity': 1, 'age': 14, 'family': '(["enter_time":1795567802,"title":"弟子","privs":0,"master_id":"master guardman","family_name":"振远镖局","master_name":"陈剑秋","generation":2,])'}

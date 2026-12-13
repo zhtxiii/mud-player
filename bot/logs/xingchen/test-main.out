@@ -1,0 +1,121 @@
+15:39:17 --- session start (test None, 45 min): exp by save 3116
+15:39:25 gear: ['你身上带著下列这些东西(负重 4%)：', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  五十七文钱(Coin)', '> 店小二用脖子上的毛巾抹了抹手，说道：这位小老弟，请进请进。']
+15:39:39 start: exp 3116 pot 30 kee 107/155 gin 40/140 sword 29 F 23 parry 15 | powers (19916, 3116, 12116)
+15:39:50 quest: the old one had expired - kee halved, the tier back by one
+15:39:50 quest: 肥岩蛭 skipped (not in the table) - 500 s
+15:42:09 spar: 伙计: 14 bouts, 7 lost, 0 refused, +10 exp in 2 min (262/h)
+15:42:30 lesson: 8 lessons in 0.2 min (pot 23 left, gin 19) | sword 29 F 23 parry 15 force 20 fonxanforce 4
+15:42:40 quest: 肥岩蛭 skipped (not in the table) - 330 s
+15:42:55 spar: fled (kee 71)
+15:42:57 spar: no waiter in 棺材铺
+15:45:44 spar: 伙计: 27 bouts, 13 lost, 0 refused, +9 exp in 3 min (178/h)
+15:46:05 lesson: 8 lessons in 0.2 min (pot 15 left, gin 23) | sword 29 F 23 parry 15 force 20 fonxanforce 4
+15:46:15 quest: 肥岩蛭 skipped (not in the table) - 115 s
+15:46:22 spar: fled (kee 77)
+15:46:23 spar: no waiter in 棺材铺
+15:46:44 spar: not in 棺材铺 any more (场院) - back
+15:48:01 spar: 伙计: 14 bouts, 7 lost, 0 refused, +5 exp in 2 min (173/h)
+15:48:06 quest: 肥岩蛭 skipped (not in the table) - 4 s
+15:48:18 quest: the old one had expired - kee halved, the tier back by one
+15:48:19 quest: 鸨母 skipped (defence 0.41, about 52 damage expected) - 100 s
+15:49:15 spar: 伙计: 1 bouts, 1 lost, 0 refused, +0 exp in 1 min (0/h)
+15:49:38 lesson: 9 lessons in 0.2 min (pot 6 left, gin 15) | sword 29 F 23 parry 15 force 20 fonxanforce 4
+15:49:48 quest: 鸨母 skipped (92 s needed, 11 s allowed) - 11 s
+15:50:07 quest: the old one had expired - kee halved, the tier back by one
+15:50:07 quest: 贵公子 skipped (runs at 50 % kee - not to be caught) - 100 s
+15:50:29 spar: fled (kee 54)
+15:50:31 spar: no waiter in 棺材铺
+15:50:35 spar: not in 棺材铺 any more (西市场) - back
+15:51:39 spar: 伙计: 11 bouts, 4 lost, 0 refused, +6 exp in 1 min (242/h)
+15:51:43 quest: 贵公子 skipped (runs at 50 % kee - not to be caught) - 4 s
+15:51:55 quest: the old one had expired - kee halved, the tier back by one
+15:51:55 quest: 农夫 skipped (runs at 60 % kee - not to be caught) - 500 s
+16:00:08 spar: 伙计: 67 bouts, 36 lost, 0 refused, +77 exp in 8 min (565/h)
+16:00:13 quest: 农夫 skipped (runs at 60 % kee - not to be caught) - 3 s
+16:00:24 quest: the old one had expired - kee halved, the tier back by one
+16:00:24 quest: 船夫 skipped (101 s needed, 100 s allowed) - 100 s
+16:01:58 spar: 伙计: 7 bouts, 4 lost, 0 refused, +5 exp in 2 min (195/h)
+16:02:02 quest: 船夫 skipped (101 s needed, 2 s allowed) - 2 s
+16:02:12 quest: the old one had expired - kee halved, the tier back by one
+16:02:13 quest: 化缘和尚 skipped (defence 0.51, about 267 damage expected) - 300 s
+16:04:53 spar: 伙计: 21 bouts, 11 lost, 0 refused, +25 exp in 3 min (568/h)
+16:05:17 lesson: 11 lessons in 0.3 min (pot 1 left, gin 13) | sword 30 F 23 parry 16 force 20 fonxanforce 4
+16:05:27 quest: 化缘和尚 skipped (148 s needed, 106 s allowed) - 106 s
+16:06:03 spar: fled (kee 97)
+16:06:04 spar: no waiter in 棺材铺
+16:06:21 spar: not in 棺材铺 any more (西市场) - back
+16:07:04 spar: 伙计: 10 bouts, 3 lost, 0 refused, +2 exp in 2 min (76/h)
+16:07:09 quest: 化缘和尚 skipped (148 s needed, 4 s allowed) - 4 s
+16:07:21 quest: the old one had expired - kee halved, the tier back by one
+16:07:22 quest: 芳绫 skipped (141 s needed, 100 s allowed) - 100 s
+16:08:55 spar: 伙计: 10 bouts, 5 lost, 0 refused, +12 exp in 2 min (474/h)
+16:08:59 quest: 芳绫 skipped (141 s needed, 3 s allowed) - 3 s
+16:09:11 quest: the old one had expired - kee halved, the tier back by one
+16:09:11 quest: 宝官 skipped (92 s needed, 50 s allowed) - 50 s
+16:09:52 spar: 伙计: 4 bouts, 2 lost, 0 refused, +10 exp in 1 min (600/h)
+16:09:57 quest: 宝官 skipped (92 s needed, 4 s allowed) - 4 s
+16:10:10 quest: the old one had expired - kee halved, the tier back by one
+16:10:10 quest: 潘若秋 skipped (not in the table) - 100 s
+16:11:41 spar: 伙计: 5 bouts, 2 lost, 0 refused, +8 exp in 1 min (322/h)
+16:11:45 quest: 潘若秋 skipped (not in the table) - 4 s
+16:11:58 quest: the old one had expired - kee halved, the tier back by one
+16:11:58 quest: 贵公子 skipped (runs at 50 % kee - not to be caught) - 100 s
+16:13:29 spar: 伙计: 12 bouts, 5 lost, 0 refused, +16 exp in 1 min (647/h)
+16:13:33 quest: 贵公子 skipped (runs at 50 % kee - not to be caught) - 5 s
+16:13:47 quest: the old one had expired - kee halved, the tier back by one
+16:13:47 quest: 圆春 skipped (defence 0.87, about 27 damage expected) - 500 s
+16:21:46 spar: 伙计: 57 bouts, 30 lost, 0 refused, +68 exp in 8 min (513/h)
+16:22:09 lesson: 11 lessons in 0.3 min (pot 1 left, gin 13) | sword 30 F 23 parry 16 force 20 fonxanforce 4
+16:22:19 quest: the old one had expired - kee halved, the tier back by one
+16:22:19 quest: 宝官 skipped (92 s needed, 50 s allowed) - 50 s
+16:23:00 spar: 伙计: 2 bouts, 1 lost, 0 refused, +0 exp in 1 min (0/h)
+16:23:04 quest: 宝官 skipped (92 s needed, 5 s allowed) - 5 s
+16:23:18 quest: the old one had expired - kee halved, the tier back by one
+16:23:18 quest: 蝴蝶 skipped (not in the table) - 100 s
+16:24:52 spar: 伙计: 9 bouts, 5 lost, 0 refused, +8 exp in 2 min (314/h)
+16:24:56 quest: 蝴蝶 skipped (not in the table) - 2 s
+16:25:07 quest: the old one had expired - kee halved, the tier back by one
+16:25:07 quest: 李火狮 skipped (116 s needed, 100 s allowed) - 100 s
+16:26:40 spar: 伙计: 8 bouts, 4 lost, 0 refused, +8 exp in 2 min (318/h)
+16:26:44 quest: 李火狮 skipped (116 s needed, 3 s allowed) - 3 s
+16:26:56 quest: the old one had expired - kee halved, the tier back by one
+16:26:56 quest: 大岩蛭 skipped (not in the table) - 500 s
+16:28:20 snapshot R3397 训练暂停（在淳风武馆大厅）：经验 3397 exp=3397
+16:28:21 saved and quit (淳风武馆大厅)
+Traceback (most recent call last):
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py", line 1229, in <module>
+    extra_cmds=('i', 'enable', 'skills'), phase='train')
+    ^^
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py", line 1204, in main
+    have = carried(p)
+                    ^
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py", line 996, in quest_cycle
+    return 'lost'
+        ^^^^^^^^^
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py", line 962, in wait_out
+    seen.append(far)
+    ~~~~~~~~~~~^^^^^
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py", line 640, in spar
+    only rooms that are close enough for the walk there and back to cost less than a third
+            ^^^^^^^^^^^^
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py", line 607, in after_bout
+    """(experience an hour, bouts at once) against one partner, or (0, 1) when its blows no
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py", line 300, in ask
+    self.pending = lines.pop()
+    ^^^^^^^
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/bot.py", line 138, in cmd
+    return self.cmd0(line, timeout)
+           ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py", line 384, in cmd0
+    if '买下' not in ask(p, 'buy dumpling from waiter', 0.3, 1.5):
+       ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/bot.py", line 155, in cmd0
+    c.drain(quiet=0.03, max_wait=0.25)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/mudclient.py", line 134, in drain
+    if self._pump():
+       ~~~~~~~~~~^^
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/mudclient.py", line 38, in _pump
+    data = self.sock.recv(65536)
+KeyboardInterrupt

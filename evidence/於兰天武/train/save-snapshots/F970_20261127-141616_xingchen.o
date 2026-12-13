@@ -1,0 +1,6 @@
+#/obj/user.c
+dbase (["sen":100,"title":"封山剑派第十四代弟子","gift_tag":1,"water":64,"birthday":1795742914,"per":30,"channels":({"chat",}),"class":"swordsman","default_actions":,"race":"人类","kee":48,"env":(["wimpy":25,]),"gender":"男性","startroom":"/d/snow/schoolhall","con":30,"max_gin":100,"betrayer":1,"cor":30,"spi":30,"potential":156,"max_kee":104,"mud_age":14401,"name":"顾星尘","int":30,"eff_gin":100,"id":"xingchen","MKS":1,"combat_exp":970,"actions":,"cps":30,"score":0,"food":0,"learned_points":149,"force":21,"kar":30,"bellicosity":1,"eff_sen":100,"max_force":18,"age":14,"eff_kee":104,"str":30,"family":(["enter_time":1795754550,"title":"弟子","privs":0,"master_id":"master swordsman","family_name":"封山剑派","master_name":"柳淳风","generation":14,]),"max_sen":100,"gin":100,])
+skills (["fonxanforce":5,"force":8,"unarmed":3,"spring-blade":13,"parry":14,])
+learned (["fonxanforce":0,"force":22,"unarmed":5,"spring-blade":106,"parry":90,])
+skill_map (["force":"fonxanforce","parry":"spring-blade",])
+autoload ({"/obj/money/coin:4",})

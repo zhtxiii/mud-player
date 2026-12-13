@@ -1,0 +1,50 @@
+里程碑 M500：经验达到 500
+记录时间（本机时钟）：2026-11-25 10:07:33
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+> uptime
+东方故事Ⅱ已经执行了二小时三十七分三十七秒
+
+> 
+家丁对准你的右腿用力挥出一拳！
+结果在你的右腿造成一处瘀青。
+( 你看起来已经力不从心了。 )
+
+你向後退了几步，说道：这场比试算我输了，佩服，佩服！
+> hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  30/  90 ( 90%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 10
+ 饮水：  75/  400      经验： 500
+> 
+你往家丁的胸口一抓！
+但是家丁身子一侧，闪了开去。
+你一击不中，露出了破绽！
+
+家丁对准你的小腹用力挥出一拳！
+结果一击命中，你的小腹登时肿了一块老高！
+( 你已经陷入半昏迷状态，随时都可能摔倒晕去。 )
+
+家丁胜了这招，向後跃开三尺，笑道：承让！
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 1/1
+  liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 10/76
+□spring-blade (spring-blade)  - 粗通皮毛 13/86
+  unarmed (unarmed)            - 初学乍练 7/35
+
+> 
+> save
+档案储存完毕。
+> 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\M500_20261125-100733_yunwuxin.o
+SHA-256：c4b92030ef7249c70e1f71977e993e98c268fd37d90434faed90df60a0c165e9
+关键字段：{'potential': 125, 'max_kee': 100, 'combat_exp': 500, 'score': 0, 'learned_points': 115, 'bellicosity': 0, 'age': 14, 'family': '(["enter_time":1795567802,"title":"弟子","privs":0,"master_id":"master guardman","family_name":"振远镖局","master_name":"陈剑秋","generation":2,])'}

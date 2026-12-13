@@ -1,0 +1,9 @@
+RUN LOG SHOWS 'exit='
+14:33:21 farm block in 石英岩石阶2 vs 玄真 (chance 0.08): 3 hits in 4 min, 10 kee turns; {'gin': (100, 100, 100), 'kee': (41, 104, 100), 'sen': (100, 100, 100), 'force': (31, 18, 0), 'water': (84, 400), 'food': (0, 400), 'pot': (4,), 'exp': (974,)}
+14:33:29 snapshot F974 训练暂停（在石英岩石阶2）：经验 974 exp=974
+14:33:31 saved and quit (石英岩石阶2)
+2026-11-27 14:33:31 supervisor: exit=0 after 319 s
+2026-11-27 14:33:31 supervisor: STOP file present - not relaunching
+2026-11-27 14:33:31 supervisor: exit=stopped
+2026-11-27 14:33:33 supervisor: launch 1
+

@@ -1,0 +1,2824 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><title>证据索引 - 云无心</title>
+<style>body{font-family:Consolas,"Microsoft YaHei",monospace;margin:24px;background:#111;color:#ddd}
+table{border-collapse:collapse}td,th{border:1px solid #555;padding:4px 8px;font-size:13px}
+pre{background:#000;color:#bbb;padding:10px;border:1px solid #444;white-space:pre-wrap;max-height:460px;overflow:auto}
+h2{border-bottom:1px solid #555}
+</style></head><body>
+<h1>证据索引：角色「云无心」(yunwuxin) 练到 10000 实战经验</h1>
+<h2>1. 结论</h2>
+<p>角色 **云无心**（id `yunwuxin`）的实战经验：**10003**（游戏存档 `yunwuxin.o` 中的 `combat_exp`）。</p>
+<p>• 到达目标后用正常的 `quit` 指令退出，游戏在 01:06 写出的存档 SHA-256：`6b0ad2201045903c89cebdb2fc3deef5aee8b61793e1f5955ec5de4d22a72dcb`（只读副本 `save-snapshots/FINAL_QUIT_20261126-010645_yunwuxin.o`）</p>
+<p>• 当前存档 `yunwuxin.o`：实战经验 `10003`，SHA-256 `a7dc7e49c5be2c3fc8436778d45ecf5619f21c104f650b3591e836a942ef1cbd`。</p>
+<p>• 01:06 之后的登录（目标已达成）：`bot/logs/` 里留有 14 份会话记录（`session-*.raw.log`、`manual-*.raw.log`），记录里游戏每次显示的实战经验都是 10003，其中没有任何战斗。登录和退出会让游戏重写存档，所以当前存档的哈希与 01:06 那份不同；实战经验没有变化。</p>
+<p>• 存档关键字段：实战经验 `10003`、潜能 `777`（其中 `770` 已用于向师父请教）、评价 `0`、杀气 `1`、击杀 NPC 次数 `1`</p>
+<p>• 退出前用一次独立连接读取 `hp`，显示实战经验：10003</p>
+<p>• 退出后存档的只读副本：`C:\Users\project\mud\evidence\save-snapshots\FINAL_QUIT_20261126-010645_yunwuxin.o`</p>
+<p>• 耗时：角色创建 2026-11-25 07:31:01 → 到达 10000 经验 2026-11-26 01:05:21（含中途排查和修改机器人的时间）</p>
+<p>• 创建时间取自存档的 `birthday` 字段（与服务器登录日志一致）。最早一份记录 2026-11-25 07:47:17 的标题是“角色创建完成”，那是机器人第一次运行时贴的标签，不是建号的时刻：它附带的存档副本里还没有实战经验这一项（游戏里显示为 0），在线累计 67 秒。</p>
+<p>• 全程只通过普通 telnet 客户端发游戏指令（机器人“打字”），存档快照是游戏自己的 `save` / `quit` 写出后的**只读副本**。</p>
+<p>• 未修改 mudlib 代码，未编辑存档，未使用巫师指令（登录时权限显示为 `(player)`）。</p>
+<h2>2. 环境</h2>
+<p>• 代码仓库：https://github.com/zhtxiii/MUD-ES2 ，提交 `de4f3bb8b7539574a157a332d7556b1c8142fbc4 2026-06-18 12:37:26 +0800 Fix UTF-8 Chinese login name validation`</p>
+<p>• 驱动：FluffOS 官方 Release v2026.1101.0 (windows-x86_64)，监听 127.0.0.1:4000</p>
+<p>• 启动脚本：`C:\Users\project\mud\run\start-mud.ps1`（仓库外；由仓库的 bin/config.ES2.in 生成运行配置）</p>
+<p>• 仓库工作区状态（`git status --short`）：</p>
+<p>    - `D  mudlib/d/chuenyu/obj/torn_pink_cloth.`</p>
+<p>    - `D  &quot;mudlib/d/green/stone\b\b\b\b\bstoneroom.c&quot;`</p>
+<p>  （两条 `D` 是 Windows 不允许的文件名：一个是 `torn_pink_cloth.c` 的完全相同副本，一个是空文件，均未检出，不影响游戏。已跟踪的文件没有任何改动（`git diff` 为空）；游戏运行时写出的存档和日志在被忽略的 `data/`、`log/` 目录里，不在这份清单中）</p>
+<p>• 仓库在 Windows 上遇到的已知问题（都没有改代码，只在运行方式上绕开）：`score` 等用到 localtime 的指令在本机报错，所以证据一律用 `hp`；断线超时后的 `user_dump` 会报一条错误；角色持武器但没有映射对应技能时攻击动作是空的。</p>
+<h2>3. 角色时间线</h2>
+<table>
+<tr><td>本机时间</td><td>里程碑</td><td>实战经验</td><td>潜能</td><td>气(当前/上限)</td><td>服务器已运行</td><td>存档 SHA-256(前16位)</td><td>记录文件</td></tr>
+<tr><td>2026-11-25 07:47:17</td><td>M0 角色创建完成，经验值 0</td><td>0</td><td>100</td><td>100/100</td><td>十七分二十一秒</td><td>`c3377a57dc44e66f`</td><td>M0_20261125-074717.txt</td></tr>
+<tr><td>2026-11-25 08:02:46</td><td>M1 首次获得实战经验</td><td>1</td><td>98</td><td>14/58</td><td>三十二分五十秒</td><td>`b7e87040d37b31e2`</td><td>M1_20261125-080246.txt</td></tr>
+<tr><td>2026-11-25 08:16:39</td><td>S1：阶段结束 经验 1</td><td>1</td><td>46</td><td>100/100</td><td>四十六分四十三秒</td><td>`864fb0470637b669`</td><td>S1_20261125-081639.txt</td></tr>
+<tr><td>2026-11-25 08:20:34</td><td>S2：阶段结束 经验 2</td><td>None</td><td>None</td><td></td><td></td><td>`7943c0e9965951de`</td><td>S2_20261125-082034.txt</td></tr>
+<tr><td>2026-11-25 08:33:08</td><td>S7：阶段结束 经验 7</td><td>7</td><td>43</td><td>31/100</td><td>一小时三分十二秒</td><td>`bae7345c3c18bb9f`</td><td>S7_20261125-083308.txt</td></tr>
+<tr><td>2026-11-25 08:37:27</td><td>M10 经验达到 10</td><td>13</td><td>39</td><td>32/100</td><td>一小时七分三十一秒</td><td>`0f9bf107a8bcbf46`</td><td>M10_20261125-083727.txt</td></tr>
+<tr><td>2026-11-25 08:39:38</td><td>M25 经验达到 25</td><td>34</td><td>27</td><td>68/100</td><td>一小时九分四十二秒</td><td>`b809fb040727ccef`</td><td>M25_20261125-083938.txt</td></tr>
+<tr><td>2026-11-25 08:48:38</td><td>S49：阶段结束 经验 49</td><td>49</td><td>29</td><td>100/100</td><td>一小时十八分四十二秒</td><td>`bbc96a369ded9b1e`</td><td>S49_20261125-084838.txt</td></tr>
+<tr><td>2026-11-25 08:50:02</td><td>J1 拜入振远镖局（学春风快意刀作招架）</td><td>49</td><td>29</td><td>100/100</td><td>一小时二十分六秒</td><td>`4c70c7c27a74d2c3`</td><td>J1_20261125-085002.txt</td></tr>
+<tr><td>2026-11-25 08:57:13</td><td>M50 经验达到 50</td><td>50</td><td>10</td><td>96/100</td><td>一小时二十七分十七秒</td><td>`2de2a5177fbdbc73`</td><td>M50_20261125-085713.txt</td></tr>
+<tr><td>2026-11-25 09:01:51</td><td>S62：阶段结束 经验 62</td><td>62</td><td>3</td><td>39/100</td><td>一小时三十一分五十五秒</td><td>`011a4fac8effb0ba`</td><td>S62_20261125-090151.txt</td></tr>
+<tr><td>2026-11-25 09:04:21</td><td>S68：阶段结束 经验 68</td><td>68</td><td>3</td><td>34/100</td><td>一小时三十四分二十五秒</td><td>`606ba3fc4e1209e8`</td><td>S68_20261125-090421.txt</td></tr>
+<tr><td>2026-11-25 09:09:24</td><td>M100 经验达到 100</td><td>100</td><td>5</td><td>80/100</td><td>一小时三十九分二十八秒</td><td>`b8cbb7fa7b65975b`</td><td>M100_20261125-090924.txt</td></tr>
+<tr><td>2026-11-25 09:17:39</td><td>S178：阶段结束 经验 178</td><td>178</td><td>4</td><td>51/100</td><td>一小时四十七分四十三秒</td><td>`8c01179d1fa3a34e`</td><td>S178_20261125-091739.txt</td></tr>
+<tr><td>2026-11-25 09:21:23</td><td>M200 经验达到 200</td><td>200</td><td>5</td><td>71/100</td><td>一小时五十一分二十七秒</td><td>`6b15f535aab5bb2c`</td><td>M200_20261125-092123.txt</td></tr>
+<tr><td>2026-11-25 09:24:53</td><td>S230：阶段结束 经验 230</td><td>230</td><td>5</td><td>43/100</td><td>一小时五十四分五十七秒</td><td>`ff4913f0f6363e20`</td><td>S230_20261125-092453.txt</td></tr>
+<tr><td>2026-11-25 09:33:14</td><td>M300 经验达到 300</td><td>300</td><td>8</td><td>95/100</td><td>二小时三分十八秒</td><td>`003f6b091dba76a0`</td><td>M300_20261125-093314.txt</td></tr>
+<tr><td>2026-11-25 09:35:24</td><td>S324：阶段结束 经验 324</td><td>324</td><td>8</td><td>49/100</td><td>二小时五分二十八秒</td><td>`3855bfa9d93536a1`</td><td>S324_20261125-093524.txt</td></tr>
+<tr><td>2026-11-25 09:59:43</td><td>S441：阶段结束 经验 441</td><td>442</td><td>24</td><td>64/76</td><td>二小时二十九分四十七秒</td><td>`a8a4e124d8e0a2db`</td><td>S441_20261125-095943.txt</td></tr>
+<tr><td>2026-11-25 10:06:33</td><td>S486：阶段结束 经验 486</td><td>486</td><td>9</td><td>50/90</td><td>二小时三十六分三十七秒</td><td>`ffda8b8a3f78e36f`</td><td>S486_20261125-100633.txt</td></tr>
+<tr><td>2026-11-25 10:07:33</td><td>M500 经验达到 500</td><td>500</td><td>10</td><td>30/90</td><td>二小时三十七分三十七秒</td><td>`c4b92030ef7249c7`</td><td>M500_20261125-100733.txt</td></tr>
+<tr><td>2026-11-25 10:12:48</td><td>S509：阶段结束 经验 509</td><td>509</td><td>5</td><td>38/90</td><td>二小时四十二分五十二秒</td><td>`e7bc83a6b2d5eab7`</td><td>S509_20261125-101248.txt</td></tr>
+<tr><td>2026-11-25 10:20:37</td><td>S529：阶段结束 经验 529</td><td>529</td><td>10</td><td>29/90</td><td>二小时五十分四十一秒</td><td>`5b908e03cf58034d`</td><td>S529_20261125-102037.txt</td></tr>
+<tr><td>2026-11-25 10:26:55</td><td>S529：阶段结束 经验 529</td><td>529</td><td>10</td><td>97/98</td><td>二小时五十六分五十九秒</td><td>`0d752d39a2dffca2`</td><td>S529_20261125-102655.txt</td></tr>
+<tr><td>2026-11-25 10:38:55</td><td>S552：阶段结束 经验 552</td><td>552</td><td>3</td><td>86/100</td><td>三小时八分五十九秒</td><td>`5d5775aefd55c655`</td><td>S552_20261125-103855.txt</td></tr>
+<tr><td>2026-11-25 10:56:21</td><td>M700 经验达到 700</td><td>700</td><td>9</td><td>100/100</td><td>三小时二十六分二十五秒</td><td>`c4cd1bb36d6c2936`</td><td>M700_20261125-105621.txt</td></tr>
+<tr><td>2026-11-25 11:04:00</td><td>S756：阶段结束 经验 756</td><td>756</td><td>5</td><td>90/100</td><td>三小时三十四分四秒</td><td>`a7dade1464a7528d`</td><td>S756_20261125-110400.txt</td></tr>
+<tr><td>2026-11-25 11:15:55</td><td>M1000 经验达到 1000</td><td>1000</td><td>6</td><td>98/100</td><td>三小时四十五分五十九秒</td><td>`a524f7f3421a8421`</td><td>M1000_20261125-111555.txt</td></tr>
+<tr><td>2026-11-25 11:16:10</td><td>T1000：转场 经验 1000，改到内书房2练招架</td><td>1000</td><td>6</td><td>100/100</td><td>三小时四十六分十四秒</td><td>`b4137905a0c5015e`</td><td>T1000_20261125-111610.txt</td></tr>
+<tr><td>2026-11-25 11:49:52</td><td>S1268：阶段结束 经验 1268</td><td>1268</td><td>3</td><td>100/100</td><td>四小时十九分五十六秒</td><td>`ef92b5ce6217282f`</td><td>S1268_20261125-114952.txt</td></tr>
+<tr><td>2026-11-25 11:56:05</td><td>S1328：阶段结束 经验 1328</td><td>1328</td><td>3</td><td>100/100</td><td>四小时二十六分九秒</td><td>`76042bb433dbd973`</td><td>S1328_20261125-115605.txt</td></tr>
+<tr><td>2026-11-25 12:02:48</td><td>S1330：阶段结束 经验 1330</td><td>1330</td><td>4</td><td>100/100</td><td>四小时三十二分五十二秒</td><td>`88cd72e7c2b14f94`</td><td>S1330_20261125-120248.txt</td></tr>
+<tr><td>2026-11-25 12:04:24</td><td>S1333：阶段结束 经验 1333</td><td>1333</td><td>4</td><td>100/100</td><td>四小时三十四分二十八秒</td><td>`f42880a91671db47`</td><td>S1333_20261125-120424.txt</td></tr>
+<tr><td>2026-11-25 12:20:06</td><td>S1464：阶段结束 经验 1464</td><td>1464</td><td>5</td><td>100/100</td><td>四小时五十分十秒</td><td>`d695cd95506fec38`</td><td>S1464_20261125-122006.txt</td></tr>
+<tr><td>2026-11-25 12:21:45</td><td>Q1 击杀福林酒楼汤掌柜取得银两，在兵器屋购得单刀（春风快意刀可用于攻击）</td><td>1478</td><td>5</td><td>80/81</td><td>四小时五十一分四十九秒</td><td>`66293a260e2fd680`</td><td>Q1_20261125-122145.txt</td></tr>
+<tr><td>2026-11-25 12:35:23</td><td>S1478：阶段结束 经验 1478</td><td>1478</td><td>6</td><td>95/96</td><td>五小时五分二十七秒</td><td>`aff9c90a69a49ecc`</td><td>S1478_20261125-123523.txt</td></tr>
+<tr><td>2026-11-25 12:48:04</td><td>S1487：阶段结束 经验 1487</td><td>1487</td><td>1</td><td>100/100</td><td>五小时十八分八秒</td><td>`e252af5b48caa291`</td><td>S1487_20261125-124804.txt</td></tr>
+<tr><td>2026-11-25 12:50:37</td><td>M1500 经验达到 1500</td><td>1500</td><td>1</td><td>96/100</td><td>五小时二十分四十一秒</td><td>`0a44f19a44a4ed24`</td><td>M1500_20261125-125037.txt</td></tr>
+<tr><td>2026-11-25 14:19:10</td><td>M2000 经验达到 2000</td><td>2000</td><td>12</td><td>100/100</td><td>六小时四十九分十四秒</td><td>`412aa597ef762d50`</td><td>M2000_20261125-141910.txt</td></tr>
+<tr><td>2026-11-25 14:19:22</td><td>T2000：转场 经验 2000，改到后厅练招架</td><td>2000</td><td>12</td><td>100/100</td><td>六小时四十九分二十六秒</td><td>`7dcbaaea05216317`</td><td>T2000_20261125-141922.txt</td></tr>
+<tr><td>2026-11-25 14:49:48</td><td>S2023：阶段结束 经验 2023</td><td>2023</td><td>20</td><td>100/100</td><td>七小时十九分五十二秒</td><td>`8d4342976917040c`</td><td>S2023_20261125-144948.txt</td></tr>
+<tr><td>2026-11-25 14:58:03</td><td>S2046：阶段结束 经验 2046</td><td>2046</td><td>21</td><td>32/100</td><td>七小时二十八分七秒</td><td>`e632f142f42103f7`</td><td>S2046_20261125-145803.txt</td></tr>
+<tr><td>2026-11-25 15:02:16</td><td>S2070：阶段结束 经验 2070</td><td>2070</td><td>21</td><td>100/100</td><td>七小时三十二分二十秒</td><td>`7edcebf52aed9ae6`</td><td>S2070_20261125-150216.txt</td></tr>
+<tr><td>2026-11-25 15:03:29</td><td>S2084：阶段结束 经验 2084</td><td>2084</td><td>21</td><td>100/100</td><td>七小时三十三分三十三秒</td><td>`291215f7af30cffc`</td><td>S2084_20261125-150329.txt</td></tr>
+<tr><td>2026-11-25 15:05:41</td><td>S2103：阶段结束 经验 2103</td><td>2103</td><td>21</td><td>100/100</td><td>七小时三十五分四十五秒</td><td>`20d6f35712258d49`</td><td>S2103_20261125-150541.txt</td></tr>
+<tr><td>2026-11-25 15:06:56</td><td>S2110：阶段结束 经验 2110</td><td>2110</td><td>21</td><td>94/100</td><td>七小时三十七分零秒</td><td>`d6e57108eaacc481`</td><td>S2110_20261125-150656.txt</td></tr>
+<tr><td>2026-11-25 16:06:55</td><td>T2600：转场 经验 2600，改到棺材铺练招架</td><td>2600</td><td>29</td><td>100/100</td><td>八小时三十六分五十九秒</td><td>`07bd8826edb5fbda`</td><td>T2600_20261125-160655.txt</td></tr>
+<tr><td>2026-11-25 16:12:56</td><td>S2625：阶段结束 经验 2625</td><td>2625</td><td>23</td><td>53/100</td><td>八小时四十三分零秒</td><td>`f41e1722a7956422`</td><td>S2625_20261125-161256.txt</td></tr>
+<tr><td>2026-11-25 17:20:41</td><td>M3000 经验达到 3000</td><td>3001</td><td>33</td><td>82/100</td><td>九小时五十分四十五秒</td><td>`838e542aaabfc79e`</td><td>M3000_20261125-172041.txt</td></tr>
+<tr><td>2026-11-25 17:44:58</td><td>S3114：阶段结束 经验 3114</td><td>3114</td><td>38</td><td>100/100</td><td>十小时十五分二秒</td><td>`a06857ed9b4cf648`</td><td>S3114_20261125-174458.txt</td></tr>
+<tr><td>2026-11-25 19:02:28</td><td>S3539：阶段结束 经验 3539</td><td>3539</td><td>42</td><td>100/100</td><td>十一小时三十二分三十二秒</td><td>`ee5a37481f5e4d69`</td><td>S3539_20261125-190228.txt</td></tr>
+<tr><td>2026-11-25 19:18:32</td><td>S3599：阶段结束 经验 3599</td><td>3599</td><td>56</td><td>100/100</td><td>十一小时四十八分三十六秒</td><td>`17c626169b412bb5`</td><td>S3599_20261125-191832.txt</td></tr>
+<tr><td>2026-11-25 19:39:21</td><td>S3754：阶段结束 经验 3754</td><td>3754</td><td>7</td><td>51/100</td><td>十二小时九分二十五秒</td><td>`079a5ec604ec425d`</td><td>S3754_20261125-193921.txt</td></tr>
+<tr><td>2026-11-25 19:50:25</td><td>S3876：阶段结束 经验 3876</td><td>None</td><td>None</td><td></td><td></td><td>`079a5ec604ec425d`</td><td>S3876_20261125-195025.txt</td></tr>
+<tr><td>2026-11-25 19:59:29</td><td>M4000 经验达到 4000</td><td>4000</td><td>5</td><td>47/100</td><td>十二小时二十九分三十三秒</td><td>`05a62123bc1e0dc5`</td><td>M4000_20261125-195929.txt</td></tr>
+<tr><td>2026-11-25 21:20:44</td><td>S4999：阶段结束 经验 4999</td><td>4999</td><td>5</td><td>72/100</td><td>十三小时五十分四十八秒</td><td>`60361c504a9b523a`</td><td>S4999_20261125-212044.txt</td></tr>
+<tr><td>2026-11-25 21:20:53</td><td>M5000 经验达到 5000（过半）</td><td>5001</td><td>5</td><td>72/100</td><td>十三小时五十分五十七秒</td><td>`da2c5e2b7a64173e`</td><td>M5000_20261125-212053.txt</td></tr>
+<tr><td>2026-11-25 22:28:16</td><td>M6000 经验达到 6000</td><td>6000</td><td>7</td><td>81/100</td><td>十四小时五十八分二十秒</td><td>`8e9fabb80215215d`</td><td>M6000_20261125-222816.txt</td></tr>
+<tr><td>2026-11-25 22:39:04</td><td>S6154：阶段结束 经验 6154</td><td>6154</td><td>5</td><td>46/100</td><td>十五小时九分八秒</td><td>`84081e5c435e30db`</td><td>S6154_20261125-223904.txt</td></tr>
+<tr><td>2026-11-25 23:18:15</td><td>M7000 经验达到 7000</td><td>7000</td><td>5</td><td>62/100</td><td>十五小时四十八分十九秒</td><td>`ecdfd8d84e223521`</td><td>M7000_20261125-231815.txt</td></tr>
+<tr><td>2026-11-26 00:00:01</td><td>M8000 经验达到 8000</td><td>8002</td><td>3</td><td>65/100</td><td>十六小时三十分五秒</td><td>`d216ec7d9fcb7737`</td><td>M8000_20261126-000001.txt</td></tr>
+<tr><td>2026-11-26 00:36:37</td><td>M9000 经验达到 9000</td><td>9000</td><td>3</td><td>83/100</td><td>十七小时六分四十一秒</td><td>`f14cfb13f311e81c`</td><td>M9000_20261126-003637.txt</td></tr>
+<tr><td>2026-11-26 01:05:21</td><td>M10000 经验达到 10000 —— 目标达成</td><td>10000</td><td>6</td><td>76/100</td><td>十七小时三十五分二十五秒</td><td>`092a8b0ce13847d2`</td><td>M10000_20261126-010521.txt</td></tr>
+<tr><td>2026-11-26 01:05:28</td><td>S10001：阶段结束 经验 10001</td><td>10001</td><td>6</td><td>51/100</td><td>十七小时三十五分三十二秒</td><td>`473e79a84d1f8ca0`</td><td>S10001_20261126-010528.txt</td></tr>
+<tr><td>2026-11-26 01:06:38</td><td>FINAL：目标达成 实战经验 10003（要求 10000）</td><td>10003</td><td>7</td><td>61/100</td><td>十七小时三十六分四十二秒</td><td>`6b0ad2201045903c`</td><td>FINAL_20261126-010638.txt</td></tr>
+</table>
+<p>说明：`M*` 是各经验节点第一次到达时的记录；`S*` 是每次机器人正常停下存盘时的记录（经验值连续递增，可以看到全程没有跳跃）；`J1` 拜师、`Q1` 击杀买刀、`T*` 更换练习地点；`FINAL` 是到达目标后的独立复核。</p>
+<p>第一小时里机器人每次重启都会把已到过的节点重新记录一遍，这些重复快照（88 份）仍保留在 `transcripts/` 里，未列入上表：M1×18、M10×13、M25×13、M50×12、M100×10、M200×9、M300×8、M500×4、M700×1。</p>
+<h2>4. 过程中的意外</h2>
+<p>• **11-25 08:02**：角色第一次也是唯一一次死亡（当时经验 1）。保留下来的最早一份会话日志（08:02 重连后）显示武馆弟子一见面就大叫「我宰了你」并下杀手；按机器人当时的设计，起因是此前对武馆弟子用致命的 `kill` 代替了切磋，而 08:02 之前的会话日志没有保留。此后机器人只用非致命的 `fight` 切磋，并避开会主动下杀手的房间。</p>
+<p>• **11-25 09:40**：被游戏自带的反机器人检查踢下线（同一条指令连续输入超过 30 次，当时是在重复 `get coin`）。被踢时游戏会让角色退出并把随身物品丢在原地，两个水袋、竹剑和包子落在「福林酒楼2」，10:22 走回去捡回。</p>
+<p>• **11-25 10:23**：去晚月庄「小花池」灌水时中了火玫瑰毒（通往水池的更衣室禁止男性进入）。毒素每拍扣 20 点有效神，有效神最低降到 5 点后毒自行解除，差一拍就会死亡。此后只在南门广场和晚月庄傍厅取水。</p>
+<p>• **11-25 12:21**：唯一一次主动致命攻击：`kill` 击杀福林酒楼的汤掌柜（战斗经验 1000），从尸体上取银 15 两，在兵器屋花 5 两买了单刀，并向师父学了 blade 基本技能。记录见 Q1。</p>
+<p>• **11-25 14:59 / 16:06**：两次快速穿过卧龙岗（强盗会威胁下杀手）。强盗手持的刀没有映射技能，在这个 mudlib 里攻击是空的，两次都只收到威胁、没有挨打。</p>
+<p>• **11-25 19:49 / 21:18 / 11-26 00:15**：非致命切磋中被三个伙计的连击打昏三次，每次 30–100 秒后自动苏醒，有效气保持 100、经验没有损失。此后 bot 在气血低于 50% 时主动 `surrender` 结束切磋。</p>
+<p>• **11-26 01:06 之后**：目标达成后，为了核对状态和整理文档，角色又有过几次普通登录，只用查看类指令、`save` 和在绮云镇里走动（逃跑比例重新设过一次，数值没变），没有战斗。04:22 一次 `quit` 被帮助信息的分页吞掉，角色以断线状态停留了不到一分钟，重新连线后正常退出。</p>
+<h2>5. 机器人用到的游戏指令</h2>
+<p>`hp` `skills` `uptime` `look` `i` `score`(报错) `save` `quit`；移动 `go`/方向与 `open`（门）；`apprentice`（拜师）`learn`（向师父请教）`enable` `abandon` `wield` `unwield`；切磋 `fight` `surrender` `set wimpy`；饮水 `drink` `fill` `get` `drop`；`buy`；致命的 `kill` 只用过两次：开局对武馆弟子（见第 4 节第一条）和 12:21 对汤掌柜。</p>
+<h2>6. 各节点技能</h2>
+<p>• **M0 角色创建完成，经验值 0**（2026-11-25 07:47:17，经验 0）：(无技能)</p>
+<p>• **M1 首次获得实战经验**（2026-11-25 08:02:46，经验 1）：parry(parry) 初学乍练/2</p>
+<p>• **M10 经验达到 10**（2026-11-25 08:37:27，经验 13）：dodge(dodge) 初学乍练/4、[启用]liuh-ken(liuh-ken) 初学乍练/5、parry(parry) 初学乍练/2、unarmed(unarmed) 初学乍练/5</p>
+<p>• **M25 经验达到 25**（2026-11-25 08:39:38，经验 34）：dodge(dodge) 初学乍练/6、[启用]liuh-ken(liuh-ken) 初学乍练/5、parry(parry) 初学乍练/3、unarmed(unarmed) 初学乍练/7</p>
+<p>• **M50 经验达到 50**（2026-11-25 08:57:13，经验 50）：dodge(dodge) 初学乍练/6、[启用]liuh-ken(liuh-ken) 初学乍练/5、parry(parry) 初学乍练/6、[启用]spring-blade(spring-blade) 初学乍练/7、unarmed(unarmed) 初学乍练/7</p>
+<p>• **M100 经验达到 100**（2026-11-25 09:09:24，经验 100）：dodge(dodge) 初学乍练/6、[启用]liuh-ken(liuh-ken) 初学乍练/5、parry(parry) 初学乍练/8、[启用]spring-blade(spring-blade) 初学乍练/8、unarmed(unarmed) 初学乍练/7</p>
+<p>• **M200 经验达到 200**（2026-11-25 09:21:23，经验 200）：dodge(dodge) 初学乍练/6、[启用]liuh-ken(liuh-ken) 初学乍练/5、parry(parry) 初学乍练/9、[启用]spring-blade(spring-blade) 初学乍练/8、unarmed(unarmed) 初学乍练/7</p>
+<p>• **M300 经验达到 300**（2026-11-25 09:33:14，经验 300）：dodge(dodge) 初学乍练/7、[启用]liuh-ken(liuh-ken) 初学乍练/5、parry(parry) 初学乍练/9、[启用]spring-blade(spring-blade) 初学乍练/8、unarmed(unarmed) 初学乍练/7</p>
+<p>• **M500 经验达到 500**（2026-11-25 10:07:33，经验 500）：dodge(dodge) 初学乍练/1、liuh-ken(liuh-ken) 初学乍练/5、parry(parry) 粗通皮毛/10、[启用]spring-blade(spring-blade) 粗通皮毛/13、unarmed(unarmed) 初学乍练/7</p>
+<p>• **M700 经验达到 700**（2026-11-25 10:56:21，经验 700）：dodge(dodge) 初学乍练/0、liuh-ken(liuh-ken) 初学乍练/5、parry(parry) 粗通皮毛/11、[启用]spring-blade(spring-blade) 粗通皮毛/15、unarmed(unarmed) 初学乍练/7</p>
+<p>• **M1000 经验达到 1000**（2026-11-25 11:15:55，经验 1000）：dodge(dodge) 初学乍练/0、liuh-ken(liuh-ken) 初学乍练/5、parry(parry) 粗通皮毛/12、[启用]spring-blade(spring-blade) 粗通皮毛/15、unarmed(unarmed) 初学乍练/7</p>
+<p>• **M1500 经验达到 1500**（2026-11-25 12:50:37，经验 1500）：blade(blade) 初学乍练/1、[启用]liuh-ken(liuh-ken) 初学乍练/5、parry(parry) 粗通皮毛/14、[启用]spring-blade(spring-blade) 粗通皮毛/16、unarmed(unarmed) 初学乍练/7</p>
+<p>• **M2000 经验达到 2000**（2026-11-25 14:19:10，经验 2000）：blade(blade) 初学乍练/1、[启用]liuh-ken(liuh-ken) 初学乍练/5、parry(parry) 粗通皮毛/15、[启用]spring-blade(spring-blade) 粗通皮毛/16、unarmed(unarmed) 初学乍练/7</p>
+<p>• **M3000 经验达到 3000**（2026-11-25 17:20:41，经验 3001）：blade(blade) 初学乍练/7、dodge(dodge) 初学乍练/0、[启用]liuh-ken(liuh-ken) 初学乍练/5、parry(parry) 粗通皮毛/16、[启用]spring-blade(spring-blade) 半生不熟/22、unarmed(unarmed) 初学乍练/7</p>
+<p>• **M4000 经验达到 4000**（2026-11-25 19:59:29，经验 4000）：blade(blade) 初学乍练/9、[启用]liuh-ken(liuh-ken) 初学乍练/5、parry(parry) 粗通皮毛/18、[启用]spring-blade(spring-blade) 半生不熟/29、unarmed(unarmed) 初学乍练/7</p>
+<p>• **M5000 经验达到 5000（过半）**（2026-11-25 21:20:53，经验 5001）：blade(blade) 初学乍练/9、dodge(dodge) 初学乍练/0、[启用]liuh-ken(liuh-ken) 初学乍练/5、parry(parry) 半生不熟/20、[启用]spring-blade(spring-blade) 半生不熟/29、unarmed(unarmed) 初学乍练/7</p>
+<p>• **M6000 经验达到 6000**（2026-11-25 22:28:16，经验 6000）：blade(blade) 初学乍练/9、dodge(dodge) 初学乍练/0、[启用]liuh-ken(liuh-ken) 初学乍练/5、parry(parry) 半生不熟/21、[启用]spring-blade(spring-blade) 马马虎虎/30、unarmed(unarmed) 初学乍练/7</p>
+<p>• **M7000 经验达到 7000**（2026-11-25 23:18:15，经验 7000）：blade(blade) 初学乍练/9、dodge(dodge) 初学乍练/0、[启用]liuh-ken(liuh-ken) 初学乍练/5、parry(parry) 半生不熟/23、[启用]spring-blade(spring-blade) 马马虎虎/30、unarmed(unarmed) 初学乍练/7</p>
+<p>• **M8000 经验达到 8000**（2026-11-26 00:00:01，经验 8002）：blade(blade) 初学乍练/9、[启用]liuh-ken(liuh-ken) 初学乍练/5、parry(parry) 半生不熟/24、[启用]spring-blade(spring-blade) 马马虎虎/31、unarmed(unarmed) 初学乍练/7</p>
+<p>• **M9000 经验达到 9000**（2026-11-26 00:36:37，经验 9000）：blade(blade) 初学乍练/9、dodge(dodge) 初学乍练/1、[启用]liuh-ken(liuh-ken) 初学乍练/5、parry(parry) 半生不熟/25、[启用]spring-blade(spring-blade) 马马虎虎/31、unarmed(unarmed) 初学乍练/7</p>
+<p>• **M10000 经验达到 10000 —— 目标达成**（2026-11-26 01:05:21，经验 10000）：blade(blade) 初学乍练/9、dodge(dodge) 初学乍练/1、[启用]liuh-ken(liuh-ken) 初学乍练/5、parry(parry) 半生不熟/26、[启用]spring-blade(spring-blade) 马马虎虎/31、unarmed(unarmed) 初学乍练/7</p>
+<p>• **FINAL：目标达成 实战经验 10003（要求 10000）**（2026-11-26 01:06:38，经验 10003）：blade(blade) 初学乍练/9、[启用]liuh-ken(liuh-ken) 初学乍练/5、parry(parry) 半生不熟/26、[启用]spring-blade(spring-blade) 马马虎虎/31、unarmed(unarmed) 初学乍练/7</p>
+<h2>7. 文件说明</h2>
+<p>• `transcripts/*.txt`：各节点的完整游戏内输出（`uptime` / `hp` / `skills` / `save` 等）</p>
+<p>• `save-snapshots/*_yunwuxin.o`：对应时刻存档文件的只读副本（SHA-256 见各记录文件）</p>
+<p>• `final_verify.txt`：到达目标后独立复核并用 `quit` 正常退出后的存档哈希</p>
+<p>• `milestones.log`：节点流水（一行一个）</p>
+<p>• `打法与心得.md`：到达 10000 的打法、依据的规则和经验总结</p>
+<p>• `登录指南.md`：怎样用这个角色登录进去看（账号、启动服务器、常用指令、退出规则、路线、注意事项）</p>
+<p>• `登录演示.txt`、`登录演示-指令一览.txt`、`登录演示-常用指令.txt`：登录后几条查看类指令的真实游戏输出</p>
+<p>• 完整会话原始日志：`C:\Users\project\mud\bot\logs\session-*.raw.log`，目标达成后手工登录的会话 `manual-*.raw.log`；状态采样：`bot\logs\stats.csv`；机器人程序：`bot\bot3.py`（及它复用的 `bot.py` / `bot2.py` / `sim.py`）</p>
+<h2>8. 节点原始记录</h2>
+<h3>M0 角色创建完成，经验值 0（2026-11-25 07:47:17，经验 0）</h3><pre>里程碑 M0：角色创建完成，经验值 0
+记录时间（本机时钟）：2026-11-25 07:47:17
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了十七分二十一秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】普通百姓 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 100
+ 饮水：   0/  400      经验： 0
+&gt; 
+&gt; skills
+你目前并没有学会任何技能。
+&gt; 
+&gt; save
+当你下次连线进来时，会从这里开始。
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\M0_20261125-074717_yunwuxin.o
+SHA-256：c3377a57dc44e66f40c7fcf10ecb04a41afdf1851aee09e5a9820309523d058e
+关键字段：{&#x27;age&#x27;: 14, &#x27;potential&#x27;: 100, &#x27;max_kee&#x27;: 100}
+</pre>
+<h3>M1 首次获得实战经验（2026-11-25 08:02:46，经验 1）</h3><pre>里程碑 M1：首次获得实战经验
+记录时间（本机时钟）：2026-11-25 08:02:46
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了三十二分五十秒
+
+&gt; 武馆弟子正盯著你的一举一动，随时准备发动攻势。
+
+武馆弟子对准你的右腿用力挥出一拳！
+结果在你的右腿造成一处瘀青。
+( 你摇头晃脑、歪歪斜斜地站都站不稳，眼看就要倒在地上。 )
+&gt; hp
+▼ 【 剑  士 】封山剑派第十四代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  14/  58 ( 58%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 98
+ 饮水：  69/  400      经验： 1
+&gt; 
+武馆弟子往你的左臂狠狠地踢了一脚！
+结果只是轻轻地碰到，比拍苍蝇稍微重了点。
+( 你已经陷入半昏迷状态，随时都可能摔倒晕去。 )
+武馆弟子注视著你的行动，企图寻找机会出手。
+&gt; skills
+你目前所学过的技能：
+
+  parry (parry)                - 初学乍练 2/8
+
+&gt; 你目不转睛地盯著武馆弟子的动作，寻找进攻的最佳时机。
+
+武馆弟子对准你的胸口用力挥出一拳！
+结果在你的胸口造成一处瘀青。
+( 你气息粗重，动作开始散乱，看来所受的伤著实不轻。 )
+&gt; save
+档案储存完毕。
+&gt; 
+你的眼前一黑，接著什麽也不知道了....
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\M1_20261125-080246_yunwuxin.o
+SHA-256：b7e87040d37b31e2c0d87061592b4c3e03e05daa8c0450002b10324d1b60efeb
+关键字段：{&#x27;potential&#x27;: 102, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 1, &#x27;learned_points&#x27;: 4, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795564358,&quot;privs&quot;:0,&quot;title&quot;:&quot;弟子&quot;,&quot;master_id&quot;:&quot;master swordsman&quot;,&quot;family_name&quot;:&quot;封山剑派&quot;,&quot;master_name&quot;:&quot;柳淳风&quot;,&quot;generation&quot;:14,])&#x27;}
+</pre>
+<h3>S1：阶段结束 经验 1（2026-11-25 08:16:39，经验 1）</h3><pre>里程碑 S1：阶段结束：经验 1
+记录时间（本机时钟）：2026-11-25 08:16:39
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了四十六分四十三秒
+
+&gt; 
+&gt; hp
+▼ 【 剑  士 】封山剑派第十四代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 46
+ 饮水：  75/  400      经验： 1
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+□liuh-ken (liuh-ken)          - 初学乍练 2/0
+  parry (parry)                - 初学乍练 2/0
+  unarmed (unarmed)            - 初学乍练 2/0
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S1_20261125-081639_yunwuxin.o
+SHA-256：864fb0470637b669d3b376ca5b00a74d6fd1fccd62ac677a9d1b1f09b0c77273
+关键字段：{&#x27;potential&#x27;: 54, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 1, &#x27;learned_points&#x27;: 8, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795564358,&quot;privs&quot;:0,&quot;title&quot;:&quot;弟子&quot;,&quot;master_id&quot;:&quot;master swordsman&quot;,&quot;family_name&quot;:&quot;封山剑派&quot;,&quot;master_name&quot;:&quot;柳淳风&quot;,&quot;generation&quot;:14,])&#x27;}
+</pre>
+<h3>S2：阶段结束 经验 2（2026-11-25 08:20:34，经验 None）</h3><pre>里程碑 S2：阶段结束：经验 2
+记录时间（本机时钟）：2026-11-25 08:20:34
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+什么？
+&gt; hp
+什么？
+&gt; skills
+什么？
+&gt; save
+什么？
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S2_20261125-082034_yunwuxin.o
+SHA-256：7943c0e9965951de9787d80e2c09fbf0824e3301434ba4975b7ee84163286e7e
+关键字段：{&#x27;potential&#x27;: 54, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 1, &#x27;learned_points&#x27;: 8, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795564358,&quot;privs&quot;:0,&quot;title&quot;:&quot;弟子&quot;,&quot;master_id&quot;:&quot;master swordsman&quot;,&quot;family_name&quot;:&quot;封山剑派&quot;,&quot;master_name&quot;:&quot;柳淳风&quot;,&quot;generation&quot;:14,])&#x27;}
+</pre>
+<h3>S7：阶段结束 经验 7（2026-11-25 08:33:08，经验 7）</h3><pre>里程碑 S7：阶段结束：经验 7
+记录时间（本机时钟）：2026-11-25 08:33:08
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了一小时三分十二秒
+
+&gt; 
+&gt; hp
+▼ 【 剑  士 】封山剑派第十四代弟子 云无心(Yunwuxin)
+ 精：  33/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  31/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 43
+ 饮水：  76/  400      经验： 7
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 4/0
+□liuh-ken (liuh-ken)          - 初学乍练 3/0
+  parry (parry)                - 初学乍练 2/1
+  unarmed (unarmed)            - 初学乍练 4/0
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S7_20261125-083308_yunwuxin.o
+SHA-256：bae7345c3c18bb9f6de7c057e0c95303fb9947c7d0b5959c461583571d8b8bda
+关键字段：{&#x27;potential&#x27;: 59, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 7, &#x27;learned_points&#x27;: 16, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795564358,&quot;privs&quot;:0,&quot;title&quot;:&quot;弟子&quot;,&quot;master_id&quot;:&quot;master swordsman&quot;,&quot;family_name&quot;:&quot;封山剑派&quot;,&quot;master_name&quot;:&quot;柳淳风&quot;,&quot;generation&quot;:14,])&#x27;}
+</pre>
+<h3>M10 经验达到 10（2026-11-25 08:37:27，经验 13）</h3><pre>里程碑 M10：经验达到 10
+记录时间（本机时钟）：2026-11-25 08:37:27
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了一小时七分三十一秒
+
+&gt; 
+&gt; hp
+▼ 【 剑  士 】封山剑派第十四代弟子 云无心(Yunwuxin)
+ 精：  67/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  32/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 39
+ 饮水：  84/  400      经验： 13
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 4/3
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 初学乍练 2/4
+  unarmed (unarmed)            - 初学乍练 5/0
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\M10_20261125-083727_yunwuxin.o
+SHA-256：0f9bf107a8bcbf4661adeaed12e060adcf7a413b9253dcb33d090a6b124d30a1
+关键字段：{&#x27;potential&#x27;: 60, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 13, &#x27;learned_points&#x27;: 21, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795564358,&quot;privs&quot;:0,&quot;title&quot;:&quot;弟子&quot;,&quot;master_id&quot;:&quot;master swordsman&quot;,&quot;family_name&quot;:&quot;封山剑派&quot;,&quot;master_name&quot;:&quot;柳淳风&quot;,&quot;generation&quot;:14,])&#x27;}
+</pre>
+<h3>M25 经验达到 25（2026-11-25 08:39:38，经验 34）</h3><pre>里程碑 M25：经验达到 25
+记录时间（本机时钟）：2026-11-25 08:39:38
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了一小时九分四十二秒
+
+&gt; 
+&gt; hp
+▼ 【 剑  士 】封山剑派第十四代弟子 云无心(Yunwuxin)
+ 精：   8/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  68/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 27
+ 饮水：  72/  400      经验： 34
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 6/0
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 初学乍练 3/9
+  unarmed (unarmed)            - 初学乍练 7/0
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\M25_20261125-083938_yunwuxin.o
+SHA-256：b809fb040727ccefbddf2e72e6aaf06bb71b6f6bfbbe77df9a204282a6fa65db
+关键字段：{&#x27;potential&#x27;: 60, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 34, &#x27;learned_points&#x27;: 33, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795564358,&quot;privs&quot;:0,&quot;title&quot;:&quot;弟子&quot;,&quot;master_id&quot;:&quot;master swordsman&quot;,&quot;family_name&quot;:&quot;封山剑派&quot;,&quot;master_name&quot;:&quot;柳淳风&quot;,&quot;generation&quot;:14,])&#x27;}
+</pre>
+<h3>S49：阶段结束 经验 49（2026-11-25 08:48:38，经验 49）</h3><pre>里程碑 S49：阶段结束：经验 49
+记录时间（本机时钟）：2026-11-25 08:48:38
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了一小时十八分四十二秒
+
+&gt; 
+&gt; hp
+▼ 【 剑  士 】封山剑派第十四代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 29
+ 饮水：  78/  400      经验： 49
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 6/8
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 初学乍练 3/14
+  unarmed (unarmed)            - 初学乍练 7/0
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S49_20261125-084838_yunwuxin.o
+SHA-256：bbc96a369ded9b1e696e37b89b8f1509777c29d0a053406fbd219d074cd467a8
+关键字段：{&#x27;potential&#x27;: 62, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 49, &#x27;learned_points&#x27;: 33, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795564358,&quot;privs&quot;:0,&quot;title&quot;:&quot;弟子&quot;,&quot;master_id&quot;:&quot;master swordsman&quot;,&quot;family_name&quot;:&quot;封山剑派&quot;,&quot;master_name&quot;:&quot;柳淳风&quot;,&quot;generation&quot;:14,])&#x27;}
+</pre>
+<h3>J1 拜入振远镖局（学春风快意刀作招架）（2026-11-25 08:50:02，经验 49）</h3><pre>里程碑 J1：拜入振远镖局（学春风快意刀作招架）
+记录时间（本机时钟）：2026-11-25 08:50:02
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了一小时二十分六秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 29
+ 饮水：  78/  400      经验： 49
+&gt; 看起来卧龙岗强盗想杀死你！
+看起来卧龙岗强盗想杀死你！
+&gt; skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 6/8
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 初学乍练 3/14
+  unarmed (unarmed)            - 初学乍练 7/0
+
+&gt; 
+&gt; enable
+以下是你目前使用中的特殊技能。
+  拳脚 (unarmed)      ： liuh-ken              有效等级：  8
+  轻功 (dodge)        ： 无                    有效等级：  3
+  招架 (parry)        ： 无                    有效等级：  1
+&gt; 趟子手喊道：振远镖局..., 盛名远扬...
+&gt; save
+当你下次连线进来时，会从这里开始。
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\J1_20261125-085002_yunwuxin.o
+SHA-256：4c70c7c27a74d2c3684b0aabadaadc094dd03ca0c62fa3fb92dd67b88b237030
+关键字段：{&#x27;potential&#x27;: 62, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 49, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 33, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;privs&quot;:0,&quot;title&quot;:&quot;弟子&quot;,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>M50 经验达到 50（2026-11-25 08:57:13，经验 50）</h3><pre>里程碑 M50：经验达到 50
+记录时间（本机时钟）：2026-11-25 08:57:13
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了一小时二十七分十七秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精：  59/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  96/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 10
+ 饮水：  88/  400      经验： 50
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 6/8
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 初学乍练 6/1
+□spring-blade (spring-blade)  - 初学乍练 7/0
+  unarmed (unarmed)            - 初学乍练 7/0
+
+&gt; 你目不转睛地盯著家丁的动作，寻找进攻的最佳时机。
+
+家丁对准你的左脚用力挥出一拳！
+但是被你格开了。
+你见家丁攻击失误，趁机发动攻击！
+&gt; save
+档案储存完毕。
+&gt; 你目不转睛地盯著家丁的动作，寻找进攻的最佳时机。
+
+家丁往你的胸口一抓！
+但是被你格开了。
+你见家丁攻击失误，趁机发动攻击！
+家丁正盯著你的一举一动，随时准备发动攻势。
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\M50_20261125-085713_yunwuxin.o
+SHA-256：2de2a5177fbdbc736cfe9f78d1aa088ebb074aabccb419c523a6d97311d0fa74
+关键字段：{&#x27;potential&#x27;: 63, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 50, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 53, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;privs&quot;:0,&quot;title&quot;:&quot;弟子&quot;,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S62：阶段结束 经验 62（2026-11-25 09:01:51，经验 62）</h3><pre>里程碑 S62：阶段结束：经验 62
+记录时间（本机时钟）：2026-11-25 09:01:51
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了一小时三十一分五十五秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  39/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 3
+ 饮水：  63/  400      经验： 62
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 6/9
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 初学乍练 8/7
+□spring-blade (spring-blade)  - 初学乍练 8/0
+  unarmed (unarmed)            - 初学乍练 7/0
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 你目不转睛地盯著家丁的动作，寻找进攻的最佳时机。
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S62_20261125-090151_yunwuxin.o
+SHA-256：011a4fac8effb0ba6fc105075a913209d33072d6d9a81dc4058d0f0b10baff42
+关键字段：{&#x27;potential&#x27;: 66, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 62, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 63, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;privs&quot;:0,&quot;title&quot;:&quot;弟子&quot;,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S68：阶段结束 经验 68（2026-11-25 09:04:21，经验 68）</h3><pre>里程碑 S68：阶段结束：经验 68
+记录时间（本机时钟）：2026-11-25 09:04:21
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了一小时三十四分二十五秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  34/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 3
+ 饮水：  81/  400      经验： 68
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 6/11
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 初学乍练 8/11
+□spring-blade (spring-blade)  - 初学乍练 8/0
+  unarmed (unarmed)            - 初学乍练 7/0
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S68_20261125-090421_yunwuxin.o
+SHA-256：606ba3fc4e1209e8b496431be4f55ec328394f55478021a275d65c4d61348d28
+关键字段：{&#x27;potential&#x27;: 66, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 68, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 63, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;privs&quot;:0,&quot;title&quot;:&quot;弟子&quot;,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>M100 经验达到 100（2026-11-25 09:09:24，经验 100）</h3><pre>里程碑 M100：经验达到 100
+记录时间（本机时钟）：2026-11-25 09:09:24
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了一小时三十九分二十八秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  80/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 5
+ 饮水：  83/  400      经验： 100
+&gt; 你目不转睛地盯著家丁的动作，寻找进攻的最佳时机。
+
+家丁提起拳头往你的腰间捶去！
+但是被你格开了。
+你见家丁攻击失误，趁机发动攻击！
+&gt; skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 6/15
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 初学乍练 8/38
+□spring-blade (spring-blade)  - 初学乍练 8/0
+  unarmed (unarmed)            - 初学乍练 7/0
+
+&gt; 家丁缓缓地移动脚步，想要找出你的破绽。
+&gt; save
+档案储存完毕。
+&gt; 你慢慢地移动著脚步，伺机出手。
+
+家丁提起拳头往你的左臂捶去！
+结果被你挡开了。
+家丁一击不中，露出了破绽！
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\M100_20261125-090924_yunwuxin.o
+SHA-256：b8cbb7fa7b65975b2d60224fbc5df027ba9d83294a5dd2037bbeeb27df0c82a6
+关键字段：{&#x27;potential&#x27;: 68, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 100, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 63, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;privs&quot;:0,&quot;title&quot;:&quot;弟子&quot;,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S178：阶段结束 经验 178（2026-11-25 09:17:39，经验 178）</h3><pre>里程碑 S178：阶段结束：经验 178
+记录时间（本机时钟）：2026-11-25 09:17:39
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了一小时四十七分四十三秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  51/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 4
+ 饮水：  67/  400      经验： 178
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 6/30
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 初学乍练 9/11
+□spring-blade (spring-blade)  - 初学乍练 8/73
+  unarmed (unarmed)            - 初学乍练 7/0
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 你目不转睛地盯著家丁的动作，寻找进攻的最佳时机。
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S178_20261125-091739_yunwuxin.o
+SHA-256：8c01179d1fa3a34e1e553032deea861ece89facceda06144fa07393781074ade
+关键字段：{&#x27;potential&#x27;: 76, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 178, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 72, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;privs&quot;:0,&quot;title&quot;:&quot;弟子&quot;,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>M200 经验达到 200（2026-11-25 09:21:23，经验 200）</h3><pre>里程碑 M200：经验达到 200
+记录时间（本机时钟）：2026-11-25 09:21:23
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了一小时五十一分二十七秒
+
+&gt; 你缓缓地移动脚步，想要找出家丁的破绽。
+家丁缓缓地移动脚步，想要找出你的破绽。
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  71/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 5
+ 饮水：  89/  400      经验： 200
+&gt; 
+家丁往你的右腿一抓！
+但是被你机灵地躲开了。
+你见家丁攻击失误，趁机发动攻击！
+&gt; skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 6/39
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 初学乍练 9/25
+□spring-blade (spring-blade)  - 初学乍练 8/73
+  unarmed (unarmed)            - 初学乍练 7/0
+
+&gt; 家丁目不转睛地盯著你的动作，寻找进攻的最佳时机。
+
+家丁往你的右臂狠狠地踢了一脚！
+但是被你格开了。
+&gt; save
+档案储存完毕。
+&gt; 你慢慢地移动著脚步，伺机出手。
+
+家丁挥拳攻击你的左手！
+但是你身子一侧，闪了开去。
+家丁一击不中，露出了破绽！
+家丁注视著你的行动，企图寻找机会出手。
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\M200_20261125-092123_yunwuxin.o
+SHA-256：6b15f535aab5bb2c0d38ae73e5648103aacd7292bcd4279b20b14977c7a97c60
+关键字段：{&#x27;potential&#x27;: 77, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 202, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 72, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;privs&quot;:0,&quot;title&quot;:&quot;弟子&quot;,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S230：阶段结束 经验 230（2026-11-25 09:24:53，经验 230）</h3><pre>里程碑 S230：阶段结束：经验 230
+记录时间（本机时钟）：2026-11-25 09:24:53
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了一小时五十四分五十七秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  43/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 5
+ 饮水：  68/  400      经验： 230
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 7/0
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 初学乍练 9/43
+□spring-blade (spring-blade)  - 初学乍练 8/73
+  unarmed (unarmed)            - 初学乍练 7/0
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S230_20261125-092453_yunwuxin.o
+SHA-256：ff4913f0f6363e2018c738bd077d9bd2ae0a63114689a99820b02142cafffa9e
+关键字段：{&#x27;potential&#x27;: 77, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 230, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 72, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;privs&quot;:0,&quot;title&quot;:&quot;弟子&quot;,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>M300 经验达到 300（2026-11-25 09:33:14，经验 300）</h3><pre>里程碑 M300：经验达到 300
+记录时间（本机时钟）：2026-11-25 09:33:14
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了二小时三分十八秒
+
+&gt; 你正盯著家丁的一举一动，随时准备发动攻势。
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  95/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 8
+ 饮水：  81/  400      经验： 300
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 7/29
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 初学乍练 9/82
+□spring-blade (spring-blade)  - 初学乍练 8/73
+  unarmed (unarmed)            - 初学乍练 7/0
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\M300_20261125-093314_yunwuxin.o
+SHA-256：003f6b091dba76a03d1cfd2c5acff5b1902e06eb69ee4e6fcb26e92ee7b14db5
+关键字段：{&#x27;potential&#x27;: 80, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 300, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 72, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;privs&quot;:0,&quot;title&quot;:&quot;弟子&quot;,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S324：阶段结束 经验 324（2026-11-25 09:35:24，经验 324）</h3><pre>里程碑 S324：阶段结束：经验 324
+记录时间（本机时钟）：2026-11-25 09:35:24
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了二小时五分二十八秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  49/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 8
+ 饮水：  67/  400      经验： 324
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 7/39
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 初学乍练 9/96
+□spring-blade (spring-blade)  - 初学乍练 8/73
+  unarmed (unarmed)            - 初学乍练 7/0
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S324_20261125-093524_yunwuxin.o
+SHA-256：3855bfa9d93536a193e5e62191305d7e91da97df183d30b669f5eaee67b87528
+关键字段：{&#x27;potential&#x27;: 80, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 324, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 72, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;privs&quot;:0,&quot;title&quot;:&quot;弟子&quot;,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S441：阶段结束 经验 441（2026-11-25 09:59:43，经验 442）</h3><pre>里程碑 S441：阶段结束：经验 441
+记录时间（本机时钟）：2026-11-25 09:59:43
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了二小时二十九分四十七秒
+
+&gt; 
+你对准家丁的左臂用力挥出一拳！
+结果被他挡开了。
+家丁见你攻击失误，趁机发动攻击！
+
+家丁提起拳头往你的右脚捶去！
+但是被你及时避开。
+家丁正盯著你的一举一动，随时准备发动攻势。
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  64/  76 ( 76%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 24
+ 饮水：  60/  400      经验： 442
+&gt; 
+你往家丁的左臂狠狠地踢了一脚！
+但是家丁已有准备，不慌不忙的躲开。
+你一击不中，露出了破绽！
+
+家丁往你的颈部一抓！
+结果被你挡开了。
+
+家丁往你的右肩一抓！
+但是被你格开了。
+&gt; skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 1/3
+  liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 10/59
+□spring-blade (spring-blade)  - 初学乍练 9/89
+  unarmed (unarmed)            - 初学乍练 7/20
+
+&gt; 
+你提起拳头往家丁的右脚捶去！
+但是家丁身子一侧，闪了开去。
+家丁缓缓地移动脚步，想要找出你的破绽。
+&gt; save
+档案储存完毕。
+&gt; 
+你提起拳头往家丁的右脚捶去！
+但是被他及时避开。
+家丁见你攻击失误，趁机发动攻击！
+
+家丁往你的左脚一抓！
+但是你已有准备，不慌不忙的躲开。
+家丁正盯著你的一举一动，随时准备发动攻势。
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S441_20261125-095943_yunwuxin.o
+SHA-256：a8a4e124d8e0a2db31ba507cf67b5dacebd94db4db797b8571f958070390fc60
+关键字段：{&#x27;potential&#x27;: 105, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 444, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 81, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S486：阶段结束 经验 486（2026-11-25 10:06:33，经验 486）</h3><pre>里程碑 S486：阶段结束：经验 486
+记录时间（本机时钟）：2026-11-25 10:06:33
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了二小时三十六分三十七秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  50/  90 ( 90%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 9
+ 饮水：  79/  400      经验： 486
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 2/6
+  liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 10/69
+□spring-blade (spring-blade)  - 粗通皮毛 13/86
+  unarmed (unarmed)            - 初学乍练 7/35
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S486_20261125-100633_yunwuxin.o
+SHA-256：ffda8b8a3f78e36fc44f469d3cd8bac8665101896bd73053966dd853377d1697
+关键字段：{&#x27;potential&#x27;: 124, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 486, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 115, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>M500 经验达到 500（2026-11-25 10:07:33，经验 500）</h3><pre>里程碑 M500：经验达到 500
+记录时间（本机时钟）：2026-11-25 10:07:33
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了二小时三十七分三十七秒
+
+&gt; 
+家丁对准你的右腿用力挥出一拳！
+结果在你的右腿造成一处瘀青。
+( 你看起来已经力不从心了。 )
+
+你向後退了几步，说道：这场比试算我输了，佩服，佩服！
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  30/  90 ( 90%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 10
+ 饮水：  75/  400      经验： 500
+&gt; 
+你往家丁的胸口一抓！
+但是家丁身子一侧，闪了开去。
+你一击不中，露出了破绽！
+
+家丁对准你的小腹用力挥出一拳！
+结果一击命中，你的小腹登时肿了一块老高！
+( 你已经陷入半昏迷状态，随时都可能摔倒晕去。 )
+
+家丁胜了这招，向後跃开三尺，笑道：承让！
+&gt; skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 1/1
+  liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 10/76
+□spring-blade (spring-blade)  - 粗通皮毛 13/86
+  unarmed (unarmed)            - 初学乍练 7/35
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\M500_20261125-100733_yunwuxin.o
+SHA-256：c4b92030ef7249c70e1f71977e993e98c268fd37d90434faed90df60a0c165e9
+关键字段：{&#x27;potential&#x27;: 125, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 500, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 115, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S509：阶段结束 经验 509（2026-11-25 10:12:48，经验 509）</h3><pre>里程碑 S509：阶段结束：经验 509
+记录时间（本机时钟）：2026-11-25 10:12:48
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了二小时四十二分五十二秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  38/  90 ( 90%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 5
+ 饮水：  45/  400      经验： 509
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 0/1
+  liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 10/78
+□spring-blade (spring-blade)  - 粗通皮毛 14/11
+  unarmed (unarmed)            - 初学乍练 7/38
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S509_20261125-101248_yunwuxin.o
+SHA-256：e7bc83a6b2d5eab75a10d4398659aad4b9274f536bb907d2f1e664b2dac7a512
+关键字段：{&#x27;potential&#x27;: 129, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 509, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 124, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S529：阶段结束 经验 529（2026-11-25 10:20:37，经验 529）</h3><pre>里程碑 S529：阶段结束：经验 529
+记录时间（本机时钟）：2026-11-25 10:20:37
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了二小时五十分四十一秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  29/  90 ( 90%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 10
+ 饮水：   0/  400      经验： 529
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 10/87
+□spring-blade (spring-blade)  - 粗通皮毛 14/11
+  unarmed (unarmed)            - 初学乍练 7/39
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S529_20261125-102037_yunwuxin.o
+SHA-256：5b908e03cf58034dfa31d4ec21ad2b4d8a65d11ed6483d9fdd091aca936d2cb8
+关键字段：{&#x27;potential&#x27;: 134, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 529, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 124, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S529：阶段结束 经验 529（2026-11-25 10:26:55，经验 529）</h3><pre>里程碑 S529：阶段结束：经验 529
+记录时间（本机时钟）：2026-11-25 10:26:55
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了二小时五十六分五十九秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  97/  98 ( 98%)  内力：   0/   0 (+0)
+ 神：  15/  16 ( 16%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 10
+ 饮水：  68/  400      经验： 529
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 10/87
+□spring-blade (spring-blade)  - 粗通皮毛 14/11
+  unarmed (unarmed)            - 初学乍练 7/39
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S529_20261125-102655_yunwuxin.o
+SHA-256：0d752d39a2dffca2b24c70ba6ec9c2c9d69cc61d6d71d60bf095f4b02062e449
+关键字段：{&#x27;potential&#x27;: 134, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 529, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 124, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S552：阶段结束 经验 552（2026-11-25 10:38:55，经验 552）</h3><pre>里程碑 S552：阶段结束：经验 552
+记录时间（本机时钟）：2026-11-25 10:38:55
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了三小时八分五十九秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精：  41/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  86/ 100 (100%)  内力：   0/   0 (+0)
+ 神：  84/  85 ( 85%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 3
+ 饮水：  59/  400      经验： 552
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 10/94
+□spring-blade (spring-blade)  - 粗通皮毛 15/27
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S552_20261125-103855_yunwuxin.o
+SHA-256：5d5775aefd55c6554d9ec4131ae783edbf61b76c48b484d32c570cc924b14e30
+关键字段：{&#x27;potential&#x27;: 145, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 552, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 142, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>M700 经验达到 700（2026-11-25 10:56:21，经验 700）</h3><pre>里程碑 M700：经验达到 700
+记录时间（本机时钟）：2026-11-25 10:56:21
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了三小时二十六分二十五秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 9
+ 饮水：  80/  400      经验： 700
+&gt; 
+婢女对准你的左肩用力挥出一拳！
+但是和你左肩偏了几寸。
+你慢慢地移动著脚步，伺机出手。
+&gt; skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 0/1
+  liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 11/90
+□spring-blade (spring-blade)  - 粗通皮毛 15/27
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 婢女正盯著你的一举一动，随时准备发动攻势。
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\M700_20261125-105621_yunwuxin.o
+SHA-256：c4cd1bb36d6c29365c2cfb406a422d7df6359ba6af2a86b40ce0b81a1dfff5a8
+关键字段：{&#x27;potential&#x27;: 151, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 701, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 142, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S756：阶段结束 经验 756（2026-11-25 11:04:00，经验 756）</h3><pre>里程碑 S756：阶段结束：经验 756
+记录时间（本机时钟）：2026-11-25 11:04:00
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了三小时三十四分四秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  90/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 5
+ 饮水：  67/  400      经验： 756
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 11/124
+□spring-blade (spring-blade)  - 粗通皮毛 15/195
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 你注视著婢女的行动，企图寻找机会出手。
+&gt; save
+档案储存完毕。
+&gt; 
+婢女往你的左臂一抓！
+但是被你格开了。
+婢女一击不中，露出了破绽！
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S756_20261125-110400_yunwuxin.o
+SHA-256：a7dade1464a7528d6d14adba6498a1b1f2540b61d1f925549c35bad4accf7d40
+关键字段：{&#x27;potential&#x27;: 156, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 756, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 151, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>M1000 经验达到 1000（2026-11-25 11:15:55，经验 1000）</h3><pre>里程碑 M1000：经验达到 1000
+记录时间（本机时钟）：2026-11-25 11:15:55
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了三小时四十五分五十九秒
+
+&gt; 
+家丁往你的胸口狠狠地踢了一脚！
+但是被你机灵地躲开了。
+家丁目不转睛地盯著你的动作，寻找进攻的最佳时机。
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  98/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 6
+ 饮水：  62/  400      经验： 1000
+&gt; 家丁目不转睛地盯著你的动作，寻找进攻的最佳时机。
+&gt; skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 0/1
+  liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 12/94
+□spring-blade (spring-blade)  - 粗通皮毛 15/195
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 你注视著家丁的行动，企图寻找机会出手。
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\M1000_20261125-111555_yunwuxin.o
+SHA-256：a524f7f3421a84211ebea542fffaf13150fa576e1e7dcb9b8bf697fdaa89679c
+关键字段：{&#x27;potential&#x27;: 157, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 1000, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 151, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>T1000：转场 经验 1000，改到内书房2练招架（2026-11-25 11:16:10，经验 1000）</h3><pre>里程碑 T1000：转场：经验 1000，改到内书房2练招架
+记录时间（本机时钟）：2026-11-25 11:16:10
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了三小时四十六分十四秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 6
+ 饮水：  61/  400      经验： 1000
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 12/94
+□spring-blade (spring-blade)  - 粗通皮毛 15/195
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 
+&gt; i
+你身上带著下列这些东西(负重 3%)：
+  五文钱(Coin)
+  牛皮酒袋(Wineskin)
+  包子(Dumpling)
+  包子(Dumpling)
+□竹剑(Bamboo sword)
+  牛皮酒袋(Wineskin)
+□布衣(Cloth)
+&gt; 
+&gt; enable
+以下是你目前使用中的特殊技能。
+  拳脚 (unarmed)      ： 无                    有效等级：  3
+  招架 (parry)        ： spring-blade          有效等级： 21
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\T1000_20261125-111610_yunwuxin.o
+SHA-256：b4137905a0c5015ef874c48ba9b3c0012478deab9e80f39cd515c03a66b72589
+关键字段：{&#x27;potential&#x27;: 157, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 1000, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 151, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S1268：阶段结束 经验 1268（2026-11-25 11:49:52，经验 1268）</h3><pre>里程碑 S1268：阶段结束：经验 1268
+记录时间（本机时钟）：2026-11-25 11:49:52
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了四小时十九分五十六秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 3
+ 饮水：  79/  400      经验： 1268
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 13/95
+□spring-blade (spring-blade)  - 粗通皮毛 16/59
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S1268_20261125-114952_yunwuxin.o
+SHA-256：ef92b5ce6217282f0bf73e1d51fcb810b99885ba338ab4ceef2c31aedb262c7d
+关键字段：{&#x27;potential&#x27;: 163, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 1268, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 160, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S1328：阶段结束 经验 1328（2026-11-25 11:56:05，经验 1328）</h3><pre>里程碑 S1328：阶段结束：经验 1328
+记录时间（本机时钟）：2026-11-25 11:56:05
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了四小时二十六分九秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 3
+ 饮水：  75/  400      经验： 1328
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 0/1
+  liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 13/133
+□spring-blade (spring-blade)  - 粗通皮毛 16/59
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S1328_20261125-115605_yunwuxin.o
+SHA-256：76042bb433dbd973b0be50c0e5e131652d3a506b3923b758410e490ea7e14d70
+关键字段：{&#x27;potential&#x27;: 163, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 1328, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 160, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S1330：阶段结束 经验 1330（2026-11-25 12:02:48，经验 1330）</h3><pre>里程碑 S1330：阶段结束：经验 1330
+记录时间（本机时钟）：2026-11-25 12:02:48
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了四小时三十二分五十二秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 4
+ 饮水：  64/  400      经验： 1330
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 13/135
+□spring-blade (spring-blade)  - 粗通皮毛 16/59
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 你缓缓地移动脚步，想要找出家丁的破绽。
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S1330_20261125-120248_yunwuxin.o
+SHA-256：88cd72e7c2b14f948cf162a6ac55b965f6831e6afa5bf7130423a43295f602ac
+关键字段：{&#x27;potential&#x27;: 164, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 1330, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 160, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S1333：阶段结束 经验 1333（2026-11-25 12:04:24，经验 1333）</h3><pre>里程碑 S1333：阶段结束：经验 1333
+记录时间（本机时钟）：2026-11-25 12:04:24
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了四小时三十四分二十八秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 4
+ 饮水：  86/  400      经验： 1333
+&gt; 你正盯著家丁的一举一动，随时准备发动攻势。
+&gt; skills
+你目前所学过的技能：
+
+  liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 13/138
+□spring-blade (spring-blade)  - 粗通皮毛 16/59
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S1333_20261125-120424_yunwuxin.o
+SHA-256：f42880a91671db4730353021c3de3311ba3562e0c265a1a728708a5700fa5054
+关键字段：{&#x27;potential&#x27;: 164, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 1333, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 160, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S1464：阶段结束 经验 1464（2026-11-25 12:20:06，经验 1464）</h3><pre>里程碑 S1464：阶段结束：经验 1464
+记录时间（本机时钟）：2026-11-25 12:20:06
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了四小时五十分十秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 5
+ 饮水：  82/  400      经验： 1464
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 14/9
+□spring-blade (spring-blade)  - 粗通皮毛 16/59
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 你注视著婢女的行动，企图寻找机会出手。
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S1464_20261125-122006_yunwuxin.o
+SHA-256：d695cd95506fec38b2e6569be9388c6456832679cab41b9d66058cea219fb84c
+关键字段：{&#x27;potential&#x27;: 165, &#x27;max_kee&#x27;: 100, &#x27;combat_exp&#x27;: 1464, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 160, &#x27;bellicosity&#x27;: 0, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>Q1 击杀福林酒楼汤掌柜取得银两，在兵器屋购得单刀（春风快意刀可用于攻击）（2026-11-25 12:21:45，经验 1478）</h3><pre>里程碑 Q1：击杀福林酒楼汤掌柜取得银两，在兵器屋购得单刀（春风快意刀可用于攻击）
+记录时间（本机时钟）：2026-11-25 12:21:45
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了四小时五十一分四十九秒
+
+&gt; 兵器贩子突然间出了神，好象想起了他的往事
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  80/  81 ( 81%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 5
+ 饮水：  73/  400      经验： 1478
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 1/2
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 14/19
+□spring-blade (spring-blade)  - 粗通皮毛 16/59
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 
+&gt; i
+你身上带著下列这些东西(负重 8%)：
+  单刀(Blade)
+  布衣(Cloth)
+  十两银子(Silver)
+  五文钱(Coin)
+  牛皮酒袋(Wineskin)
+  包子(Dumpling)
+  包子(Dumpling)
+  竹剑(Bamboo sword)
+  牛皮酒袋(Wineskin)
+□布衣(Cloth)
+&gt; 
+&gt; enable
+以下是你目前使用中的特殊技能。
+  拳脚 (unarmed)      ： liuh-ken              有效等级：  8
+  招架 (parry)        ： spring-blade          有效等级： 23
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\Q1_20261125-122145_yunwuxin.o
+SHA-256：66293a260e2fd680800965dcbf05859625c62af61a113b5ed2ca75a533738c24
+关键字段：{&#x27;potential&#x27;: 165, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 1478, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 160, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S1478：阶段结束 经验 1478（2026-11-25 12:35:23，经验 1478）</h3><pre>里程碑 S1478：阶段结束：经验 1478
+记录时间（本机时钟）：2026-11-25 12:35:23
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了五小时五分二十七秒
+
+&gt; 你缓缓地移动脚步，想要找出芳绫的破绽。
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  95/  96 ( 96%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 6
+ 饮水：  88/  400      经验： 1478
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 14/19
+□spring-blade (spring-blade)  - 粗通皮毛 16/59
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S1478_20261125-123523_yunwuxin.o
+SHA-256：aff9c90a69a49ecc3eabccea129520022df31181603ac31419874688c0aa286c
+关键字段：{&#x27;potential&#x27;: 166, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 1478, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 160, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S1487：阶段结束 经验 1487（2026-11-25 12:48:04，经验 1487）</h3><pre>里程碑 S1487：阶段结束：经验 1487
+记录时间（本机时钟）：2026-11-25 12:48:04
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了五小时十八分八秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 1
+ 饮水：  70/  400      经验： 1487
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 1/0
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 14/26
+□spring-blade (spring-blade)  - 粗通皮毛 16/145
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S1487_20261125-124804_yunwuxin.o
+SHA-256：e252af5b48caa2914572ca7557c03bd33f513b005f296eb498fc5e73bcedf6fe
+关键字段：{&#x27;potential&#x27;: 168, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 1487, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 167, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>M1500 经验达到 1500（2026-11-25 12:50:37，经验 1500）</h3><pre>里程碑 M1500：经验达到 1500
+记录时间（本机时钟）：2026-11-25 12:50:37
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了五小时二十分四十一秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  96/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 1
+ 饮水：  86/  400      经验： 1500
+&gt; 婢女目不转睛地盯著你的动作，寻找进攻的最佳时机。
+你正盯著婢女的一举一动，随时准备发动攻势。
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 1/0
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 14/38
+□spring-blade (spring-blade)  - 粗通皮毛 16/145
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\M1500_20261125-125037_yunwuxin.o
+SHA-256：0a44f19a44a4ed242d77ae1170b91d132a36689df0636984114be0445f4316c6
+关键字段：{&#x27;potential&#x27;: 168, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 1500, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 167, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>M2000 经验达到 2000（2026-11-25 14:19:10，经验 2000）</h3><pre>里程碑 M2000：经验达到 2000
+记录时间（本机时钟）：2026-11-25 14:19:10
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+你缓缓地移动脚步，想要找出婢女的破绽。
+婢女缓缓地移动脚步，想要找出你的破绽。
+东方故事Ⅱ已经执行了六小时四十九分十四秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 12
+ 饮水：  66/  400      经验： 2000
+&gt; 
+婢女提起拳头往你的右腿捶去！
+但是被你及时避开。
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 1/0
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 15/61
+□spring-blade (spring-blade)  - 粗通皮毛 16/145
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 婢女缓缓地移动脚步，想要找出你的破绽。
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\M2000_20261125-141910_yunwuxin.o
+SHA-256：412aa597ef762d50bd9e195f5a1a8261a5ae540e6cbe3434c72c3438b51847c8
+关键字段：{&#x27;potential&#x27;: 179, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 2000, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 167, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>T2000：转场 经验 2000，改到后厅练招架（2026-11-25 14:19:22，经验 2000）</h3><pre>里程碑 T2000：转场：经验 2000，改到后厅练招架
+记录时间（本机时钟）：2026-11-25 14:19:22
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了六小时四十九分二十六秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 12
+ 饮水：  65/  400      经验： 2000
+&gt; 阁下! 这里是庄内后厅厢房。不方便男客进入哦! 
+请随手关门，并保持安静! 谢谢! 
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 1/0
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 15/61
+□spring-blade (spring-blade)  - 粗通皮毛 16/145
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 
+&gt; i
+编译时段错误：/cmds/usr/inventory.c:32:1: warning: Unused local variable &#x27;i&#x27;
+   32 | }
+      | ^
+
+你身上带著下列这些东西(负重 8%)：
+  牛皮酒袋(Wineskin)
+□单刀(Blade)
+  布衣(Cloth)
+  十两银子(Silver)
+  五文钱(Coin)
+  包子(Dumpling)
+  包子(Dumpling)
+  竹剑(Bamboo sword)
+  牛皮酒袋(Wineskin)
+□布衣(Cloth)
+&gt; 
+&gt; enable
+以下是你目前使用中的特殊技能。
+  刀法 (blade)        ： spring-blade          有效等级： 16
+  拳脚 (unarmed)      ： liuh-ken              有效等级：  8
+  轻功 (dodge)        ： 无                    有效等级： -1
+  招架 (parry)        ： spring-blade          有效等级： 23
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\T2000_20261125-141922_yunwuxin.o
+SHA-256：7dcbaaea05216317f27732fd7eb27d184039b72833262ee8fda446f3cbeab802
+关键字段：{&#x27;potential&#x27;: 179, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 2000, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 167, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S2023：阶段结束 经验 2023（2026-11-25 14:49:48，经验 2023）</h3><pre>里程碑 S2023：阶段结束：经验 2023
+记录时间（本机时钟）：2026-11-25 14:49:48
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了七小时十九分五十二秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 20
+ 饮水： 105/  400      经验： 2023
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 2/1
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 15/73
+□spring-blade (spring-blade)  - 粗通皮毛 16/145
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S2023_20261125-144948_yunwuxin.o
+SHA-256：8d4342976917040ceae18ec7da1548d28ffe0a711f4622401e3dfd967db6b5ce
+关键字段：{&#x27;potential&#x27;: 187, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 2023, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 167, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S2046：阶段结束 经验 2046（2026-11-25 14:58:03，经验 2046）</h3><pre>里程碑 S2046：阶段结束：经验 2046
+记录时间（本机时钟）：2026-11-25 14:58:03
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了七小时二十八分七秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  32/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 21
+ 饮水：  62/  400      经验： 2046
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 2/6
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 15/82
+□spring-blade (spring-blade)  - 粗通皮毛 17/14
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S2046_20261125-145803_yunwuxin.o
+SHA-256：e632f142f42103f72fef8be3190b3e962ced7c456392d9a35bfc99e7531b46c1
+关键字段：{&#x27;potential&#x27;: 197, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 2046, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 176, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S2070：阶段结束 经验 2070（2026-11-25 15:02:16，经验 2070）</h3><pre>里程碑 S2070：阶段结束：经验 2070
+记录时间（本机时钟）：2026-11-25 15:02:16
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了七小时三十二分二十秒
+
+&gt; 
+玄和提起拳头往你的左肩捶去！
+结果被你挡开了。
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 21
+ 饮水：  69/  400      经验： 2070
+&gt; 你目不转睛地盯著玄和的动作，寻找进攻的最佳时机。
+玄和正盯著你的一举一动，随时准备发动攻势。
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 2/6
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 15/95
+□spring-blade (spring-blade)  - 粗通皮毛 17/14
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+玄和挥拳攻击你的左脚！
+结果被你挡开了。
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S2070_20261125-150216_yunwuxin.o
+SHA-256：7edcebf52aed9ae65d1248aa51c5fdff3dd717346034304d0ec18ee020891921
+关键字段：{&#x27;potential&#x27;: 197, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 2070, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 176, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S2084：阶段结束 经验 2084（2026-11-25 15:03:29，经验 2084）</h3><pre>里程碑 S2084：阶段结束：经验 2084
+记录时间（本机时钟）：2026-11-25 15:03:29
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了七小时三十三分三十三秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 21
+ 饮水：  62/  400      经验： 2084
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 2/6
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 15/105
+□spring-blade (spring-blade)  - 粗通皮毛 17/14
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 你慢慢地移动著脚步，伺机出手。
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S2084_20261125-150329_yunwuxin.o
+SHA-256：291215f7af30cffcb35e488905cac8c9f7cfbf355f7b00bfd6b5651e911cdb6a
+关键字段：{&#x27;potential&#x27;: 197, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 2084, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 176, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S2103：阶段结束 经验 2103（2026-11-25 15:05:41，经验 2103）</h3><pre>里程碑 S2103：阶段结束：经验 2103
+记录时间（本机时钟）：2026-11-25 15:05:41
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了七小时三十五分四十五秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 21
+ 饮水：  82/  400      经验： 2103
+&gt; 玄和慢慢地移动著脚步，伺机出手。
+你正盯著玄和的一举一动，随时准备发动攻势。
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 2/6
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 15/113
+□spring-blade (spring-blade)  - 粗通皮毛 17/14
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S2103_20261125-150541_yunwuxin.o
+SHA-256：20d6f35712258d495fbc3466f11763af23f496cfbf9cf158af152eb881e8f2d2
+关键字段：{&#x27;potential&#x27;: 197, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 2103, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 176, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S2110：阶段结束 经验 2110（2026-11-25 15:06:56，经验 2110）</h3><pre>里程碑 S2110：阶段结束：经验 2110
+记录时间（本机时钟）：2026-11-25 15:06:56
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了七小时三十七分零秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  94/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 21
+ 饮水：  74/  400      经验： 2110
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 2/6
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 15/117
+□spring-blade (spring-blade)  - 粗通皮毛 17/14
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 你缓缓地移动脚步，想要找出玄和的破绽。
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S2110_20261125-150656_yunwuxin.o
+SHA-256：d6e57108eaacc481968a50633d1e063151b7559bb3db4347d28c68aa193762dd
+关键字段：{&#x27;potential&#x27;: 197, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 2110, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 176, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>T2600：转场 经验 2600，改到棺材铺练招架（2026-11-25 16:06:55，经验 2600）</h3><pre>里程碑 T2600：转场：经验 2600，改到棺材铺练招架
+记录时间（本机时钟）：2026-11-25 16:06:55
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了八小时三十六分五十九秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 29
+ 饮水：  60/  400      经验： 2600
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 2/6
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 16/107
+□spring-blade (spring-blade)  - 粗通皮毛 17/14
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 
+&gt; i
+编译时段错误：/cmds/usr/inventory.c:32:1: warning: Unused local variable &#x27;i&#x27;
+   32 | }
+      | ^
+
+你身上带著下列这些东西(负重 8%)：
+  牛皮酒袋(Wineskin)
+□单刀(Blade)
+  布衣(Cloth)
+  十两银子(Silver)
+  五文钱(Coin)
+  包子(Dumpling)
+  包子(Dumpling)
+  竹剑(Bamboo sword)
+  牛皮酒袋(Wineskin)
+□布衣(Cloth)
+&gt; 
+&gt; enable
+以下是你目前使用中的特殊技能。
+  刀法 (blade)        ： spring-blade          有效等级： 18
+  拳脚 (unarmed)      ： liuh-ken              有效等级：  8
+  轻功 (dodge)        ： 无                    有效等级： -1
+  招架 (parry)        ： spring-blade          有效等级： 25
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\T2600_20261125-160655_yunwuxin.o
+SHA-256：07bd8826edb5fbda6490d746d10fefab42484ddb6b48f1c892d1a9c93b30dcd9
+关键字段：{&#x27;potential&#x27;: 205, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 2600, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 176, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S2625：阶段结束 经验 2625（2026-11-25 16:12:56，经验 2625）</h3><pre>里程碑 S2625：阶段结束：经验 2625
+记录时间（本机时钟）：2026-11-25 16:12:56
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了八小时四十三分零秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  53/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 23
+ 饮水：  87/  400      经验： 2625
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 3/5
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 16/118
+□spring-blade (spring-blade)  - 粗通皮毛 17/260
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S2625_20261125-161256_yunwuxin.o
+SHA-256：f41e1722a795642277a036e7412abec021ec706928ae53b282e16ced0947f08a
+关键字段：{&#x27;potential&#x27;: 217, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 2625, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 194, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>M3000 经验达到 3000（2026-11-25 17:20:41，经验 3001）</h3><pre>里程碑 M3000：经验达到 3000
+记录时间（本机时钟）：2026-11-25 17:20:41
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了九小时五十分四十五秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精：  51/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  82/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 33
+ 饮水：  68/  400      经验： 3001
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 7/3
+  dodge (dodge)                - 初学乍练 0/1
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 16/281
+□spring-blade (spring-blade)  - 半生不熟 22/308
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\M3000_20261125-172041_yunwuxin.o
+SHA-256：838e542aaabfc79e4281aac18f6e5a6d2c24aa435753f7bdfc1e7167473ccaed
+关键字段：{&#x27;potential&#x27;: 371, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 3001, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 338, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S3114：阶段结束 经验 3114（2026-11-25 17:44:58，经验 3114）</h3><pre>里程碑 S3114：阶段结束：经验 3114
+记录时间（本机时钟）：2026-11-25 17:44:58
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了十小时十五分二秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 38
+ 饮水：  78/  400      经验： 3114
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 7/51
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 17/34
+□spring-blade (spring-blade)  - 半生不熟 23/515
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S3114_20261125-174458_yunwuxin.o
+SHA-256：a06857ed9b4cf6487b3cd7e0abde08e89f1056762f257988038ba6557ab7782e
+关键字段：{&#x27;potential&#x27;: 421, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 3114, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 383, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S3539：阶段结束 经验 3539（2026-11-25 19:02:28，经验 3539）</h3><pre>里程碑 S3539：阶段结束：经验 3539
+记录时间（本机时钟）：2026-11-25 19:02:28
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了十一小时三十二分三十二秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 42
+ 饮水：  61/  400      经验： 3539
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 9/65
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 17/228
+□spring-blade (spring-blade)  - 半生不熟 28/67
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S3539_20261125-190228_yunwuxin.o
+SHA-256：ee5a37481f5e4d698c3ce91cceeaa0341acaab55007a6dca068eb257bedf5ac6
+关键字段：{&#x27;potential&#x27;: 596, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 3539, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 554, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S3599：阶段结束 经验 3599（2026-11-25 19:18:32，经验 3599）</h3><pre>里程碑 S3599：阶段结束：经验 3599
+记录时间（本机时钟）：2026-11-25 19:18:32
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了十一小时四十八分三十六秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 56
+ 饮水：  60/  400      经验： 3599
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 9/94
+  dodge (dodge)                - 初学乍练 0/1
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 17/249
+□spring-blade (spring-blade)  - 半生不熟 28/254
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S3599_20261125-191832_yunwuxin.o
+SHA-256：17c626169b412bb518dbbfe8086571c384b8e4b0e788d4ee5675beb6f94b37c0
+关键字段：{&#x27;potential&#x27;: 628, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 3599, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 572, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S3754：阶段结束 经验 3754（2026-11-25 19:39:21，经验 3754）</h3><pre>里程碑 S3754：阶段结束：经验 3754
+记录时间（本机时钟）：2026-11-25 19:39:21
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了十二小时九分二十五秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  51/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 7
+ 饮水：  72/  400      经验： 3754
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 9/94
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 18/37
+□spring-blade (spring-blade)  - 半生不熟 29/229
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S3754_20261125-193921_yunwuxin.o
+SHA-256：079a5ec604ec425dbae9dbfae22fd288ac45fe6c3030dc406c60dc0822ad9c02
+关键字段：{&#x27;potential&#x27;: 633, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 3754, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 626, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S3876：阶段结束 经验 3876（2026-11-25 19:50:25，经验 None）</h3><pre>里程碑 S3876：阶段结束：经验 3876
+记录时间（本机时钟）：2026-11-25 19:50:25
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+什么？
+&gt; hp
+什么？
+&gt; skills
+什么？
+&gt; save
+什么？
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S3876_20261125-195025_yunwuxin.o
+SHA-256：079a5ec604ec425dbae9dbfae22fd288ac45fe6c3030dc406c60dc0822ad9c02
+关键字段：{&#x27;potential&#x27;: 633, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 3754, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 626, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>M4000 经验达到 4000（2026-11-25 19:59:29，经验 4000）</h3><pre>里程碑 M4000：经验达到 4000
+记录时间（本机时钟）：2026-11-25 19:59:29
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了十二小时二十九分三十三秒
+
+&gt; 你缓缓地移动脚步，想要找出伙计的破绽。
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  47/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 5
+ 饮水：  81/  400      经验： 4000
+&gt; 
+伙计提起拳头往你的头部捶去！
+但是你身子一侧，闪了开去。
+你见伙计攻击失误，趁机发动攻击！
+
+伙计往你的右肩一抓！
+但是被你格开了。
+你目不转睛地盯著伙计的动作，寻找进攻的最佳时机。
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 9/94
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 粗通皮毛 18/222
+□spring-blade (spring-blade)  - 半生不熟 29/359
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 伙计目不转睛地盯著你的动作，寻找进攻的最佳时机。
+
+伙计提起拳头往你的右臂捶去！
+结果被你挡开了。
+你见伙计攻击失误，趁机发动攻击！
+你缓缓地移动脚步，想要找出伙计的破绽。
+&gt; save
+档案储存完毕。
+&gt; 伙计慢慢地移动著脚步，伺机出手。
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\M4000_20261125-195929_yunwuxin.o
+SHA-256：05a62123bc1e0dc586081df62afc6f8f48dd5ba8e2f38466de970b31023bfd07
+关键字段：{&#x27;potential&#x27;: 640, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 4002, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 635, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S4999：阶段结束 经验 4999（2026-11-25 21:20:44，经验 4999）</h3><pre>里程碑 S4999：阶段结束：经验 4999
+记录时间（本机时钟）：2026-11-25 21:20:44
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了十三小时五十分四十八秒
+
+&gt; 伙计注视著你的行动，企图寻找机会出手。
+
+你金刃劈风，单刀随著一招「远山伴人痴」由下而上撩往伙计的左手！
+结果「嗤」地一声划出一道血淋淋的伤口！
+( 伙计看起来可能受了点轻伤。 )
+
+伙计脸色微变，说道：佩服，佩服！
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  72/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 5
+ 饮水：  69/  400      经验： 4999
+&gt; 
+伙计往你的左肩一抓！
+结果被你挡开了。
+你慢慢地移动著脚步，伺机出手。
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 9/94
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 半生不熟 20/208
+□spring-blade (spring-blade)  - 半生不熟 29/815
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 
+伙计对准你的右手用力挥出一拳！
+但是被你格开了。
+你见伙计攻击失误，趁机发动攻击！
+
+你舞动单刀，一招「柳叶随人笑」迅捷无伦地劈向伙计的右手！
+但是伙计身子一侧，闪了开去。
+
+你舞动单刀，一招「柳叶随人笑」迅捷无伦地劈向伙计的腰间！
+但是伙计已有准备，不慌不忙的躲开。
+&gt; save
+档案储存完毕。
+&gt; 伙计慢慢地移动著脚步，伺机出手。
+你缓缓地移动脚步，想要找出伙计的破绽。
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S4999_20261125-212044_yunwuxin.o
+SHA-256：60361c504a9b523a1f920f2192ebd6e29ae5cecb33191b2fbdd32ab4a70e81bb
+关键字段：{&#x27;potential&#x27;: 676, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 5000, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 671, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>M5000 经验达到 5000（过半）（2026-11-25 21:20:53，经验 5001）</h3><pre>里程碑 M5000：经验达到 5000（过半）
+记录时间（本机时钟）：2026-11-25 21:20:53
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了十三小时五十分五十七秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  72/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 5
+ 饮水：  69/  400      经验： 5001
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 9/94
+  dodge (dodge)                - 初学乍练 0/1
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 半生不熟 20/209
+□spring-blade (spring-blade)  - 半生不熟 29/815
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\M5000_20261125-212053_yunwuxin.o
+SHA-256：da2c5e2b7a64173e9cfbd17ae347bb81015a1e34697e2160c2e6d0c1b406d031
+关键字段：{&#x27;potential&#x27;: 676, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 5001, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 671, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>M6000 经验达到 6000（2026-11-25 22:28:16，经验 6000）</h3><pre>里程碑 M6000：经验达到 6000
+记录时间（本机时钟）：2026-11-25 22:28:16
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了十四小时五十八分二十秒
+
+&gt; 
+伙计对准你的左臂用力挥出一拳！
+结果被你挡开了。
+伙计一击不中，露出了破绽！
+你注视著伙计的行动，企图寻找机会出手。
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  81/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 7
+ 饮水：  79/  400      经验： 6000
+&gt; 
+伙计对准你的小腹用力挥出一拳！
+但是被你格开了。
+你见伙计攻击失误，趁机发动攻击！
+伙计慢慢地移动著脚步，伺机出手。
+你注视著伙计的行动，企图寻找机会出手。
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 9/94
+  dodge (dodge)                - 初学乍练 0/1
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 半生不熟 21/477
+□spring-blade (spring-blade)  - 马马虎虎 30/319
+  unarmed (unarmed)            - 初学乍练 7/47
+
+&gt; 
+伙计往你的头部一抓！
+但是被你格开了。
+你见伙计攻击失误，趁机发动攻击！
+
+伙计对准你的胸口用力挥出一拳！
+但是被你格开了。
+&gt; save
+档案储存完毕。
+&gt; 伙计缓缓地移动脚步，想要找出你的破绽。
+伙计缓缓地移动脚步，想要找出你的破绽。
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\M6000_20261125-222816_yunwuxin.o
+SHA-256：8e9fabb80215215db879e2d82d70b838d5732d2cee5b2ec13511cdc64f938b08
+关键字段：{&#x27;potential&#x27;: 705, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 6002, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 698, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S6154：阶段结束 经验 6154（2026-11-25 22:39:04，经验 6154）</h3><pre>里程碑 S6154：阶段结束：经验 6154
+记录时间（本机时钟）：2026-11-25 22:39:04
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了十五小时九分八秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  46/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 5
+ 饮水： 111/  400      经验： 6154
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 9/94
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 半生不熟 22/106
+□spring-blade (spring-blade)  - 马马虎虎 30/438
+  unarmed (unarmed)            - 初学乍练 7/48
+
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S6154_20261125-223904_yunwuxin.o
+SHA-256：84081e5c435e30dbc71558502f0f456173233fa5f30e20ff8b0d0747700b4c23
+关键字段：{&#x27;potential&#x27;: 712, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 6154, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 707, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>M7000 经验达到 7000（2026-11-25 23:18:15，经验 7000）</h3><pre>里程碑 M7000：经验达到 7000
+记录时间（本机时钟）：2026-11-25 23:18:15
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了十五小时四十八分十九秒
+
+&gt; 伙计缓缓地移动脚步，想要找出你的破绽。
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  62/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 5
+ 饮水：  73/  400      经验： 7000
+&gt; 
+伙计往你的右臂一抓！
+但是被你机灵地躲开了。
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 9/94
+  dodge (dodge)                - 初学乍练 0/1
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 半生不熟 23/181
+□spring-blade (spring-blade)  - 马马虎虎 30/728
+  unarmed (unarmed)            - 初学乍练 7/48
+
+&gt; 你注视著伙计的行动，企图寻找机会出手。
+
+伙计挥拳攻击你的颈部！
+但是被你格开了。
+你见伙计攻击失误，趁机发动攻击！
+&gt; save
+档案储存完毕。
+&gt; 伙计缓缓地移动脚步，想要找出你的破绽。
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\M7000_20261125-231815_yunwuxin.o
+SHA-256：ecdfd8d84e223521e2daf45e50bf7f3443be46b6a266226ea7449c1cec16b94a
+关键字段：{&#x27;potential&#x27;: 730, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 7001, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 725, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>M8000 经验达到 8000（2026-11-26 00:00:01，经验 8002）</h3><pre>里程碑 M8000：经验达到 8000
+记录时间（本机时钟）：2026-11-26 00:00:01
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了十六小时三十分五秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  65/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 3
+ 饮水： 113/  400      经验： 8002
+&gt; 伙计目不转睛地盯著你的动作，寻找进攻的最佳时机。
+伙计目不转睛地盯著你的动作，寻找进攻的最佳时机。
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 9/94
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 半生不熟 24/301
+□spring-blade (spring-blade)  - 马马虎虎 31/108
+  unarmed (unarmed)            - 初学乍练 7/48
+
+&gt; 
+伙计对准你的左腿用力挥出一拳！
+但是被你格开了。
+
+伙计往你的右腿一抓！
+但是被你格开了。
+&gt; save
+档案储存完毕。
+&gt; 
+伙计对准你的左腿用力挥出一拳！
+结果被你挡开了。
+伙计正盯著你的一举一动，随时准备发动攻势。
+
+伙计挥拳攻击你的左臂！
+但是被你格开了。
+伙计注视著你的行动，企图寻找机会出手。
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\M8000_20261126-000001_yunwuxin.o
+SHA-256：d216ec7d9fcb773753eff66ceab1666251e13266f109866fa876a9781c0a604c
+关键字段：{&#x27;potential&#x27;: 746, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 8003, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 743, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>M9000 经验达到 9000（2026-11-26 00:36:37，经验 9000）</h3><pre>里程碑 M9000：经验达到 9000
+记录时间（本机时钟）：2026-11-26 00:36:37
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了十七小时六分四十一秒
+
+&gt; 你正盯著伙计的一举一动，随时准备发动攻势。
+
+伙计对准你的左手用力挥出一拳！
+结果被你挡开了。
+你见伙计攻击失误，趁机发动攻击！
+伙计注视著你的行动，企图寻找机会出手。
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  83/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 3
+ 饮水：  84/  400      经验： 9000
+&gt; 
+伙计提起拳头往你的右腿捶去！
+结果在你的右腿造成一处瘀青。
+( 你气喘嘘嘘，看起来状况并不太好。 )
+
+你脸色微变，说道：佩服，佩服！
+
+
+伙计往你的右腿一抓！
+结果造成一处抓伤！
+( 你似乎十分疲惫，看来需要好好休息了。 )
+
+伙计哈哈大笑，说道：承让了！
+
+
+伙计提起拳头往你的小腹捶去！
+结果被你挡开了。
+
+伙计提起拳头往你的左手捶去！
+但是你身子一侧，闪了开去。
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 9/94
+  dodge (dodge)                - 初学乍练 1/1
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 半生不熟 25/371
+□spring-blade (spring-blade)  - 马马虎虎 31/405
+  unarmed (unarmed)            - 初学乍练 7/48
+
+&gt; 你注视著伙计的行动，企图寻找机会出手。
+
+伙计对准你的左腿用力挥出一拳！
+但是被你格开了。
+你见伙计攻击失误，趁机发动攻击！
+伙计正盯著你的一举一动，随时准备发动攻势。
+&gt; save
+档案储存完毕。
+&gt; 你缓缓地移动脚步，想要找出伙计的破绽。
+伙计慢慢地移动著脚步，伺机出手。
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\M9000_20261126-003637_yunwuxin.o
+SHA-256：f14cfb13f311e81c50aa58c0b30deb1bdacc9d9eb86b88de38499bbd08cf04b6
+关键字段：{&#x27;potential&#x27;: 764, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 9001, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 761, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>M10000 经验达到 10000 —— 目标达成（2026-11-26 01:05:21，经验 10000）</h3><pre>里程碑 M10000：经验达到 10000 —— 目标达成
+记录时间（本机时钟）：2026-11-26 01:05:21
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了十七小时三十五分二十五秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  76/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 6
+ 饮水：  64/  400      经验： 10000
+&gt; 你正盯著伙计的一举一动，随时准备发动攻势。
+
+伙计往你的後心一抓！
+结果被你挡开了。
+你见伙计攻击失误，趁机发动攻击！
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 9/94
+  dodge (dodge)                - 初学乍练 1/2
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 半生不熟 26/326
+□spring-blade (spring-blade)  - 马马虎虎 31/608
+  unarmed (unarmed)            - 初学乍练 7/48
+
+&gt; 
+伙计往你的右腿一抓！
+但是被你格开了。
+
+伙计挥拳攻击你的颈部！
+但是被你格开了。
+&gt; save
+档案储存完毕。
+&gt; 你缓缓地移动脚步，想要找出伙计的破绽。
+
+伙计提起拳头往你的左腿捶去！
+结果被你挡开了。
+你见伙计攻击失误，趁机发动攻击！
+伙计注视著你的行动，企图寻找机会出手。
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\M10000_20261126-010521_yunwuxin.o
+SHA-256：092a8b0ce13847d20cba1638b1b28c97d93f27b78254e35a183d84d39f9c77cf
+关键字段：{&#x27;potential&#x27;: 776, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 10000, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 770, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>S10001：阶段结束 经验 10001（2026-11-26 01:05:28，经验 10001）</h3><pre>里程碑 S10001：阶段结束：经验 10001
+记录时间（本机时钟）：2026-11-26 01:05:28
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了十七小时三十五分三十二秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  51/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 6
+ 饮水：  64/  400      经验： 10001
+&gt; 
+伙计往你的腰间一抓！
+但是被你格开了。
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 9/94
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 半生不熟 26/328
+□spring-blade (spring-blade)  - 马马虎虎 31/608
+  unarmed (unarmed)            - 初学乍练 7/48
+
+&gt; 你目不转睛地盯著伙计的动作，寻找进攻的最佳时机。
+伙计正盯著你的一举一动，随时准备发动攻势。
+&gt; save
+档案储存完毕。
+&gt; 
+伙计往你的後心一抓！
+但是被你格开了。
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S10001_20261126-010528_yunwuxin.o
+SHA-256：473e79a84d1f8ca0ea81b41be361f2d2a5472488224cdcb04a502b014f8d4cce
+关键字段：{&#x27;potential&#x27;: 776, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 10002, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 770, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+<h3>FINAL：目标达成 实战经验 10003（要求 10000）（2026-11-26 01:06:38，经验 10003）</h3><pre>里程碑 FINAL：目标达成：实战经验 10003（要求 10000）
+记录时间（本机时钟）：2026-11-26 01:06:38
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+&gt; uptime
+东方故事Ⅱ已经执行了十七小时三十六分四十二秒
+
+&gt; 
+&gt; hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  61/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 7
+ 饮水：  63/  400      经验： 10003
+&gt; 
+&gt; skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 9/94
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 半生不熟 26/329
+□spring-blade (spring-blade)  - 马马虎虎 31/608
+  unarmed (unarmed)            - 初学乍练 7/48
+
+&gt; 
+&gt; i
+编译时段错误：/cmds/usr/inventory.c:32:1: warning: Unused local variable &#x27;i&#x27;
+   32 | }
+      | ^
+
+你身上带著下列这些东西(负重 8%)：
+  牛皮酒袋(Wineskin)
+  单刀(Blade)
+  布衣(Cloth)
+  十两银子(Silver)
+  五文钱(Coin)
+  包子(Dumpling)
+  包子(Dumpling)
+□竹剑(Bamboo sword)
+  牛皮酒袋(Wineskin)
+□布衣(Cloth)
+&gt; 
+&gt; enable
+以下是你目前使用中的特殊技能。
+  刀法 (blade)        ： spring-blade          有效等级： 35
+  拳脚 (unarmed)      ： liuh-ken              有效等级：  8
+  招架 (parry)        ： spring-blade          有效等级： 44
+&gt; 
+&gt; save
+档案储存完毕。
+&gt; 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\FINAL_20261126-010638_yunwuxin.o
+SHA-256：6b0ad2201045903c89cebdb2fc3deef5aee8b61793e1f5955ec5de4d22a72dcb
+关键字段：{&#x27;potential&#x27;: 777, &#x27;max_kee&#x27;: 100, &#x27;MKS&#x27;: 1, &#x27;combat_exp&#x27;: 10003, &#x27;score&#x27;: 0, &#x27;learned_points&#x27;: 770, &#x27;bellicosity&#x27;: 1, &#x27;age&#x27;: 14, &#x27;family&#x27;: &#x27;([&quot;enter_time&quot;:1795567802,&quot;title&quot;:&quot;弟子&quot;,&quot;privs&quot;:0,&quot;master_id&quot;:&quot;master guardman&quot;,&quot;family_name&quot;:&quot;振远镖局&quot;,&quot;master_name&quot;:&quot;陈剑秋&quot;,&quot;generation&quot;:2,])&#x27;}
+</pre>
+</body></html>

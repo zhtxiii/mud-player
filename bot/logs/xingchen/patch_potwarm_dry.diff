@@ -1,0 +1,48 @@
+--- tx_run.py
++++ tx_run.py (patch_potwarm)
+@@ -132,5 +132,7 @@
+                             # about 200 an hour at 30k, 600 at 100k for 2.6 h, 800 at 200k for 6 h
+-                            # (model; 90 measured at 9k).  And it pays NOTHING once our bare attack
+-                            # power (experience + 2.3k) has passed his dodge power: 203k (pot_open
+-                            # looks at that too).  Until 2026-12-06 04:10 it was 80,000 - his least
++                            # (model; 90 measured at 9k).  And a blow pays nothing while our bare
++                            # attack power (experience + the cube of the fists: 2.3k on 12-06, 7.3k
++                            # on 12-12) is above HIS dodge power - 205k for a fresh copy, more for one
++                            # that has grown (patch_potwarm: POT_AP_MAX; pot_open looks at that).
++                            # Until 2026-12-06 04:10 it was 80,000 - his least
+                             # valuable hour; a lesson gives 95 points at 200k and 57 at 100k.
+@@ -1584,2 +1586,13 @@
+ POT_PARTNER = dict(room='青石峪', id='old man', name='老者', dp=204958)
++# ... and up to this bare attack power a FRESH copy is worth fighting although its first blows pay nothing
++# (patch_potwarm, 2026-12-12): the dodge power of a copy that has gained 24 of potential, (85 + 8)^3 / 3 - 2,000.
++# His dodge power is not fixed.  A blow of ours that hits him hard (random(his max kee + kee) < our damage,
++# whatever our attack power is: do_attack (7)) gives him potential, and his reset() turns it into apply/dodge
++# among others - 3 of potential a point of it, 7.4k of dodge power a point at his level 85 (query_skill counts
++# apply/dodge: feature/skill.c).  That is what wears a copy out (1,000 paid blows an hour at its start, 550
++# after two hours).  So once our attack power is above the 204.7k of a fresh copy the copy pays nothing at
++# first, and begins to pay when its dodge power has passed us: 9 of potential (3 points) at 220k, 15 at 240k,
++# 24 at 260k - 210 .. 560 of our blows that land, one in twenty of them hitting hard (measured 12-12 14:40-16:25:
++# about 80 of potential in 1.75 h), half of ours landing: 8 .. 19 minutes and a reset (400 .. 800 s).
++POT_AP_MAX = 260000
+ # followed this far and no further: rooms that load no NPC (their sources, 2026-12-05 night).  Beyond
+@@ -1606,7 +1619,9 @@
+     the base sword skill is below pot_sword_stop, pot_gap_min minutes after the last stretch and
+-    pot_spent_min hours after he was found spent - and only while our bare attack power is still
+-    below his dodge power, for a blow of ours pays only then (combatd.c do_attack: ap < dp)."""
++    pot_spent_min hours after he was found spent - and only while our bare attack power is below
++    POT_AP_MAX: a blow of ours pays only while it is below his dodge power (combatd.c do_attack:
++    ap < dp), and above the 204.7k of a fresh copy the copy has to grow past us first (POT_AP_MAX;
++    patch_potwarm)."""
+     t = time.time()
+     return st['exp'][0] >= c['pot_exp_min'] and lv(sk, 'sword') < c['pot_sword_stop'] \
+-        and st['exp'][0] + bare_ap(sk) < POT_PARTNER['dp'] - 2000 \
++        and st['exp'][0] + bare_ap(sk) < POT_AP_MAX \
+         and t - R.get('pot_end_t', 0.0) >= c['pot_gap_min'] * 60 \
+@@ -2157,2 +2172,7 @@
+                 result = 'none'
++                if kind == 'pot' and exp0 + bare_ap(sk) >= POT_PARTNER['dp']:
++                    # (patch_potwarm) above the dodge power of a fresh copy: two stretches and not a
++                    # point of potential - this copy did not grow past us.  Spent, as a worn one is:
++                    # pot_spent_min off, the room is made anew meanwhile, the next copy gets its two.
++                    R['pot_spent_t'] = time.time()
+                 break

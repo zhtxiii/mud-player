@@ -1,0 +1,10 @@
+2026-12-10 18:40:50 lab: the save of make put back before the login
+18:41:01 gear: ['你身上带著下列这些东西(负重 44%)：', '□紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  五百文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+18:41:01 gear: armor 46
+18:41:03 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.635 一场, 死 0.066 一场, 分出胜负的场次中我方 0.905
+18:41:03 LAB CRASH: Traceback (most recent call last): |   File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/duel_lab.py", line 565, in cmd_run |     st = wait_whole_home(X, p, t_end, c) |   File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/duel_lab.py", line 382, in wait_whole_home |     st = txlib.hp(p) |          ^^^^^ | NameError: name 'txlib' is not defined | 
+18:41:03 lab: 0 bouts, {}
+18:41:03 lab: 0 bouts: {}
+18:41:04 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.635 一场, 死 0.066 一场, 分出胜负的场次中我方 0.905
+18:41:10 snapshot R215000 训练暂停（在城隍庙）：经验 215000 exp=215000
+18:41:12 saved and quit (城隍庙)

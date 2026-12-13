@@ -1,0 +1,823 @@
+10:22:43 phase 1 start: {'gin': 100, 'kee': 58, 'eff_kee': 100, 'sen': 100, 'water': 75, 'pot': 33, 'exp': 158}
+10:22:44 early: moving to 福林酒楼2 (exp 158)
+10:22:53 early exp=158 福林酒楼2 lp=16 def=0.87 k=1 pot=33 gin=100 kee=68/100
+10:22:59 early exp=160 福林酒楼2 lp=16 def=0.87 k=1 pot=33 gin=100 kee=78/100
+10:23:05 early exp=160 福林酒楼2 lp=16 def=0.87 k=1 pot=33 gin=100 kee=78/100
+10:23:14 early exp=160 福林酒楼2 lp=16 def=0.87 k=1 pot=33 gin=100 kee=88/100
+10:23:25 learned x5; skills={'parry': (11, 0), 'spring-blade': (11, 0)} {'gin': 45, 'kee': 98, 'eff_kee': 100, 'sen': 100, 'water': 71, 'pot': 28, 'exp': 160}
+10:23:44 early exp=161 福林酒楼2 lp=16 def=0.87 k=1 pot=29 gin=65 kee=79/100
+10:23:50 early exp=161 福林酒楼2 lp=16 def=0.87 k=1 pot=29 gin=65 kee=79/100
+10:23:55 early exp=161 福林酒楼2 lp=16 def=0.87 k=1 pot=29 gin=65 kee=67/100
+10:24:01 early exp=162 福林酒楼2 lp=16 def=0.87 k=1 pot=29 gin=75 kee=77/100
+10:24:11 early exp=163 福林酒楼2 lp=16 def=0.87 k=1 pot=29 gin=85 kee=87/100
+10:24:21 early exp=166 福林酒楼2 lp=16 def=0.88 k=1 pot=29 gin=95 kee=97/100
+10:24:31 early exp=168 福林酒楼2 lp=16 def=0.88 k=1 pot=29 gin=100 kee=81/100
+10:24:41 early exp=170 福林酒楼2 lp=16 def=0.88 k=1 pot=29 gin=100 kee=84/100
+10:24:51 early exp=173 福林酒楼2 lp=16 def=0.88 k=1 pot=29 gin=100 kee=65/100
+10:25:00 early exp=173 福林酒楼2 lp=16 def=0.88 k=1 pot=29 gin=100 kee=55/100
+10:25:06 early exp=175 福林酒楼2 lp=16 def=0.88 k=1 pot=29 gin=100 kee=65/100
+10:25:14 early exp=176 福林酒楼2 lp=16 def=0.88 k=1 pot=29 gin=100 kee=45/100
+10:25:25 early exp=176 福林酒楼2 lp=16 def=0.88 k=1 pot=29 gin=100 kee=55/100
+10:25:34 early exp=176 福林酒楼2 lp=16 def=0.88 k=1 pot=29 gin=100 kee=65/100
+10:25:40 early exp=176 福林酒楼2 lp=16 def=0.88 k=1 pot=29 gin=100 kee=65/100
+10:25:47 early exp=177 福林酒楼2 lp=16 def=0.88 k=1 pot=29 gin=100 kee=75/100
+10:25:53 early exp=178 福林酒楼2 lp=16 def=0.88 k=1 pot=29 gin=100 kee=75/100
+10:26:00 early exp=178 福林酒楼2 lp=16 def=0.88 k=1 pot=29 gin=100 kee=85/100
+10:26:12 learned x9; skills={'parry': (11, 14), 'spring-blade': (12, 0), 'dodge': (0, 1)} {'gin': 1, 'kee': 95, 'eff_kee': 100, 'sen': 100, 'water': 86, 'pot': 20, 'exp': 178}
+10:26:24 not in 福林酒楼2 (福林酒楼) -> walking back
+10:26:34 early exp=178 福林酒楼2 lp=17 def=0.90 k=2 pot=20 gin=21 kee=100/100
+10:26:45 early exp=178 福林酒楼2 lp=17 def=0.90 k=2 pot=20 gin=31 kee=100/100
+10:26:56 early exp=178 福林酒楼2 lp=17 def=0.90 k=2 pot=20 gin=31 kee=100/100
+10:27:04 early exp=179 福林酒楼2 lp=17 def=0.90 k=2 pot=20 gin=41 kee=81/100
+10:27:12 early exp=180 福林酒楼2 lp=17 def=0.90 k=2 pot=20 gin=51 kee=79/100
+10:27:18 early exp=180 福林酒楼2 lp=17 def=0.90 k=2 pot=20 gin=51 kee=79/100
+10:27:27 early exp=180 福林酒楼2 lp=17 def=0.90 k=2 pot=20 gin=61 kee=68/100
+10:27:37 early exp=185 福林酒楼2 lp=17 def=0.90 k=2 pot=20 gin=71 kee=78/100
+10:27:43 early exp=187 福林酒楼2 lp=17 def=0.90 k=2 pot=20 gin=81 kee=69/100
+10:27:49 early exp=187 福林酒楼2 lp=17 def=0.90 k=2 pot=20 gin=81 kee=69/100
+10:27:56 early exp=192 福林酒楼2 lp=17 def=0.90 k=2 pot=20 gin=91 kee=79/100
+10:28:02 early exp=194 福林酒楼2 lp=17 def=0.90 k=2 pot=20 gin=91 kee=58/100
+10:28:08 early exp=194 福林酒楼2 lp=17 def=0.90 k=2 pot=20 gin=100 kee=68/100
+10:28:14 early exp=195 福林酒楼2 lp=17 def=0.90 k=2 pot=20 gin=100 kee=68/100
+10:28:20 early exp=196 福林酒楼2 lp=17 def=0.90 k=2 pot=20 gin=100 kee=78/100
+10:28:26 early exp=197 福林酒楼2 lp=17 def=0.90 k=2 pot=20 gin=100 kee=78/100
+10:28:32 early exp=197 福林酒楼2 lp=17 def=0.90 k=2 pot=20 gin=100 kee=88/100
+10:28:45 learned x9; skills={'parry': (11, 117), 'spring-blade': (12, 0), 'dodge': (0, 1)} {'gin': 1, 'kee': 98, 'eff_kee': 100, 'sen': 100, 'water': 73, 'pot': 11, 'exp': 197}
+10:29:02 not in 福林酒楼2 (福林酒楼3) -> walking back
+10:29:06 early exp=197 福林酒楼2 lp=17 def=0.90 k=2 pot=11 gin=21 kee=100/100
+10:29:17 early exp=197 福林酒楼2 lp=17 def=0.90 k=2 pot=11 gin=31 kee=100/100
+10:29:28 early exp=197 福林酒楼2 lp=17 def=0.90 k=2 pot=11 gin=41 kee=100/100
+10:29:38 early exp=198 福林酒楼2 lp=17 def=0.90 k=2 pot=11 gin=51 kee=100/100
+10:29:48 early exp=199 福林酒楼2 lp=17 def=0.90 k=2 pot=11 gin=51 kee=100/100
+10:29:58 early exp=201 福林酒楼2 lp=17 def=0.90 k=2 pot=11 gin=61 kee=94/100
+10:30:08 early exp=202 福林酒楼2 lp=17 def=0.90 k=2 pot=12 gin=71 kee=100/100
+10:30:17 early exp=203 福林酒楼2 lp=17 def=0.90 k=2 pot=12 gin=81 kee=100/100
+10:30:28 early exp=206 福林酒楼2 lp=17 def=0.90 k=2 pot=12 gin=91 kee=86/100
+10:30:37 learned x2; skills={'parry': (12, 0), 'spring-blade': (12, 0), 'dodge': (1, 0)} {'gin': 78, 'kee': 96, 'eff_kee': 100, 'sen': 100, 'water': 63, 'pot': 10, 'exp': 206}
+10:30:57 early exp=208 福林酒楼2 lp=18 def=0.91 k=2 pot=10 gin=98 kee=100/100
+10:31:07 early exp=210 福林酒楼2 lp=18 def=0.91 k=2 pot=10 gin=100 kee=100/100
+10:31:17 early exp=213 福林酒楼2 lp=18 def=0.91 k=2 pot=10 gin=100 kee=100/100
+10:31:27 early exp=215 福林酒楼2 lp=18 def=0.91 k=2 pot=10 gin=100 kee=90/100
+10:31:37 early exp=219 福林酒楼2 lp=18 def=0.91 k=2 pot=10 gin=100 kee=100/100
+10:31:50 learned x9; skills={'parry': (12, 11), 'spring-blade': (12, 134), 'dodge': (0, 1)} {'gin': 11, 'kee': 100, 'eff_kee': 100, 'sen': 100, 'water': 86, 'pot': 1, 'exp': 219}
+10:32:04 not in 福林酒楼2 (福林酒楼3) -> walking back
+10:32:12 early exp=219 福林酒楼2 lp=18 def=0.91 k=2 pot=1 gin=21 kee=100/100
+10:32:23 early exp=219 福林酒楼2 lp=18 def=0.91 k=2 pot=1 gin=31 kee=100/100
+10:32:33 early exp=220 福林酒楼2 lp=18 def=0.91 k=2 pot=1 gin=51 kee=100/100
+10:32:43 early exp=222 福林酒楼2 lp=18 def=0.91 k=2 pot=1 gin=61 kee=100/100
+10:32:52 early exp=224 福林酒楼2 lp=18 def=0.91 k=2 pot=1 gin=61 kee=100/100
+10:33:02 early exp=226 福林酒楼2 lp=18 def=0.91 k=2 pot=1 gin=81 kee=100/100
+10:33:12 early exp=228 福林酒楼2 lp=18 def=0.91 k=2 pot=1 gin=81 kee=87/100
+10:33:22 early exp=232 福林酒楼2 lp=18 def=0.91 k=2 pot=1 gin=91 kee=97/100
+10:33:32 early exp=233 福林酒楼2 lp=18 def=0.91 k=2 pot=1 gin=100 kee=100/100
+10:33:42 early exp=234 福林酒楼2 lp=18 def=0.92 k=2 pot=1 gin=100 kee=100/100
+10:33:52 early exp=234 福林酒楼2 lp=18 def=0.92 k=2 pot=1 gin=100 kee=100/100
+10:34:02 early exp=237 福林酒楼2 lp=18 def=0.92 k=2 pot=1 gin=100 kee=100/100
+10:34:12 early exp=240 福林酒楼2 lp=18 def=0.92 k=2 pot=1 gin=100 kee=69/100
+10:34:19 early exp=245 福林酒楼2 lp=18 def=0.92 k=2 pot=1 gin=100 kee=62/100
+10:34:25 early exp=247 福林酒楼2 lp=18 def=0.92 k=2 pot=1 gin=100 kee=62/100
+10:34:31 early exp=248 福林酒楼2 lp=18 def=0.92 k=2 pot=1 gin=100 kee=72/100
+10:34:39 early exp=251 福林酒楼2 lp=18 def=0.92 k=2 pot=1 gin=100 kee=47/100
+10:34:50 early exp=252 福林酒楼2 lp=18 def=0.92 k=2 pot=1 gin=100 kee=36/100
+10:35:01 early exp=252 福林酒楼2 lp=18 def=0.92 k=2 pot=1 gin=100 kee=56/100
+10:35:12 early exp=252 福林酒楼2 lp=18 def=0.92 k=2 pot=1 gin=100 kee=44/100
+10:35:23 early exp=252 福林酒楼2 lp=18 def=0.92 k=2 pot=1 gin=100 kee=64/100
+10:35:29 early exp=253 福林酒楼2 lp=18 def=0.92 k=2 pot=1 gin=100 kee=64/100
+10:35:35 early exp=254 福林酒楼2 lp=18 def=0.92 k=2 pot=1 gin=100 kee=74/100
+10:35:41 early exp=256 福林酒楼2 lp=18 def=0.92 k=2 pot=1 gin=100 kee=74/100
+10:35:48 early exp=256 福林酒楼2 lp=18 def=0.92 k=2 pot=1 gin=100 kee=74/100
+10:35:56 early exp=256 福林酒楼2 lp=18 def=0.92 k=2 pot=1 gin=100 kee=84/100
+10:36:06 early exp=260 福林酒楼2 lp=18 def=0.92 k=2 pot=1 gin=100 kee=100/100
+10:36:16 early exp=265 福林酒楼2 lp=18 def=0.92 k=2 pot=1 gin=100 kee=100/100
+10:36:26 early exp=267 福林酒楼2 lp=18 def=0.92 k=2 pot=1 gin=100 kee=81/100
+10:36:36 early exp=269 福林酒楼2 lp=18 def=0.92 k=2 pot=1 gin=100 kee=70/100
+10:36:47 early exp=276 福林酒楼2 lp=18 def=0.92 k=3 pot=1 gin=100 kee=58/100
+10:36:58 early exp=278 福林酒楼2 lp=18 def=0.92 k=3 pot=2 gin=100 kee=46/100
+10:37:09 early exp=278 福林酒楼2 lp=18 def=0.92 k=3 pot=2 gin=100 kee=56/100
+10:37:18 early exp=278 福林酒楼2 lp=18 def=0.92 k=3 pot=2 gin=100 kee=66/100
+10:37:24 early exp=279 福林酒楼2 lp=18 def=0.92 k=3 pot=2 gin=100 kee=66/100
+10:37:30 early exp=279 福林酒楼2 lp=18 def=0.92 k=3 pot=2 gin=100 kee=64/100
+10:37:36 early exp=280 福林酒楼2 lp=18 def=0.92 k=3 pot=2 gin=100 kee=64/100
+10:37:42 early exp=280 福林酒楼2 lp=18 def=0.92 k=3 pot=2 gin=100 kee=74/100
+10:37:48 early exp=280 福林酒楼2 lp=18 def=0.92 k=3 pot=2 gin=100 kee=84/100
+10:37:58 early exp=283 福林酒楼2 lp=18 def=0.92 k=3 pot=2 gin=100 kee=94/100
+10:38:08 early exp=285 福林酒楼2 lp=18 def=0.92 k=3 pot=2 gin=100 kee=94/100
+10:38:18 early exp=287 福林酒楼2 lp=18 def=0.92 k=3 pot=2 gin=100 kee=100/100
+10:38:28 early exp=290 福林酒楼2 lp=18 def=0.92 k=3 pot=2 gin=100 kee=100/100
+10:38:37 early exp=292 福林酒楼2 lp=18 def=0.92 k=3 pot=2 gin=100 kee=100/100
+10:38:47 early exp=294 福林酒楼2 lp=18 def=0.92 k=3 pot=2 gin=100 kee=93/100
+10:38:57 early exp=296 福林酒楼2 lp=18 def=0.92 k=3 pot=2 gin=100 kee=93/100
+10:39:07 early exp=300 福林酒楼2 lp=18 def=0.92 k=3 pot=2 gin=100 kee=100/100
+10:39:09 starting: 福林酒楼2(servant x3) exp=300 lp=18 sb=12: rate~0.323/hb pot~0.004 sword k=3 def=0.92 dmg=17.3 thr=0.57 skills={'parry': (12, 77), 'spring-blade': (12, 134), 'dodge': (0, 1)}
+10:39:11 plan 福林酒楼2(servant x3) exp=300 lp=18 sb=12: rate~0.323/hb pot~0.004 sword k=3 def=0.92 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.126 后厅:0.040 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.067] skills={'parry': (12, 78), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=2 gin=100
+10:39:21 plan 福林酒楼2(servant x3) exp=306 lp=18 sb=12: rate~0.324/hb pot~0.004 sword k=3 def=0.92 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.126 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.067] skills={'parry': (12, 81), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=2 gin=100
+10:39:31 plan 福林酒楼2(servant x3) exp=308 lp=18 sb=12: rate~0.324/hb pot~0.004 sword k=3 def=0.92 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.126 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.067] skills={'parry': (12, 83), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=2 gin=100
+10:39:42 plan 福林酒楼2(servant x3) exp=314 lp=18 sb=12: rate~0.324/hb pot~0.004 sword k=3 def=0.92 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.126 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.067] skills={'parry': (12, 90), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=2 gin=100
+10:39:52 plan 福林酒楼2(servant x3) exp=319 lp=18 sb=12: rate~0.324/hb pot~0.004 sword k=3 def=0.92 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.126 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.067] skills={'parry': (12, 93), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=2 gin=100
+10:40:03 plan 福林酒楼2(servant x3) exp=321 lp=18 sb=12: rate~0.324/hb pot~0.004 sword k=3 def=0.92 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.126 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.067] skills={'parry': (12, 95), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=3 gin=100
+10:40:14 plan 福林酒楼2(servant x3) exp=324 lp=18 sb=12: rate~0.324/hb pot~0.004 sword k=3 def=0.92 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.126 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.067] skills={'parry': (12, 96), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=4 gin=100
+10:40:25 plan 福林酒楼2(servant x3) exp=330 lp=18 sb=12: rate~0.324/hb pot~0.004 sword k=3 def=0.92 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.126 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.067] skills={'parry': (12, 100), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=4 gin=100
+10:40:35 plan 福林酒楼2(servant x3) exp=332 lp=18 sb=12: rate~0.324/hb pot~0.004 sword k=3 def=0.92 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.126 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.067] skills={'parry': (12, 102), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=4 gin=100
+10:40:45 plan 福林酒楼2(servant x3) exp=335 lp=18 sb=12: rate~0.324/hb pot~0.004 sword k=3 def=0.92 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.126 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.068] skills={'parry': (12, 105), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=4 gin=100
+10:40:57 plan 福林酒楼2(servant x3) exp=339 lp=18 sb=12: rate~0.324/hb pot~0.004 sword k=3 def=0.92 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.126 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.068] skills={'parry': (12, 108), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=4 gin=100
+10:41:08 plan 福林酒楼2(servant x3) exp=342 lp=18 sb=12: rate~0.325/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.126 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.068] skills={'parry': (12, 112), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=4 gin=100
+10:41:18 plan 福林酒楼2(servant x3) exp=346 lp=18 sb=12: rate~0.325/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.126 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.068] skills={'parry': (12, 114), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=4 gin=100
+10:41:29 plan 福林酒楼2(servant x3) exp=347 lp=18 sb=12: rate~0.325/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.126 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.068] skills={'parry': (12, 115), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=4 gin=100
+10:41:40 plan 福林酒楼2(servant x3) exp=352 lp=18 sb=12: rate~0.325/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.127 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.068] skills={'parry': (12, 116), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=4 gin=100
+10:41:51 plan 福林酒楼2(servant x3) exp=355 lp=18 sb=12: rate~0.325/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.127 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.068] skills={'parry': (12, 117), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=4 gin=100
+10:42:02 plan 福林酒楼2(servant x3) exp=361 lp=18 sb=12: rate~0.325/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.127 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.068] skills={'parry': (12, 122), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=5 gin=100
+10:42:13 plan 福林酒楼2(servant x3) exp=362 lp=18 sb=12: rate~0.325/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.127 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.068] skills={'parry': (12, 123), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=5 gin=100
+10:42:20 plan 福林酒楼2(servant x3) exp=365 lp=18 sb=12: rate~0.325/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.127 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.068] skills={'parry': (12, 124), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=5 gin=100
+10:42:27 plan 福林酒楼2(servant x3) exp=365 lp=18 sb=12: rate~0.325/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.127 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.068] skills={'parry': (12, 124), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=5 gin=100
+10:42:34 plan 福林酒楼2(servant x3) exp=365 lp=18 sb=12: rate~0.325/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.127 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.068] skills={'parry': (12, 124), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=5 gin=100
+10:42:41 plan 福林酒楼2(servant x3) exp=366 lp=18 sb=12: rate~0.325/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.127 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.068] skills={'parry': (12, 124), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=5 gin=100
+10:42:48 plan 福林酒楼2(servant x3) exp=368 lp=18 sb=12: rate~0.325/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.127 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.068] skills={'parry': (12, 126), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=5 gin=100
+10:42:55 plan 福林酒楼2(servant x3) exp=370 lp=18 sb=12: rate~0.325/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.127 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.068] skills={'parry': (12, 127), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=5 gin=100
+10:43:07 plan 福林酒楼2(servant x3) exp=370 lp=18 sb=12: rate~0.325/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.127 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.068] skills={'parry': (12, 127), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=5 gin=100
+10:43:17 plan 福林酒楼2(servant x3) exp=374 lp=18 sb=12: rate~0.325/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.127 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.069] skills={'parry': (12, 131), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=5 gin=100
+10:43:28 plan 福林酒楼2(servant x3) exp=378 lp=18 sb=12: rate~0.325/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.127 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.069] skills={'parry': (12, 135), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=5 gin=100
+10:43:39 plan 福林酒楼2(servant x3) exp=379 lp=18 sb=12: rate~0.325/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.127 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.069] skills={'parry': (12, 135), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=5 gin=100
+10:43:50 plan 福林酒楼2(servant x3) exp=385 lp=18 sb=12: rate~0.326/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.127 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.069] skills={'parry': (12, 138), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=5 gin=100
+10:44:00 plan 福林酒楼2(servant x3) exp=386 lp=18 sb=12: rate~0.326/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.127 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.069] skills={'parry': (12, 139), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=5 gin=100
+10:44:09 progress exp=387 (0.289/s) kee=100/100 pot=5 water=76 skills={'parry': (12, 139), 'spring-blade': (12, 134), 'dodge': (0, 1)} active=[3, 1, 2] plan=福林酒楼2 sword k=3 rate=0.326 cycle=450
+10:44:11 plan 福林酒楼2(servant x3) exp=388 lp=18 sb=12: rate~0.326/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.127 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.069] skills={'parry': (12, 140), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=5 gin=100
+10:44:22 plan 福林酒楼2(servant x3) exp=390 lp=18 sb=12: rate~0.326/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.127 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.069] skills={'parry': (12, 142), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=5 gin=100
+10:44:33 plan 福林酒楼2(servant x3) exp=397 lp=18 sb=12: rate~0.326/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.127 后厅:0.041 内书房2:0.034 棺材铺:0.041 天井2:0.129 后院书房:0.069] skills={'parry': (12, 145), 'spring-blade': (12, 134), 'dodge': (1, 2)} pot=5 gin=100
+10:44:44 plan 福林酒楼2(servant x3) exp=399 lp=18 sb=12: rate~0.326/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.127 后厅:0.041 内书房2:0.034 棺材铺:0.042 天井2:0.129 后院书房:0.069] skills={'parry': (12, 147), 'spring-blade': (12, 134), 'dodge': (1, 2)} pot=5 gin=100
+10:44:55 plan 福林酒楼2(servant x3) exp=404 lp=18 sb=12: rate~0.326/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.340 内书房2:0.127 后厅:0.041 内书房2:0.034 棺材铺:0.042 天井2:0.129 后院书房:0.069] skills={'parry': (12, 150), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=5 gin=100
+10:45:05 plan 福林酒楼2(servant x3) exp=408 lp=18 sb=12: rate~0.326/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.041 内书房2:0.034 棺材铺:0.042 天井2:0.129 后院书房:0.069] skills={'parry': (12, 154), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=5 gin=100
+10:45:16 plan 福林酒楼2(servant x3) exp=412 lp=18 sb=12: rate~0.326/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.041 内书房2:0.034 棺材铺:0.042 天井2:0.129 后院书房:0.069] skills={'parry': (12, 158), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=5 gin=100
+10:45:27 plan 福林酒楼2(servant x3) exp=420 lp=18 sb=12: rate~0.326/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.041 内书房2:0.034 棺材铺:0.042 天井2:0.129 后院书房:0.070] skills={'parry': (12, 164), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=5 gin=100
+10:45:38 plan 福林酒楼2(servant x3) exp=424 lp=18 sb=12: rate~0.326/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.041 内书房2:0.034 棺材铺:0.042 天井2:0.129 后院书房:0.070] skills={'parry': (12, 166), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=5 gin=100
+10:45:48 plan 福林酒楼2(servant x3) exp=427 lp=18 sb=12: rate~0.327/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.041 内书房2:0.034 棺材铺:0.042 天井2:0.129 后院书房:0.070] skills={'parry': (12, 168), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=5 gin=100
+10:45:59 plan 福林酒楼2(servant x3) exp=428 lp=18 sb=12: rate~0.327/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.129 后院书房:0.070] skills={'parry': (12, 168), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=5 gin=100
+10:46:10 plan 福林酒楼2(servant x3) exp=433 lp=18 sb=12: rate~0.327/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.129 后院书房:0.070] skills={'parry': (13, 2), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=5 gin=100
+10:46:20 plan 福林酒楼2(servant x3) exp=434 lp=18 sb=12: rate~0.327/hb pot~0.004 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.129 后院书房:0.070] skills={'parry': (13, 3), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=5 gin=100
+10:46:31 plan 福林酒楼2(servant x3) exp=443 lp=18 sb=12: rate~0.327/hb pot~0.003 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.129 后院书房:0.070] skills={'parry': (13, 10), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=5 gin=100
+10:46:42 plan 福林酒楼2(servant x3) exp=446 lp=18 sb=12: rate~0.327/hb pot~0.003 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.129 后院书房:0.070] skills={'parry': (13, 13), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=5 gin=100
+10:46:53 plan 福林酒楼2(servant x3) exp=448 lp=18 sb=12: rate~0.327/hb pot~0.003 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.129 后院书房:0.070] skills={'parry': (13, 14), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=5 gin=100
+10:47:04 plan 福林酒楼2(servant x3) exp=453 lp=18 sb=12: rate~0.327/hb pot~0.003 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.129 后院书房:0.071] skills={'parry': (13, 15), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=5 gin=100
+10:47:15 plan 福林酒楼2(servant x3) exp=457 lp=18 sb=12: rate~0.327/hb pot~0.003 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.129 后院书房:0.071] skills={'parry': (13, 19), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=5 gin=100
+10:47:17 go_to: down from 福林酒楼2 led to None (expected 福林酒楼)
+10:47:18 go_to: no route from 福林酒楼2 to 南门广场
+10:47:28 plan 福林酒楼2(servant x3) exp=460 lp=18 sb=12: rate~0.327/hb pot~0.003 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.129 后院书房:0.071] skills={'parry': (13, 22), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=5 gin=100
+10:47:39 plan 福林酒楼2(servant x3) exp=461 lp=18 sb=12: rate~0.327/hb pot~0.003 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.129 后院书房:0.071] skills={'parry': (13, 23), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=5 gin=100
+10:47:49 plan 福林酒楼2(servant x3) exp=467 lp=18 sb=12: rate~0.327/hb pot~0.003 sword k=3 def=0.93 dmg=17.3 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.129 后院书房:0.071] skills={'parry': (13, 28), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=5 gin=100
+10:48:00 plan 福林酒楼2(servant x3) exp=471 lp=18 sb=12: rate~0.327/hb pot~0.003 sword k=3 def=0.94 dmg=17.3 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.129 后院书房:0.071] skills={'parry': (13, 31), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=5 gin=100
+10:48:11 plan 福林酒楼2(servant x3) exp=475 lp=18 sb=12: rate~0.328/hb pot~0.003 sword k=3 def=0.94 dmg=17.3 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.129 后院书房:0.071] skills={'parry': (13, 33), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=5 gin=100
+10:48:22 plan 福林酒楼2(servant x3) exp=479 lp=18 sb=12: rate~0.328/hb pot~0.003 sword k=3 def=0.94 dmg=17.3 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.129 后院书房:0.071] skills={'parry': (13, 35), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=5 gin=100
+10:48:33 plan 福林酒楼2(servant x3) exp=481 lp=18 sb=12: rate~0.328/hb pot~0.003 sword k=3 def=0.94 dmg=17.3 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.129 后院书房:0.071] skills={'parry': (13, 36), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=5 gin=100
+10:48:44 plan 福林酒楼2(servant x3) exp=483 lp=18 sb=12: rate~0.328/hb pot~0.003 sword k=3 def=0.94 dmg=17.3 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.129 后院书房:0.071] skills={'parry': (13, 38), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=5 gin=100
+10:48:54 plan 福林酒楼2(servant x3) exp=485 lp=18 sb=12: rate~0.328/hb pot~0.003 sword k=3 def=0.94 dmg=17.3 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.129 后院书房:0.071] skills={'parry': (13, 40), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=5 gin=100
+10:49:05 plan 福林酒楼2(servant x3) exp=492 lp=18 sb=12: rate~0.328/hb pot~0.003 sword k=3 def=0.94 dmg=17.3 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.129 后院书房:0.072] skills={'parry': (13, 44), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=5 gin=100
+10:49:10 progress exp=492 (0.320/s) kee=96/100 pot=5 water=78 skills={'parry': (13, 44), 'spring-blade': (12, 134), 'dodge': (1, 1)} active=[3, 1, 2] plan=福林酒楼2 sword k=3 rate=0.328 cycle=862
+10:49:16 plan 福林酒楼2(servant x3) exp=492 lp=18 sb=12: rate~0.328/hb pot~0.003 sword k=3 def=0.94 dmg=17.3 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.129 后院书房:0.072] skills={'parry': (13, 44), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=5 gin=100
+10:49:27 plan 福林酒楼2(servant x3) exp=495 lp=18 sb=12: rate~0.328/hb pot~0.003 sword k=3 def=0.94 dmg=17.3 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.129 后院书房:0.072] skills={'parry': (13, 45), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=5 gin=100
+10:49:37 plan 福林酒楼2(servant x3) exp=496 lp=18 sb=12: rate~0.328/hb pot~0.003 sword k=3 def=0.94 dmg=17.3 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.130 后院书房:0.072] skills={'parry': (13, 46), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=5 gin=100
+10:49:49 plan 福林酒楼2(servant x3) exp=502 lp=18 sb=12: rate~0.328/hb pot~0.003 sword k=3 def=0.94 dmg=17.3 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.130 后院书房:0.072] skills={'parry': (13, 50), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=5 gin=100
+10:49:59 plan 福林酒楼2(servant x3) exp=507 lp=18 sb=12: rate~0.328/hb pot~0.003 sword k=3 def=0.94 dmg=17.2 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.130 后院书房:0.072] skills={'parry': (13, 53), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=5 gin=100
+10:50:10 plan 福林酒楼2(servant x3) exp=509 lp=18 sb=12: rate~0.328/hb pot~0.003 sword k=3 def=0.94 dmg=17.2 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.130 后院书房:0.072] skills={'parry': (13, 53), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=6 gin=100
+10:50:21 plan 福林酒楼2(servant x3) exp=509 lp=18 sb=12: rate~0.328/hb pot~0.003 sword k=3 def=0.94 dmg=17.2 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.130 后院书房:0.072] skills={'parry': (13, 53), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=6 gin=100
+10:50:32 plan 福林酒楼2(servant x3) exp=511 lp=18 sb=12: rate~0.328/hb pot~0.003 sword k=3 def=0.94 dmg=17.2 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.130 后院书房:0.072] skills={'parry': (13, 53), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=6 gin=100
+10:50:43 plan 福林酒楼2(servant x3) exp=519 lp=18 sb=12: rate~0.328/hb pot~0.003 sword k=3 def=0.94 dmg=17.1 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.130 后院书房:0.072] skills={'parry': (13, 57), 'spring-blade': (12, 134), 'dodge': (1, 2)} pot=6 gin=100
+10:50:54 plan 福林酒楼2(servant x3) exp=520 lp=18 sb=12: rate~0.328/hb pot~0.003 sword k=3 def=0.94 dmg=17.1 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.130 后院书房:0.072] skills={'parry': (13, 57), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=6 gin=100
+10:51:04 plan 福林酒楼2(servant x3) exp=523 lp=18 sb=12: rate~0.328/hb pot~0.003 sword k=3 def=0.94 dmg=17.1 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.042 天井2:0.130 后院书房:0.072] skills={'parry': (13, 57), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=6 gin=100
+10:51:15 plan 福林酒楼2(servant x3) exp=526 lp=18 sb=12: rate~0.328/hb pot~0.003 sword k=3 def=0.94 dmg=17.1 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.043 天井2:0.130 后院书房:0.072] skills={'parry': (13, 59), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=6 gin=100
+10:51:25 plan 福林酒楼2(servant x3) exp=530 lp=18 sb=12: rate~0.329/hb pot~0.003 sword k=3 def=0.94 dmg=17.0 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.043 天井2:0.130 后院书房:0.073] skills={'parry': (13, 63), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=6 gin=100
+10:51:36 plan 福林酒楼2(servant x3) exp=532 lp=18 sb=12: rate~0.329/hb pot~0.003 sword k=3 def=0.94 dmg=17.0 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.043 天井2:0.130 后院书房:0.073] skills={'parry': (13, 64), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=6 gin=100
+10:51:47 plan 福林酒楼2(servant x3) exp=534 lp=18 sb=12: rate~0.329/hb pot~0.003 sword k=3 def=0.94 dmg=17.0 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.043 天井2:0.130 后院书房:0.073] skills={'parry': (13, 65), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=6 gin=100
+10:51:58 plan 福林酒楼2(servant x3) exp=536 lp=18 sb=12: rate~0.329/hb pot~0.003 sword k=3 def=0.94 dmg=17.0 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.043 天井2:0.130 后院书房:0.073] skills={'parry': (13, 66), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=6 gin=100
+10:52:09 plan 福林酒楼2(servant x3) exp=539 lp=18 sb=12: rate~0.329/hb pot~0.003 sword k=3 def=0.94 dmg=16.9 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.043 天井2:0.130 后院书房:0.073] skills={'parry': (13, 68), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=6 gin=100
+10:52:20 plan 福林酒楼2(servant x3) exp=544 lp=18 sb=12: rate~0.329/hb pot~0.003 sword k=3 def=0.94 dmg=16.9 thr=0.57  [福林酒楼2:0.341 内书房2:0.127 后厅:0.042 内书房2:0.034 棺材铺:0.043 天井2:0.130 后院书房:0.073] skills={'parry': (13, 74), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=6 gin=100
+10:52:31 plan 福林酒楼2(servant x3) exp=551 lp=18 sb=12: rate~0.329/hb pot~0.003 sword k=3 def=0.94 dmg=16.8 thr=0.57  [福林酒楼2:0.341 内书房2:0.128 后厅:0.043 内书房2:0.035 棺材铺:0.043 天井2:0.130 后院书房:0.073] skills={'parry': (13, 77), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=6 gin=100
+10:52:42 plan 福林酒楼2(servant x3) exp=555 lp=18 sb=12: rate~0.329/hb pot~0.003 sword k=3 def=0.94 dmg=16.8 thr=0.57  [福林酒楼2:0.341 内书房2:0.128 后厅:0.043 内书房2:0.035 棺材铺:0.043 天井2:0.130 后院书房:0.073] skills={'parry': (13, 78), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=6 gin=100
+10:52:52 plan 福林酒楼2(servant x3) exp=557 lp=18 sb=12: rate~0.329/hb pot~0.003 sword k=3 def=0.94 dmg=16.8 thr=0.57  [福林酒楼2:0.341 内书房2:0.128 后厅:0.043 内书房2:0.035 棺材铺:0.043 天井2:0.130 后院书房:0.073] skills={'parry': (13, 80), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=6 gin=100
+10:53:02 water: no route to a water room from 福林酒楼2
+10:53:06 water: no route to a water room from 福林酒楼2
+10:53:09 water: no route to a water room from 福林酒楼2
+10:53:12 plan 福林酒楼2(servant x3) exp=562 lp=18 sb=12: rate~0.329/hb pot~0.003 sword k=3 def=0.94 dmg=16.8 thr=0.57  [福林酒楼2:0.341 内书房2:0.128 后厅:0.043 内书房2:0.035 棺材铺:0.043 天井2:0.130 后院书房:0.073] skills={'parry': (13, 84), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=6 gin=100
+10:53:14 water: no route to a water room from 福林酒楼2
+10:53:17 water: no route to a water room from 福林酒楼2
+10:53:21 water: no route to a water room from 福林酒楼2
+10:53:24 water: no route to a water room from 福林酒楼2
+10:53:27 water: no route to a water room from 福林酒楼2
+10:53:31 water: no route to a water room from 福林酒楼2
+10:53:34 water: no route to a water room from 福林酒楼2
+10:53:37 water: no route to a water room from 福林酒楼2
+10:53:40 water: no route to a water room from 福林酒楼2
+10:53:43 water: no route to a water room from 福林酒楼2
+10:53:46 water: no route to a water room from 福林酒楼2
+10:53:49 water: no route to a water room from 福林酒楼2
+10:53:52 water: no route to a water room from 福林酒楼2
+10:53:55 water: no route to a water room from 福林酒楼2
+10:53:58 water: no route to a water room from 福林酒楼2
+10:54:01 plan 福林酒楼2(servant x3) exp=575 lp=18 sb=12: rate~0.329/hb pot~0.003 sword k=3 def=0.94 dmg=16.7 thr=0.57  [福林酒楼2:0.341 内书房2:0.128 后厅:0.043 内书房2:0.035 棺材铺:0.043 天井2:0.130 后院书房:0.074] skills={'parry': (13, 88), 'spring-blade': (12, 134), 'dodge': (2, 0)} pot=8 gin=100
+10:54:03 water: no route to a water room from 福林酒楼2
+10:54:06 water: no route to a water room from 福林酒楼2
+10:54:08 water: no route to a water room from 福林酒楼2
+10:54:12 water: no route to a water room from 福林酒楼2
+10:54:12 progress exp=578 (0.308/s) kee=58/100 pot=8 water=52 skills={'parry': (13, 88), 'spring-blade': (12, 134), 'dodge': (2, 0)} active=[2] plan=福林酒楼2 sword k=3 rate=0.329 cycle=1204
+10:54:15 water: no route to a water room from 福林酒楼2
+10:54:18 water: no route to a water room from 福林酒楼2
+10:54:21 water: no route to a water room from 福林酒楼2
+10:54:24 water: no route to a water room from 福林酒楼2
+10:54:27 water: no route to a water room from 福林酒楼2
+10:54:30 water: no route to a water room from 福林酒楼2
+10:54:33 water: no route to a water room from 福林酒楼2
+10:54:36 water: no route to a water room from 福林酒楼2
+10:54:39 water: no route to a water room from 福林酒楼2
+10:54:42 water: no route to a water room from 福林酒楼2
+10:54:45 water: no route to a water room from 福林酒楼2
+10:54:48 plan 福林酒楼2(servant x3) exp=583 lp=18 sb=12: rate~0.329/hb pot~0.003 sword k=3 def=0.94 dmg=16.6 thr=0.57  [福林酒楼2:0.341 内书房2:0.128 后厅:0.043 内书房2:0.035 棺材铺:0.043 天井2:0.130 后院书房:0.074] skills={'parry': (13, 92), 'spring-blade': (12, 134), 'dodge': (1, 2)} pot=8 gin=100
+10:54:50 water: no route to a water room from 福林酒楼2
+10:54:53 water: no route to a water room from 福林酒楼2
+10:54:55 water: no route to a water room from 福林酒楼2
+10:54:59 water: no route to a water room from 福林酒楼2
+10:55:02 water: no route to a water room from 福林酒楼2
+10:55:05 water: no route to a water room from 福林酒楼2
+10:55:08 water: no route to a water room from 福林酒楼2
+10:55:11 water: no route to a water room from 福林酒楼2
+10:55:14 water: no route to a water room from 福林酒楼2
+10:55:17 water: no route to a water room from 福林酒楼2
+10:55:20 water: no route to a water room from 福林酒楼2
+10:55:24 water: no route to a water room from 福林酒楼2
+10:55:27 water: no route to a water room from 福林酒楼2
+10:55:30 water: no route to a water room from 福林酒楼2
+10:55:33 water: no route to a water room from 福林酒楼2
+10:55:36 plan 福林酒楼2(servant x3) exp=598 lp=18 sb=12: rate~0.330/hb pot~0.003 sword k=3 def=0.94 dmg=16.5 thr=0.56  [福林酒楼2:0.341 内书房2:0.128 后厅:0.043 内书房2:0.035 棺材铺:0.043 天井2:0.130 后院书房:0.074] skills={'parry': (13, 104), 'spring-blade': (12, 134), 'dodge': (1, 2)} pot=8 gin=100
+10:55:39 water: no route to a water room from 福林酒楼2
+10:55:42 water: no route to a water room from 福林酒楼2
+10:55:46 water: no route to a water room from 福林酒楼2
+10:55:49 water: no route to a water room from 福林酒楼2
+10:55:53 water: no route to a water room from 福林酒楼2
+10:55:56 water: no route to a water room from 福林酒楼2
+10:56:00 water: no route to a water room from 福林酒楼2
+10:56:03 water: no route to a water room from 福林酒楼2
+10:56:06 water: no route to a water room from 福林酒楼2
+10:56:10 water: no route to a water room from 福林酒楼2
+10:56:14 water: no route to a water room from 福林酒楼2
+10:56:17 water: no route to a water room from 福林酒楼2
+10:56:20 water: no route to a water room from 福林酒楼2
+10:56:24 water: no route to a water room from 福林酒楼2
+10:56:27 water: no route to a water room from 福林酒楼2
+10:56:30 plan 福林酒楼2(servant x3) exp=617 lp=18 sb=12: rate~0.330/hb pot~0.003 sword k=3 def=0.94 dmg=16.4 thr=0.56  [福林酒楼2:0.341 内书房2:0.128 后厅:0.043 内书房2:0.035 棺材铺:0.043 天井2:0.130 后院书房:0.075] skills={'parry': (13, 116), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=8 gin=100
+10:56:32 water: no route to a water room from 福林酒楼2
+10:56:36 water: no route to a water room from 福林酒楼2
+10:56:39 water: no route to a water room from 福林酒楼2
+10:56:43 water: no route to a water room from 福林酒楼2
+10:56:46 water: no route to a water room from 福林酒楼2
+10:56:49 water: no route to a water room from 福林酒楼2
+10:56:53 water: no route to a water room from 福林酒楼2
+10:56:56 water: no route to a water room from 福林酒楼2
+10:57:00 water: no route to a water room from 福林酒楼2
+10:57:03 water: no route to a water room from 福林酒楼2
+10:57:07 water: no route to a water room from 福林酒楼2
+10:57:10 water: no route to a water room from 福林酒楼2
+10:57:14 water: no route to a water room from 福林酒楼2
+10:57:17 water: no route to a water room from 福林酒楼2
+10:57:20 water: no route to a water room from 福林酒楼2
+10:57:24 plan 福林酒楼2(servant x3) exp=631 lp=18 sb=12: rate~0.330/hb pot~0.003 sword k=3 def=0.94 dmg=16.3 thr=0.56  [福林酒楼2:0.341 内书房2:0.128 后厅:0.043 内书房2:0.035 棺材铺:0.043 天井2:0.130 后院书房:0.075] skills={'parry': (13, 126), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=8 gin=100
+10:57:26 water: no route to a water room from 福林酒楼2
+10:57:29 water: no route to a water room from 福林酒楼2
+10:57:33 water: no route to a water room from 福林酒楼2
+10:57:36 water: no route to a water room from 福林酒楼2
+10:57:39 water: no route to a water room from 福林酒楼2
+10:57:42 water: no route to a water room from 福林酒楼2
+10:57:46 water: no route to a water room from 福林酒楼2
+10:57:49 water: no route to a water room from 福林酒楼2
+10:57:52 water: no route to a water room from 福林酒楼2
+10:57:56 water: no route to a water room from 福林酒楼2
+10:57:59 water: no route to a water room from 福林酒楼2
+10:58:03 water: no route to a water room from 福林酒楼2
+10:58:06 water: no route to a water room from 福林酒楼2
+10:58:09 water: no route to a water room from 福林酒楼2
+10:58:12 water: no route to a water room from 福林酒楼2
+10:58:14 plan 福林酒楼2(servant x3) exp=643 lp=18 sb=12: rate~0.330/hb pot~0.003 sword k=3 def=0.95 dmg=16.2 thr=0.56  [福林酒楼2:0.341 内书房2:0.128 后厅:0.043 内书房2:0.035 棺材铺:0.043 天井2:0.130 后院书房:0.075] skills={'parry': (13, 131), 'spring-blade': (12, 134), 'dodge': (2, 0)} pot=8 gin=100
+10:58:16 water: no route to a water room from 福林酒楼2
+10:58:19 water: no route to a water room from 福林酒楼2
+10:58:22 water: no route to a water room from 福林酒楼2
+10:58:25 water: no route to a water room from 福林酒楼2
+10:58:28 water: no route to a water room from 福林酒楼2
+10:58:31 water: no route to a water room from 福林酒楼2
+10:58:34 water: no route to a water room from 福林酒楼2
+10:58:37 water: no route to a water room from 福林酒楼2
+10:58:40 water: no route to a water room from 福林酒楼2
+10:58:43 water: no route to a water room from 福林酒楼2
+10:58:47 water: no route to a water room from 福林酒楼2
+10:58:50 water: no route to a water room from 福林酒楼2
+10:58:53 water: no route to a water room from 福林酒楼2
+10:58:56 water: no route to a water room from 福林酒楼2
+10:58:59 water: no route to a water room from 福林酒楼2
+10:59:03 plan 福林酒楼2(servant x3) exp=656 lp=18 sb=12: rate~0.331/hb pot~0.003 sword k=3 def=0.95 dmg=16.1 thr=0.56  [福林酒楼2:0.341 内书房2:0.128 后厅:0.043 内书房2:0.035 棺材铺:0.044 天井2:0.130 后院书房:0.076] skills={'parry': (13, 137), 'spring-blade': (12, 134), 'dodge': (2, 0)} pot=8 gin=100
+10:59:05 water: no route to a water room from 福林酒楼2
+10:59:08 water: no route to a water room from 福林酒楼2
+10:59:11 water: no route to a water room from 福林酒楼2
+10:59:13 progress exp=659 (0.298/s) kee=98/100 pot=8 water=26 skills={'parry': (13, 137), 'spring-blade': (12, 134), 'dodge': (2, 0)} active=[1, 2, 3] plan=福林酒楼2 sword k=3 rate=0.331 cycle=1293
+10:59:15 water: no route to a water room from 福林酒楼2
+10:59:18 water: no route to a water room from 福林酒楼2
+10:59:22 water: no route to a water room from 福林酒楼2
+10:59:25 water: no route to a water room from 福林酒楼2
+10:59:28 water: no route to a water room from 福林酒楼2
+10:59:31 water: no route to a water room from 福林酒楼2
+10:59:34 water: no route to a water room from 福林酒楼2
+10:59:37 water: no route to a water room from 福林酒楼2
+10:59:41 water: no route to a water room from 福林酒楼2
+10:59:44 water: no route to a water room from 福林酒楼2
+10:59:48 water: no route to a water room from 福林酒楼2
+10:59:51 water: no route to a water room from 福林酒楼2
+10:59:54 plan 福林酒楼2(servant x3) exp=671 lp=18 sb=12: rate~0.331/hb pot~0.003 sword k=3 def=0.95 dmg=16.0 thr=0.56  [福林酒楼2:0.341 内书房2:0.128 后厅:0.043 内书房2:0.035 棺材铺:0.044 天井2:0.130 后院书房:0.076] skills={'parry': (13, 146), 'spring-blade': (12, 134), 'dodge': (1, 4)} pot=8 gin=100
+10:59:57 water: no route to a water room from 福林酒楼2
+11:00:00 water: no route to a water room from 福林酒楼2
+11:00:03 water: no route to a water room from 福林酒楼2
+11:00:07 water: no route to a water room from 福林酒楼2
+11:00:11 water: no route to a water room from 福林酒楼2
+11:00:14 water: no route to a water room from 福林酒楼2
+11:00:18 water: no route to a water room from 福林酒楼2
+11:00:21 water: no route to a water room from 福林酒楼2
+11:00:24 water: no route to a water room from 福林酒楼2
+11:00:28 water: no route to a water room from 福林酒楼2
+11:00:31 water: no route to a water room from 福林酒楼2
+11:00:35 water: no route to a water room from 福林酒楼2
+11:00:38 water: no route to a water room from 福林酒楼2
+11:00:42 water: no route to a water room from 福林酒楼2
+11:00:45 water: no route to a water room from 福林酒楼2
+11:00:48 plan 福林酒楼2(servant x3) exp=678 lp=18 sb=12: rate~0.331/hb pot~0.003 sword k=3 def=0.95 dmg=16.0 thr=0.56  [福林酒楼2:0.341 内书房2:0.128 后厅:0.044 内书房2:0.035 棺材铺:0.044 天井2:0.130 后院书房:0.076] skills={'parry': (13, 151), 'spring-blade': (12, 134), 'dodge': (1, 0)} pot=9 gin=100
+11:00:50 water: no route to a water room from 福林酒楼2
+11:00:54 water: no route to a water room from 福林酒楼2
+11:00:57 water: no route to a water room from 福林酒楼2
+11:01:01 water: no route to a water room from 福林酒楼2
+11:01:04 water: no route to a water room from 福林酒楼2
+11:01:07 water: no route to a water room from 福林酒楼2
+11:01:10 water: no route to a water room from 福林酒楼2
+11:01:13 water: no route to a water room from 福林酒楼2
+11:01:17 water: no route to a water room from 福林酒楼2
+11:01:20 water: no route to a water room from 福林酒楼2
+11:01:23 water: no route to a water room from 福林酒楼2
+11:01:26 water: no route to a water room from 福林酒楼2
+11:01:30 water: no route to a water room from 福林酒楼2
+11:01:33 water: no route to a water room from 福林酒楼2
+11:01:37 water: no route to a water room from 福林酒楼2
+11:01:40 plan 福林酒楼2(servant x3) exp=694 lp=18 sb=12: rate~0.331/hb pot~0.002 sword k=3 def=0.95 dmg=15.9 thr=0.56  [福林酒楼2:0.341 内书房2:0.128 后厅:0.044 内书房2:0.035 棺材铺:0.044 天井2:0.130 后院书房:0.077] skills={'parry': (13, 163), 'spring-blade': (12, 134), 'dodge': (1, 2)} pot=9 gin=100
+11:01:42 water: no route to a water room from 福林酒楼2
+11:01:45 water: no route to a water room from 福林酒楼2
+11:01:49 water: no route to a water room from 福林酒楼2
+11:01:52 water: no route to a water room from 福林酒楼2
+11:01:56 water: no route to a water room from 福林酒楼2
+11:01:59 water: no route to a water room from 福林酒楼2
+11:02:03 water: no route to a water room from 福林酒楼2
+11:02:06 water: no route to a water room from 福林酒楼2
+11:02:10 water: no route to a water room from 福林酒楼2
+11:02:13 water: no route to a water room from 福林酒楼2
+11:02:16 water: no route to a water room from 福林酒楼2
+11:02:19 water: no route to a water room from 福林酒楼2
+11:02:23 water: no route to a water room from 福林酒楼2
+11:02:26 water: no route to a water room from 福林酒楼2
+11:02:30 water: no route to a water room from 福林酒楼2
+11:02:33 plan 福林酒楼2(servant x3) exp=706 lp=18 sb=12: rate~0.331/hb pot~0.002 sword k=3 def=0.95 dmg=15.8 thr=0.56  [福林酒楼2:0.341 内书房2:0.128 后厅:0.044 内书房2:0.035 棺材铺:0.044 天井2:0.130 后院书房:0.077] skills={'parry': (13, 168), 'spring-blade': (12, 134), 'dodge': (2, 0)} pot=9 gin=100
+11:02:35 water: no route to a water room from 福林酒楼2
+11:02:39 water: no route to a water room from 福林酒楼2
+11:02:42 water: no route to a water room from 福林酒楼2
+11:02:45 water: no route to a water room from 福林酒楼2
+11:02:49 water: no route to a water room from 福林酒楼2
+11:02:53 water: no route to a water room from 福林酒楼2
+11:02:56 water: no route to a water room from 福林酒楼2
+11:03:00 water: no route to a water room from 福林酒楼2
+11:03:03 water: no route to a water room from 福林酒楼2
+11:03:07 water: no route to a water room from 福林酒楼2
+11:03:10 water: no route to a water room from 福林酒楼2
+11:03:13 water: no route to a water room from 福林酒楼2
+11:03:17 water: no route to a water room from 福林酒楼2
+11:03:20 water: no route to a water room from 福林酒楼2
+11:03:23 water: no route to a water room from 福林酒楼2
+11:03:26 plan 福林酒楼2(servant x3) exp=724 lp=18 sb=12: rate~0.331/hb pot~0.002 sword k=3 def=0.95 dmg=15.8 thr=0.55  [福林酒楼2:0.341 内书房2:0.128 后厅:0.044 内书房2:0.035 棺材铺:0.044 天井2:0.130 后院书房:0.078] skills={'parry': (13, 181), 'spring-blade': (12, 134), 'dodge': (0, 1)} pot=9 gin=100
+11:03:28 water: no route to a water room from 福林酒楼2
+11:03:31 water: no route to a water room from 福林酒楼2
+11:03:34 water: no route to a water room from 福林酒楼2
+11:03:37 water: no route to a water room from 福林酒楼2
+11:03:40 water: no route to a water room from 福林酒楼2
+11:03:44 water: no route to a water room from 福林酒楼2
+11:03:47 water: no route to a water room from 福林酒楼2
+11:03:50 water: no route to a water room from 福林酒楼2
+11:03:53 water: no route to a water room from 福林酒楼2
+11:03:57 water: no route to a water room from 福林酒楼2
+11:04:00 water: no route to a water room from 福林酒楼2
+11:04:03 water: no route to a water room from 福林酒楼2
+11:04:06 water: no route to a water room from 福林酒楼2
+11:04:09 water: no route to a water room from 福林酒楼2
+11:04:12 water: no route to a water room from 福林酒楼2
+11:04:13 progress exp=734 (0.288/s) kee=85/100 pot=9 water=0 skills={'parry': (13, 181), 'spring-blade': (12, 134), 'dodge': (0, 1)} active=[1, 2] plan=福林酒楼2 sword k=3 rate=0.331 cycle=1380
+11:04:15 plan 福林酒楼2(servant x3) exp=734 lp=18 sb=12: rate~0.332/hb pot~0.002 sword k=3 def=0.95 dmg=15.7 thr=0.55  [福林酒楼2:0.341 内书房2:0.128 后厅:0.044 内书房2:0.035 棺材铺:0.044 天井2:0.130 后院书房:0.078] skills={'parry': (13, 186), 'spring-blade': (12, 134), 'dodge': (1, 2)} pot=9 gin=100
+11:04:17 water: no route to a water room from 福林酒楼2
+11:04:21 water: no route to a water room from 福林酒楼2
+11:04:24 water: no route to a water room from 福林酒楼2
+11:04:27 water: no route to a water room from 福林酒楼2
+11:04:30 water: no route to a water room from 福林酒楼2
+11:04:33 water: no route to a water room from 福林酒楼2
+11:04:36 water: no route to a water room from 福林酒楼2
+11:04:39 water: no route to a water room from 福林酒楼2
+11:04:42 water: no route to a water room from 福林酒楼2
+11:04:45 water: no route to a water room from 福林酒楼2
+11:04:48 water: no route to a water room from 福林酒楼2
+11:04:51 water: no route to a water room from 福林酒楼2
+11:04:54 water: no route to a water room from 福林酒楼2
+11:04:57 water: no route to a water room from 福林酒楼2
+11:05:00 water: no route to a water room from 福林酒楼2
+11:05:03 plan 福林酒楼2(servant x3) exp=745 lp=18 sb=12: rate~0.332/hb pot~0.002 sword k=3 def=0.95 dmg=15.7 thr=0.55  [福林酒楼2:0.341 内书房2:0.128 后厅:0.044 内书房2:0.035 棺材铺:0.044 天井2:0.130 后院书房:0.078] skills={'parry': (13, 189), 'spring-blade': (12, 134), 'dodge': (2, 0)} pot=10 gin=100
+11:05:03 learning (pot=10 gin=100)
+11:05:03 go_to: no route from 福林酒楼2 to 镖局
+11:05:06 water: no route to a water room from 福林酒楼2
+11:05:09 water: no route to a water room from 福林酒楼2
+11:05:12 water: no route to a water room from 福林酒楼2
+11:05:15 water: no route to a water room from 福林酒楼2
+11:05:18 water: no route to a water room from 福林酒楼2
+11:05:21 water: no route to a water room from 福林酒楼2
+11:05:24 water: no route to a water room from 福林酒楼2
+11:05:27 water: no route to a water room from 福林酒楼2
+11:05:30 water: no route to a water room from 福林酒楼2
+11:05:33 water: no route to a water room from 福林酒楼2
+11:05:36 water: no route to a water room from 福林酒楼2
+11:05:39 water: no route to a water room from 福林酒楼2
+11:05:42 water: no route to a water room from 福林酒楼2
+11:05:46 water: no route to a water room from 福林酒楼2
+11:05:49 water: no route to a water room from 福林酒楼2
+11:05:51 plan 福林酒楼2(servant x3) exp=757 lp=18 sb=12: rate~0.332/hb pot~0.002 sword k=3 def=0.95 dmg=15.6 thr=0.55  [福林酒楼2:0.341 内书房2:0.128 后厅:0.044 内书房2:0.035 棺材铺:0.044 天井2:0.130 后院书房:0.078] skills={'parry': (13, 195), 'spring-blade': (12, 134), 'dodge': (1, 4)} pot=10 gin=100
+11:05:51 learning (pot=10 gin=100)
+11:05:52 go_to: no route from 福林酒楼2 to 镖局
+11:05:55 water: no route to a water room from 福林酒楼2
+11:05:58 water: no route to a water room from 福林酒楼2
+11:06:02 water: no route to a water room from 福林酒楼2
+11:06:05 water: no route to a water room from 福林酒楼2
+11:06:08 water: no route to a water room from 福林酒楼2
+11:06:12 water: no route to a water room from 福林酒楼2
+11:06:15 water: no route to a water room from 福林酒楼2
+11:06:18 water: no route to a water room from 福林酒楼2
+11:06:21 water: no route to a water room from 福林酒楼2
+11:06:25 water: no route to a water room from 福林酒楼2
+11:06:28 water: no route to a water room from 福林酒楼2
+11:06:31 water: no route to a water room from 福林酒楼2
+11:06:35 water: no route to a water room from 福林酒楼2
+11:06:38 water: no route to a water room from 福林酒楼2
+11:06:41 water: no route to a water room from 福林酒楼2
+11:06:44 plan 福林酒楼2(servant x3) exp=763 lp=19 sb=12: rate~0.333/hb pot~0.002 sword k=3 def=0.96 dmg=15.6 thr=0.55  [福林酒楼2:0.342 内书房2:0.129 后厅:0.046 内书房2:0.036 棺材铺:0.046 天井2:0.130 后院书房:0.084] skills={'parry': (14, 1), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=10 gin=100
+11:06:44 learning (pot=10 gin=100)
+11:06:44 go_to: no route from 福林酒楼2 to 镖局
+11:06:47 water: no route to a water room from 福林酒楼2
+11:06:51 water: no route to a water room from 福林酒楼2
+11:06:54 water: no route to a water room from 福林酒楼2
+11:06:57 water: no route to a water room from 福林酒楼2
+11:07:00 water: no route to a water room from 福林酒楼2
+11:07:04 water: no route to a water room from 福林酒楼2
+11:07:07 water: no route to a water room from 福林酒楼2
+11:07:10 water: no route to a water room from 福林酒楼2
+11:07:13 water: no route to a water room from 福林酒楼2
+11:07:17 water: no route to a water room from 福林酒楼2
+11:07:20 water: no route to a water room from 福林酒楼2
+11:07:23 water: no route to a water room from 福林酒楼2
+11:07:27 water: no route to a water room from 福林酒楼2
+11:07:30 water: no route to a water room from 福林酒楼2
+11:07:33 water: no route to a water room from 福林酒楼2
+11:07:36 plan 福林酒楼2(servant x3) exp=763 lp=19 sb=12: rate~0.333/hb pot~0.002 sword k=3 def=0.96 dmg=15.6 thr=0.55  [福林酒楼2:0.342 内书房2:0.129 后厅:0.046 内书房2:0.036 棺材铺:0.046 天井2:0.130 后院书房:0.084] skills={'parry': (14, 1), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=10 gin=100
+11:07:36 learning (pot=10 gin=100)
+11:07:36 go_to: no route from 福林酒楼2 to 镖局
+11:07:39 water: no route to a water room from 福林酒楼2
+11:07:43 water: no route to a water room from 福林酒楼2
+11:07:46 water: no route to a water room from 福林酒楼2
+11:07:49 water: no route to a water room from 福林酒楼2
+11:07:52 water: no route to a water room from 福林酒楼2
+11:07:56 water: no route to a water room from 福林酒楼2
+11:07:59 water: no route to a water room from 福林酒楼2
+11:08:03 water: no route to a water room from 福林酒楼2
+11:08:06 water: no route to a water room from 福林酒楼2
+11:08:09 water: no route to a water room from 福林酒楼2
+11:08:12 water: no route to a water room from 福林酒楼2
+11:08:16 water: no route to a water room from 福林酒楼2
+11:08:19 water: no route to a water room from 福林酒楼2
+11:08:22 water: no route to a water room from 福林酒楼2
+11:08:25 water: no route to a water room from 福林酒楼2
+11:08:28 plan 福林酒楼2(servant x3) exp=763 lp=19 sb=12: rate~0.333/hb pot~0.002 sword k=3 def=0.96 dmg=15.6 thr=0.55  [福林酒楼2:0.342 内书房2:0.129 后厅:0.046 内书房2:0.036 棺材铺:0.046 天井2:0.130 后院书房:0.084] skills={'parry': (14, 1), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=10 gin=100
+11:08:28 learning (pot=10 gin=100)
+11:08:28 go_to: no route from 福林酒楼2 to 镖局
+11:08:32 water: no route to a water room from 福林酒楼2
+11:08:35 water: no route to a water room from 福林酒楼2
+11:08:38 water: no route to a water room from 福林酒楼2
+11:08:41 water: no route to a water room from 福林酒楼2
+11:08:45 water: no route to a water room from 福林酒楼2
+11:08:48 water: no route to a water room from 福林酒楼2
+11:08:51 water: no route to a water room from 福林酒楼2
+11:08:55 water: no route to a water room from 福林酒楼2
+11:08:58 water: no route to a water room from 福林酒楼2
+11:09:01 water: no route to a water room from 福林酒楼2
+11:09:04 water: no route to a water room from 福林酒楼2
+11:09:08 water: no route to a water room from 福林酒楼2
+11:09:11 water: no route to a water room from 福林酒楼2
+11:09:14 water: no route to a water room from 福林酒楼2
+11:09:15 progress exp=763 (0.256/s) kee=7/100 pot=10 water=0 skills={'parry': (14, 1), 'spring-blade': (12, 134), 'dodge': (1, 1)} active=[] plan=福林酒楼2 sword k=3 rate=0.333 cycle=1469
+11:09:18 water: no route to a water room from 福林酒楼2
+11:09:20 plan 福林酒楼2(servant x3) exp=763 lp=19 sb=12: rate~0.333/hb pot~0.002 sword k=3 def=0.96 dmg=15.6 thr=0.55  [福林酒楼2:0.342 内书房2:0.129 后厅:0.046 内书房2:0.036 棺材铺:0.046 天井2:0.130 后院书房:0.084] skills={'parry': (14, 1), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=10 gin=100
+11:09:20 learning (pot=10 gin=100)
+11:09:20 go_to: no route from 福林酒楼2 to 镖局
+11:09:24 water: no route to a water room from 福林酒楼2
+11:09:27 water: no route to a water room from 福林酒楼2
+11:09:30 water: no route to a water room from 福林酒楼2
+11:09:34 water: no route to a water room from 福林酒楼2
+11:09:37 water: no route to a water room from 福林酒楼2
+11:09:40 water: no route to a water room from 福林酒楼2
+11:09:44 water: no route to a water room from 福林酒楼2
+11:09:47 water: no route to a water room from 福林酒楼2
+11:09:50 water: no route to a water room from 福林酒楼2
+11:09:53 water: no route to a water room from 福林酒楼2
+11:09:57 water: no route to a water room from 福林酒楼2
+11:10:00 water: no route to a water room from 福林酒楼2
+11:10:03 water: no route to a water room from 福林酒楼2
+11:10:07 water: no route to a water room from 福林酒楼2
+11:10:10 water: no route to a water room from 福林酒楼2
+11:10:12 plan 福林酒楼2(servant x3) exp=763 lp=19 sb=12: rate~0.333/hb pot~0.002 sword k=3 def=0.96 dmg=15.6 thr=0.55  [福林酒楼2:0.342 内书房2:0.129 后厅:0.046 内书房2:0.036 棺材铺:0.046 天井2:0.130 后院书房:0.084] skills={'parry': (14, 1), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=10 gin=100
+11:10:12 learning (pot=10 gin=100)
+11:10:13 go_to: no route from 福林酒楼2 to 镖局
+11:10:16 water: no route to a water room from 福林酒楼2
+11:10:19 water: no route to a water room from 福林酒楼2
+11:10:22 water: no route to a water room from 福林酒楼2
+11:10:26 water: no route to a water room from 福林酒楼2
+11:10:29 water: no route to a water room from 福林酒楼2
+11:10:32 water: no route to a water room from 福林酒楼2
+11:10:36 water: no route to a water room from 福林酒楼2
+11:10:39 water: no route to a water room from 福林酒楼2
+11:10:42 water: no route to a water room from 福林酒楼2
+11:10:46 water: no route to a water room from 福林酒楼2
+11:10:49 water: no route to a water room from 福林酒楼2
+11:10:52 water: no route to a water room from 福林酒楼2
+11:10:56 water: no route to a water room from 福林酒楼2
+11:10:59 water: no route to a water room from 福林酒楼2
+11:11:02 water: no route to a water room from 福林酒楼2
+11:11:04 plan 福林酒楼2(servant x3) exp=763 lp=19 sb=12: rate~0.333/hb pot~0.002 sword k=3 def=0.96 dmg=15.6 thr=0.55  [福林酒楼2:0.342 内书房2:0.129 后厅:0.046 内书房2:0.036 棺材铺:0.046 天井2:0.130 后院书房:0.084] skills={'parry': (14, 1), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=10 gin=100
+11:11:04 learning (pot=10 gin=100)
+11:11:05 go_to: no route from 福林酒楼2 to 镖局
+11:11:08 water: no route to a water room from 福林酒楼2
+11:11:11 water: no route to a water room from 福林酒楼2
+11:11:15 water: no route to a water room from 福林酒楼2
+11:11:18 water: no route to a water room from 福林酒楼2
+11:11:21 water: no route to a water room from 福林酒楼2
+11:11:24 water: no route to a water room from 福林酒楼2
+11:11:28 water: no route to a water room from 福林酒楼2
+11:11:31 water: no route to a water room from 福林酒楼2
+11:11:34 water: no route to a water room from 福林酒楼2
+11:11:38 water: no route to a water room from 福林酒楼2
+11:11:41 water: no route to a water room from 福林酒楼2
+11:11:44 water: no route to a water room from 福林酒楼2
+11:11:48 water: no route to a water room from 福林酒楼2
+11:11:51 water: no route to a water room from 福林酒楼2
+11:11:54 water: no route to a water room from 福林酒楼2
+11:11:57 plan 福林酒楼2(servant x3) exp=763 lp=19 sb=12: rate~0.333/hb pot~0.002 sword k=3 def=0.96 dmg=15.6 thr=0.55  [福林酒楼2:0.342 内书房2:0.129 后厅:0.046 内书房2:0.036 棺材铺:0.046 天井2:0.130 后院书房:0.084] skills={'parry': (14, 1), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=10 gin=100
+11:11:57 learning (pot=10 gin=100)
+11:11:57 go_to: no route from 福林酒楼2 to 镖局
+11:12:00 water: no route to a water room from 福林酒楼2
+11:12:03 water: no route to a water room from 福林酒楼2
+11:12:07 water: no route to a water room from 福林酒楼2
+11:12:10 water: no route to a water room from 福林酒楼2
+11:12:14 water: no route to a water room from 福林酒楼2
+11:12:17 water: no route to a water room from 福林酒楼2
+11:12:20 water: no route to a water room from 福林酒楼2
+11:12:23 water: no route to a water room from 福林酒楼2
+11:12:27 water: no route to a water room from 福林酒楼2
+11:12:30 water: no route to a water room from 福林酒楼2
+11:12:33 water: no route to a water room from 福林酒楼2
+11:12:36 water: no route to a water room from 福林酒楼2
+11:12:40 water: no route to a water room from 福林酒楼2
+11:12:43 water: no route to a water room from 福林酒楼2
+11:12:46 water: no route to a water room from 福林酒楼2
+11:12:49 plan 福林酒楼2(servant x3) exp=763 lp=19 sb=12: rate~0.333/hb pot~0.002 sword k=3 def=0.96 dmg=15.6 thr=0.55  [福林酒楼2:0.342 内书房2:0.129 后厅:0.046 内书房2:0.036 棺材铺:0.046 天井2:0.130 后院书房:0.084] skills={'parry': (14, 1), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=10 gin=100
+11:12:49 learning (pot=10 gin=100)
+11:12:49 go_to: no route from 福林酒楼2 to 镖局
+11:12:52 water: no route to a water room from 福林酒楼2
+11:12:56 water: no route to a water room from 福林酒楼2
+11:12:59 water: no route to a water room from 福林酒楼2
+11:13:02 water: no route to a water room from 福林酒楼2
+11:13:06 water: no route to a water room from 福林酒楼2
+11:13:09 water: no route to a water room from 福林酒楼2
+11:13:12 water: no route to a water room from 福林酒楼2
+11:13:15 water: no route to a water room from 福林酒楼2
+11:13:19 water: no route to a water room from 福林酒楼2
+11:13:22 water: no route to a water room from 福林酒楼2
+11:13:25 water: no route to a water room from 福林酒楼2
+11:13:28 water: no route to a water room from 福林酒楼2
+11:13:32 water: no route to a water room from 福林酒楼2
+11:13:35 water: no route to a water room from 福林酒楼2
+11:13:38 water: no route to a water room from 福林酒楼2
+11:13:41 plan 福林酒楼2(servant x3) exp=763 lp=19 sb=12: rate~0.333/hb pot~0.002 sword k=3 def=0.96 dmg=15.6 thr=0.55  [福林酒楼2:0.342 内书房2:0.129 后厅:0.046 内书房2:0.036 棺材铺:0.046 天井2:0.130 后院书房:0.084] skills={'parry': (14, 1), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=10 gin=100
+11:13:41 learning (pot=10 gin=100)
+11:13:41 go_to: no route from 福林酒楼2 to 镖局
+11:13:45 water: no route to a water room from 福林酒楼2
+11:13:48 water: no route to a water room from 福林酒楼2
+11:13:51 water: no route to a water room from 福林酒楼2
+11:13:55 water: no route to a water room from 福林酒楼2
+11:13:58 water: no route to a water room from 福林酒楼2
+11:14:01 water: no route to a water room from 福林酒楼2
+11:14:04 water: no route to a water room from 福林酒楼2
+11:14:08 water: no route to a water room from 福林酒楼2
+11:14:11 water: no route to a water room from 福林酒楼2
+11:14:14 water: no route to a water room from 福林酒楼2
+11:14:15 progress exp=763 (0.220/s) kee=7/100 pot=10 water=0 skills={'parry': (14, 1), 'spring-blade': (12, 134), 'dodge': (1, 1)} active=[] plan=福林酒楼2 sword k=3 rate=0.333 cycle=1555
+11:14:18 water: no route to a water room from 福林酒楼2
+11:14:21 water: no route to a water room from 福林酒楼2
+11:14:24 water: no route to a water room from 福林酒楼2
+11:14:28 water: no route to a water room from 福林酒楼2
+11:14:31 water: no route to a water room from 福林酒楼2
+11:14:33 plan 福林酒楼2(servant x3) exp=763 lp=19 sb=12: rate~0.333/hb pot~0.002 sword k=3 def=0.96 dmg=15.6 thr=0.55  [福林酒楼2:0.342 内书房2:0.129 后厅:0.046 内书房2:0.036 棺材铺:0.046 天井2:0.130 后院书房:0.084] skills={'parry': (14, 1), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=10 gin=100
+11:14:33 learning (pot=10 gin=100)
+11:14:34 go_to: no route from 福林酒楼2 to 镖局
+11:14:37 water: no route to a water room from 福林酒楼2
+11:14:40 water: no route to a water room from 福林酒楼2
+11:14:43 water: no route to a water room from 福林酒楼2
+11:14:47 water: no route to a water room from 福林酒楼2
+11:14:50 water: no route to a water room from 福林酒楼2
+11:14:53 water: no route to a water room from 福林酒楼2
+11:14:57 water: no route to a water room from 福林酒楼2
+11:15:00 water: no route to a water room from 福林酒楼2
+11:15:03 water: no route to a water room from 福林酒楼2
+11:15:07 water: no route to a water room from 福林酒楼2
+11:15:10 water: no route to a water room from 福林酒楼2
+11:15:13 water: no route to a water room from 福林酒楼2
+11:15:16 water: no route to a water room from 福林酒楼2
+11:15:20 water: no route to a water room from 福林酒楼2
+11:15:23 water: no route to a water room from 福林酒楼2
+11:15:25 plan 福林酒楼2(servant x3) exp=763 lp=19 sb=12: rate~0.333/hb pot~0.002 sword k=3 def=0.96 dmg=15.6 thr=0.55  [福林酒楼2:0.342 内书房2:0.129 后厅:0.046 内书房2:0.036 棺材铺:0.046 天井2:0.130 后院书房:0.084] skills={'parry': (14, 1), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=11 gin=100
+11:15:25 learning (pot=11 gin=100)
+11:15:26 go_to: no route from 福林酒楼2 to 镖局
+11:15:29 water: no route to a water room from 福林酒楼2
+11:15:32 water: no route to a water room from 福林酒楼2
+11:15:35 water: no route to a water room from 福林酒楼2
+11:15:39 water: no route to a water room from 福林酒楼2
+11:15:42 water: no route to a water room from 福林酒楼2
+11:15:45 water: no route to a water room from 福林酒楼2
+11:15:49 water: no route to a water room from 福林酒楼2
+11:15:52 water: no route to a water room from 福林酒楼2
+11:15:55 water: no route to a water room from 福林酒楼2
+11:15:59 water: no route to a water room from 福林酒楼2
+11:16:02 water: no route to a water room from 福林酒楼2
+11:16:05 water: no route to a water room from 福林酒楼2
+11:16:09 water: no route to a water room from 福林酒楼2
+11:16:12 water: no route to a water room from 福林酒楼2
+11:16:15 water: no route to a water room from 福林酒楼2
+11:16:17 plan 福林酒楼2(servant x3) exp=763 lp=19 sb=12: rate~0.333/hb pot~0.002 sword k=3 def=0.96 dmg=15.6 thr=0.55  [福林酒楼2:0.342 内书房2:0.129 后厅:0.046 内书房2:0.036 棺材铺:0.046 天井2:0.130 后院书房:0.084] skills={'parry': (14, 1), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=11 gin=100
+11:16:17 learning (pot=11 gin=100)
+11:16:18 go_to: no route from 福林酒楼2 to 镖局
+11:16:21 water: no route to a water room from 福林酒楼2
+11:16:25 water: no route to a water room from 福林酒楼2
+11:16:28 water: no route to a water room from 福林酒楼2
+11:16:31 water: no route to a water room from 福林酒楼2
+11:16:34 water: no route to a water room from 福林酒楼2
+11:16:38 water: no route to a water room from 福林酒楼2
+11:16:41 water: no route to a water room from 福林酒楼2
+11:16:44 water: no route to a water room from 福林酒楼2
+11:16:47 water: no route to a water room from 福林酒楼2
+11:16:51 water: no route to a water room from 福林酒楼2
+11:16:54 water: no route to a water room from 福林酒楼2
+11:16:57 water: no route to a water room from 福林酒楼2
+11:17:01 water: no route to a water room from 福林酒楼2
+11:17:04 water: no route to a water room from 福林酒楼2
+11:17:07 water: no route to a water room from 福林酒楼2
+11:17:10 plan 福林酒楼2(servant x3) exp=763 lp=19 sb=12: rate~0.333/hb pot~0.002 sword k=3 def=0.96 dmg=15.6 thr=0.55  [福林酒楼2:0.342 内书房2:0.129 后厅:0.046 内书房2:0.036 棺材铺:0.046 天井2:0.130 后院书房:0.084] skills={'parry': (14, 1), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=11 gin=100
+11:17:10 learning (pot=11 gin=100)
+11:17:10 go_to: no route from 福林酒楼2 to 镖局
+11:17:13 water: no route to a water room from 福林酒楼2
+11:17:17 water: no route to a water room from 福林酒楼2
+11:17:20 water: no route to a water room from 福林酒楼2
+11:17:23 water: no route to a water room from 福林酒楼2
+11:17:26 water: no route to a water room from 福林酒楼2
+11:17:30 water: no route to a water room from 福林酒楼2
+11:17:33 water: no route to a water room from 福林酒楼2
+11:17:36 water: no route to a water room from 福林酒楼2
+11:17:39 water: no route to a water room from 福林酒楼2
+11:17:43 water: no route to a water room from 福林酒楼2
+11:17:46 water: no route to a water room from 福林酒楼2
+11:17:50 water: no route to a water room from 福林酒楼2
+11:17:53 water: no route to a water room from 福林酒楼2
+11:17:56 water: no route to a water room from 福林酒楼2
+11:17:59 water: no route to a water room from 福林酒楼2
+11:18:02 plan 福林酒楼2(servant x3) exp=763 lp=19 sb=12: rate~0.333/hb pot~0.002 sword k=3 def=0.96 dmg=15.6 thr=0.55  [福林酒楼2:0.342 内书房2:0.129 后厅:0.046 内书房2:0.036 棺材铺:0.046 天井2:0.130 后院书房:0.084] skills={'parry': (14, 1), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=11 gin=100
+11:18:02 learning (pot=11 gin=100)
+11:18:02 go_to: no route from 福林酒楼2 to 镖局
+11:18:06 water: no route to a water room from 福林酒楼2
+11:18:09 water: no route to a water room from 福林酒楼2
+11:18:12 water: no route to a water room from 福林酒楼2
+11:18:15 water: no route to a water room from 福林酒楼2
+11:18:19 water: no route to a water room from 福林酒楼2
+11:18:22 water: no route to a water room from 福林酒楼2
+11:18:25 water: no route to a water room from 福林酒楼2
+11:18:29 water: no route to a water room from 福林酒楼2
+11:18:32 water: no route to a water room from 福林酒楼2
+11:18:35 water: no route to a water room from 福林酒楼2
+11:18:38 water: no route to a water room from 福林酒楼2
+11:18:42 water: no route to a water room from 福林酒楼2
+11:18:45 water: no route to a water room from 福林酒楼2
+11:18:48 water: no route to a water room from 福林酒楼2
+11:18:51 water: no route to a water room from 福林酒楼2
+11:18:54 plan 福林酒楼2(servant x3) exp=763 lp=19 sb=12: rate~0.333/hb pot~0.002 sword k=3 def=0.96 dmg=15.6 thr=0.55  [福林酒楼2:0.342 内书房2:0.129 后厅:0.046 内书房2:0.036 棺材铺:0.046 天井2:0.130 后院书房:0.084] skills={'parry': (14, 1), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=11 gin=100
+11:18:54 learning (pot=11 gin=100)
+11:18:54 go_to: no route from 福林酒楼2 to 镖局
+11:18:58 water: no route to a water room from 福林酒楼2
+11:19:01 water: no route to a water room from 福林酒楼2
+11:19:04 water: no route to a water room from 福林酒楼2
+11:19:07 water: no route to a water room from 福林酒楼2
+11:19:11 water: no route to a water room from 福林酒楼2
+11:19:14 water: no route to a water room from 福林酒楼2
+11:19:17 water: no route to a water room from 福林酒楼2
+11:19:19 progress exp=763 (0.192/s) kee=7/100 pot=11 water=0 skills={'parry': (14, 1), 'spring-blade': (12, 134), 'dodge': (1, 1)} active=[] plan=福林酒楼2 sword k=3 rate=0.333 cycle=1642
+11:19:21 water: no route to a water room from 福林酒楼2
+11:19:24 water: no route to a water room from 福林酒楼2
+11:19:28 water: no route to a water room from 福林酒楼2
+11:19:31 water: no route to a water room from 福林酒楼2
+11:19:34 water: no route to a water room from 福林酒楼2
+11:19:37 water: no route to a water room from 福林酒楼2
+11:19:40 water: no route to a water room from 福林酒楼2
+11:19:44 water: no route to a water room from 福林酒楼2
+11:19:46 plan 福林酒楼2(servant x3) exp=763 lp=19 sb=12: rate~0.333/hb pot~0.002 sword k=3 def=0.96 dmg=15.6 thr=0.55  [福林酒楼2:0.342 内书房2:0.129 后厅:0.046 内书房2:0.036 棺材铺:0.046 天井2:0.130 后院书房:0.084] skills={'parry': (14, 1), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=11 gin=100
+11:19:46 learning (pot=11 gin=100)
+11:19:46 go_to: no route from 福林酒楼2 to 镖局
+11:19:50 water: no route to a water room from 福林酒楼2
+11:19:53 water: no route to a water room from 福林酒楼2
+11:19:57 water: no route to a water room from 福林酒楼2
+11:20:00 water: no route to a water room from 福林酒楼2
+11:20:03 water: no route to a water room from 福林酒楼2
+11:20:06 water: no route to a water room from 福林酒楼2
+11:20:10 water: no route to a water room from 福林酒楼2
+11:20:13 water: no route to a water room from 福林酒楼2
+11:20:16 water: no route to a water room from 福林酒楼2
+11:20:20 water: no route to a water room from 福林酒楼2
+11:20:23 water: no route to a water room from 福林酒楼2
+11:20:26 water: no route to a water room from 福林酒楼2
+11:20:29 water: no route to a water room from 福林酒楼2
+11:20:33 water: no route to a water room from 福林酒楼2
+11:20:36 water: no route to a water room from 福林酒楼2
+11:20:39 plan 福林酒楼2(servant x3) exp=763 lp=19 sb=12: rate~0.333/hb pot~0.002 sword k=3 def=0.96 dmg=15.6 thr=0.55  [福林酒楼2:0.342 内书房2:0.129 后厅:0.046 内书房2:0.036 棺材铺:0.046 天井2:0.130 后院书房:0.084] skills={'parry': (14, 1), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=11 gin=100
+11:20:39 learning (pot=11 gin=100)
+11:20:39 go_to: no route from 福林酒楼2 to 镖局
+11:20:42 water: no route to a water room from 福林酒楼2
+11:20:46 water: no route to a water room from 福林酒楼2
+11:20:49 water: no route to a water room from 福林酒楼2
+11:20:52 water: no route to a water room from 福林酒楼2
+11:20:55 water: no route to a water room from 福林酒楼2
+11:20:59 water: no route to a water room from 福林酒楼2
+11:21:02 water: no route to a water room from 福林酒楼2
+11:21:05 water: no route to a water room from 福林酒楼2
+11:21:08 water: no route to a water room from 福林酒楼2
+11:21:12 water: no route to a water room from 福林酒楼2
+11:21:15 water: no route to a water room from 福林酒楼2
+11:21:18 water: no route to a water room from 福林酒楼2
+11:21:22 water: no route to a water room from 福林酒楼2
+11:21:25 water: no route to a water room from 福林酒楼2
+11:21:28 water: no route to a water room from 福林酒楼2
+11:21:31 plan 福林酒楼2(servant x3) exp=763 lp=19 sb=12: rate~0.333/hb pot~0.002 sword k=3 def=0.96 dmg=15.6 thr=0.55  [福林酒楼2:0.342 内书房2:0.129 后厅:0.046 内书房2:0.036 棺材铺:0.046 天井2:0.130 后院书房:0.084] skills={'parry': (14, 1), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=11 gin=100
+11:21:31 learning (pot=11 gin=100)
+11:21:31 go_to: no route from 福林酒楼2 to 镖局
+11:21:35 water: no route to a water room from 福林酒楼2
+11:21:38 water: no route to a water room from 福林酒楼2
+11:21:41 water: no route to a water room from 福林酒楼2
+11:21:44 water: no route to a water room from 福林酒楼2
+11:21:48 water: no route to a water room from 福林酒楼2
+11:21:51 water: no route to a water room from 福林酒楼2
+11:21:54 water: no route to a water room from 福林酒楼2
+11:21:58 water: no route to a water room from 福林酒楼2
+11:22:01 water: no route to a water room from 福林酒楼2
+11:22:04 water: no route to a water room from 福林酒楼2
+11:22:07 water: no route to a water room from 福林酒楼2
+11:22:11 water: no route to a water room from 福林酒楼2
+11:22:14 water: no route to a water room from 福林酒楼2
+11:22:17 water: no route to a water room from 福林酒楼2
+11:22:20 water: no route to a water room from 福林酒楼2
+11:22:23 plan 福林酒楼2(servant x3) exp=763 lp=19 sb=12: rate~0.333/hb pot~0.002 sword k=3 def=0.96 dmg=15.6 thr=0.55  [福林酒楼2:0.342 内书房2:0.129 后厅:0.046 内书房2:0.036 棺材铺:0.046 天井2:0.130 后院书房:0.084] skills={'parry': (14, 1), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=11 gin=100
+11:22:23 learning (pot=11 gin=100)
+11:22:23 go_to: no route from 福林酒楼2 to 镖局
+11:22:27 water: no route to a water room from 福林酒楼2
+11:22:30 water: no route to a water room from 福林酒楼2
+11:22:33 water: no route to a water room from 福林酒楼2
+11:22:36 water: no route to a water room from 福林酒楼2
+11:22:40 water: no route to a water room from 福林酒楼2
+11:22:43 water: no route to a water room from 福林酒楼2
+11:22:46 water: no route to a water room from 福林酒楼2
+11:22:50 water: no route to a water room from 福林酒楼2
+11:22:53 water: no route to a water room from 福林酒楼2
+11:22:56 water: no route to a water room from 福林酒楼2
+11:22:59 water: no route to a water room from 福林酒楼2
+11:23:03 water: no route to a water room from 福林酒楼2
+11:23:06 water: no route to a water room from 福林酒楼2
+11:23:09 water: no route to a water room from 福林酒楼2
+11:23:13 water: no route to a water room from 福林酒楼2
+11:23:15 plan 福林酒楼2(servant x3) exp=763 lp=19 sb=12: rate~0.333/hb pot~0.002 sword k=3 def=0.96 dmg=15.6 thr=0.55  [福林酒楼2:0.342 内书房2:0.129 后厅:0.046 内书房2:0.036 棺材铺:0.046 天井2:0.130 后院书房:0.084] skills={'parry': (14, 1), 'spring-blade': (12, 134), 'dodge': (1, 1)} pot=11 gin=100
+11:23:15 learning (pot=11 gin=100)
+11:23:15 go_to: no route from 福林酒楼2 to 镖局
+11:23:19 water: no route to a water room from 福林酒楼2
+11:23:22 water: no route to a water room from 福林酒楼2
+11:23:25 water: no route to a water room from 福林酒楼2
+11:23:29 water: no route to a water room from 福林酒楼2
+11:23:32 water: no route to a water room from 福林酒楼2
+11:23:35 water: no route to a water room from 福林酒楼2
+11:23:39 water: no route to a water room from 福林酒楼2
+11:23:42 water: no route to a water room from 福林酒楼2
+11:23:45 water: no route to a water room from 福林酒楼2
+11:23:48 water: no route to a water room from 福林酒楼2
+11:23:52 water: no route to a water room from 福林酒楼2
+11:23:55 water: no route to a water room from 福林酒楼2
+11:23:56 loop finished (paused): {'gin': 100, 'kee': 7, 'eff_kee': 100, 'sen': 100, 'water': 0, 'pot': 11, 'exp': 763}
+11:23:56 go_to: no route from 福林酒楼2 to 镖局
+exit=0

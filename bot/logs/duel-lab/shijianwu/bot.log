@@ -1,0 +1,435 @@
+18:54:33 gear: no sword to be found
+18:54:38 gear: ['你身上带著下列这些东西(负重 7%)：', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '□布衣(Cloth)', '  三百八十五文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+18:54:38 gear: armor 1
+18:55:03 lab: waiting for the bamboo sword: the storage room was last visited at 18:47:37; the next may come from 19:09:07
+19:09:13 lab: waiting for the bamboo sword: the storage room was last visited at 19:09:11; the next may come from 19:30:41
+19:16:38 lab: no bamboo sword within the time
+19:16:38 lab: 0 bouts, {}
+19:16:38 lab: 0 bouts: {}
+19:16:39 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.648 一场, 死 0.144 一场, 分出胜负的场次中我方 0.818
+19:16:46 snapshot R215000 训练暂停（在城隍庙）：经验 215000 exp=215000
+19:16:47 saved and quit (城隍庙)
+19:23:00 gear: no sword to be found
+19:23:05 gear: ['你身上带著下列这些东西(负重 7%)：', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '□布衣(Cloth)', '  三百八十五文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+19:23:05 gear: armor 1
+19:23:30 lab: waiting for the bamboo sword: the storage room was last visited at 19:09:11; the next may come from 19:48:55
+19:48:59 lab: the bamboo sword is had in 兵器储藏室
+19:49:05 armor trip: money {'gold': 2, 'silver': 100, 'coin': 385}
+19:49:19 armor trip: bought and put on 战靴 (你穿上一件象皮战靴。
+> 
+> 你穿上一件象皮战靴。)
+19:49:25 armor trip: bought and put on 战盔 (你穿上一件紫铜战盔。
+> 
+> 你穿上一件紫铜战盔。)
+19:49:35 gear: armor trip: bought 战靴 and 战盔; money left {'gold': 0, 'silver': 80, 'coin': 385}; in 城隍庙; 0.6 min
+19:49:36 lab: armor trip 'done'; armor 46
+19:49:36 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.635 一场, 死 0.066 一场, 分出胜负的场次中我方 0.905
+19:50:49 duel: bout 1: hit (my strikes 2, after his power-up 0; his 2; power-ups 0; exp 215000 before)
+19:50:54 lab: hp after the bout unreadable (KeyError('kee'))
+19:50:57 lab: the marker coin was not dropped: '水：  79/  340      经验： 215002\n>\n你的眼前一黑，接著什麽也不知道了....\n\n什么？\n什么？'
+19:50:57 lab: bout 1 hit (open round, his inner strength about 4000): 2.3 s in the bout, 70.4 s waiting for it; effective kee 307 ->  - {'hit': 1}
+19:58:06 lab: not whole within the time
+19:58:06 lab: 1 bouts, {'hit': 1}
+19:58:06 lab: 1 bouts: {'hit': 1}
+19:58:07 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215002, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 54, 内力上限 350 -> 胜 0.635 一场, 死 0.255 一场, 分出胜负的场次中我方 0.714
+19:58:14 snapshot R215002 训练暂停（在城隍庙）：经验 215002 exp=215002
+19:58:15 saved and quit (城隍庙)
+20:33:51 gear: no sword to be found
+20:33:57 gear: ['你身上带著下列这些东西(负重 7%)：', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '□布衣(Cloth)', '  三百八十五文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+20:33:57 gear: armor 1
+20:34:53 lab: the bamboo sword is had in 兵器储藏室
+20:34:55 armor trip: money {'gold': 2, 'silver': 100, 'coin': 385}
+20:35:10 armor trip: bought and put on 战靴 (。
+> 
+> 你穿上一件象皮战靴。
+> 李掌柜白了你一眼，冷冷地说：你有美钞吗？)
+20:35:17 armor trip: bought and put on 战盔 (你穿上一件紫铜战盔。
+> 
+> 你穿上一件紫铜战盔。)
+20:35:27 gear: armor trip: bought 战靴 and 战盔; money left {'gold': 0, 'silver': 80, 'coin': 385}; in 城隍庙; 0.5 min
+20:35:27 lab: armor trip 'done'; armor 46
+20:35:27 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.635 一场, 死 0.066 一场, 分出胜负的场次中我方 0.905
+20:39:51 lab: the hall was made anew (263.8 s); he: force ? powerup ? attack ? defense ? blade ? dodge ? parry ? bellicosity ? cor ? exp ? kee ?
+20:40:07 lab: read of me before the bout: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21337 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+20:40:09 duel: bout 1: win (my strikes 1, after his power-up 1; his 0; power-ups 1; exp 215000 before)
+20:40:09 lab: bout 1 win (in his power-up) (the hall made anew, his inner strength 4000): 1.8 s in the bout, 279.8 s waiting for it; effective kee 307 -> 307 - {'win': 1}
+20:42:21 lab: the hall was made anew (124.0 s); he: force ? powerup ? attack ? defense ? blade ? dodge ? parry ? bellicosity ? cor ? exp ? kee ?
+20:42:32 duel: bout 2: win (my strikes 2, after his power-up 1; his 1; power-ups 1; exp 215000 before)
+20:42:32 lab: bout 2 win (in his power-up) (the hall made anew, his inner strength 4000): 1.8 s in the bout, 133.1 s waiting for it; effective kee 307 -> 307 - {'win': 2}
+20:42:51 lab: the hall was made anew (10.6 s); he: force ? powerup ? attack ? defense ? blade ? dodge ? parry ? bellicosity ? cor ? exp ? kee ?
+20:43:03 duel: bout 3: hit (my strikes 1, after his power-up 0; his 1; power-ups 0; exp 215000 before)
+20:43:03 lab: bout 3 hit (the hall made anew, his inner strength 4000): 3.2 s in the bout, 19.6 s waiting for it; effective kee 307 -> 69 - {'win': 2, 'hit': 1}
+20:43:11 lab: 3 bouts, {'win': 2, 'hit': 1}
+20:43:11 lab: 3 bouts: {'win': 2, 'hit': 1}
+20:43:12 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 69, 内力上限 350 -> 胜 0.635 一场, 死 0.255 一场, 分出胜负的场次中我方 0.714
+20:43:19 snapshot R215000 训练暂停（在城隍庙）：经验 215000 exp=215000
+20:43:20 saved and quit (城隍庙)
+20:43:32 gear: ['你身上带著下列这些东西(负重 44%)：', '  包子(Dumpling)', '□紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  四百八十五文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+20:43:32 gear: armor 46
+20:43:34 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.635 一场, 死 0.066 一场, 分出胜负的场次中我方 0.905
+20:43:54 lab: the hall was made anew (19.8 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+20:44:10 lab: read of me before the bout: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21337 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+20:44:11 duel: bout 1: win (my strikes 1, after his power-up 0; his 0; power-ups 0; exp 215000 before)
+20:44:11 lab: bout 1 win (the hall made anew, his inner strength 4000): 1.0 s in the bout, 35.8 s waiting for it; effective kee 307 -> 307 - {'win': 1}
+20:44:30 lab: the hall was made anew (10.6 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+20:44:41 duel: bout 2: win (my strikes 2, after his power-up 1; his 0; power-ups 1; exp 215001 before)
+20:44:41 lab: bout 2 win (in his power-up) (the hall made anew, his inner strength 4000): 2.1 s in the bout, 19.8 s waiting for it; effective kee 307 -> 307 - {'win': 2}
+20:45:06 lab: the hall was made anew (16.6 s); he: force 4000 powerup 0 attack 0 defense 0 blade 120 dodge 125 parry 50 bellicosity 0 cor 30 exp 1000000 kee 770
+20:45:17 duel: bout 3: win (my strikes 2, after his power-up 1; his 1; power-ups 1; exp 215001 before)
+20:45:17 lab: bout 3 win (in his power-up) (the hall made anew, his inner strength 4000): 2.1 s in the bout, 25.7 s waiting for it; effective kee 307 -> 307 - {'win': 3}
+20:45:26 lab: 3 bouts, {'win': 3}
+20:45:26 lab: 3 bouts: {'win': 3}
+20:45:26 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215002, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.635 一场, 死 0.066 一场, 分出胜负的场次中我方 0.905
+20:45:33 snapshot R215002 训练暂停（在城隍庙）：经验 215002 exp=215002
+20:45:34 saved and quit (城隍庙)
+20:45:45 gear: ['你身上带著下列这些东西(负重 44%)：', '□紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  五百文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+20:45:45 gear: armor 46
+20:45:47 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.635 一场, 死 0.066 一场, 分出胜负的场次中我方 0.905
+20:46:26 lab: the hall was made anew (38.8 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+20:46:42 lab: read of me before the bout: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21337 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+20:46:46 duel: bout 1: hit (my strikes 1, after his power-up 0; his 2; power-ups 0; exp 215000 before)
+20:46:56 lab: hp after the bout unreadable (KeyError('kee'))
+20:46:56 lab: bout 1 hit (the hall made anew, his inner strength 4000): 3.9 s in the bout, 54.8 s waiting for it; effective kee 307 -> None - {'hit': 1}
+20:55:11 lab: not whole within the time
+20:55:11 lab: 1 bouts, {'hit': 1}
+20:55:11 lab: 1 bouts: {'hit': 1}
+20:55:11 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215002, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 64, 内力上限 350 -> 胜 0.635 一场, 死 0.255 一场, 分出胜负的场次中我方 0.714
+20:55:18 snapshot R215002 训练暂停（在城隍庙）：经验 215002 exp=215002
+20:55:20 saved and quit (城隍庙)
+20:57:01 gear: ['你身上带著下列这些东西(负重 45%)：', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '□紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  象皮战靴(Elephant boots)', '  象皮战靴(Elephant boots)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  三百八十五文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)', '> 试剑己向店小二买下一个包子。']
+20:57:01 gear: armor 46
+20:57:21 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.635 一场, 死 0.066 一场, 分出胜负的场次中我方 0.905
+21:06:48 lab: the hall was made anew (567.2 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+21:07:14 lab: read of me before the bout: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 12, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21324 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:07:20 lab: read of us while the bout was on: [(1.3, {'busy': 0, 'parry': 171}), (2.6, {'busy': 0, 'parry': 171}), (3.9, {'busy': 0, 'parry': 171}), (5.2, {'busy': 0, 'parry': 171})]
+21:07:20 duel: bout 1: hit (my strikes 1, after his power-up 0; his 1; power-ups 0; exp 215000 before)
+21:07:20 lab: bout 1 hit (the hall made anew, his inner strength 4000): 5.2 s in the bout, 593.6 s waiting for it; effective kee 307 -> 94 - {'hit': 1}
+21:07:28 lab: wounded - the session ends here (the next one begins whole, from the save of make)
+21:07:28 lab: 1 bouts, {'hit': 1}
+21:07:28 lab: 1 bouts: {'hit': 1}
+21:07:28 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215001, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 95, 内力上限 350 -> 胜 0.635 一场, 死 0.255 一场, 分出胜负的场次中我方 0.714
+21:07:35 snapshot R215001 训练暂停（在城隍庙）：经验 215001 exp=215001
+21:07:37 saved and quit (城隍庙)
+21:07:48 gear: ['你身上带著下列这些东西(负重 79%)：', '□紫铜战盔(Armor)', '  紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  五百文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+21:07:48 gear: armor 46
+21:07:51 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.635 一场, 死 0.066 一场, 分出胜负的场次中我方 0.905
+21:08:49 lab: the hall was made anew (58.0 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+21:09:05 lab: read of me before the bout: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 31, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21324 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:09:10 lab: read of us while the bout was on: [(1.3, {'busy': 0, 'parry': 171}), (2.6, {'busy': 0, 'parry': 171}), (3.9, {'busy': 0, 'parry': 171}), (5.2, {'busy': 0, 'parry': 171})]
+21:09:10 duel: bout 1: win (my strikes 2, after his power-up 0; his 1; power-ups 0; exp 215000 before)
+21:09:11 lab: bout 1 win (the hall made anew, his inner strength 4000): 5.2 s in the bout, 74.4 s waiting for it; effective kee 307 -> 307 - {'win': 1}
+21:09:28 lab: the hall was made anew (9.4 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+21:09:42 lab: read of us while the bout was on: [(1.3, {'busy': 0, 'parry': 171}), (2.6, {'busy': 0, 'parry': 171}), (3.9, {'busy': 0, 'parry': 171}), (5.2, {'busy': 0, 'parry': 171})]
+21:09:42 duel: bout 2: win (my strikes 3, after his power-up 2; his 0; power-ups 1; exp 215002 before)
+21:09:43 lab: bout 2 win (in his power-up) (the hall made anew, his inner strength 4000): 5.2 s in the bout, 18.4 s waiting for it; effective kee 307 -> 307 - {'win': 2}
+21:11:03 lab: the hall was made anew (72.2 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+21:11:18 lab: read of us while the bout was on: [(1.5, {'busy': 0, 'parry': 171}), (2.8, {'busy': 0, 'parry': 171}), (4.1, {'busy': 0, 'parry': 171})]
+21:11:18 duel: bout 3: hit (my strikes 2, after his power-up 0; his 4; power-ups 0; exp 215002 before)
+21:11:18 lab: bout 3 hit (the hall made anew, his inner strength 4000): 6.4 s in the bout, 81.2 s waiting for it; effective kee 307 -> 68 - {'win': 2, 'hit': 1}
+21:11:26 lab: wounded - the session ends here (the next one begins whole, from the save of make)
+21:11:27 lab: 3 bouts, {'win': 2, 'hit': 1}
+21:11:27 lab: 3 bouts: {'win': 2, 'hit': 1}
+21:11:27 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215005, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 69, 内力上限 350 -> 胜 0.635 一场, 死 0.255 一场, 分出胜负的场次中我方 0.714
+21:11:34 snapshot R215005 训练暂停（在城隍庙）：经验 215005 exp=215005
+21:11:35 saved and quit (城隍庙)
+21:13:10 gear: no sword to be found
+21:13:15 gear: ['你身上带著下列这些东西(负重 7%)：', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '□布衣(Cloth)', '  三百八十五文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+21:13:15 gear: armor 1
+21:13:57 lab: the bamboo sword is had in 兵器储藏室
+21:14:01 armor trip: money {'gold': 2, 'silver': 100, 'coin': 385}
+21:14:15 armor trip: bought and put on 战靴 (你穿上一件象皮战靴。
+> 
+你穿上一件象皮战靴。)
+21:14:22 armor trip: bought and put on 战盔 (你穿上一件紫铜战盔。
+> 
+> 你穿上一件紫铜战盔。)
+21:14:32 gear: armor trip: bought 战靴 and 战盔; money left {'gold': 0, 'silver': 80, 'coin': 385}; in 城隍庙; 0.5 min
+21:14:32 lab: armor trip 'done'; armor 46
+21:14:33 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.635 一场, 死 0.066 一场, 分出胜负的场次中我方 0.905
+21:22:11 lab: the hall was made anew (457.6 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+21:22:27 lab: read of me before the bout: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#22110 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:22:33 lab: read of us while the bout was on: [(1.3, {'busy': 0, 'parry': 171}), (2.6, {'busy': 0, 'parry': 171}), (3.9, {'busy': 0, 'parry': 171}), (5.2, {'busy': 0, 'parry': 171})]
+21:22:33 duel: bout 1: win (my strikes 5, after his power-up 2; his 3; power-ups 1; exp 215000 before)
+21:22:33 lab: bout 1 win (in his power-up) (the hall made anew, his inner strength 4000): 5.7 s in the bout, 474.3 s waiting for it; effective kee 307 -> 307 - {'win': 1}
+21:24:35 lab: the hall was made anew (114.0 s); he: force 4000 powerup 0 attack 0 defense 0 blade 120 dodge 125 parry 50 bellicosity 0 cor 30 exp 1000000 kee 770
+21:24:48 lab: read of us while the bout was on: [(1.5, {'busy': 0, 'parry': 171}), (2.8, {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}), (4.1, {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'})]
+21:24:48 duel: bout 2: hit (my strikes 0, after his power-up 0; his 1; power-ups 0; exp 215002 before)
+21:24:59 lab: hp after the bout unreadable (KeyError('kee'))
+21:24:59 lab: bout 2 hit (the hall made anew, his inner strength 4000): 4.1 s in the bout, 123.0 s waiting for it; effective kee 307 -> None - {'win': 1, 'hit': 1}
+21:24:59 lab: the body is down - the session ends here; the gear lies where the body fell
+21:25:01 lab: 2 bouts, {'win': 1, 'hit': 1}
+21:25:01 lab: 2 bouts: {'win': 1, 'hit': 1}
+21:25:14 lab: the figures at the end are unreadable (KeyError('exp'))
+21:25:56 snapshot R215003 训练暂停（在None）：经验 215003 exp=215003
+21:25:57 saved and quit (None)
+21:26:01 gear: no sword to be found
+21:26:06 gear: ['你身上带著下列这些东西(负重 42%)：', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '□紫铜战盔(Armor)', '□布衣(Cloth)', '  三百八十五文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+21:26:06 gear: armor 31
+21:26:47 lab: the bamboo sword is had in 兵器储藏室
+21:26:52 armor trip: money {'gold': 2, 'silver': 100, 'coin': 385}
+21:27:06 armor trip: bought and put on 战靴 (。
+> 
+> 你穿上一件象皮战靴。
+> 李掌柜白了你一眼，冷冷地说：你有美钞吗？)
+21:27:06 armor trip: 战盔 is worn already
+21:27:19 gear: armor trip: bought 战靴 and 战盔; money left {'gold': 1, 'silver': 80, 'coin': 385}; in 城隍庙; 0.5 min
+21:27:19 lab: armor trip 'done'; armor 46
+21:27:20 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.635 一场, 死 0.066 一场, 分出胜负的场次中我方 0.905
+21:30:24 lab: the hall was made anew (184.6 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+21:30:40 lab: read of me before the bout: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#22364 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:30:46 lab: read of us while the bout was on: [(1.3, {'busy': 0, 'parry': 171}), (2.6, {'busy': 0, 'parry': 171}), (3.9, {'busy': 0, 'parry': 171}), (5.4, {'busy': 0, 'parry': 171})]
+21:30:46 duel: bout 1: win (my strikes 2, after his power-up 2; his 0; power-ups 1; exp 215000 before)
+21:30:46 lab: bout 1 win (in his power-up) (the hall made anew, his inner strength 4000): 5.4 s in the bout, 200.9 s waiting for it; effective kee 307 -> 307 - {'win': 1}
+21:45:30 lab: the hall was made anew (876.3 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+21:45:44 lab: read of us while the bout was on: [(1.7, {'busy': 0, 'parry': 171}), (3.0, {'busy': 0, 'parry': 41}), (4.3, {'busy': 0, 'parry': 41})]
+21:45:47 duel: bout 2: killed (my strikes 0, after his power-up 0; his 1; power-ups 0; exp 215000 before)
+21:45:47 lab: killed in bout 2 - {'win': 1, 'killed': 1}
+21:45:47 lab: bout 2 killed (the hall made anew, his inner strength 4000): 4.3 s in the bout, 885.2 s waiting for it; effective kee 307 -> None - {'win': 1, 'killed': 1}
+21:45:47 lab: after_death() now - what it logs says 顾星尘, the text being fixed in tx_run.py; it is 试剑戊
+21:45:47 death: 顾星尘 died in 水烟阁正厅
+21:51:24 salvage: not to be had in 水烟阁正厅: ['布衣', '战靴', '战盔']
+21:51:25 salvage: missing ['布衣', '战靴', '战盔'] in 水烟阁正厅; armor 0
+21:51:25 salvage: 水烟阁正厅: missing ['布衣', '战靴', '战盔']; armor 0
+21:51:37 snapshot R-death1 死亡：经验 193501 exp=193501
+21:51:37 lab: dead - the session ends here
+21:51:37 lab: 2 bouts, {'win': 1, 'killed': 1}
+21:51:37 lab: 2 bouts: {'win': 1, 'killed': 1}
+21:51:38 lab: at the end model (tx_duel.py, his inner strength 4000): exp 193501, 剑法 55, 封山剑法 128, 招架 83, 有效气上限 307, 内力上限 350 -> 胜 0.618 一场, 死 0.163 一场, 分出胜负的场次中我方 0.791
+21:51:45 snapshot R193501 训练暂停（在城隍庙）：经验 193501 exp=193501
+21:51:46 saved and quit (城隍庙)
+21:51:55 gear: ['你身上带著下列这些东西(负重 8%)：', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  四百七十文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+21:51:55 gear: armor 1
+21:51:58 armor trip: money {'gold': 2, 'silver': 100, 'coin': 470}
+21:52:12 armor trip: bought and put on 战靴 (你穿上一件象皮战靴。
+> 
+> 你穿上一件象皮战靴。)
+21:52:18 armor trip: bought and put on 战盔 (你穿上一件紫铜战盔。
+> 
+> 你穿上一件紫铜战盔。)
+21:52:29 gear: armor trip: bought 战靴 and 战盔; money left {'gold': 0, 'silver': 80, 'coin': 470}; in 城隍庙; 0.5 min
+21:52:30 lab: armor trip 'done'; armor 46
+21:52:30 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.635 一场, 死 0.066 一场, 分出胜负的场次中我方 0.905
+21:57:56 lab: the hall was made anew (325.2 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+21:58:12 lab: read of me before the bout: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#22364 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+21:58:18 lab: read of us while the bout was on: [(1.3, {'busy': 0, 'parry': 171}), (2.6, {'busy': 0, 'parry': 171}), (3.9, {'busy': 0, 'parry': 171}), (5.2, {'busy': 0, 'parry': 171})]
+21:58:18 duel: bout 1: win (my strikes 1, after his power-up 0; his 0; power-ups 0; exp 215000 before)
+21:58:18 lab: bout 1 win (the hall made anew, his inner strength 4000): 5.2 s in the bout, 342.2 s waiting for it; effective kee 307 -> 307 - {'win': 1}
+22:00:01 lab: the hall was made anew (94.9 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+22:00:14 lab: read of us while the bout was on: [(1.5, {'busy': 0, 'parry': 171}), (3.0, {'busy': 0, 'parry': 171}), (4.5, {'busy': 0, 'parry': 171})]
+22:00:14 duel: bout 2: win (my strikes 1, after his power-up 1; his 0; power-ups 1; exp 215001 before)
+22:00:14 lab: bout 2 win (in his power-up) (the hall made anew, his inner strength 4000): 4.5 s in the bout, 103.9 s waiting for it; effective kee 307 -> 307 - {'win': 2}
+22:01:51 lab: the hall was made anew (88.8 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+22:02:05 lab: read of us while the bout was on: [(1.3, {'busy': 0, 'parry': 171}), (2.8, {'busy': 0, 'parry': 171}), (4.3, {'busy': 0, 'parry': 171})]
+22:02:05 duel: bout 3: win (my strikes 3, after his power-up 2; his 1; power-ups 1; exp 215001 before)
+22:02:05 lab: bout 3 win (in his power-up) (the hall made anew, his inner strength 4000): 4.3 s in the bout, 97.8 s waiting for it; effective kee 307 -> 307 - {'win': 3}
+22:02:13 lab: 3 bouts, {'win': 3}
+22:02:13 lab: 3 bouts: {'win': 3}
+22:02:13 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215001, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.635 一场, 死 0.066 一场, 分出胜负的场次中我方 0.905
+22:02:21 snapshot R215001 训练暂停（在城隍庙）：经验 215001 exp=215001
+22:02:22 saved and quit (城隍庙)
+22:02:33 gear: ['你身上带著下列这些东西(负重 44%)：', '□紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  五百文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+22:02:33 gear: armor 46
+22:02:35 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.641 一场, 死 0.059 一场, 分出胜负的场次中我方 0.915
+22:03:13 lab: the hall was not to be had within the time
+22:03:13 lab: 0 bouts, {}
+22:03:13 lab: 0 bouts: {}
+22:03:13 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.641 一场, 死 0.059 一场, 分出胜负的场次中我方 0.915
+22:03:20 snapshot R215000 训练暂停（在城隍庙）：经验 215000 exp=215000
+22:03:22 saved and quit (城隍庙)
+22:48:16 gear: no sword to be found
+22:48:22 gear: ['你身上带著下列这些东西(负重 7%)：', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '□布衣(Cloth)', '  三百八十五文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+22:48:22 gear: armor 1
+22:49:14 lab: the bamboo sword is had in 兵器储藏室
+22:49:18 armor trip: money {'gold': 2, 'silver': 100, 'coin': 385}
+22:49:32 armor trip: bought and put on 战靴 (。
+> 
+> 你穿上一件象皮战靴。
+> 李掌柜道：这位壮士，您需要什么样的鞋？。)
+22:49:39 armor trip: bought and put on 战盔 ( 
+> 你穿上一件紫铜战盔。
+> 万晓生道：这位壮士，自个儿挑一件称手的兵器吧。)
+22:49:50 gear: armor trip: bought 战靴 and 战盔; money left {'gold': 0, 'silver': 80, 'coin': 385}; in 城隍庙; 0.5 min
+22:49:50 lab: armor trip 'done'; armor 46
+22:49:51 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.641 一场, 死 0.059 一场, 分出胜负的场次中我方 0.915
+22:57:23 lab: the hall was made anew (452.6 s); he: force 4000 powerup 0 attack 0 defense 0 blade 120 dodge 125 parry 50 bellicosity 0 cor 30 exp 1000000 kee 770
+22:57:40 lab: read of me before the bout: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23373 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+22:57:46 lab: read of us while the bout was on: [(1.3, {'busy': 0, 'parry': 171}), (2.6, {'busy': 0, 'parry': 171}), (3.9, {'busy': 0, 'parry': 171}), (5.4, {'busy': 0, 'parry': 171})]
+22:57:46 duel: bout 1: win (my strikes 3, after his power-up 1; his 1; power-ups 1; exp 215000 before)
+22:57:46 lab: bout 1 win (in his power-up) (the hall made anew, his inner strength 4000): 5.4 s in the bout, 469.5 s waiting for it; effective kee 307 -> 307 - {'win': 1}
+23:02:57 lab: the hall was made anew (302.9 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+23:03:10 lab: read of us while the bout was on: [(1.5, {'busy': 0, 'parry': 171}), (3.0, {'busy': 0, 'parry': 171}), (4.3, {'busy': 0, 'parry': 171})]
+23:03:10 duel: bout 2: window (my strikes 2, after his power-up 2; his 0; power-ups 1; exp 215001 before)
+23:03:10 lab: bout 2 window (in his power-up) (the hall made anew, his inner strength 4000): 4.3 s in the bout, 311.9 s waiting for it; effective kee 307 -> 307 - {'win': 1, 'window': 1}
+23:09:38 lab: the hall was made anew (379.7 s); he: force 4000 powerup 0 attack 0 defense 0 blade 120 dodge 125 parry 50 bellicosity 0 cor 30 exp 1000000 kee 770
+23:09:52 lab: read of us while the bout was on: [(1.3, {'busy': 0, 'parry': 171}), (2.6, {'busy': 0, 'parry': 171}), (3.9, {'busy': 0, 'parry': 171}), (5.2, {'busy': 0, 'parry': 171})]
+23:09:52 duel: bout 3: win (my strikes 2, after his power-up 2; his 0; power-ups 1; exp 215001 before)
+23:09:52 lab: bout 3 win (in his power-up) (the hall made anew, his inner strength 4000): 5.2 s in the bout, 388.6 s waiting for it; effective kee 307 -> 307 - {'win': 2, 'window': 1}
+23:10:01 lab: 3 bouts, {'win': 2, 'window': 1}
+23:10:01 lab: 3 bouts: {'win': 2, 'window': 1}
+23:10:01 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215001, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.641 一场, 死 0.059 一场, 分出胜负的场次中我方 0.915
+23:10:09 snapshot R215001 训练暂停（在城隍庙）：经验 215001 exp=215001
+23:10:10 saved and quit (城隍庙)
+23:10:20 gear: ['你身上带著下列这些东西(负重 44%)：', '□紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  五百文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+23:10:20 gear: armor 46
+23:10:23 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.641 一场, 死 0.059 一场, 分出胜负的场次中我方 0.915
+23:18:17 lab: the hall was made anew (474.2 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+23:18:34 lab: read of me before the bout: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23373 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:18:39 lab: read of us while the bout was on: [(1.3, {'busy': 0, 'parry': 171}), (2.6, {'busy': 0, 'parry': 171}), (4.1, {'busy': 0, 'parry': 171})]
+23:18:39 duel: bout 1: win (my strikes 1, after his power-up 0; his 0; power-ups 0; exp 215000 before)
+23:18:39 lab: bout 1 win (the hall made anew, his inner strength 4000): 4.1 s in the bout, 491.5 s waiting for it; effective kee 307 -> 307 - {'win': 1}
+23:18:50 lab: the hall was made anew (3.6 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+23:19:03 lab: read of us while the bout was on: [(1.3, {'busy': 0, 'parry': 171}), (2.8, {'busy': 0, 'parry': 171}), (4.1, {'busy': 0, 'parry': 171})]
+23:19:03 duel: bout 2: win (my strikes 1, after his power-up 0; his 1; power-ups 0; exp 215001 before)
+23:19:04 lab: bout 2 win (the hall made anew, his inner strength 4000): 4.1 s in the bout, 12.6 s waiting for it; effective kee 307 -> 307 - {'win': 2}
+23:26:30 lab: the hall was made anew (438.8 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+23:26:44 lab: read of us while the bout was on: [(1.3, {'busy': 0, 'parry': 171}), (3.0, {'busy': 0, 'parry': 171}), (4.5, {'busy': 0, 'parry': 171})]
+23:26:44 duel: bout 3: win (my strikes 5, after his power-up 3; his 1; power-ups 1; exp 215003 before)
+23:26:44 lab: bout 3 win (in his power-up) (the hall made anew, his inner strength 4000): 4.5 s in the bout, 447.9 s waiting for it; effective kee 307 -> 307 - {'win': 3}
+23:26:52 lab: 3 bouts, {'win': 3}
+23:26:52 lab: 3 bouts: {'win': 3}
+23:26:53 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215003, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.641 一场, 死 0.059 一场, 分出胜负的场次中我方 0.915
+23:27:00 snapshot R215003 训练暂停（在城隍庙）：经验 215003 exp=215003
+23:27:02 saved and quit (城隍庙)
+23:27:12 gear: ['你身上带著下列这些东西(负重 44%)：', '□紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  五百文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+23:27:12 gear: armor 46
+23:27:15 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.641 一场, 死 0.059 一场, 分出胜负的场次中我方 0.915
+23:33:36 lab: the hall was made anew (381.2 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+23:33:53 lab: read of me before the bout: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23373 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:33:58 lab: read of us while the bout was on: [(1.3, {'busy': 0, 'parry': 171}), (2.6, {'busy': 0, 'parry': 171}), (3.9, {'busy': 0, 'parry': 171}), (5.2, {'busy': 0, 'parry': 171})]
+23:33:58 duel: bout 1: win (my strikes 1, after his power-up 0; his 0; power-ups 0; exp 215000 before)
+23:33:59 lab: bout 1 win (the hall made anew, his inner strength 4000): 5.2 s in the bout, 398.4 s waiting for it; effective kee 307 -> 307 - {'win': 1}
+23:34:10 lab: the hall was made anew (3.4 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+23:34:23 lab: read of us while the bout was on: [(1.5, {'busy': 0, 'parry': 171}), (2.8, {'busy': 0, 'parry': 41}), (4.1, {'busy': 0, 'parry': 41})]
+23:34:27 duel: bout 2: killed (my strikes 0, after his power-up 0; his 1; power-ups 0; exp 215001 before)
+23:34:27 lab: killed in bout 2 - {'win': 1, 'killed': 1}
+23:34:27 lab: bout 2 killed (the hall made anew, his inner strength 4000): 4.1 s in the bout, 12.4 s waiting for it; effective kee 307 -> None - {'win': 1, 'killed': 1}
+23:34:27 lab: after_death() now - what it logs says 顾星尘, the text being fixed in tx_run.py; it is 试剑戊
+23:34:27 death: 顾星尘 died in 水烟阁正厅
+23:34:30 death: back to life by the 小店
+23:34:41 salvage: all of it back in 水烟阁正厅; armor 46
+23:34:41 salvage: 水烟阁正厅: all of it back; armor 46
+23:34:54 snapshot R-death2 死亡：经验 193502 exp=193502
+23:34:58 lab: the hall made anew over the emptied corpse: yes
+23:34:58 lab: dead - the session ends here
+23:34:59 lab: 2 bouts, {'win': 1, 'killed': 1}
+23:34:59 lab: 2 bouts: {'win': 1, 'killed': 1}
+23:34:59 lab: at the end model (tx_duel.py, his inner strength 4000): exp 193502, 剑法 55, 封山剑法 128, 招架 83, 有效气上限 307, 内力上限 350 -> 胜 0.622 一场, 死 0.062 一场, 分出胜负的场次中我方 0.909
+23:35:07 snapshot R193502 训练暂停（在城隍庙）：经验 193502 exp=193502
+23:35:09 saved and quit (城隍庙)
+23:35:19 gear: ['你身上带著下列这些东西(负重 44%)：', '□紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  五百文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+23:35:19 gear: armor 46
+23:35:22 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.641 一场, 死 0.059 一场, 分出胜负的场次中我方 0.915
+23:38:20 lab: the hall was made anew (177.9 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+23:38:36 lab: read of me before the bout: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23373 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:38:40 lab: read of us while the bout was on: [(1.3, {'busy': 0, 'parry': 171}), (2.8, {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}), (4.1, {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'})]
+23:38:40 duel: bout 1: hit (my strikes 0, after his power-up 0; his 1; power-ups 0; exp 215000 before)
+23:38:51 lab: hp after the bout unreadable (KeyError('kee'))
+23:38:51 lab: bout 1 hit (the hall made anew, his inner strength 4000): 4.1 s in the bout, 194.7 s waiting for it; effective kee 307 -> None - {'hit': 1}
+23:38:51 lab: the body is down - waiting for it to come round (30 - 112 s, feature/damage.c)
+23:39:44 lab: wounded - the session ends here (the next one begins whole, from the save of make)
+23:39:45 lab: 1 bouts, {'hit': 1}
+23:39:45 lab: 1 bouts: {'hit': 1}
+23:39:45 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215001, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 19, 内力上限 350 -> 胜 0.641 一场, 死 0.258 一场, 分出胜负的场次中我方 0.713
+23:39:52 snapshot R215001 训练暂停（在城隍庙）：经验 215001 exp=215001
+23:39:53 saved and quit (城隍庙)
+23:40:04 gear: ['你身上带著下列这些东西(负重 44%)：', '□紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  五百文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+23:40:04 gear: armor 46
+23:40:06 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.641 一场, 死 0.059 一场, 分出胜负的场次中我方 0.915
+23:40:14 lab: the hall was made anew (7.4 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+23:40:31 lab: read of me before the bout: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23373 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:40:37 lab: read of us while the bout was on: [(1.5, {'busy': 0, 'parry': 171}), (2.8, {'busy': 0, 'parry': 171}), (4.1, {'busy': 0, 'parry': 171})]
+23:40:40 duel: bout 1: killed (my strikes 2, after his power-up 0; his 3; power-ups 0; exp 215000 before)
+23:40:40 lab: killed in bout 1 - {'killed': 1}
+23:40:40 lab: bout 1 killed (the hall made anew, his inner strength 4000): 5.5 s in the bout, 24.8 s waiting for it; effective kee 307 -> None - {'killed': 1}
+23:40:40 lab: after_death() now - what it logs says 顾星尘, the text being fixed in tx_run.py; it is 试剑戊
+23:40:40 death: 顾星尘 died in 水烟阁正厅
+23:40:44 death: back to life by the 小店
+23:40:55 salvage: all of it back in 水烟阁正厅; armor 46
+23:40:55 salvage: 水烟阁正厅: all of it back; armor 46
+23:41:07 snapshot R-death3 死亡：经验 193503 exp=193503
+23:41:20 lab: the hall made anew over the emptied corpse: yes
+23:41:20 lab: dead - the session ends here
+23:41:20 lab: 1 bouts, {'killed': 1}
+23:41:20 lab: 1 bouts: {'killed': 1}
+23:41:21 lab: at the end model (tx_duel.py, his inner strength 4000): exp 193503, 剑法 55, 封山剑法 128, 招架 83, 有效气上限 307, 内力上限 350 -> 胜 0.622 一场, 死 0.062 一场, 分出胜负的场次中我方 0.909
+23:41:28 snapshot R193503 训练暂停（在城隍庙）：经验 193503 exp=193503
+23:41:30 saved and quit (城隍庙)
+23:41:40 gear: ['你身上带著下列这些东西(负重 44%)：', '□紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  五百文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+23:41:40 gear: armor 46
+23:41:43 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.641 一场, 死 0.059 一场, 分出胜负的场次中我方 0.915
+23:43:23 lab: the hall was made anew (100.9 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+23:43:40 lab: read of me before the bout: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23373 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:43:47 lab: read of us while the bout was on: [(1.5, {'busy': 0, 'parry': 171}), (2.8, {'busy': 0, 'parry': 171}), (4.1, {'busy': 0, 'parry': 171})]
+23:43:47 duel: bout 1: win (my strikes 3, after his power-up 1; his 2; power-ups 1; exp 215000 before)
+23:43:48 lab: bout 1 win (in his power-up) (the hall made anew, his inner strength 4000): 7.5 s in the bout, 117.3 s waiting for it; effective kee 307 -> 307 - {'win': 1}
+23:45:37 lab: the hall was made anew (101.7 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+23:45:51 lab: read of us while the bout was on: [(1.3, {'busy': 0, 'parry': 171}), (2.8, {'busy': 0, 'parry': 171}), (4.1, {'busy': 0, 'parry': 171})]
+23:45:51 duel: bout 2: win (my strikes 1, after his power-up 0; his 0; power-ups 0; exp 215002 before)
+23:45:51 lab: bout 2 win (the hall made anew, his inner strength 4000): 4.1 s in the bout, 110.8 s waiting for it; effective kee 307 -> 307 - {'win': 2}
+23:49:34 lab: the hall was made anew (215.4 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+23:49:47 lab: read of us while the bout was on: [(1.5, {'busy': 0, 'parry': 171}), (3.0, {'busy': 0, 'parry': 171}), (4.3, {'busy': 0, 'parry': 171})]
+23:49:47 duel: bout 3: win (my strikes 3, after his power-up 2; his 1; power-ups 1; exp 215003 before)
+23:49:48 lab: bout 3 win (in his power-up) (the hall made anew, his inner strength 4000): 4.3 s in the bout, 224.4 s waiting for it; effective kee 307 -> 307 - {'win': 3}
+23:49:56 lab: 3 bouts, {'win': 3}
+23:49:56 lab: 3 bouts: {'win': 3}
+23:49:56 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215003, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.641 一场, 死 0.059 一场, 分出胜负的场次中我方 0.915
+23:50:04 snapshot R215003 训练暂停（在城隍庙）：经验 215003 exp=215003
+23:50:05 saved and quit (城隍庙)
+23:50:16 gear: ['你身上带著下列这些东西(负重 44%)：', '□紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  五百文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+23:50:16 gear: armor 46
+23:50:18 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.641 一场, 死 0.059 一场, 分出胜负的场次中我方 0.915
+23:50:24 lab: the hall was made anew (5.4 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+23:50:41 lab: read of me before the bout: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23373 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:50:46 lab: read of us while the bout was on: [(1.3, {'busy': 0, 'parry': 171}), (2.6, {'busy': 0, 'parry': 171}), (3.9, {'busy': 0, 'parry': 171}), (5.2, {'busy': 0, 'parry': 171})]
+23:50:46 duel: bout 1: win (my strikes 2, after his power-up 1; his 1; power-ups 1; exp 215000 before)
+23:50:47 lab: bout 1 win (in his power-up) (the hall made anew, his inner strength 4000): 5.2 s in the bout, 22.8 s waiting for it; effective kee 307 -> 307 - {'win': 1}
+23:50:58 lab: the hall was made anew (3.4 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+23:51:12 lab: read of us while the bout was on: [(1.3, {'busy': 0, 'parry': 171}), (2.6, {'busy': 0, 'parry': 171}), (3.9, {'busy': 0, 'parry': 171}), (5.2, {'busy': 0, 'parry': 171})]
+23:51:12 duel: bout 2: win (my strikes 1, after his power-up 0; his 0; power-ups 0; exp 215001 before)
+23:51:12 lab: bout 2 win (the hall made anew, his inner strength 4000): 5.2 s in the bout, 12.6 s waiting for it; effective kee 307 -> 307 - {'win': 2}
+23:54:19 lab: the hall was made anew (178.7 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+23:54:32 lab: read of us while the bout was on: [(1.5, {'busy': 0, 'parry': 171}), (2.8, {'busy': 0, 'parry': 171}), (4.3, {'busy': 0, 'parry': 171})]
+23:54:32 duel: bout 3: win (my strikes 2, after his power-up 1; his 1; power-ups 1; exp 215002 before)
+23:54:33 lab: bout 3 win (in his power-up) (the hall made anew, his inner strength 4000): 4.3 s in the bout, 187.7 s waiting for it; effective kee 307 -> 307 - {'win': 3}
+23:54:41 lab: 3 bouts, {'win': 3}
+23:54:41 lab: 3 bouts: {'win': 3}
+23:54:41 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215003, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.641 一场, 死 0.059 一场, 分出胜负的场次中我方 0.915
+23:54:49 snapshot R215003 训练暂停（在城隍庙）：经验 215003 exp=215003
+23:54:51 saved and quit (城隍庙)
+23:55:01 gear: ['你身上带著下列这些东西(负重 44%)：', '□紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  五百文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+23:55:01 gear: armor 46
+23:55:04 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.641 一场, 死 0.059 一场, 分出胜负的场次中我方 0.915
+23:56:32 lab: the hall was made anew (88.7 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+23:56:50 lab: read of me before the bout: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23373 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:56:55 lab: read of us while the bout was on: [(1.3, {'busy': 0, 'parry': 171}), (2.6, {'busy': 0, 'parry': 171}), (3.9, {'busy': 0, 'parry': 171}), (5.2, {'busy': 0, 'parry': 171})]
+23:56:55 duel: bout 1: win (my strikes 1, after his power-up 0; his 1; power-ups 0; exp 215000 before)
+23:56:55 lab: bout 1 win (the hall made anew, his inner strength 4000): 5.2 s in the bout, 106.1 s waiting for it; effective kee 307 -> 307 - {'win': 1}
+00:01:50 lab: the hall was made anew (287.0 s); he: force 4000 powerup 0 attack 0 defense 0 blade 120 dodge 125 parry 50 bellicosity 0 cor 30 exp 1000000 kee 770
+00:02:04 lab: read of us while the bout was on: [(1.7, {'busy': 0, 'parry': 171}), (3.0, {'busy': 0, 'parry': 171}), (4.3, {'busy': 0, 'parry': 171})]
+00:02:04 duel: bout 2: win (my strikes 2, after his power-up 1; his 0; power-ups 1; exp 215002 before)
+00:02:04 lab: bout 2 win (in his power-up) (the hall made anew, his inner strength 4000): 4.3 s in the bout, 296.0 s waiting for it; effective kee 307 -> 307 - {'win': 2}
+00:07:44 lab: the hall was made anew (331.8 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+00:07:57 lab: read of us while the bout was on: [(1.5, {'busy': 0, 'parry': 171}), (3.2, {'busy': 0, 'parry': 171}), (4.5, {'busy': 0, 'parry': 171})]
+00:07:57 duel: bout 3: hit (my strikes 1, after his power-up 0; his 1; power-ups 0; exp 215002 before)
+00:07:57 lab: bout 3 hit (the hall made anew, his inner strength 4000): 4.5 s in the bout, 340.7 s waiting for it; effective kee 307 -> 78 - {'win': 2, 'hit': 1}
+00:08:05 lab: wounded - the session ends here (the next one begins whole, from the save of make)
+00:08:05 lab: 3 bouts, {'win': 2, 'hit': 1}
+00:08:05 lab: 3 bouts: {'win': 2, 'hit': 1}
+00:08:06 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215003, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 78, 内力上限 350 -> 胜 0.641 一场, 死 0.258 一场, 分出胜负的场次中我方 0.713
+00:08:14 snapshot R215003 训练暂停（在城隍庙）：经验 215003 exp=215003
+00:08:15 saved and quit (城隍庙)
+09:30:24 gear: ['你身上带著下列这些东西(负重 85%)：', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '□牛皮盾(Leather shield)', '□紫铜战盔(Armor)', '  紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  象皮战靴(Elephant boots)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  四百三十文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+09:30:24 gear: armor 51
+09:30:47 shield trip: money {'gold': 2, 'silver': 100, 'coin': 0}
+09:31:00 shield trip: coins changed at the bank; now {'gold': 2, 'silver': 99, 'coin': 100}
+09:31:12 shield trip: bought and put on the 牛皮盾 (你装备牛皮盾。
+> 
+> 你装备牛皮盾。)
+09:31:24 gear: shield trip: bought and put on the 牛皮盾; money left {'gold': 2, 'silver': 96, 'coin': 60}; in 淳风武馆大厅
+09:31:24 lab: route test: shield_trip 'done' in 0.6 min; in 淳风武馆大厅; armor 51; money {'gold': 2, 'silver': 96, 'coin': 60}
+09:31:27 lab: route test over: in 城隍庙
+09:31:27 lab: 0 bouts, {}
+09:31:27 lab: 0 bouts: {}
+09:31:27 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.641 一场, 死 0.059 一场, 分出胜负的场次中我方 0.915
+09:31:34 snapshot R215000 训练暂停（在城隍庙）：经验 215000 exp=215000
+09:31:36 saved and quit (城隍庙)

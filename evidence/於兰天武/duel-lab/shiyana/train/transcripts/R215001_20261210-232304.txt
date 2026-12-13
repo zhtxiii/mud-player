@@ -1,0 +1,77 @@
+里程碑 R215001：训练暂停（在城隍庙）：经验 215001
+记录时间（本机时钟）：2026-12-10 23:23:04
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：试剑甲（id: shiyana）
+
+> uptime
+东方故事Ⅱ已经执行了四天八小时二十分五秒
+
+> 刷新员的身影突然出现在一阵烟雾之中。
+> hp
+▼ 【 剑  士 】封山剑派第十四代弟子 试剑甲(Shiyana)
+ 精： 220/ 220 (100%)  灵力：   0/   0 (+0)
+ 气：  42/  48 ( 15%)  内力： 350/ 350 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   4/  340      潜能： 300
+ 饮水：  80/  340      经验： 215001
+> 
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 出类拔萃 52/0
+□fonxanforce (fonxanforce)    - 驾轻就熟 40/0
+□fonxansword (fonxansword)    - 深不可测 129/0
+  force (force)                - 半生不熟 25/0
+□liuh-ken (liuh-ken)          - 初学乍练 9/0
+  parry (parry)                - 登峰造极 84/0
+  spring-blade (spring-blade)  - 粗通皮毛 13/0
+  sword (sword)                - 出类拔萃 56/0
+  unarmed (unarmed)            - 半生不熟 29/0
+
+> 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+> i
+你身上带著下列这些东西(负重 44%)：
+□紫铜战盔(Armor)
+□象皮战靴(Elephant boots)
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  牛皮酒袋(Wineskin)
+  匕首(Dagger)
+  竹剑(Bamboo sword)
+□布衣(Cloth)
+  五百文钱(Coin)
+  一百两银子(Silver)
+  二两黄金(Gold)
+> 试剑己往南离开。
+> enable
+以下是你目前使用中的特殊技能。
+  内功 (force)        ： fonxanforce           有效等级： 52
+  拳脚 (unarmed)      ： liuh-ken              有效等级： 23
+  轻功 (dodge)        ： 无                    有效等级： 17
+  剑法 (sword)        ： fonxansword           有效等级：157
+  招架 (parry)        ： fonxansword           有效等级：171
+> 
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 出类拔萃 52/0
+□fonxanforce (fonxanforce)    - 驾轻就熟 40/0
+□fonxansword (fonxansword)    - 深不可测 129/0
+  force (force)                - 半生不熟 25/0
+□liuh-ken (liuh-ken)          - 初学乍练 9/0
+  parry (parry)                - 登峰造极 84/0
+  spring-blade (spring-blade)  - 粗通皮毛 13/0
+  sword (sword)                - 出类拔萃 56/0
+  unarmed (unarmed)            - 半生不熟 29/0
+
+> 
+> save
+档案储存完毕。
+> 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：/home/user/project/mud_player/mud-migration-20261130/MUD-ES2/mudlib/data/user/s/shiyana.o
+副本：/home/user/project/mud_player/mud-migration-20261130/evidence/於兰天武/duel-lab/shiyana/train/save-snapshots/R215001_20261210-232304_shiyana.o
+SHA-256：75a3a258553b8fb14a5ea1bc457f56f7df724cbd67f991899fd6de1522b16ce7
+关键字段：{'combat_exp': 215001, 'potential': 300, 'learned_points': 0, 'bellicosity': 749, 'betrayer': 1, 'max_force': 350, 'force': 350, 'max_kee': 307, 'eff_kee': 49, 'kee': 48, 'sen': 100, 'gin': 220, 'water': 79, 'MKS': 751, 'score': 10, 'mud_age': 604428, 'age': 20, 'family': '(["enter_time":1795754550,"title":"弟子","privs":0,"master_id":"master swordsman","family_name":"封山剑派","master_name":"柳淳风","generation":14,])'}

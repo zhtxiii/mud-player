@@ -1,0 +1,30 @@
+{
+ "shiyana": {
+  "password": "<PASSWORD-lab-password>",
+  "name": "试剑甲"
+ },
+ "shijianyi": {
+  "password": "<PASSWORD-lab-password>",
+  "name": "试剑乙"
+ },
+ "shijianbing": {
+  "password": "<PASSWORD-lab-password>",
+  "name": "试剑丙"
+ },
+ "shijianding": {
+  "password": "<PASSWORD-lab-password>",
+  "name": "试剑丁"
+ },
+ "shijianwu": {
+  "password": "<PASSWORD-lab-password>",
+  "name": "试剑戊"
+ },
+ "shijianji": {
+  "password": "<PASSWORD-lab-password>",
+  "name": "试剑己"
+ },
+ "abc": {
+  "password": "<PASSWORD-lab-password>",
+  "name": "刷新员"
+ }
+}

@@ -1,0 +1,2 @@
+公开副本说明：login/x/xingchen.o、login/y/yunwuxin.o 的 password（游戏存的是加盐的哈希）在公开副本里换成了占位符，
+所以它们的 SHA-256 与本目录的 SHA256SUMS.txt 对不上；其余文件与记录一致。原件只在本机。

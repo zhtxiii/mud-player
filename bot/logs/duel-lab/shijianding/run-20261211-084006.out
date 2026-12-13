@@ -1,0 +1,17 @@
+2026-12-11 08:40:06 lab: the save of make put back before the login
+08:40:08 gear: no sword to be found
+08:40:13 gear: ['你身上带著下列这些东西(负重 7%)：', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '□布衣(Cloth)', '  三百八十五文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+08:40:13 gear: armor 1
+08:40:47 lab: shield: buy -> ')\n包子(Dumpling)\n牛皮盾(Leather shield)\n武器店掌柜 万晓生(Weaponor)\n> 你向万晓生买下一面牛皮盾。'
+08:40:48 lab: shield: wear -> '你装备牛皮盾。\n> \n> 你装备牛皮盾。'; worn True
+08:40:48 go_to: no route from 京师武器店 to 城隍庙
+08:40:48 lab: shield: worn
+08:40:48 go_to: no route from 京师武器店 to 城隍庙
+08:40:52 go_to: no route from 京师武器店 to 兵器储藏室
+08:40:53 go_to: no route from 京师武器店 to 城隍庙
+08:40:53 lab: 0 bouts, {}
+08:40:53 lab: 0 bouts: {}
+08:40:53 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.642 一场, 死 0.152 一场, 分出胜负的场次中我方 0.809
+08:40:54 go_to: no route from 京师武器店 to 城隍庙
+08:41:00 snapshot R215000 训练暂停（在京师武器店）：经验 215000 exp=215000
+08:41:01 saved and quit (京师武器店)

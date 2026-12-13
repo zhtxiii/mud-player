@@ -1,0 +1,33 @@
+# mud-server.service - the ES2 game server (FluffOS driver) on 127.0.0.1:4000 as a unit of the
+# user's systemd.  Installed by run/systemd-user/install.sh (which writes @ROOT@ into a copy
+# under ~/.config/systemd/user/); the file here is the template.
+#
+# start-mud.sh does what it always does (runtime config, ICU data, rotating the logs) and then,
+# with MUD_FOREGROUND=1, puts the driver in the foreground in place of itself: systemd watches
+# the driver itself.  Nothing inside the MUD-ES2 repository is touched.
+
+[Unit]
+Description=ES2 MUD server (FluffOS driver) on 127.0.0.1:4000
+# Five starts that fail within ten minutes leave the unit "failed" instead of looping for ever
+# (`systemctl --user reset-failed mud-server.service`, then `start`, clears that).
+StartLimitIntervalSec=600
+StartLimitBurst=5
+
+[Service]
+Type=exec
+WorkingDirectory=@ROOT@/run
+Environment=MUD_FOREGROUND=1
+ExecStart=/bin/bash @ROOT@/run/start-mud.sh
+# the pid file of the foreground driver is of no use once the driver is gone
+ExecStopPost=/bin/rm -f @ROOT@/run/mudos.pid
+# the same two logs start-mud.sh writes to (it keeps the previous generation as .old)
+StandardOutput=append:@ROOT@/run/driver.out.log
+StandardError=append:@ROOT@/run/driver.err.log
+# a driver that dies (crash, killed by a signal) is started again five seconds later; one that
+# exits by itself (a shutdown from inside the game, SIGTERM from run/stop-mud.sh) is not
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=30
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,19 @@
+check-in after 55 minutes
+progress: (('F', '23'), ('base_force', '13'), ('exp', '2295'), ('farm', '1323/1335'), ('force', '22/61'), ('pot', '67'))
+, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (22, 61, 0), 'water': (88, 400), 'food': (0, 400), 'pot': (97,), 'exp': (2239,)}
+06:46:39 >> base  (exp 2239 pot 97 kee 113 force 22/61 sword 25 F 23 parry 15 base_force 13 cel 0 attack 16439 punch 4839 | lesson ('sword', 28) | fist 芳绫 0.16 | brawl 伙计 x8 D 0.75 k 1 30/h dagger)
+06:58:37 base block in 淳风武馆大厅: 0 kee turns (exercise/practice), 70 lessons; {'gin': (10, 100, 10, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (22, 61, 0), 'water': (79, 400), 'food': (0, 400), 'pot': (28,), 'exp': (2239,)}
+06:58:46 snapshot F2239 训练暂停（在淳风武馆大厅）：经验 2239 exp=2239
+06:58:46 saved; NOT quitting (online 25.06 h: a fresh login would re-roll the gift stats) - reconnect!
+2026-11-29 06:58:46 supervisor: exit=0 after 37214 s
+2026-11-29 06:58:46 supervisor: STOP file present ('test: no-quit reconnect 06:58:36'): waiting up to 45 minutes
+2026-11-29 06:58:56 supervisor: STOP file lifted
+2026-11-29 06:58:58 supervisor: launch 2
+06:59:03 >> farm  (exp 2239 pot 28 kee 113 force 22/61 sword 27 F 23 parry 15 base_force 13 cel 0 attack 17739 punch 4839 | lesson ('sword', 28) | fist 芳绫 0.16 | brawl 伙计 x8 D 0.75 k 1 30/h dagger)
+07:19:17 farm block in 禁闭房 vs 芳绫 (chance 0.16): 46 hits in 335 strikes (16/min), 15 refused, 20 min; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (22, 61, 0), 'water': (85, 400), 'food': (0, 400), 'pot': (65,), 'exp': (2274,)}
+07:19:20 >> spar  (exp 2274 pot 65 kee 113 force 22/61 sword 27 F 23 parry 15 base_force 13 cel 0 attack 17774 punch 4874 | lesson ('sword', 28) | fist 芳绫 0.16 | brawl 伙计 x8 D 0.75 k 1 31/h dagger)
+07:19:28 brawl in 棺材铺 vs 伙计 x8: D 0.75, k 1, about 31/h, dagger; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (22, 61, 0), 'water': (85, 400), 'food': (0, 400), 'pot': (65,), 'exp': (2274,)}
+07:44:29 spar calibration: measured 50/h vs model 289/h -> calib 0.140
+07:44:29 brawl block in 棺材铺 vs 伙计 x8 (D 0.75, k 1, dagger): 0 hits, 3 blows taken, 0 refused, 0 strikes in 25 min; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (22, 61, 0), 'water': (86, 400), 'food': (0, 400), 'pot': (67,), 'exp': (2295,)}
+07:44:31 >> farm  (exp 2295 pot 67 kee 113 force 22/61 sword 27 F 23 parry 15 base_force 13 cel 0 attack 17795 punch 4895 | lesson ('sword', 28) | fist 芳绫 0.16 | brawl 伙计 x8 D 0.75 k 1 41/h dagger)
+

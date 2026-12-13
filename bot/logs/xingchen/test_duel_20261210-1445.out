@@ -1,0 +1,11 @@
+14:45:08 --- session start (test duel, 0 min): exp by save 118036
+14:45:16 gear: ['你身上带著下列这些东西(负重 42%)：', '□紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  六十五两银子(Silver)', '  一两黄金(Gold)', '  十二文钱(Coin)']
+14:45:16 gear: armor 46
+14:45:18 start: exp 118036 pot 100 kee 163/245 gin 220/220 sword 54 F 78 parry 55 | powers (503836, 119636, 503836) | 二十岁, bellicosity 749, 751 kills
+14:45:18 model (tx_duel.py, his inner strength 4000): exp 118036, 剑法 54, 封山剑法 78, 招架 55, 有效气上限 245, 内力上限 111 -> 胜 0.238 一场, 死 0.334 一场, 分出胜负的场次中我方 0.416
+14:45:18 duel: visit - exp 118036, sword 54 F 78 parry 55, kee 163/245, bellicosity 749, inner strength 111 | model (his 4000): win 0.238, dead 0.334, won of the decided 0.416
+14:45:29 duel: dry run - the hall is reached (水烟阁正厅), he is there; no bout
+14:45:30 duel test: 'nowin' (in 水烟阁正厅)
+14:45:45 snapshot R118036 训练暂停（在淳风武馆大厅）：经验 118036 exp=118036
+14:45:47 saved and quit (淳风武馆大厅)
+test rc=0

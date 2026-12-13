@@ -1,0 +1,6 @@
+RUN LOG SHOWS 'CRASH'
+16:55:33 CRASH: Traceback (most recent call last): |   File "C:\Users\project\mud\bot\tx_sched.py", line 1393, in main |     if farm_block(p, c['farm'], out, c) != 'ok': |        ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^ |   File "C:\Users\project\mud\bot\tx_sched.py", line 791, in farm_block |     raise ConnectionError('closed') | ConnectionError: closed | 
+16:55:33 end_session: ConnectionError('not connected')
+2026-11-28 16:55:33 supervisor: exit=2 after 2533 s
+2026-11-28 16:55:37 supervisor: launch 2
+

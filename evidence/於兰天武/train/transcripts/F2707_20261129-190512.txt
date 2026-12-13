@@ -1,0 +1,69 @@
+里程碑 F2707：训练暂停（在禁闭房）：经验 2707
+记录时间（本机时钟）：2026-11-29 19:05:12
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：顾星尘（id: xingchen）
+
+> uptime
+东方故事Ⅱ已经执行了三小时七分五十四秒
+
+> 
+> hp
+▼ 【 剑  士 】封山剑派第十四代弟子 顾星尘(Xingchen)
+ 精： 120/ 120 (100%)  灵力：   0/   0 (+0)
+ 气： 135/ 135 (100%)  内力：   0/  61 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 99
+ 饮水：  78/  400      经验： 2707
+> 
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 7/48
+□fonxanforce (fonxanforce)    - 初学乍练 5/0
+□fonxansword (fonxansword)    - 半生不熟 24/150
+  force (force)                - 半生不熟 20/0
+□liuh-ken (liuh-ken)          - 粗通皮毛 10/0
+  parry (parry)                - 粗通皮毛 15/217
+  spring-blade (spring-blade)  - 粗通皮毛 13/106
+  sword (sword)                - 半生不熟 29/0
+  unarmed (unarmed)            - 半生不熟 20/307
+
+> 
+> i
+你身上带著下列这些东西(负重 3%)：
+  牛皮酒袋(Wineskin)
+  四十九文钱(Coin)
+  竹剑(Bamboo sword)
+□布衣(Cloth)
+> 
+> enable
+以下是你目前使用中的特殊技能。
+  内功 (force)        ： fonxanforce           有效等级： 15
+  拳脚 (unarmed)      ： liuh-ken              有效等级： 20
+  轻功 (dodge)        ： 无                    有效等级：  3
+  剑法 (sword)        ： fonxansword           有效等级： 38
+  招架 (parry)        ： fonxansword           有效等级： 31
+> 
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 7/48
+□fonxanforce (fonxanforce)    - 初学乍练 5/0
+□fonxansword (fonxansword)    - 半生不熟 24/150
+  force (force)                - 半生不熟 20/0
+□liuh-ken (liuh-ken)          - 粗通皮毛 10/0
+  parry (parry)                - 粗通皮毛 15/217
+  spring-blade (spring-blade)  - 粗通皮毛 13/106
+  sword (sword)                - 半生不熟 29/0
+  unarmed (unarmed)            - 半生不熟 20/307
+
+> 
+> save
+档案储存完毕。
+> 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\x\xingchen.o
+副本：C:\Users\project\mud\evidence\於兰天武\train\save-snapshots\F2707_20261129-190512_xingchen.o
+SHA-256：04c5b4755ea7205514c6b7176aea933508c355a1f62fd649d7f18e54611e6a7c
+关键字段：{'combat_exp': 2707, 'potential': 1488, 'learned_points': 1389, 'bellicosity': 1, 'betrayer': 1, 'max_force': 61, 'force': 0, 'max_kee': 135, 'eff_kee': 135, 'kee': 135, 'sen': 100, 'gin': 120, 'water': 78, 'MKS': 1, 'score': 0, 'mud_age': 128349, 'age': 15, 'family': '(["enter_time":1795754550,"privs":0,"title":"弟子","master_id":"master swordsman","family_name":"封山剑派","master_name":"柳淳风","generation":14,])'}

@@ -1,0 +1,29 @@
+2026-12-10 20:33:56 lab: the save of make put back before the login
+20:33:59 gear: no sword to be found
+20:34:04 gear: ['你身上带著下列这些东西(负重 7%)：', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '□布衣(Cloth)', '  三百八十五文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+20:34:04 gear: armor 1
+20:35:07 lab: the bamboo sword is had in 兵器储藏室
+20:35:09 armor trip: money {'gold': 2, 'silver': 100, 'coin': 385}
+20:35:24 armor trip: bought and put on 战靴 (你穿上一件象皮战靴。
+> 
+> 你穿上一件象皮战靴。)
+20:35:31 armor trip: bought and put on 战盔 (：客官请付现钞。
+
+> 你穿上一件紫铜战盔。
+> 万晓生冷冷地说：客官请付现钞。)
+20:35:41 gear: armor trip: bought 战靴 and 战盔; money left {'gold': 0, 'silver': 80, 'coin': 385}; in 城隍庙; 0.5 min
+20:35:41 lab: armor trip 'done'; armor 46
+20:35:42 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.635 一场, 死 0.066 一场, 分出胜负的场次中我方 0.905
+20:39:15 lab: the hall was made anew (213.5 s); he: force ? powerup ? attack ? defense ? blade ? dodge ? parry ? bellicosity ? cor ? exp ? kee ?
+20:39:31 lab: read of me before the bout: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21358 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+20:39:33 duel: bout 1: win (my strikes 2, after his power-up 1; his 0; power-ups 1; exp 215000 before)
+20:39:33 lab: bout 1 win (in his power-up) (the hall made anew, his inner strength 4000): 1.4 s in the bout, 229.5 s waiting for it; effective kee 307 -> 307 - {'win': 1}
+20:40:28 lab: the hall was made anew (46.6 s); he: force ? powerup ? attack ? defense ? blade ? dodge ? parry ? bellicosity ? cor ? exp ? kee ?
+20:40:40 duel: bout 2: hit (my strikes 0, after his power-up 0; his 1; power-ups 0; exp 215000 before)
+20:40:40 lab: bout 2 hit (the hall made anew, his inner strength 4000): 3.2 s in the bout, 55.6 s waiting for it; effective kee 307 -> 96 - {'win': 1, 'hit': 1}
+20:55:12 lab: not whole within the time
+20:55:12 lab: 2 bouts, {'win': 1, 'hit': 1}
+20:55:12 lab: 2 bouts: {'win': 1, 'hit': 1}
+20:55:13 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 177, 内力上限 350 -> 胜 0.635 一场, 死 0.247 一场, 分出胜负的场次中我方 0.720
+20:55:20 snapshot R215000 训练暂停（在城隍庙）：经验 215000 exp=215000
+20:55:22 saved and quit (城隍庙)

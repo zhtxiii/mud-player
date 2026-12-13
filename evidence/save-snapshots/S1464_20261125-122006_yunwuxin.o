@@ -1,0 +1,6 @@
+#/obj/user.c
+dbase (["sen":100,"title":"振远镖局第二代弟子","gift_tag":1,"water":81,"channels":({"chat",}),"per":30,"birthday":1795563061,"default_actions":,"class":"guardman","race":"人类","kee":100,"env":(["wimpy":25,]),"gender":"男性","startroom":"/u/cloud/biaoju","con":30,"max_gin":100,"betrayer":1,"cor":30,"potential":165,"spi":30,"max_kee":100,"name":"云无心","mud_age":17232,"int":30,"eff_gin":100,"id":"yunwuxin","actions":,"combat_exp":1464,"cps":30,"score":0,"food":0,"learned_points":160,"kar":30,"bellicosity":0,"eff_sen":100,"age":14,"eff_kee":100,"disable_type":" <昏迷不醒>","str":30,"family":(["enter_time":1795567802,"title":"弟子","privs":0,"master_id":"master guardman","family_name":"振远镖局","master_name":"陈剑秋","generation":2,]),"max_sen":100,"gin":100,])
+skills (["liuh-ken":5,"unarmed":7,"spring-blade":16,"parry":14,])
+learned (["liuh-ken":0,"unarmed":47,"spring-blade":59,"parry":9,])
+skill_map (["parry":"spring-blade",])
+autoload ({"/obj/money/coin:5",})

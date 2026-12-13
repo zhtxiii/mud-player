@@ -1,0 +1,11 @@
+RUN ENDED
+14:03:10 supervisor: launch 1
+14:03:16 >> farm  (exp 958 pot 0 kee 104 force 24/18 sword 0 F 0 parry 14 base_force 7 cel 0 attack 958 | lesson ('force', 20) | farm 玄真 0.08)
+14:03:28 inner art mapped: fonxanforce (Ok)
+14:09:23 farm block in 石英岩石阶2 vs 玄真 (chance 0.08): 5 hits in 5 min, 15 kee turns; {'gin': (100, 100, 100), 'kee': (104, 104, 100), 'sen': (100, 100, 100), 'force': (30, 18, 0), 'water': (71, 400), 'food': (0, 400), 'pot': (5,), 'exp': (963,)}
+14:09:30 snapshot F963 训练暂停（在石英岩石阶2）：经验 963 exp=963
+14:09:32 saved and quit (石英岩石阶2)
+exit=0 (14:09:32)
+14:09:36 supervisor: STOP file present - not relaunching
+exit=stopped
+

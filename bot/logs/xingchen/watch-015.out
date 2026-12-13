@@ -1,0 +1,21 @@
+check-in after 55 minutes
+progress: (('F', '20'), ('base_force', '13'), ('exp', '1451'), ('farm', '358/370'), ('force', '54/54'), ('pot', '46'))
+, 100), 'sen': (100, 100, 100, 100), 'force': (54, 54, 0), 'water': (74, 400), 'food': (0, 400), 'pot': (98,), 'exp': (1420,)}
+18:12:22 >> base  (exp 1420 pot 98 kee 113 force 54/54 sword 2 F 16 parry 14 base_force 13 cel 0 attack 3020 punch 1420 | lesson ('fonxansword', 24) | fist 玄真 0.14 | brawl 伙计 x8 D 0.58 k 1 218/h sword)
+18:26:55 base block in 淳风武馆大厅: 0 kee turns (exercise/practice), 85 lessons; {'gin': (15, 100, 15, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (54, 54, 0), 'water': (78, 400), 'food': (0, 400), 'pot': (14,), 'exp': (1420,)}
+18:27:04 snapshot F1420 训练暂停（在淳风武馆大厅）：经验 1420 exp=1420
+18:27:05 saved and quit (淳风武馆大厅)
+2026-11-28 18:27:05 supervisor: exit=0 after 3631 s
+2026-11-28 18:27:05 supervisor: STOP file present ('hold: brawl dagger fix 18:26:50'): waiting up to 45 minutes
+2026-11-28 18:27:05 supervisor: STOP is final ('hold: brawl dagger f') - not relaunching
+2026-11-28 18:27:05 supervisor: exit=stopped
+2026-11-28 18:27:43 supervisor: launch 1
+18:27:49 >> spar  (exp 1420 pot 15 kee 113 force 54/54 sword 2 F 20 parry 14 base_force 13 cel 0 attack 4420 punch 1420 | lesson ('fonxansword', 24) | fist 玄真 0.14 | brawl 伙计 x8 D 0.66 k 1 206/h dagger)
+18:27:57 no dagger: buying one at the inn
+18:28:04 buy dagger: ok
+18:28:09 brawl in 棺材铺 vs 伙计 x8: D 0.66, k 1, about 206/h, dagger; {'gin': (25, 100, 25, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (54, 54, 0), 'water': (77, 400), 'food': (60, 400), 'pot': (15,), 'exp': (1420,)}
+18:53:10 brawl block in 棺材铺 vs 伙计 x8 (D 0.66, k 1, dagger): 0 hits, 1 blows taken, 0 refused, 0 strikes in 25 min; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (54, 54, 0), 'water': (82, 400), 'food': (0, 400), 'pot': (17,), 'exp': (1424,)}
+18:53:12 >> farm  (exp 1424 pot 17 kee 113 force 54/54 sword 2 F 20 parry 14 base_force 13 cel 0 attack 4424 punch 1424 | lesson ('fonxansword', 24) | fist 玄真 0.14 | brawl 伙计 x8 D 0.66 k 1 206/h dagger)
+19:13:22 farm block in 石英岩石阶2 vs 玄真 (chance 0.14): 39 hits in 307 strikes (15/min), 5 refused, 20 min; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (54, 54, 0), 'water': (85, 400), 'food': (0, 400), 'pot': (46,), 'exp': (1451,)}
+19:13:25 >> farm  (exp 1451 pot 46 kee 113 force 54/54 sword 2 F 20 parry 14 base_force 13 cel 0 attack 4451 punch 1451 | lesson ('fonxansword', 24) | fist 玄真 0.14 | brawl 伙计 x8 D 0.66 k 1 207/h dagger)
+

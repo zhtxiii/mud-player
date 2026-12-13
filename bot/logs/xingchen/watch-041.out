@@ -1,0 +1,21 @@
+check-in after 55 minutes
+progress: (('F', '24'), ('base_force', '20'), ('exp', '2825'), ('farm', '1666/1678'), ('force', '0/61'), ('pot', '100'))
+n': (100, 100, 100, 100), 'force': (0, 61, 0), 'water': (102, 400), 'food': (0, 400), 'pot': (100,), 'exp': (2823,)}
+20:00:22 >> spar  (exp 2823 pot 100 kee 99 force 0/61 sword 29 F 24 parry 15 base_force 20 cel 0 attack 21023 punch 5423 | lesson None | fist 芳绫 0.18 | brawl 伙计 x8 D 0.78 k 1 109/h dagger)
+20:00:23 no dagger: buying one at the inn
+20:00:29 buy dagger: failed ('你的钱不够。\n>')
+20:00:35 brawl in 棺材铺 vs 伙计 x8: D 0.78, k 1, about 109/h, dagger; {'gin': (120, 120, 100, 100), 'kee': (99, 135, 73, 100), 'sen': (100, 100, 100, 100), 'force': (0, 61, 0), 'water': (102, 400), 'food': (0, 400), 'pot': (100,), 'exp': (2823,)}
+20:00:57 brawl: the unspent potential is at its cap of 100 - off to the lessons
+20:00:57 spar calibration: measured 60/h vs model 324/h -> calib 0.261
+20:00:57 brawl block in 棺材铺 vs 伙计 x8 (D 0.78, k 1, dagger): 0 hits, 1 blows taken, 0 refused, 3 strikes in 0 min; {'gin': (120, 120, 100, 100), 'kee': (92, 135, 68, 100), 'sen': (100, 100, 100, 100), 'force': (0, 61, 0), 'water': (98, 400), 'food': (0, 400), 'pot': (100,), 'exp': (2825,)}
+20:01:00 >> spar  (exp 2825 pot 100 kee 92 force 0/61 sword 29 F 24 parry 15 base_force 20 cel 0 attack 21025 punch 5425 | lesson None | fist 芳绫 0.18 | brawl 伙计 x8 D 0.78 k 1 85/h dagger)
+20:01:01 no dagger: buying one at the inn
+20:01:07 buy dagger: failed ('你的钱不够。\n>')
+20:01:13 brawl in 棺材铺 vs 伙计 x8: D 0.78, k 1, about 85/h, dagger; {'gin': (120, 120, 100, 100), 'kee': (92, 135, 68, 100), 'sen': (100, 100, 100, 100), 'force': (0, 61, 0), 'water': (98, 400), 'food': (0, 400), 'pot': (100,), 'exp': (2825,)}
+20:01:34 brawl: the unspent potential is at its cap of 100 - off to the lessons
+20:01:34 brawl block in 棺材铺 vs 伙计 x8 (D 0.78, k 1, dagger): 0 hits, 0 blows taken, 0 refused, 0 strikes in 0 min; {'gin': (120, 120, 100, 100), 'kee': (93, 135, 68, 100), 'sen': (100, 100, 100, 100), 'force': (0, 61, 0), 'water': (95, 400), 'food': (0, 400), 'pot': (100,), 'exp': (2825,)}
+20:01:37 >> spar  (exp 2825 pot 100 kee 93 force 0/61 sword 29 F 24 parry 15 base_force 20 cel 0 attack 21025 punch 5425 | lesson None | fist 芳绫 0.18 | brawl 伙计 x8 D 0.78 k 1 85/h dagger)
+20:01:38 no dagger: buying one at the inn
+20:01:45 buy dagger: failed ('你的钱不够。\n> 店小二用脖子上的毛巾抹了抹手，说道：这位小老弟，请进请进。')
+20:01:50 brawl in 棺材铺 vs 伙计 x8: D 0.78, k 1, about 85/h, dagger; {'gin': (120, 120, 100, 100), 'kee': (98, 135, 72, 100), 'sen': (100, 100, 100, 100), 'force': (0, 61, 0), 'water': (94, 400), 'food': (0, 400), 'pot': (100,), 'exp': (2825,)}
+

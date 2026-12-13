@@ -1,0 +1,1 @@
+camp: rc=1 12 OK, 1 bad; last: TypeError: can only concatenate tuple (not "int") to tuple

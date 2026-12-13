@@ -1,0 +1,15 @@
+1. shuttle, 200 s: result 'time' in 10.4 game-min; fights 95, landed 80, learns 28, exercises 7 (levels 1), regens 0, capped 26; pot 96 gin 83 kee 235 pool 79/63; room hall
+    an hour of the game: 463 landed, 162 lessons (potential spent), 41 exercises; at the hall (pot, gin %): [(100, 100), (100, 100), (100, 57)]
+    event: shuttle bag: 3 legs, +80 exp, +26 pot, 28 lessons, 7 exercises (1 levels), inner strength 62 -> 63 in 3.5 min (time)
+    after what (the bag's own lines left out): lesson lesson lesson shuttle
+    OK
+7. routine, key on, nothing pays: result 'spar-stub' in 0.4 game-min; fights 2, landed 0, learns 0, exercises 1 (levels 0), regens 0, capped 0; pot 70 gin 160 kee 94 pool 81/62; room bag
+    event: shuttle bag: 2 legs, +0 exp, +0 pot, 0 lessons, 1 exercises (0 levels), inner strength 62 -> 62 in 0.1 min (none)
+    log: bag: 芙云 not in 客房6 (你想攻击谁？)
+    log: bag: 昭蓉 not in 内厅2 (你想攻击谁？)
+    after what (the bag's own lines left out): shuttle
+    OK
+13. the plan, sword 53 / 封山剑法 54 with lesson_sword True then False; 54 with the base sword; 40 with the art; 102 and 103 (the cap by cap_raw: 103): (('sword', 54), ('fonxansword', 55), ('fonxansword', 55), ('fonxansword', 103), ('fonxansword', 103), None)
+    OK
+ALL OK (3 checks run)
+rc 0

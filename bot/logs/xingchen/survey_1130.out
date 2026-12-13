@@ -1,0 +1,107 @@
+53 of 693 NPCs; 338 rooms reachable from /d/snow/schoolhall (graph has 546)
+人灵「区冥」     d/latemoon/upstar/npc/statue.c exp=50000000 cor=20  cps=20 str=20 A=51125000 dp=51125000 pp=25000000 lv=(150, 150, 0) att="friendly" wpn=-
+           skills=unarmed100,dodge100,tenderzhi100,iceforce100,stormdance100,force100 map=dodge>stormdance,force>iceforce,unarmed>tenderzhi own_accept=- combat_chat=0 rooms=佛堂 x1
+凤凰         d/latemoon/room/npc/fireangel.c exp=50000000 cor=20  cps=20 str=20 A=51125000 dp=51125000 pp=25000000 lv=(150, 150, 0) att="friendly" wpn=-
+           skills=unarmed100,dodge100,tenderzhi100,iceforce100,stormdance100,force100 map=dodge>stormdance,force>iceforce,unarmed>tenderzhi own_accept=- combat_chat=0 rooms=小花池 x1
+安妮儿        d/latemoon/room/npc/annihi.c exp=5000000  cor=20  cps=20 str=20 A=6125000  dp=6125000  pp=6125000  lv=(150, 150, 150) att="peaceful" wpn=sword/27/紫玉宝剑
+           skills=unarmed100,dodge100,force100,parry100,pyrobat-steps100,snowshade-force100,snowshade-sword100,sword100 map=dodge>pyrobat-steps,force>snowshade-force,parry>snowshade-sword,sword>snowshade-sword own_accept=- combat_chat=0 rooms=西厢房 x1
+程不平        d/choyin/npc/judgeman.c      exp=5000000  cor=25  cps=20 str=22 A=5041666  dp=6125000  pp=5041666  lv=(50, 150, 50) att="friendly" wpn=-
+           skills=unarmed100,literate100,parry100,dodge100,pyrobat-steps100,force100,spells100,buddhism90 map=dodge>pyrobat-steps own_accept=y combat_chat=0 rooms=大堂 x1(未通)
+瑷伦         d/latemoon/room/npc/elon.c   exp=3000000  cor=20  cps=20 str=21 A=5871708  dp=5871708  pp=3072000  lv=(205, 205, 60) att="peaceful" wpn=whip/1/皮鞭
+           skills=unarmed150,dodge150,force150,whip150,throwing150,iceforce130,stormdance130,tenderzhi130,snowwhip130,sword120,parry120 map=dodge>stormdance,force>iceforce,unarmed>tenderzhi,whip>snowwhip own_accept=- combat_chat=0 rooms=东厢房 x1
+媒婆         u/cloud/npc/mei_po.c         exp=10000    cor=20  cps=20 str=20 A=1135000  dp=5218333  pp=5000     lv=(150, 250, 0) att="friendly" wpn=-
+           skills=dodge500,unarmed300,literate70 map= own_accept=- combat_chat=0 rooms=红娘庄 x1
+阮欣郁        d/latemoon/room/npc/shinyu.c exp=5000000  cor=20  cps=20 str=20 A=5000333  dp=5041666  pp=2500000  lv=(10, 50, 0) att="friendly" wpn=-
+           skills=dodge100,spring-blade100,blade100,force100,unarmed20 map=blade>spring-blade own_accept=- combat_chat=0 rooms=沐浴更衣室 x1
+带刀侍卫       d/choyin/npc/magistra.c      exp=1000000  cor=28  cps=18 str=45 A=4087000  dp=2944000  pp=1021333  lv=(210, 180, 40) att="heroism" wpn=blade/37/乌檀木刀
+           skills=shortsong-blade150,blade120,dodge120,fall-steps120,parry80 map=blade>shortsong-blade,dodge>fall-steps own_accept=- combat_chat=0 rooms=县府衙门 x2; 县衙内院 x4(未通); 大堂 x2(未通)
+朱鸿雪        u/cloud/npc/god.c            exp=1000000  cor=30  cps=30 str=26000 A=2125000  dp=2125000  pp=500000   lv=(150, 150, 0) att="peaceful" wpn=sword/27/紫玉宝剑
+           skills=unarmed100,dodge100,force100,pyrobat-steps100,snowshade-force100,snowshade-sword100,sword100 map=dodge>pyrobat-steps,force>snowshade-force,sword>snowshade-sword own_accept=y combat_chat=0 rooms=场院前厅 x1
+潘军禅        daemon/class/fighter/executioner.c exp=1000000  cor=30  cps=30 str=30 A=2125000  dp=2125000  pp=1041666  lv=(150, 150, 50) att="friendly" wpn=sword/80/?
+           skills=force100,unarmed100,sword100,parry100,dodge100,celestial100,celestrike100,pyrobat-steps100,six-chaos-sword100 map=dodge>pyrobat-steps,force>celestial,sword>six-chaos-sword,unarmed>celestrike own_accept=- combat_chat=90! rooms=水烟阁正厅 x1(未通)
+於兰天武       daemon/class/fighter/champion.c exp=1000000  cor=30  cps=30 str=30 A=1576000  dp=1732333  pp=1041666  lv=(120, 130, 50) att="peaceful" wpn=blade/96/?
+           skills=force100,unarmed100,parry100,celestial100,celestrike100,pyrobat-steps90,sword80,blade80,dodge80,spring-blade80,throwing50 map=blade>spring-blade,dodge>pyrobat-steps,force>celestial,unarmed>celestrike own_accept=- combat_chat=80! rooms=水烟阁正厅 x1(未通)
+老板娘        d/city/npc/clother.c         exp=300000   cor=20  cps=20 str=20 A=1665333  dp=1665333  pp=150000   lv=(160, 160, 0) att="friendly" wpn=sword/45/?
+           skills=dodge120,sword120,force120,fonxanforce100,fonxansword100,chaos-steps100 map=dodge>chaos-steps,force>fonxanforce,sword>fonxansword own_accept=- combat_chat=0 rooms=四喜绸缎庄 x1(未通)
+陈天星        d/city/npc/chen.c            exp=1000000  cor=27  cps=29 str=38 A=4796875  dp=1443666  pp=3666666  lv=(225, 110, 200) att="peaceful" wpn=blade/35/?
+           skills=blade150,spring-blade150,force100,unarmed100,parry100,dodge80,celestial80,celestrike80,pyrobat-steps70 map=blade>spring-blade,dodge>pyrobat-steps,force>celestial,parry>spring-blade,unarmed>celestrike own_accept=- combat_chat=0 rooms=振远总局 x1(未通)
+故事         d/wiz/npc/chpn.c             exp=200000   cor=30  cps=30 str=22 A=533333   dp=1325000  pp=241666   lv=(100, 150, 50) att="friendly" wpn=sword/25/长剑
+           skills=unarmed100,parry100,dodge100,force100,celestrike100,celestial100,fonxansword100,six-chaos-sword100,chaos-steps100,spells100,necromancy100 map=dodge>chaos-steps,force>celestial,spells>necromancy,sword>fonxansword,unarmed>celestrike own_accept=y combat_chat=40! rooms=巫师会客室 x1
+安惜迩        d/snow/npc/annihir.c         exp=200000   cor=30  cps=30 str=22 A=533333   dp=1325000  pp=241666   lv=(100, 150, 50) att="friendly" wpn=sword/25/长剑
+           skills=unarmed100,parry100,dodge100,force100,celestrike100,celestial100,fonxansword100,six-chaos-sword100,chaos-steps100,spells100,necromancy100 map=dodge>chaos-steps,force>celestial,spells>necromancy,sword>fonxansword,unarmed>celestrike own_accept=y combat_chat=40! rooms=安记钱庄 x1
+黑你没商量      d/city/npc/microsof.c        exp=100000   cor=25  cps=25 str=22 A=433333   dp=1225000  pp=141666   lv=(100, 150, 50) att="friendly" wpn=sword/25/长剑
+           skills=unarmed100,parry100,dodge100,force100,celestrike100,celestial100,fonxansword100,six-chaos-sword100,chaos-steps100,spells100,necromancy100 map=dodge>chaos-steps,force>celestial,spells>necromancy,sword>fonxansword,unarmed>celestrike own_accept=y combat_chat=40! rooms=旺金钱庄 x1(未通)
+萧辟尘        daemon/class/fighter/master.c exp=1000000  cor=30  cps=30 str=26 A=2125000  dp=1170666  pp=1443666  lv=(150, 80, 110) att="peaceful" wpn=-
+           skills=unarmed100,force100,celestial100,celestrike100,perception80,six-chaos-sword80,sword60,parry60,dodge60,literate60,stormdance50,pyrobat-steps50,blade40,throwing40 map=dodge>pyrobat-steps,force>celestial,move>pyrobat-steps,parry>six-chaos-sword,sword>six-chaos-sword,unarmed>celestrike own_accept=- combat_chat=80! rooms=水烟阁正厅 x1(未通)
+严廷殷        d/canyon/npc/general.c       exp=900000   cor=20  cps=20 str=29 A=1551041  dp=1143000  pp=1343666  lv=(125, 90, 110) att="peaceful" wpn=sword/65/?
+           skills=six-chaos-sword85,celestrike85,sword80,force80,celestial80,unarmed80,dodge60,pyrobat-steps60,parry50 map=dodge>pyrobat-steps,force>celestial,parry>six-chaos-sword,sword>six-chaos-sword,unarmed>celestrike own_accept=- combat_chat=80! rooms=将军营帐 x1(未通)
+仙鹤         d/choyin/npc/crane.c         exp=1000000  cor=20  cps=20 str=20 A=500000   dp=1140625  pp=1000041  lv=(0, 75, 5) att="peaceful" wpn=-
+           skills=dodge150,move150,parry10 map= own_accept=- combat_chat=0 rooms=树冠 x4(未通)
+店小二        d/snow/npc/waiter.c          exp=10000    cor=20  cps=20 str=20 A=5000     dp=1135000  pp=5000     lv=(0, 150, 0) att="friendly" wpn=-
+           skills=dodge300 map= own_accept=- combat_chat=0 rooms=饮风客栈 x1
+张百万        u/cloud/npc/millinare.c      exp=10000    cor=20  cps=20 str=20 A=343333   dp=1135000  pp=5000     lv=(100, 150, 0) att="friendly" wpn=-
+           skills=dodge300,unarmed200,literate70 map= own_accept=- combat_chat=0 rooms=张百万家 x1
+陈剑秋        u/cloud/npc/b_header.c       exp=1000000  cor=27  cps=25 str=28 A=2637666  dp=1009000  pp=1041666  lv=(170, 30, 50) att=-         wpn=blade/40/霜月刀
+           skills=spring-blade120,parry100,blade100,unarmed60,dodge60,literate40,force20 map=blade>spring-blade own_accept=- combat_chat=0 rooms=镖局 x1
+刘老农        d/village/npc/oldliu.c       exp=10000    cor=20  cps=20 str=27 A=3806875  dp=924666   pp=82000    lv=(225, 140, 60) att="peaceful" wpn=sword/70/?
+           skills=sword150,six-chaos-sword150,dodge120,parry120,unarmed100,pyrobat-steps80,liuh-ken70 map=dodge>pyrobat-steps,sword>six-chaos-sword,unarmed>liuh-ken own_accept=y combat_chat=0! rooms=刘家小房2 x1(未通)
+刘老农        d/chuenyu/npc/oldliu.c       exp=10000    cor=20  cps=20 str=27 A=3806875  dp=924666   pp=82000    lv=(225, 140, 60) att="peaceful" wpn=sword/70/?
+           skills=sword150,six-chaos-sword150,dodge120,parry120,unarmed100,pyrobat-steps80,liuh-ken70 map=dodge>pyrobat-steps,sword>six-chaos-sword,unarmed>liuh-ken own_accept=y combat_chat=0! rooms=刘家小房 x1(未通)
+无名老妇       d/latemoon/room/npc/old.c    exp=500000   cor=26  cps=26 str=20 A=572000   dp=885875   pp=250000   lv=(60, 105, 0) att="peaceful" wpn=whip/23/拂柳鞭
+           skills=dodge70,stormdance70,tenderzhi70,snowwhip60 map=dodge>stormdance,unarmed>tenderzhi,whip>snowwhip own_accept=- combat_chat=0 rooms=内书房 x1
+南危水        d/waterfog/npc/elder5.c      exp=800000   cor=30  cps=30 str=25 A=1925000  dp=836864   pp=1714666  lv=(150, 48, 140) att="peaceful" wpn=sword/74/焦殇剑
+           skills=force100,sword100,celestial100,fonxansword100,unarmed95,dodge95,celestrike90,parry80 map=force>celestial,parry>fonxansword,sword>fonxansword,unarmed>celestrike own_accept=- combat_chat=90! rooms=聆啸厅 x1
+水烟阁红衣武士    d/waterfog/npc/elite_guard.c exp=100000   cor=27  cps=27 str=28 A=751041   dp=676000   pp=121333   lv=(125, 120, 40) att="peaceful" wpn=-
+           skills=unarmed90,force80,parry80,dodge80,celestial80,celestrike80,pyrobat-steps80 map=dodge>pyrobat-steps,force>celestial,unarmed>celestrike own_accept=y combat_chat=40! rooms=西侧厅 x2; 东侧厅2 x2
+信鸽         d/chuenyu/npc/pigeon.c       exp=0        cor=20  cps=20 str=20 A=0        dp=651041   pp=0        lv=(0, 125, 0) att=-         wpn=-
+           skills=dodge250 map= own_accept=- combat_chat=0 rooms=阳台 x2(未通)
+蝴蝶         d/chuenyu/npc/fly.c          exp=0        cor=20  cps=20 str=20 A=0        dp=651041   pp=0        lv=(0, 125, 0) att=-         wpn=-
+           skills=dodge250 map= own_accept=- combat_chat=0 rooms=翠绿的小草坪 x2(未通)
+李信         d/canyon/npc/vice_general.c  exp=400000   cor=20  cps=20 str=27 A=843666   dp=643000   pp=733333   lv=(110, 90, 100) att="peaceful" wpn=sword/25/长剑
+           skills=force80,celestial80,six-chaos-sword75,celestrike75,sword70,unarmed70,dodge60,pyrobat-steps60,parry50 map=dodge>pyrobat-steps,force>celestial,parry>six-chaos-sword,sword>six-chaos-sword,unarmed>celestrike own_accept=- combat_chat=80! rooms=副将营帐 x1(未通)
+庾子建        d/city/shangshu/npc/shangshu.c exp=400000   cor=20  cps=20 str=27 A=1314666  dp=643000   pp=1132333  lv=(140, 90, 130) att="peaceful" wpn=blade/25/单刀
+           skills=shortsong-blade105,force80,wu-shun80,blade70,dodge60,fall-steps60,parry50 map=blade>shortsong-blade,dodge>fall-steps,force>wu-shun,parry>shortsong-blade own_accept=- combat_chat=0 rooms=尚书府客厅 x1(未通)
+淳于怀太       d/chuenyu/npc/chuenyu.c      exp=10000    cor=20  cps=20 str=27 A=295791   dp=586000   pp=11125    lv=(95, 120, 15) att="killer"  wpn=whip/15/蛇鳞皮鞭
+           skills=pyrobat-steps100,snowwhip80,unarmed60,dodge40,whip30,parry30,liuh-ken20 map=dodge>pyrobat-steps,unarmed>liuh-ken,whip>snowwhip own_accept=- combat_chat=0 rooms=刑房3 x1(未通)
+衙役         d/choyin/npc/judge_gu.c      exp=8000     cor=18  cps=21 str=18 A=341333   dp=584000   pp=4000     lv=(100, 120, 0) att="heroism" wpn=-
+           skills=dodge80,liuh-ken80,fall-steps80,staff40,unarmed40 map=dodge>fall-steps,unarmed>liuh-ken own_accept=- combat_chat=15! rooms=县府衙门 x4
+花匠         d/city/shangshu/npc/gardener.c exp=500000   cor=23  cps=28 str=25 A=943666   dp=502666   pp=943666   lv=(110, 20, 110) att="peaceful" wpn=sword/25/长剑
+           skills=literate100,spells90,scratching90,taoism90,necromancy90,gouyee60,magic40,sword40,parry40,dodge40,force30,unarmed30 map=force>gouyee,parry>scratching,spells>necromancy,sword>scratching own_accept=- combat_chat=80! rooms=花园 x1(未通)
+天邪虎        d/waterfog/npc/celes_tiger.c exp=1000000  cor=40  cps=20 str=110 A=500000   dp=500000   pp=500000   lv=(0, 0, 0) att="friendly" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=水烟阁半山亭 x1
+白鳞冰龙       d/village/npc/dragon.c       exp=1000000  cor=200 cps=30 str=40 A=500000   dp=500000   pp=500000   lv=(0, 0, 0) att="aggressive" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=水下岩洞 x6(未通)
+邢千慧        d/latemoon/upstar/npc/huei.c exp=250000   cor=20  cps=20 str=20 A=535791   dp=454708   pp=125000   lv=(95, 85, 0) att=-         wpn=-
+           skills=dodge70,tenderzhi70,unarmed50,stormdance50,force50 map=dodge>stormdance,unarmed>tenderzhi own_accept=- combat_chat=0 rooms=缀芳阁 x1
+保镖         u/cloud/npc/room_gua.c       exp=10000    cor=56  cps=20 str=29 A=343333   dp=453666   pp=124333   lv=(100, 110, 70) att="heroism" wpn=-
+           skills=dodge220,unarmed200,parry140 map= own_accept=- combat_chat=0 rooms=张百万家2 x5
+蓝筱薇        d/latemoon/npc/shaowei.c     exp=200000   cor=20  cps=20 str=20 A=214291   dp=443000   pp=100000   lv=(35, 90, 0) att=-         wpn=sword/7/玉竹剑
+           skills=dodge80,unarmed70,force70,sword70,stormdance50 map=dodge>stormdance own_accept=- combat_chat=0 rooms=内厅3 x1
+昭蓉         d/latemoon/npc/zauron.c      exp=200000   cor=20  cps=20 str=20 A=214291   dp=443000   pp=100000   lv=(35, 90, 0) att=-         wpn=sword/7/玉竹剑
+           skills=dodge80,unarmed70,force70,sword70,stormdance50 map=dodge>stormdance own_accept=- combat_chat=0 rooms=内厅2 x1
+莫欣芳        d/latemoon/upstar/npc/shinfun.c exp=200000   cor=20  cps=20 str=20 A=485791   dp=404708   pp=100000   lv=(95, 85, 0) att=-         wpn=-
+           skills=dodge70,tenderzhi70,unarmed50,stormdance50,force50 map=dodge>stormdance,unarmed>tenderzhi own_accept=- combat_chat=0 rooms=翠湘阁 x1
+陈坚石        d/waterfog/npc/elder6.c      exp=360000   cor=23  cps=23 str=25 A=401666   dp=396864   pp=381333   lv=(50, 48, 40) att="peaceful" wpn=staff/54/黑铁杖
+           skills=force100,staff100,unarmed95,dodge95,celestial90,parry80,celestrike80 map=force>celestial,unarmed>celestrike own_accept=- combat_chat=90! rooms=聆啸厅 x1
+蚂蚁         d/chuenyu/npc/ant.c          exp=0        cor=20  cps=20 str=20 A=0        dp=333333   pp=0        lv=(0, 100, 0) att=-         wpn=-
+           skills=dodge200 map= own_accept=- combat_chat=0 rooms=翠绿的小草坪 x2(未通)
+庾清尘        d/city/shangshu/npc/qing_chen.c exp=70000    cor=20  cps=20 str=20 A=240666   dp=313000   pp=240666   lv=(80, 90, 80) att="peaceful" wpn=sword/25/长剑
+           skills=literate90,spells70,scratching60,dodge60,stormdance60,gouyee60,necromancy60,force50,sword40,parry40,magic30 map=dodge>stormdance,force>gouyee,parry>scratching,spells>necromancy,sword>scratching own_accept=- combat_chat=50! rooms=内宅 x1(未通)
+曲馥琪        d/latemoon/room/npc/fochin.c exp=99000    cor=20  cps=20 str=20 A=384791   dp=303708   pp=49500    lv=(95, 85, 0) att=-         wpn=-
+           skills=dodge70,tenderzhi70,unarmed50,stormdance50,force50 map=dodge>stormdance,unarmed>tenderzhi own_accept=- combat_chat=0 rooms=厨房5 x1
+赫造基        d/canyon/npc/adviser.c       exp=300000   cor=20  cps=20 str=20 A=302666   dp=302666   pp=301944   lv=(20, 20, 18) att="peaceful" wpn=sword/20/铁扇剑
+           skills=spells80,necromancy70,literate60,magic60,taoism60,gouyee50,sword40,dodge40,parry35,unarmed30,force25 map=force>gouyee,magic>taoism,spells>necromancy own_accept=- combat_chat=80! rooms=将军营帐 x1(未通)
+李掌柜        d/city/npc/shoer.c           exp=220000   cor=20  cps=20 str=20 A=292000   dp=292000   pp=110000   lv=(60, 60, 0) att="friendly" wpn=sword/45/?
+           skills=unarmed150,dodge120,sword120 map= own_accept=- combat_chat=0 rooms=李记鞋店 x1(未通)
+颜违         d/waterfog/npc/elder7.c      exp=270000   cor=23  cps=23 str=25 A=846000   dp=288290   pp=291333   lv=(120, 38, 40) att="peaceful" wpn=-
+           skills=force100,celestial90,unarmed80,parry80,celestrike80,dodge75 map=force>celestial,unarmed>celestrike own_accept=- combat_chat=60! rooms=聆啸厅 x1
+柳绘心        d/snow/npc/girl.c            exp=1000     cor=24  cps=11 str=16 A=56458    dp=286791   pp=73000    lv=(55, 95, 60) att="friendly" wpn=sword/16/细剑
+           skills=literate70,chaos-steps70,dodge50,parry40,fonxanforce40,fonxansword40,liuh-ken40,sword30,force30,unarmed20 map=dodge>chaos-steps,parry>fonxansword,sword>fonxansword,unarmed>liuh-ken own_accept=y combat_chat=25! rooms=书房 x1
+常老大        d/oldpine/npc/bandit_commander.c exp=260000   cor=20  cps=20 str=20 A=301666   dp=274291   pp=301666   lv=(50, 35, 50) att="aggressive" wpn=blade/45/鬼头刀
+           skills=blade100,parry100,dodge70,force60 map= own_accept=- combat_chat=0 rooms=老松寨 x1(未通)
+武官         d/choyin/npc/sergeant.c      exp=250000   cor=28  cps=28 str=28 A=268290   dp=264291   pp=264291   lv=(38, 35, 35) att=-         wpn=sword/25/长剑
+           skills=sword75,dodge70,parry70,unarmed60 map= own_accept=- combat_chat=0 rooms=福林酒楼 x1
+黑冠巨蟒       d/choyin/npc/serpent.c       exp=500000   cor=70  cps=20 str=40 A=250000   dp=250000   pp=250000   lv=(0, 0, 0) att="aggressive" wpn=-
+           skills= map= own_accept=- combat_chat=0 rooms=云梦大泽 x4
+虞琼衣        d/latemoon/room/npc/yuchoun.c exp=40000    cor=20  cps=20 str=20 A=425875   dp=244708   pp=20000    lv=(105, 85, 0) att=-         wpn=-
+           skills=force100,unarmed70,dodge70,tenderzhi70,stormdance50 map=dodge>stormdance,unarmed>tenderzhi own_accept=- combat_chat=0 rooms=内厅4 x1

@@ -1,0 +1,11 @@
+18:55:03 gear: no sword to be found
+18:55:08 gear: ['你身上带著下列这些东西(负重 7%)：', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '□布衣(Cloth)', '  三百八十五文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+18:55:08 gear: armor 1
+18:55:33 lab: waiting for the bamboo sword: the storage room was last visited at 18:47:37; the next may come from 19:09:07
+19:09:12 lab: waiting for the bamboo sword: the storage room was last visited at 19:09:11; the next may come from 19:30:41
+19:16:37 lab: no bamboo sword within the time
+19:16:37 lab: 0 bouts, {}
+19:16:37 lab: 0 bouts: {}
+19:16:38 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.648 一场, 死 0.144 一场, 分出胜负的场次中我方 0.818
+19:16:45 snapshot R215000 训练暂停（在城隍庙）：经验 215000 exp=215000
+19:16:46 saved and quit (城隍庙)

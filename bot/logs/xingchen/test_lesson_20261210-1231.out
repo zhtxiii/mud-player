@@ -1,0 +1,9 @@
+12:26:27 --- session start (test lesson, 0 min): exp by save 117202
+12:26:39 gear: ['你身上带著下列这些东西(负重 42%)：', '  包子(Dumpling)', '□紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  六十五两银子(Silver)', '  一两黄金(Gold)', '  三文钱(Coin)']
+12:26:39 gear: armor 46
+12:26:40 start: exp 117202 pot 100 kee 199/245 gin 220/220 sword 54 F 75 parry 55 | powers (470902, 118802, 470902) | 二十岁, bellicosity 749, 751 kills
+12:26:40 model (tx_duel.py, his inner strength 4000): exp 117202, 剑法 54, 封山剑法 75, 招架 55, 有效气上限 245, 内力上限 101 -> 胜 0.220 一场, 死 0.340 一场, 分出胜负的场次中我方 0.392
+12:27:24 lesson: 32 lessons in 0.7 min (pot 68 left, gin 72) | sword 54 F 75 parry 55 force 25 fonxanforce 40
+12:27:31 snapshot R117202 训练暂停（在淳风武馆大厅）：经验 117202 exp=117202
+12:27:33 saved and quit (淳风武馆大厅)
+test rc=0

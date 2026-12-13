@@ -1,0 +1,10 @@
+RUN ENDED
+13:11:07 >> farm  (exp 951 pot 0 kee 50 force 3/2 sword 0 F 0 parry 14 base_force 3 cel 0 bel~0 | lesson ('unarmed', 2) | farm 玄真 0.03)
+13:11:19 inner art mapped: fonxanforce (Ok)
+13:23:52 farm block in 石英岩石阶2 vs 玄真 (chance 0.03): 18 bouts, 9 hits, 24 exercises; {'gin': (100, 100, 100), 'kee': (87, 100, 100), 'sen': (100, 100, 100), 'force': (19, 10, 0), 'water': (71, 400), 'food': (0, 400), 'pot': (8,), 'exp': (958,)}
+13:23:54 >> base  (exp 958 pot 8 kee 87 force 19/10 sword 0 F 0 parry 14 base_force 3 cel 0 bel~0 | lesson ('force', 10) | farm 玄真 0.08)
+13:42:24 water: no route to a water room from 淳风武馆大厅
+13:42:24 CRASH: Traceback (most recent call last): |   File "C:\Users\project\mud\bot\tx_sched.py", line 705, in main |     raise ConnectionError('closed') |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |   File "C:\Users\project\mud\bot\tx_sched.py", line 484, in base_block |     raise ConnectionError('closed') |     ^^^^^^^^^^^^^^^^^^ |   File "C:\Users\project\mud\bot\tx_sched.py", line 242, in water |     raise RuntimeError('cannot refill the water bag') | RuntimeError: cannot refill the water bag | 
+13:42:39 snapshot S958 第一阶段暂停：经验 958 exp=958
+exit=2
+

@@ -1,0 +1,24 @@
+check-in after 55 minutes
+progress: (('F', '23'), ('base_force', '20'), ('exp', '2623'), ('farm', '1672/1684'), ('force', '0/61'), ('pot', '65'))
+he expiry
+00:18:03 quest: 李火狮 not in the table - waiting 7 s for the expiry
+00:23:45 quest block: 0 done, 0 skipped, 4 failed, +19 exp in 20 min (57/h)
+00:23:47 >> base  (exp 2618 pot 91 kee 135 force 61/61 sword 28 F 23 parry 15 base_force 19 cel 0 attack 19418 punch 4818 | lesson ('force', 20) | fist 芳绫 0.16 | brawl 伙计 x8 D 0.76 k 1 41/h dagger)
+00:24:03 inner art mapped: fonxanforce (Ok)
+00:36:53 base block in 淳风武馆大厅: 0 kee turns (exercise/practice), 34 lessons; {'gin': (57, 120, 47, 100), 'kee': (135, 135, 100, 100), 'sen': (100, 100, 100, 100), 'force': (0, 61, 0), 'water': (61, 400), 'food': (0, 400), 'pot': (58,), 'exp': (2618,)}
+00:36:56 >> farm  (exp 2618 pot 58 kee 135 force 0/61 sword 28 F 23 parry 15 base_force 20 cel 0 attack 19418 punch 4818 | lesson None | fist 芳绫 0.16 | brawl 伙计 x8 D 0.76 k 1 41/h dagger)
+00:37:04 no dagger: buying one at the inn
+00:37:10 buy dagger: failed ('你的钱不够。\n>')
+00:37:16 brawl in 棺材铺 vs 伙计 x8: D 0.76, k 1, about 41/h, dagger; {'gin': (62, 120, 51, 100), 'kee': (135, 135, 100, 100), 'sen': (100, 100, 100, 100), 'force': (0, 61, 0), 'water': (60, 400), 'food': (0, 400), 'pot': (58,), 'exp': (2618,)}
+01:02:17 spar calibration: measured 12/h vs model 302/h -> calib 0.087
+01:02:17 brawl block in 棺材铺 vs 伙计 x8 (D 0.76, k 1, dagger): 0 hits, 10 blows taken, 0 refused, 19 strikes in 25 min; {'gin': (120, 120, 100, 100), 'kee': (135, 135, 100, 100), 'sen': (100, 100, 100, 100), 'force': (0, 61, 0), 'water': (65, 400), 'food': (0, 400), 'pot': (63,), 'exp': (2623,)}
+01:02:19 >> quest  (exp 2623 pot 63 kee 135 force 0/61 sword 28 F 23 parry 15 base_force 20 cel 0 attack 19423 punch 4823 | lesson None | fist 芳绫 0.16 | brawl 伙计 x8 D 0.76 k 1 26/h dagger)
+01:15:45 quest: 李火狮 not in the table - waiting 210 s for the expiry
+01:19:27 quest: 李火狮 not in the table - waiting 60 s for the expiry
+01:20:38 quest: 李火狮 not in the table - waiting 7 s for the expiry
+01:22:22 quest block: 0 done, 0 skipped, 10 failed, +0 exp in 20 min (0/h)
+01:22:25 >> spar  (exp 2623 pot 65 kee 108 force 0/61 sword 28 F 23 parry 15 base_force 20 cel 0 attack 19423 punch 4823 | lesson None | fist 芳绫 0.16 | brawl 伙计 x8 D 0.76 k 1 26/h dagger)
+01:22:32 no dagger: buying one at the inn
+01:22:39 buy dagger: failed ('你的钱不够。\n>')
+01:22:44 brawl in 棺材铺 vs 伙计 x8: D 0.76, k 1, about 26/h, dagger; {'gin': (120, 120, 100, 100), 'kee': (113, 135, 83, 100), 'sen': (100, 100, 100, 100), 'force': (0, 61, 0), 'water': (43, 400), 'food': (0, 400), 'pot': (65,), 'exp': (2623,)}
+

@@ -1,0 +1,25 @@
+05:24:39 --- session start (test armor, 60 min): exp by save 12102
+05:24:47 gear: ['你身上带著下列这些东西(负重 5%)：', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  六十四文钱(Coin)', '  五两银子(Silver)']
+05:24:49 start: exp 12102 pot 87 kee 154/155 gin 92/140 sword 37 F 30 parry 25 | powers (48902, 12502, 36702) | 十六岁, bellicosity 349, 351 kills
+05:24:49 model (tx_duel.py, his inner strength 3000): exp 12102, 剑法 37, 封山剑法 30, 招架 25, 有效气上限 155, 内力上限 61 -> 胜 0.005 一场, 死 0.756 一场, 分出胜负的场次中我方 0.007
+05:24:49 armor trip: money {'gold': 0, 'silver': 5, 'coin': 64}
+05:24:52 armor: 6 卧龙岗强盗 in 卧龙岗
+05:27:08 armor: 2 gold out of 4 corpses
+05:32:09 armor: 4 卧龙岗强盗 in 卧龙岗
+05:32:38 armor: 2 gold out of 4 corpses
+05:32:44 armor trip: 4 gold taken, now {'gold': 4, 'silver': 5, 'coin': 64}
+05:32:45 armor trip: convert -> '街的大门。\n这里唯一的出口是 east。\n钱庄老板 安惜迩(Annihir)\n> 你从身上取出一两黄金，换成一百两银子。'; {'gold': 3, 'silver': 105, 'coin': 64}
+05:32:52 go_to: south from 北驿道2 led to None after 1 tries (expected 北驿道): '执行时段错误：*Room: create_door: attempt to create a doo'
+05:32:55 go_to: south from 北驿道 led to None after 1 tries (expected 京师北门): '执行时段错误：*Room: create_door: attempt to create a doo'
+05:33:03 armor trip: bought and put on 战靴 (
+> 
+> 你穿上一件象皮战靴。
+> 李掌柜道：这位小老弟，您需要什么样的鞋？。)
+05:33:10 armor trip: bought and put on 战盔 (你穿上一件紫铜战盔。
+> 
+> 你穿上一件紫铜战盔。)
+05:33:22 gear: armor trip: bought 战靴 and 战盔; money left {'gold': 1, 'silver': 85, 'coin': 64}; in 淳风武馆大厅; 8.5 min
+05:33:22 armor test: 'done' (in 淳风武馆大厅)
+05:33:29 snapshot R12102 训练暂停（在淳风武馆大厅）：经验 12102 exp=12102
+05:33:30 saved and quit (淳风武馆大厅)
+exit 0

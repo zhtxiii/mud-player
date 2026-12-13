@@ -1,0 +1,41 @@
+里程碑 S10001：阶段结束：经验 10001
+记录时间（本机时钟）：2026-11-26 01:05:28
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+> uptime
+东方故事Ⅱ已经执行了十七小时三十五分三十二秒
+
+> 
+> hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  51/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 6
+ 饮水：  64/  400      经验： 10001
+> 
+伙计往你的腰间一抓！
+但是被你格开了。
+> skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 9/94
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 半生不熟 26/328
+□spring-blade (spring-blade)  - 马马虎虎 31/608
+  unarmed (unarmed)            - 初学乍练 7/48
+
+> 你目不转睛地盯著伙计的动作，寻找进攻的最佳时机。
+伙计正盯著你的一举一动，随时准备发动攻势。
+> save
+档案储存完毕。
+> 
+伙计往你的後心一抓！
+但是被你格开了。
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\S10001_20261126-010528_yunwuxin.o
+SHA-256：473e79a84d1f8ca0ea81b41be361f2d2a5472488224cdcb04a502b014f8d4cce
+关键字段：{'potential': 776, 'max_kee': 100, 'MKS': 1, 'combat_exp': 10002, 'score': 0, 'learned_points': 770, 'bellicosity': 1, 'age': 14, 'family': '(["enter_time":1795567802,"title":"弟子","privs":0,"master_id":"master guardman","family_name":"振远镖局","master_name":"陈剑秋","generation":2,])'}

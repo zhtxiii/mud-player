@@ -1,0 +1,7 @@
+18:22:18 --- session start (test exercise, 4 min): exp by save 4271
+18:22:28 gear: ['你身上带著下列这些东西(负重 5%)：', '  包子(Dumpling)', '  八十四文钱(Coin)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)']
+18:22:29 start: exp 4271 pot 18 kee 136/155 gin 140/140 sword 30 F 23 parry 18 | powers (22471, 4271, 15171) | 十六岁, bellicosity 8, 10 kills
+18:22:29 model (tx_duel.py, his inner strength 3000): exp 4271, 剑法 30, 封山剑法 23, 招架 18, 有效气上限 155, 内力上限 61 -> 胜 0.001 一场, 死 0.743 一场, 分出胜负的场次中我方 0.002
+18:25:33 exercise: 6 exercises in 3.0 min: inner strength 61 -> 61 (cap 230), kee 88/155, exp 4271
+18:25:40 snapshot R4271 训练暂停（在淳风武馆大厅）：经验 4271 exp=4271
+18:25:41 saved and quit (淳风武馆大厅)

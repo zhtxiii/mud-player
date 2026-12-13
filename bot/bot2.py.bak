@@ -1,0 +1,512 @@
+"""bot2.py - client-side player for the local ES2 MUD (blade-parry build).
+
+Connects like any telnet client and types ordinary game commands.  It never
+touches mudlib code or save files (the only file it copies is the save the
+game itself wrote, as evidence).
+
+Rules it follows on purpose:
+  * never sends the same command more than 30 times in a row
+    (the mudlib's built-in robot check in feature/alias.c);
+  * spars non-lethally (`fight`): nobody dies on either side, no wounds;
+    if an NPC starts a real fight ("想杀死你") it leaves the room at once.
+
+Strategy (see sim.py): hold a weapon so parry counts double against unarmed
+partners, keep the weapon skill at zero so our own hits almost never land
+(they would end the bout), and learn parry / spring-blade / dodge up to the
+level the mudlib allows for the current combat experience.
+"""
+import csv
+import json
+import os
+import re
+import sys
+import time
+import traceback
+from collections import deque
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import sim
+from bot import Player, log, Danger, HP_RE, SKILL_RE, MILESTONES, MILESTONE_TITLES, CID, PW, STOP_FILE, LOG_DIR
+from evidence import snapshot
+
+ENGAGE = 0.62                  # only start new bouts while kee is above this fraction
+ANSI = re.compile(r'\x1b\[[0-9;?]*[ -/]*[@-~]')
+END_WORDS = ('承让', '佩服，佩服', '果然高明')
+NL_PROMPT = chr(10) + '> '    # how the MUD's prompt looks after a line of output
+
+
+def load_world():
+    """room title -> {direction: room title}, built from the room sources."""
+    g = json.load(open(os.path.join(LOG_DIR, 'world_graph.json'), encoding='utf-8'))
+    world = {}
+    for path, info in g.items():
+        t = ANSI.sub('', info.get('short') or '').strip()
+        if not t:
+            continue
+        ex = world.setdefault(t, {})
+        for d, p in (info.get('exits') or {}).items():
+            if p in g:
+                t2 = ANSI.sub('', g[p].get('short') or '').strip()
+                if t2:
+                    ex.setdefault(d, t2)
+    return world
+
+
+class Band:
+    """Non-lethal sparring with the NPCs of one room."""
+
+    def __init__(self, room, npc, count, max_exp, npc_sim):
+        self.room, self.npc, self.count, self.max_exp, self.npc_sim = room, npc, count, max_exp, npc_sim
+        self.k = 1                      # simultaneous bouts (set by the simulator)
+
+
+BANDS = [
+    Band('福林酒楼2', 'servant', 3, 1000,
+         sim.NPC('jiading', 500, 500, 500, 500, 15, 0.19, 0.45, 3)),
+    Band('棺材铺', 'waiter', 8, 10 ** 9,
+         sim.NPC('huoji', 10000, 15200, 10000, 1000, 22, 0.39, 0.6, 8, kee=1000)),
+]
+TEACHER = ('镖局', 'guardman')          # 陈剑秋, head of 振远镖局 (spring-blade / parry / dodge)
+JOINED_FLAG = os.path.join(LOG_DIR, 'joined_agency.txt')
+
+
+# Rooms whose NPCs attack players on sight.  Routes avoid them when possible; when one
+# cannot be avoided we cross it at full health with both moves sent back-to-back.
+HAZARD = set(open(os.path.join(LOG_DIR, 'hazard_rooms.txt'), encoding='utf-8').read().split()) - {'淳风武馆大门'}
+
+
+class Player2(Player):
+    def __init__(self):
+        super().__init__()
+        self.world = load_world()
+        self.active = []               # NPC indices currently sparring with us (oldest first)
+        self.fight_ends = 0            # bout endings seen since the last spar cycle
+        self.rot = 0
+        self.bad_edges = set()
+        self.cur = None                # title of the room we are in
+        self.danger_seen = 0           # "想杀死你" lines seen outside hazard rooms (stale)
+
+    # ---- navigation over the whole world map ----
+    def route(self, src, dst, avoid=True):
+        prev = {src: None}
+        dq = deque([src])
+        while dq:
+            cur = dq.popleft()
+            if cur == dst:
+                break
+            for d, nxt in self.world.get(cur, {}).items():
+                if nxt in prev or (cur, d) in self.bad_edges:
+                    continue
+                if avoid and nxt != dst and nxt in HAZARD:
+                    continue
+                prev[nxt] = (cur, d)
+                dq.append(nxt)
+        if dst not in prev:
+            return None if avoid else []
+        steps, cur = [], dst
+        while prev[cur]:
+            parent, d = prev[cur]
+            steps.append((d, cur))
+            cur = parent
+        return steps[::-1]
+
+    def send_now(self, line):
+        self.c.consume()
+        self.c.send(line)
+
+    def read_reply(self, timeout=3.0, settle=0.03):
+        c = self.c
+        end = time.time() + timeout
+        while time.time() < end:
+            u = c.unread()
+            if NL_PROMPT in u or u.startswith('> ') or c.closed:
+                break
+            c._pump()
+            time.sleep(0.003)
+        t = c.drain(quiet=settle, max_wait=0.25)
+        t = c.unread()
+        self.scan(t)
+        return t
+
+    def go(self, direction, fast=True):
+        if self.c is None or self.c.closed:
+            raise ConnectionError('not connected')
+        self.scan(self.c.unread())
+        self.send_now(direction)
+        t = self.read_reply()
+        if '先把' in t and '打开' in t:
+            self.cmd('open %s' % direction, 2.0)
+            return self.go(direction, fast)
+        ti = self.title_of(t)
+        if ti:
+            self.cur, self.last_dir = ti, direction
+        return t
+
+    def healthy(self):
+        st = self.st
+        return st['kee'] >= 95 and st['eff_kee'] >= 95 and st['gin'] >= 40
+
+    def wait_healthy(self, max_wait=900):
+        t0 = time.time()
+        while not self.healthy() and time.time() - t0 < max_wait:
+            self.hp()
+            if self.st['water'] < 60:
+                self.cmd('drink wineskin', 2.0)
+            if not self.healthy():
+                time.sleep(2)
+        return self.healthy()
+
+    def walk(self, steps):
+        """Execute a route; a hazard room is crossed with both moves sent back-to-back."""
+        j = 0
+        while j < len(steps):
+            d, expect = steps[j]
+            if expect in HAZARD and j + 1 < len(steps):
+                if not self.healthy() and not self.wait_healthy():
+                    return False
+                log('crossing hazard room %s (full speed)' % expect)
+                self.scan(self.c.unread())
+                self.send_now(d)
+                time.sleep(0.004)
+                self.send_now(steps[j + 1][0])
+                t = self.read_reply(settle=0.0)
+                ti = self.title_of(t)
+                if ti is None or ti == expect:
+                    log('dash through %s ended in %r (%r)' % (expect, ti, t.strip()[:80]))
+                    if ti is None:
+                        return False
+                    self.cur = ti
+                    j += 1                       # we are (still) in the hazard room: leave now
+                    continue
+                if ti != steps[j + 1][1]:
+                    self.bad_edges.add((self.cur, d))
+                    self.cur = ti
+                    return False
+                self.cur = ti
+                j += 2
+                continue
+            t = self.go(d)
+            ti = self.title_of(t)
+            if ti is None:
+                log('walk: no room after %s (%r)' % (d, t.strip()[:80]))
+                if '先把' in t:
+                    self.cmd('open door', 2.0)
+                    continue
+                return False
+            if ti != expect:
+                log('walk: %s from %s led to %s (expected %s)' % (d, self.cur, ti, expect))
+                self.bad_edges.add((self.cur, d))
+                return False
+            j += 1
+        return True
+
+    @staticmethod
+    def title_of(t):
+        m = re.search(r'▲\s*(\S+)', t)
+        return m.group(1) if m else None
+
+    def navigate(self, target, tries=4):
+        """Walk to the room titled `target`, verifying every step."""
+        for _ in range(tries):
+            cur = self.room()
+            self.cur = cur
+            if cur == target:
+                return True
+            steps = self.route(cur, target)
+            if not steps:
+                steps = self.route(cur, target, avoid=False)
+            if steps is None:
+                log('navigate: no route from %r to %r' % (cur, target))
+                return False
+            if self.walk(steps):
+                self.cur = target
+                return True
+            time.sleep(1)
+        return self.room() == target
+
+    def scan(self, t):
+        if ('想杀死你' in t or '看招！' in t) and not self.rushing:
+            if self.cur in HAZARD:
+                raise Danger('an NPC attacked to kill')
+            self.danger_seen += 1          # stale: it refers to a room we already left
+        if '侮天鬼王' in t:
+            self.alert = 'ROBOT-CHECK: kicked by 侮天鬼王'
+        if '你死了' in t:
+            self.alert = 'DIED'
+        if '眼前一黑' in t:
+            self.alert = 'UNCONSCIOUS'
+        for w in END_WORDS:
+            self.fight_ends += t.count(w)
+
+    # ---- sparring bookkeeping ----
+    def note(self, i, t):
+        if '加油' in t or '奉陪' in t or '出招吧' in t:
+            if i not in self.active:
+                self.active.append(i)
+        elif '并不想' in t or '无法战斗' in t or '这里没有这个人' in t or '你想攻击谁' in t:
+            if i in self.active:
+                self.active.remove(i)
+
+
+def spar_cycle(p, band):
+    st = p.st
+    while p.fight_ends > 0:                       # bouts that ended since last cycle
+        p.fight_ends -= 1
+        if p.active:
+            p.active.pop(0)
+    idx = list(range(1, band.count + 1))
+    rot = p.rot % len(idx)
+    p.rot += 1
+    order = idx[rot:] + idx[:rot]
+
+    def may():
+        return (len(p.active) < band.k and st['kee'] * 100 >= sim.engage_frac(band.k) * 100 * st['eff_kee']
+                and st['gin'] >= 45 and st['sen'] >= 45)
+
+    checks = 0
+    for i in order:
+        if i in p.active:
+            if checks < 2:                        # re-confirm a couple of ongoing bouts per cycle
+                checks += 1
+                p.note(i, band.npc and p.cmd('fight %s %d' % (band.npc, i)))
+            continue
+        if not may():
+            continue
+        t = p.cmd('fight %s %d' % (band.npc, i))
+        p.note(i, t)
+        if '这里没有这个人' in t or '你想攻击谁' in t:
+            break
+    if not p.active and not may():
+        time.sleep(0.6)
+    else:
+        time.sleep(0.05)
+
+
+def levels(p):
+    sk = p.skills
+    lp = sk.get('parry', (0, 0))[0] // 2 + sk.get('spring-blade', (0, 0))[0]
+    ld = sk.get('dodge', (0, 0))[0] // 2
+    return lp, ld
+
+
+def make_plan(p, band):
+    """Ask the simulator for parry / dodge levels and number of bouts at this exp."""
+    E = p.st['exp']
+    lp0, ld0 = levels(p)
+    cap = sim.cap_raw(E)
+    best = sim.search(E, band.npc_sim, 'blade', lo=(0, lp0, ld0), hbs=1500)
+    e, att, lp, ld, k = best[0]
+    lp = max(lp, lp0)
+    ld = max(ld, ld0)
+    par_raw = min(cap, int(round(0.526 * lp)))
+    sb_raw = min(cap, lp - par_raw // 2)
+    while par_raw // 2 + sb_raw < lp and (par_raw < cap or sb_raw < cap):
+        if sb_raw < cap:
+            sb_raw += 1
+        else:
+            par_raw += 1
+    return dict(rate=e, lp=lp, ld=ld, k=max(1, k), raw={'parry': par_raw, 'spring-blade': sb_raw, 'dodge': 2 * ld})
+
+
+def learn(p, targets):
+    """Go to the teacher and raise skills to the given raw levels ({skill: raw})."""
+    back = p.band.room
+    if not p.navigate(TEACHER[0]):
+        return False
+    targets = dict(targets)
+    done = 0
+    for _ in range(1500):
+        st = p.hp()
+        cur = p.skills
+        if st['pot'] < 1 or st['gin'] < 12:
+            break                                # out of potential / gin: never sit and wait
+        todo = next_skill(cur, targets)
+        if not todo:
+            break
+        t = p.cmd('learn %s from %s' % (todo, TEACHER[1]), 3.0)
+        if any(w in t for w in ('不愿意教你', '没有办法学习', '潜能已经发挥到极限', '必须找别人学', '太客气')):
+            log('learn %s refused: %r' % (todo, t.strip()[:90]))
+            targets[todo] = 0
+            continue
+        if '请教有关' in t:
+            done += 1
+            if '进步了' in t:
+                p.skills[todo] = (p.skills.get(todo, (0, 0))[0] + 1, 0)
+    log('learned x%d; skills=%s %s' % (done, p.read_skills(), p.st))
+    p.last_trip_exp = p.st['exp']
+    if p.skills.get('spring-blade', (0, 0))[0] >= 1:
+        p.cmd('enable parry spring-blade', 2.0)
+    p.cmd('wield sword', 2.0)
+    return p.navigate(back)
+
+
+def next_skill(cur, targets):
+    """Which skill to raise next: parry and spring-blade first (spring-blade kept at
+    about 1.4 x parry, the cheapest mix for a given parry level), then dodge."""
+    pr, sb, dg = (cur.get('parry', (0, 0))[0], cur.get('spring-blade', (0, 0))[0], cur.get('dodge', (0, 0))[0])
+    tp, ts, td = targets.get('parry', 0), targets.get('spring-blade', 0), targets.get('dodge', 0)
+    if sb < min(ts, round(1.414 * pr)):
+        return 'spring-blade'
+    if pr < tp:
+        return 'parry'
+    if sb < ts:
+        return 'spring-blade'
+    if dg < td:
+        return 'dodge'
+    return None
+
+
+def pick_band(p):
+    for b in BANDS:
+        if p.st['exp'] < b.max_exp:
+            return b
+    return BANDS[-1]
+
+
+def join_agency(p):
+    """Become a disciple of 振远镖局 (ordinary in-game apprenticeship)."""
+    if not p.navigate(TEACHER[0]):
+        return False
+    t = p.cmd('apprentice %s' % TEACHER[1], 4.0)
+    ok = '振远镖局' in t or '请安' in t
+    log('apprentice -> %s (%r)' % ('ok' if ok else 'FAILED', t.strip()[-120:]))
+    if ok and not os.path.exists(JOINED_FLAG):
+        snapshot(p.c, 'J1', '拜入振远镖局（学春风快意刀作招架）', extra_cmds=('enable',))
+        open(JOINED_FLAG, 'w').write('joined %s\n' % time.strftime('%Y-%m-%d %H:%M:%S'))
+    return ok
+
+
+def manage(p, force_learn=False):
+    st = p.hp()
+    band = p.band
+    pl = make_plan(p, band)
+    p.plan = pl
+    band.k = min(pl['k'], band.count)
+    need = {s: w for s, w in pl['raw'].items() if p.skills.get(s, (0, 0))[0] < w}
+    if not need:
+        log('plan exp=%d: rate~%.3f/hb lp=%d ld=%d k=%d (skills ok)' % (st['exp'], pl['rate'], pl['lp'], pl['ld'], band.k))
+        return
+    # Learning is limited by gin (each lesson costs 11 and gin comes back ~1 per
+    # second), so lessons are taken in batches when gin is full; potential is
+    # never the constraint.  Never wait idle for gin.
+    due = (force_learn or st['pot'] >= 97 or (st['pot'] >= 12 and st['gin'] >= 86))
+    if due:
+        log('plan exp=%d: rate~%.3f/hb lp=%d ld=%d k=%d -> learning %s' % (
+            st['exp'], pl['rate'], pl['lp'], pl['ld'], band.k, need))
+        learn(p, pl['raw'])
+        p.hp()
+    else:
+        log('plan exp=%d: rate~%.3f/hb lp=%d ld=%d k=%d (learning later: %s, pot=%d gin=%d)' % (
+            st['exp'], pl['rate'], pl['lp'], pl['ld'], band.k, need, st['pot'], st['gin']))
+
+
+def main():
+    os.makedirs(LOG_DIR, exist_ok=True)
+    t_limit = float(sys.argv[1]) if len(sys.argv) > 1 else 0
+    p = Player2()
+    if not p.connect():
+        return
+    p.cmd('set wimpy 25', 2.0)                    # safety net: auto-flee below 25% kee/gin/sen
+    p.hp()
+    p.read_skills()
+    if not os.path.exists(JOINED_FLAG) and not join_agency(p):
+        log('could not join the agency; aborting')
+        return
+    band = pick_band(p)
+    p.band = band
+    p.cmd('wield sword', 2.0)
+    # learn first (we start in the escort agency), then walk to the sparring room
+    if not p.navigate(TEACHER[0]):
+        return
+    manage(p, force_learn=True)
+    if 'spring-blade' in p.skills:
+        p.cmd('enable parry spring-blade', 2.0)
+    if not p.navigate(band.room):
+        return
+    log('starting: band %s (%s x%d) exp=%d skills=%s' % (band.room, band.npc, band.count, p.st['exp'], p.skills))
+    stats = open(os.path.join(LOG_DIR, 'stats.csv'), 'a', encoding='utf-8', newline='')
+    wr = csv.writer(stats)
+    if stats.tell() == 0:
+        wr.writerow(['time', 'exp', 'pot', 'kee', 'eff_kee', 'gin', 'water'])
+    done = set()
+    cycle = 0
+    t0 = time.time()
+    exp0 = p.st['exp']
+    last_report = time.time()
+    while not os.path.exists(STOP_FILE) and not (t_limit and time.time() - t0 > t_limit):
+        try:
+            if not p.alive():
+                raise ConnectionError('closed')
+            if p.alert in ('DIED', 'GHOST', 'UNCONSCIOUS'):
+                log('ALERT %s - pausing' % p.alert)
+                time.sleep(30)
+                a = p.alert
+                p.alert = None
+                p.hp()
+                if a == 'GHOST' or p.alert == 'GHOST':
+                    continue
+            st = p.hp() if cycle % 3 == 0 else p.st
+            for ms in MILESTONES:
+                if st['exp'] >= ms and ms not in done:
+                    done.add(ms)
+                    log('MILESTONE exp>=%d %s' % (ms, st))
+                    snapshot(p.c, 'M%d' % ms, MILESTONE_TITLES.get(ms, '经验达到 %d' % ms))
+                    st = p.hp()
+            if cycle % 15 == 0:
+                wr.writerow([time.strftime('%H:%M:%S'), st['exp'], st['pot'], st['kee'], st['eff_kee'], st['gin'], st['water']])
+                stats.flush()
+                manage(p)
+                st = p.st
+                if st['exp'] >= band.max_exp:             # time for the next sparring partner
+                    band = pick_band(p)
+                    p.band = band
+                    p.active = []
+                    log('switching to band %s (%s x%d)' % (band.room, band.npc, band.count))
+                    if not p.navigate(band.room):
+                        raise RuntimeError('cannot reach %s' % band.room)
+                    manage(p, force_learn=True)
+                    st = p.st
+            if st['water'] < 60:
+                p.cmd('drink wineskin', 2.0)
+                st = p.hp()
+            if cycle % 12 == 6 and p.room() != band.room:     # fled or drifted: go back
+                log('not in %s (%s) -> walking back' % (band.room, p.room()))
+                p.active = []
+                p.navigate(band.room)
+                continue
+            spar_cycle(p, band)
+            cycle += 1
+            if time.time() - last_report >= 300:
+                last_report = time.time()
+                st = p.hp()
+                log('progress exp=%d (%.3f/s) kee=%d/%d pot=%d water=%d skills=%s k=%d active=%s plan=%s cycle=%d' % (
+                    st['exp'], (st['exp'] - exp0) / (time.time() - t0), st['kee'], st['eff_kee'],
+                    st['pot'], st['water'], p.skills, band.k, p.active,
+                    (pl['lp'], pl['ld'], round(pl['rate'], 3)) if (pl := getattr(p, 'plan', None)) else None, cycle))
+        except Danger as e:
+            log('DANGER: %s -> leaving the room' % e)
+            p.active = []
+            p.flee()
+            time.sleep(5)
+        except (ConnectionError, OSError) as e:
+            log('connection lost (%s); reconnecting' % e)
+            time.sleep(5)
+            p.active = []
+            p.connect()
+    log('loop finished: %s' % p.hp())
+    try:
+        snapshot(p.c, 'S%d' % p.st['exp'], '阶段结束：经验 %d' % p.st['exp'])
+    except Exception as e:
+        log('snapshot failed: %s' % e)
+    stats.close()
+    p.c.close()
+
+
+if __name__ == '__main__':
+    sys.stdout.reconfigure(encoding='utf-8', errors='replace')
+    try:
+        main()
+    except Exception:
+        log('CRASH: ' + traceback.format_exc().replace('\n', ' | '))
+        raise

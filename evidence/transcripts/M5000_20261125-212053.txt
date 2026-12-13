@@ -1,0 +1,37 @@
+里程碑 M5000：经验达到 5000（过半）
+记录时间（本机时钟）：2026-11-25 21:20:53
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+> uptime
+东方故事Ⅱ已经执行了十三小时五十分五十七秒
+
+> 
+> hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  72/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 5
+ 饮水：  69/  400      经验： 5001
+> 
+> skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 9/94
+  dodge (dodge)                - 初学乍练 0/1
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 半生不熟 20/209
+□spring-blade (spring-blade)  - 半生不熟 29/815
+  unarmed (unarmed)            - 初学乍练 7/47
+
+> 
+> save
+档案储存完毕。
+> 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\M5000_20261125-212053_yunwuxin.o
+SHA-256：da2c5e2b7a64173e9cfbd17ae347bb81015a1e34697e2160c2e6d0c1b406d031
+关键字段：{'potential': 676, 'max_kee': 100, 'MKS': 1, 'combat_exp': 5001, 'score': 0, 'learned_points': 671, 'bellicosity': 1, 'age': 14, 'family': '(["enter_time":1795567802,"title":"弟子","privs":0,"master_id":"master guardman","family_name":"振远镖局","master_name":"陈剑秋","generation":2,])'}

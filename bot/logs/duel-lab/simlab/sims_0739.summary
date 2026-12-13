@@ -1,0 +1,12 @@
+start 07:38:42
+upkeep rc=0 07:38:42 ALL OK
+armor rc=0 07:39:30 ALL OK
+bag rc=0 07:39:46 ALL OK
+pick rc=0 07:39:47 ALL OK
+shield rc=0 07:39:47 ALL OK
+death rc=0 07:43:33 ALL OK
+duel rc=0 07:44:12 ALL OK
+shuttle rc=0 08:32:35 ALL OK (31 checks run)
+prey rc=0 08:46:01 ALL OK
+camp rc=0 08:51:32 ALL OK
+end 08:51:32

@@ -1,0 +1,21 @@
+check-in after 55 minutes
+progress: (('F', '16'), ('base_force', '13'), ('exp', '1420'), ('farm', '319/331'), ('force', '54/54'), ('pot', '98'))
+n': (100, 100, 100, 100), 'force': (62, 54, 0), 'water': (68, 400), 'food': (60, 400), 'pot': (39,), 'exp': (1359,)}
+17:26:29 CRASH: Traceback (most recent call last): |   File "C:\Users\project\mud\bot\tx_sched.py", line 1396, in main |     brawl_block(p, c['spar'], brawl[1], out, c) |     ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |   File "C:\Users\project\mud\bot\tx_sched.py", line 1062, in brawl_block |     raise ConnectionError('closed') | ConnectionError: closed | 
+17:26:29 end_session: ConnectionError('not connected')
+2026-11-28 17:26:29 supervisor: exit=2 after 1322 s
+2026-11-28 17:26:33 supervisor: launch 2
+17:28:02 fetch_bamboo: no sword there
+17:29:00 buy wineskin from waiter -> bought
+17:29:01 buy dumpling from waiter -> bought
+17:29:01 buy dumpling from waiter -> bought
+17:29:01 inventory after shopping: ['你身上带著下列这些东西(负重 3%)：', '包子(Dumpling)', '包子(Dumpling)', '牛皮酒袋(Wineskin)', '五十文钱(Coin)', '竹剑(Bamboo sword)', '□布衣(Cloth)']
+17:29:05 >> spar  (exp 1359 pot 39 kee 113 force 62/54 sword 2 F 16 parry 14 base_force 13 cel 0 attack 2959 punch 1359 | lesson ('fonxansword', 23) | fist 玄真 0.13 | brawl 伙计 x8 D 0.58 k 1 214/h sword)
+17:29:11 inner art mapped: fonxanforce (Ok)
+17:29:12 brawl in 棺材铺 vs 伙计 x8: D 0.58, k 1, about 214/h, sword; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (62, 54, 0), 'water': (54, 400), 'food': (60, 400), 'pot': (39,), 'exp': (1359,)}
+17:54:13 brawl block in 棺材铺 vs 伙计 x8 (D 0.58, k 1, sword): 3 hits, 8 blows taken, 0 refused, 29 strikes in 25 min; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (54, 54, 0), 'water': (86, 400), 'food': (0, 400), 'pot': (45,), 'exp': (1368,)}
+17:54:16 >> farm  (exp 1368 pot 45 kee 113 force 54/54 sword 2 F 16 parry 14 base_force 13 cel 0 attack 2968 punch 1368 | lesson ('fonxansword', 23) | fist 玄真 0.13 | brawl 伙计 x8 D 0.58 k 1 214/h sword)
+18:12:19 farm: the unspent potential is at its cap of 100 - off to the lessons
+18:12:19 farm block in 石英岩石阶2 vs 玄真 (chance 0.13): 62 hits in 423 strikes (23/min), 5 refused, 18 min; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (54, 54, 0), 'water': (74, 400), 'food': (0, 400), 'pot': (98,), 'exp': (1420,)}
+18:12:22 >> base  (exp 1420 pot 98 kee 113 force 54/54 sword 2 F 16 parry 14 base_force 13 cel 0 attack 3020 punch 1420 | lesson ('fonxansword', 24) | fist 玄真 0.14 | brawl 伙计 x8 D 0.58 k 1 218/h sword)
+

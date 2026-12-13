@@ -1,0 +1,161 @@
+# ---- bags ---------------------------------------------------------------------------------------------
+# NPCs that hold a weapon for which they have no mapped art never strike (feature/attack.c
+# reset_action hands the weapon's actions to its holder, and WEAPON_D->query_action finds none
+# for a skill without an art: do_attack returns on "bad action"), they take a bout whenever their
+# kee, gin and sen are at 90 % or more (std/char/npc.c accept_fight - the attitude must not be
+# friendly), and they dodge better than we strike.  Every blow of ours that lands is +1 experience,
+# +1 potential (75 %) and +1 point of 基本拳脚 (combatd.c do_attack, ap < dp) and ends the bout (the
+# first damage does).  Bare-handed, for a weapon would leave wounds on them.  The powers are as
+# COMBAT_D->skill_power computes them: experience + (base / 2 + art)^3 / 3 - 芙云: dodge 70 with
+# stormdance 30; empty-handed she parries with 拳脚 50 (do_attack), doubled against our bare hands.
+# The source of each was read on 2026-12-06: no accept_fight of its own, no combat chat, a sword
+# with no sword art.  Not bags: 僵尸侍者 and 僵尸护法 (灵心观: they cast in a fight), 独眼头陀 (walks
+# off within a few heartbeats of a fight), the guards of the towns (apply/defense +70: a dodge
+# power of 486k - a blow of ours lands against them from about 150k experience on), 酒楼守卫 and
+# 刘老农 (they refuse), 卧龙岗强盗 and 飞贼 (their accept_fight kills), 修炼傀儡 (an accelerator).
+# The Windows trainer (bot/tx_train.py, TARGETS) lived on these: measured 2026-11-27/30 against
+# 玄真, 1,460 blows an hour of which 10.7 % landed - about 120 experience and 120 potential an hour.
+BAGS = [
+    dict(room='客房6', id='fuyun', name='芙云', exp=50000, dp=141541, pp=55208),
+    dict(room='内厅2', id='zauron', name='昭蓉', exp=200000, dp=443000, pp=214291),
+    dict(room='内厅3', id='shaowei', name='蓝筱薇', exp=200000, dp=443000, pp=214291),
+]
+
+
+def bag_rate(bag, sk, st):
+    """Potential an hour the bag would give now: our blows an hour (RATE a heartbeat) times the
+    chance that one lands (the dodge roll, then the doubled parry roll: do_attack) times the 75 %
+    of the gin roll - 0 once our bare attack power has passed its dodge power."""
+    ap = st['exp'][0] + bare_ap(sk)
+    if ap >= bag['dp'] - 1000:
+        return 0.0
+    hit = ap / float(ap + bag['dp']) * ap / float(ap + 2 * bag['pp'])
+    return 0.75 * RATE * 3600 * hit
+
+
+def best_bag(sk, st, c):
+    """The bag that would pay most just now and is worth a walk (bag_min), or None."""
+    t = time.time()
+    pay = [(bag_rate(b, sk, st), b) for b in BAGS if b['room'] not in R['bad_rooms'] and t >= R['bag_lost'].get(b['room'], 0.0)]
+    pay = [(r, b) for r, b in pay if r >= c['bag_min']]
+    return max(pay)[1] if pay else None
+
+
+def bag_fight(p, sk, st, c, out, deadline, bag=None):
+    """Bare-handed bouts with a bag until `deadline`.  A bout lasts until a blow of ours lands
+    (+1 experience, +1 potential, +1 point of 基本拳脚) and is taken up again at once, or as soon
+    as the bag has 90 % of its kee back (accept_fight).  The bag never strikes, so our kee stays
+    whole: the spare kee goes into practice here.  Returns 'time', 'pot' (the unspent potential
+    at its cap), 'lost' (the bag is not in its room, or it struck after all), 'none', 'stop'."""
+    v = bag or best_bag(sk, st, c)
+    if v is None:
+        return 'none'
+    result = 'time'
+    t_block = time.time()
+    exp0, pot0 = st['exp'][0], st['pot'][0]
+    if p.room() != v['room'] and not go_to(p, v['room']):
+        R['bad_rooms'].append(v['room'])
+        return 'lost'
+    T.fist_stance(p, sk)
+    st = upkeep(p, st, c, v['room'])
+    bouts = landed = refused = practices = 0
+    active, t_probe, t_maint, t_practice = False, 0.0, 0.0, 0.0
+
+    def ended(w):
+        """A bout that ended is counted; False when the bag struck after all."""
+        nonlocal active
+        if w and w[0] == 'end':
+            active = False
+            if w[1]:
+                return True
+            log('bag: %s landed a blow - it is no bag, left alone (%s)' % (v['name'], v['room']))
+            return False
+        return True
+
+    while time.time() < deadline:
+        if stopped():
+            result = 'stop'
+            break
+        if not p.alive():
+            raise ConnectionError('closed')
+        t = time.time()
+        lines = EV.drain(0.1, 0.5) if active else EV.drain(0.1, 0.3)
+        w = watch(lines)
+        if w in ('down', 'fled', 'dead'):
+            log('bag: %s' % w)
+            result = 'lost'
+            break
+        if not ended(w):
+            R['bad_rooms'].append(v['room'])
+            result = 'lost'
+            break
+        if w and w[0] == 'end' and w[1]:
+            landed += 1
+        if t - t_maint >= 10:                        # the readings every ten seconds, in a bout as well
+            t_maint = t
+            st = hp(p)
+            T.kee_now(st)
+            if st['pot'][0] >= 97:
+                result = 'pot'
+                break
+            if st.get('water') and st['water'][0] < 70:
+                T.water(p, p.cur or v['room'])       # from the bag; refilled at a water room when it is empty
+            if st.get('food') and st['food'][0] < 1:
+                T.eat_food(p, st)
+            status(p, 'bag %s' % v['name'], sk)
+        if active:
+            if t - t_probe >= 60:                    # no end for long (a blow lands rarely): ask whether we still fight
+                t_probe = t
+                r = ask(p, 'fight %s' % v['id'], 0.1, 0.5)
+                if '加油' not in r:                  # "加油！" - already fighting it
+                    active = False
+                    ended(watch(r.split('\n')))
+            continue
+        if c['practice'] and t - t_practice >= c['practice_gap'] and st['kee'][0] >= 60 and T.practice_open(sk, st):
+            t_practice = time.time()                 # the kee is whole here: one turn of practice, then on
+            if practice_burst(p, sk, st, c, out, floor=45, limit=1):
+                practices += 1
+            T.fist_stance(p, sk)
+            continue
+        r = ask(p, 'fight %s' % v['id'], 0.1, 0.5)
+        if '加油' in r:                              # still going from before
+            active, t_probe = True, time.time()
+            continue
+        w = watch(r.split('\n'))
+        if w and w[0] == 'end':                      # landed within the answer
+            bouts += 1
+            if w[1]:
+                landed += 1
+            continue
+        if '你想攻击谁' in r or '这里没有这个人' in r or '看清楚' in r:
+            log('bag: %s not in %s (%s)' % (v['name'], p.room(), r.strip()[-30:]))
+            R['bag_lost'][v['room']] = time.time() + c['bag_lost_min'] * 60
+            result = 'lost'
+            break
+        if '这里禁止战斗' in r:
+            R['bad_rooms'].append(v['room'])
+            result = 'lost'
+            break
+        if '并不想' in r or '无法战斗' in r:          # below 90 % of its kee: back by heal_up within seconds
+            refused += 1
+            time.sleep(4)
+            continue
+        bouts += 1                                   # accepted: std/char/npc.c says 奉陪
+        active, t_probe = True, time.time()
+    if active:
+        p.cmd('surrender', 2.0)
+        p.c.consume()
+    T.shield_stance(p, sk)                           # armed again for the walk
+    mins = (time.time() - t_block) / 60.0
+    R['bag_bouts'] += bouts
+    R['bag_landed'] += landed
+    R['mix_t']['bag'] = R['mix_t'].get('bag', 0.0) + time.time() - t_block
+    st = hp(p)
+    T.kee_now(st)
+    event('bag', '%s: %d bouts, %d landed (%.0f/h), %d refused, %d practices, %+d exp %+d pot in %.1f min (%s)' % (
+        v['name'], bouts, landed, landed * 60.0 / max(mins, 0.1), refused, practices,
+        max(0, st['exp'][0] - exp0), max(0, st['pot'][0] - pot0), mins, result))
+    save_state()
+    return result
+
+

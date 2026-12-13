@@ -1,0 +1,8 @@
+01:01:27 --- session start (test spar, 2 min): exp by save 10310
+01:01:35 gear: ['你身上带著下列这些东西(负重 5%)：', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  一百九十九文钱(Coin)', '  五两银子(Silver)', '> 店小二用脖子上的毛巾抹了抹手，说道：这位小老弟，请进请进。']
+01:01:37 start: exp 10310 pot 82 kee 100/155 gin 57/140 sword 31 F 25 parry 24 | powers (31610, 10610, 27110) | 十六岁, bellicosity 99, 101 kills
+01:01:37 model (tx_duel.py, his inner strength 3000): exp 10310, 剑法 31, 封山剑法 25, 招架 24, 有效气上限 155, 内力上限 61 -> 胜 0.002 一场, 死 0.742 一场, 分出胜负的场次中我方 0.003
+01:03:38 spar: 上官钰翎: 7 bouts, 6 lost, 0 refused, +5 exp in 2 min (169/h, 15.3 s a bout, 3.1 of it in the bout)
+01:03:38 spar: ends seen by the loop 6, inside an answer 0; a bout ran 3.7 s
+01:03:57 snapshot R10315 训练暂停（在淳风武馆大厅）：经验 10315 exp=10315
+01:03:58 saved and quit (淳风武馆大厅)

@@ -1,0 +1,16 @@
+check-in after 55 minutes
+progress: (('F', '23'), ('base_force', '20'), ('exp', '2588'), ('farm', '1458/1470'), ('force', '0/61'), ('pot', '71'))
+, 'sen': (100, 100, 100, 100), 'force': (0, 61, 0), 'water': (71, 400), 'food': (0, 400), 'pot': (61,), 'exp': (2549,)}
+12:25:18 spar calibration: measured 89/h vs model 300/h -> calib 0.238
+12:25:18 brawl block in 棺材铺 vs 伙计 x8 (D 0.76, k 1, dagger): 0 hits, 17 blows taken, 0 refused, 0 strikes in 25 min; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (0, 61, 0), 'water': (77, 400), 'food': (0, 400), 'pot': (66,), 'exp': (2586,)}
+12:25:20 >> spar  (exp 2586 pot 66 kee 113 force 0/61 sword 28 F 23 parry 15 base_force 20 cel 0 attack 19386 punch 5186 | lesson None | fist 芳绫 0.18 | brawl 伙计 x8 D 0.76 k 1 72/h dagger)
+12:25:21 brawl in 棺材铺 vs 伙计 x8: D 0.76, k 1, about 72/h, dagger; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (0, 61, 0), 'water': (77, 400), 'food': (0, 400), 'pot': (66,), 'exp': (2586,)}
+12:50:22 spar calibration: measured 2/h vs model 301/h -> calib 0.123
+12:50:22 brawl block in 棺材铺 vs 伙计 x8 (D 0.76, k 1, dagger): 0 hits, 2 blows taken, 0 refused, 0 strikes in 25 min; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (0, 61, 0), 'water': (60, 400), 'food': (0, 400), 'pot': (69,), 'exp': (2587,)}
+12:50:24 >> spar  (exp 2587 pot 69 kee 113 force 0/61 sword 28 F 23 parry 15 base_force 20 cel 0 attack 19387 punch 5187 | lesson None | fist 芳绫 0.18 | brawl 伙计 x8 D 0.76 k 1 37/h dagger)
+12:50:25 brawl in 棺材铺 vs 伙计 x8: D 0.76, k 1, about 37/h, dagger; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (0, 61, 0), 'water': (60, 400), 'food': (0, 400), 'pot': (69,), 'exp': (2587,)}
+13:15:26 spar calibration: measured 2/h vs model 301/h -> calib 0.066
+13:15:26 brawl block in 棺材铺 vs 伙计 x8 (D 0.76, k 1, dagger): 0 hits, 1 blows taken, 0 refused, 0 strikes in 25 min; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (0, 61, 0), 'water': (105, 400), 'food': (0, 400), 'pot': (71,), 'exp': (2588,)}
+13:15:28 >> spar  (exp 2588 pot 71 kee 113 force 0/61 sword 28 F 23 parry 15 base_force 20 cel 0 attack 19388 punch 5188 | lesson None | fist 芳绫 0.18 | brawl 伙计 x8 D 0.76 k 1 20/h dagger)
+13:15:29 brawl in 棺材铺 vs 伙计 x8: D 0.76, k 1, about 20/h, dagger; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (0, 61, 0), 'water': (105, 400), 'food': (0, 400), 'pot': (71,), 'exp': (2588,)}
+

@@ -1,0 +1,52 @@
+--- /home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py
++++ /home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py (patched)
+@@ -208,2 +208,7 @@
+                             # experience does not, so the wait is taken at the source and not at the hall
++    shuttle_gin_ex=95,       # ... the same while the shuttle's exercise goes on (patch_cycle10c, 2026-12-10).  The lessons an
++                            # hour are set by the gin's healing alone (about five a tick, eleven a lesson: 140 .. 150), whatever
++                            # the length of a leg; `exercise` asks for 70 % of the gin and a leg starts at 40 % of the bar, so
++                            # the kee that heals before the gin is up there is lost: the last 40 seconds of a leg can be
++                            # turned into inner strength at 80, the last 110 at 95 (240 .. 290 points an hour, about 480)
+     mix_quest=0.0,           # share of the quests when they are on (attack power >= quest_min_ap): 0 - a quest
+@@ -1862,3 +1867,3 @@
+             if st['pot'][0] >= 97 and not (c.get('shuttle') and c.get('shuttle_gin')
+-                                              and len(st.get('gin') or ()) >= 3 and st['gin'][2] < c['shuttle_gin']):     # the gin: the shuttle (patch_cycle9)
++                                              and len(st.get('gin') or ()) >= 3 and st['gin'][2] < leg_gin(sk, st, c)):     # the gin: the shuttle (patch_cycle9)
+                 result = 'pot'
+@@ -1956,3 +1961,11 @@
+ 
+-def exercise_round(p, sk, st, c, gin=75):
++def leg_gin(sk, st, c):
++    """The share of the gin (percent) at which a leg with a bag ends (patch_cycle10c, 2026-12-10):
++    shuttle_gin_ex while the shuttle's exercise goes on, shuttle_gin once it is over - the lessons
++    an hour do not depend on the length of a leg (they are set by the gin's healing), the kee that
++    can be turned into inner strength does: only from 70 % of the gin up."""
++    return c['shuttle_gin_ex'] if exercise_wanted(sk, st, c) else c['shuttle_gin']
++
++
++def exercise_round(p, sk, st, c, gin=75, floor=60):
+     """One `exercise` with the kee that is spare - for the shuttle (patch_cycle9, 2026-12-09): where a
+@@ -1966,3 +1979,5 @@
+     every stance (tx_sched.map_force).  `gin`: the share of the gin the caller allows (75; 72 between two bouts
+-    with a bag, patch_cycle10b - exercise.c asks for 70)."""
++    with a bag, patch_cycle10b - exercise.c asks for 70).  `floor`: the least kee that is spare for a round
++    to be made (60; 30 where a shuttle leg has ended - what healed since a round between two bouts goes
++    as well, patch_cycle10c)."""
+     if not exercise_wanted(sk, st, c) or not st.get('kee') \
+@@ -1971,3 +1986,3 @@
+     spare = T.kee_now(st) - max(45, 0.40 * (st['kee'][1] or 1))
+-    if spare < 60 or st['sen'][2] < 75 or st['gin'][2] < gin:
++    if spare < floor or st['sen'][2] < 75 or st['gin'][2] < gin:
+         return False
+@@ -1999,3 +2014,5 @@
+     it buys the most at a high experience - or from the best bag, until it is at its cap and the gin is
+-    at shuttle_gin; then an exercise round with the kee that is spare, and the hall, where the
++    at shuttle_gin (shuttle_gin_ex while the exercise goes on: from 70 % of the gin up the kee that heals
++    can be turned into inner strength between two bouts, patch_cycle10b/c, and the lessons an hour stay the
++    same); then an exercise round with the kee that is spare, and the hall, where the
+     potential is spent: lessons until the gin is gone - on the gin heal_up brings alone while the
+@@ -2063,3 +2080,3 @@
+                 taught = R['lessons']
+-                exercise_round(p, sk, st, cs)
++                exercise_round(p, sk, st, cs, floor=30)     # what is left since a round between two bouts goes as well (patch_cycle10c)
+                 if literacy_due(sk, st, cs):      # 读书识字 first, down to literate_gin of the bar (patch_cycle10):

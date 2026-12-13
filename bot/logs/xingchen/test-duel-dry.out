@@ -1,0 +1,20 @@
+17:02:34 --- session start (test duel, 0 min): exp by save 3618
+17:02:43 gear: ['你身上带著下列这些东西(负重 5%)：', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  八十一文钱(Coin)']
+17:02:44 start: exp 3618 pot 1 kee 126/155 gin 140/140 sword 30 F 23 parry 16 | powers (21818, 3618, 13518) | 十六岁, bellicosity 8, 10 kills
+17:02:44 duel: visit - exp 3618, sword 30 F 23 parry 16, kee 126/155
+17:02:53 go_to: north from 水烟阁正门 led to None after 1 tries (expected 水烟阁正厅): '水烟阁武士喝道：慢著，进水烟阁，先放下你的兵刃！\n水烟阁武士挡住了你的去路。\n> 水烟阁武士喝道：慢'
+17:02:55 go_to: north from 水烟阁正门 led to None after 1 tries (expected 水烟阁正厅): '水烟阁武士喝道：慢著，进水烟阁，先放下你的兵刃！\n水烟阁武士挡住了你的去路。\n> 水烟阁武士喝道：慢'
+17:02:57 go_to: north from 水烟阁正门 led to None after 1 tries (expected 水烟阁正厅): '水烟阁武士喝道：慢著，进水烟阁，先放下你的兵刃！\n水烟阁武士挡住了你的去路。\n> 水烟阁武士喝道：慢'
+17:03:00 go_to: north from 水烟阁正门 led to None after 1 tries (expected 水烟阁正厅): '水烟阁武士喝道：慢著，进水烟阁，先放下你的兵刃！\n水烟阁武士挡住了你的去路。\n> 水烟阁武士喝道：慢'
+17:03:02 go_to: north from 水烟阁正门 led to None after 1 tries (expected 水烟阁正厅): '水烟阁武士喝道：慢著，进水烟阁，先放下你的兵刃！\n水烟阁武士挡住了你的去路。\n> 水烟阁武士喝道：慢'
+17:03:04 go_to: north from 水烟阁正门 led to None after 1 tries (expected 水烟阁正厅): '水烟阁武士喝道：慢著，进水烟阁，先放下你的兵刃！\n水烟阁武士挡住了你的去路。\n> 水烟阁武士喝道：慢'
+17:03:06 duel: cannot reach 水烟阁正厅 (in 水烟阁正门)
+17:03:06 duel test: 'notready' (in 水烟阁正门)
+17:03:10 go_to: west from 青石官道5 led to None after 1 tries (expected 青石官道4): '什么？\n> 什么？\n>'
+17:03:12 go_to: west from 青石官道5 led to None after 1 tries (expected 青石官道4): '什么？\n> 什么？\n>'
+17:03:14 go_to: west from 青石官道5 led to None after 1 tries (expected 青石官道4): '什么？\n> 什么？\n> 已经是午夜了。'
+17:03:16 go_to: west from 青石官道5 led to None after 1 tries (expected 青石官道4): '什么？\n> 什么？\n>'
+17:03:19 go_to: west from 青石官道5 led to None after 1 tries (expected 青石官道4): '什么？\n> 什么？\n>'
+17:03:21 go_to: west from 青石官道5 led to None after 1 tries (expected 青石官道4): '什么？\n> 什么？\n>'
+17:03:29 snapshot R3618 训练暂停（在青石官道5）：经验 3618 exp=3618
+17:03:30 saved and quit (青石官道5)

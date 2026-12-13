@@ -1,0 +1,67 @@
+里程碑 R174153：训练暂停（在城隍庙）：经验 174153
+记录时间（本机时钟）：2026-12-10 20:55:43
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：试剑甲（id: shiyana）
+
+> uptime
+东方故事Ⅱ已经执行了四天五小时五十二分四十四秒
+
+> 
+> hp
+▼ 【 剑  士 】封山剑派第十四代弟子 试剑甲(Shiyana)
+ 精： 118/ 220 (100%)  灵力：   0/   0 (+0)
+ 气： 307/ 307 (100%)  内力： 275/ 350 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：  47/  340      潜能： 75
+ 饮水：  58/  340      经验： 174153
+> 
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 出类拔萃 50/1
+  fonxanforce (fonxanforce)    - 马马虎虎 38/0
+  fonxansword (fonxansword)    - 深不可测 127/0
+  force (force)                - 半生不熟 23/0
+  liuh-ken (liuh-ken)          - 初学乍练 7/0
+  parry (parry)                - 登峰造极 82/0
+  spring-blade (spring-blade)  - 粗通皮毛 11/0
+  sword (sword)                - 出类拔萃 54/0
+  unarmed (unarmed)            - 半生不熟 27/0
+
+> 
+> i
+你身上带著下列这些东西(负重 0%)：
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  九文钱(Coin)
+> 
+> enable
+你现在没有使用任何特殊技能。
+> 
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 出类拔萃 50/1
+  fonxanforce (fonxanforce)    - 马马虎虎 38/0
+  fonxansword (fonxansword)    - 深不可测 127/0
+  force (force)                - 半生不熟 23/0
+  liuh-ken (liuh-ken)          - 初学乍练 7/0
+  parry (parry)                - 登峰造极 82/0
+  spring-blade (spring-blade)  - 粗通皮毛 11/0
+  sword (sword)                - 出类拔萃 54/0
+  unarmed (unarmed)            - 半生不熟 27/0
+
+> 
+> save
+档案储存完毕。
+> 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：/home/user/project/mud_player/mud-migration-20261130/MUD-ES2/mudlib/data/user/s/shiyana.o
+副本：/home/user/project/mud_player/mud-migration-20261130/evidence/於兰天武/duel-lab/shiyana/train/save-snapshots/R174153_20261210-205543_shiyana.o
+SHA-256：64b0e991e9a2ff44fb12943885092a7d51898f0574691f229d6ccea1e7dfd923
+关键字段：{'combat_exp': 174153, 'potential': 75, 'learned_points': 0, 'bellicosity': 0, 'betrayer': 1, 'max_force': 350, 'force': 275, 'max_kee': 307, 'eff_kee': 307, 'kee': 307, 'sen': 100, 'gin': 118, 'water': 58, 'MKS': 751, 'score': 10, 'mud_age': 605626, 'age': 21, 'family': '(["enter_time":1795754550,"title":"弟子","privs":0,"master_id":"master swordsman","family_name":"封山剑派","master_name":"柳淳风","generation":14,])'}

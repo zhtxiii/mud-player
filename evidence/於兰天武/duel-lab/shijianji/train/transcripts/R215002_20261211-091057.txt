@@ -1,0 +1,78 @@
+里程碑 R215002：训练暂停（在城隍庙）：经验 215002
+记录时间（本机时钟）：2026-12-11 09:10:57
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：试剑己（id: shijianji）
+
+> uptime
+东方故事Ⅱ已经执行了四天十八小时七分五十八秒
+
+> 
+> hp
+▼ 【 剑  士 】封山剑派第十四代弟子 试剑己(Shijianji)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 187/ 187 (100%)  内力： 350/ 350 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：  16/  340      潜能： 300
+ 饮水：  73/  340      经验： 215002
+> 
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 出类拔萃 52/0
+□fonxanforce (fonxanforce)    - 驾轻就熟 40/0
+□fonxansword (fonxansword)    - 深不可测 129/0
+  force (force)                - 半生不熟 25/0
+□liuh-ken (liuh-ken)          - 初学乍练 9/0
+  parry (parry)                - 登峰造极 84/1
+  spring-blade (spring-blade)  - 粗通皮毛 13/0
+  sword (sword)                - 出类拔萃 56/1
+  unarmed (unarmed)            - 马马虎虎 35/0
+
+> 
+> i
+你身上带著下列这些东西(负重 50%)：
+  包子(Dumpling)
+□牛皮盾(Leather shield)
+□紫铜战盔(Armor)
+□象皮战靴(Elephant boots)
+  包子(Dumpling)
+  包子(Dumpling)
+  牛皮酒袋(Wineskin)
+  匕首(Dagger)
+  竹剑(Bamboo sword)
+□布衣(Cloth)
+  四百八十五文钱(Coin)
+  一百两银子(Silver)
+  二两黄金(Gold)
+> 
+> enable
+以下是你目前使用中的特殊技能。
+  内功 (force)        ： fonxanforce           有效等级： 52
+  拳脚 (unarmed)      ： liuh-ken              有效等级： 26
+  轻功 (dodge)        ： 无                    有效等级： 15
+  剑法 (sword)        ： fonxansword           有效等级：157
+  招架 (parry)        ： fonxansword           有效等级：171
+> 
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 出类拔萃 52/0
+□fonxanforce (fonxanforce)    - 驾轻就熟 40/0
+□fonxansword (fonxansword)    - 深不可测 129/0
+  force (force)                - 半生不熟 25/0
+□liuh-ken (liuh-ken)          - 初学乍练 9/0
+  parry (parry)                - 登峰造极 84/1
+  spring-blade (spring-blade)  - 粗通皮毛 13/0
+  sword (sword)                - 出类拔萃 56/1
+  unarmed (unarmed)            - 马马虎虎 35/0
+
+> 
+> save
+档案储存完毕。
+> 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：/home/user/project/mud_player/mud-migration-20261130/MUD-ES2/mudlib/data/user/s/shijianji.o
+副本：/home/user/project/mud_player/mud-migration-20261130/evidence/於兰天武/duel-lab/shijianji/train/save-snapshots/R215002_20261211-091057_shijianji.o
+SHA-256：4aa0193f8d294e924edb7df2a06aaf837d10403fa91dc7a095d36c1d57bfb795
+关键字段：{'combat_exp': 215002, 'potential': 300, 'learned_points': 0, 'bellicosity': 749, 'betrayer': 1, 'max_force': 350, 'force': 350, 'max_kee': 187, 'eff_kee': 187, 'kee': 187, 'sen': 100, 'gin': 100, 'water': 73, 'MKS': 751, 'score': 10, 'mud_age': 662084, 'age': 11, 'family': '(["enter_time":1795754550,"title":"弟子","privs":0,"master_id":"master swordsman","family_name":"封山剑派","master_name":"柳淳风","generation":14,])'}

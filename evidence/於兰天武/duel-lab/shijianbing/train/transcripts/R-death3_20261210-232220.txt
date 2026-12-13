@@ -1,0 +1,41 @@
+里程碑 R-death3：死亡：经验 193502
+记录时间（本机时钟）：2026-12-10 23:22:20
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：试剑丙（id: shijianbing）
+
+> uptime
+东方故事Ⅱ已经执行了四天八小时十九分二十一秒
+
+> 只见一阵烟雾过後，刷新员的身影已经不见了。
+庙祝说道：这位壮士，捐点香火钱积点阴德吧。
+> hp
+▼ 【 剑  士 】封山剑派第十四代弟子 试剑丙(Shijianbing)
+ 精：  12/ 220 (100%)  灵力：   0/   0 (+0)
+ 气：  82/ 307 (100%)  内力： 350/ 350 (+0)
+ 神：  12/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   9/  340      潜能： 150
+ 饮水：  74/  340      经验： 193502
+> 刷新员的身影突然出现在一阵烟雾之中。
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 出类拔萃 51/0
+  fonxanforce (fonxanforce)    - 马马虎虎 39/0
+  fonxansword (fonxansword)    - 深不可测 128/0
+  force (force)                - 半生不熟 24/0
+  liuh-ken (liuh-ken)          - 初学乍练 8/0
+  parry (parry)                - 登峰造极 83/0
+  spring-blade (spring-blade)  - 粗通皮毛 12/0
+  sword (sword)                - 出类拔萃 55/0
+  unarmed (unarmed)            - 半生不熟 28/0
+
+> 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+> save
+档案储存完毕。
+> 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：/home/user/project/mud_player/mud-migration-20261130/MUD-ES2/mudlib/data/user/s/shijianbing.o
+副本：/home/user/project/mud_player/mud-migration-20261130/evidence/於兰天武/duel-lab/shijianbing/train/save-snapshots/R-death3_20261210-232220_shijianbing.o
+SHA-256：9235fab91f3d86d38375ed3b1e295d565419dc8e2cf5645a37bab9b21a4823d8
+关键字段：{'combat_exp': 193502, 'potential': 150, 'learned_points': 0, 'bellicosity': 0, 'betrayer': 1, 'max_force': 350, 'force': 350, 'max_kee': 307, 'eff_kee': 307, 'kee': 82, 'sen': 12, 'gin': 12, 'water': 74, 'MKS': 751, 'score': 10, 'mud_age': 605140, 'age': 21, 'family': '(["enter_time":1795754550,"title":"弟子","privs":0,"master_id":"master swordsman","family_name":"封山剑派","master_name":"柳淳风","generation":14,])'}

@@ -1,0 +1,143 @@
+
+> hp
+▼ 【 平  民 】振远镖局第二代弟子 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  81/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 7
+ 饮水：  61/  400      经验： 10003
+>
+
+> skills
+你目前所学过的技能：
+
+  blade (blade)                - 初学乍练 9/94
+□liuh-ken (liuh-ken)          - 初学乍练 5/0
+  parry (parry)                - 半生不熟 26/329
+□spring-blade (spring-blade)  - 马马虎虎 31/608
+  unarmed (unarmed)            - 初学乍练 7/48
+
+>
+
+> enable
+编译时段错误：/cmds/std/enable.c:115:1: warning: Unused local variable 'types'
+  115 | }
+      | ^
+
+以下是你目前使用中的特殊技能。
+  刀法 (blade)        ： spring-blade          有效等级： 35
+  拳脚 (unarmed)      ： liuh-ken              有效等级：  8
+  招架 (parry)        ： spring-blade          有效等级： 44
+>
+
+> set
+你目前设定的环境变数有：
+wimpy                 25
+>
+
+> time
+执行时段错误：*Value being indexed is zero.
+
+程式：/adm/daemons/chinesed.c 第 121 行
+物件: /adm/daemons/chinesed
+呼叫来自：/feature/command.c 的 command_hook() 第 43 行，物件： /obj/user#1 ("云无心")
+呼叫来自：/cmds/usr/time.c 的 main() 第 7 行，物件： /cmds/usr/time
+呼叫来自：/adm/daemons/natured.c 的 game_time() 第 93 行，物件： /adm/daemons/natured
+呼叫来自：/adm/daemons/chinesed.c 的 chinese_date() 第 121 行，物件： /adm/daemons/chinesed
+>
+
+> uptime
+东方故事Ⅱ已经执行了三十五秒
+
+>
+
+> who
+◎ 东方故事II
+—————————————————————————————————————
+云无心         
+—————————————————————————————————————
+共有 1 位使用者连线中，系统负担：0.01 cmds/s, 29.86 comp lines/s
+
+>
+
+> look
+▲ 镖局
+  你现在正站在镖局里。靠近门口的地方有一块乌木雕成的招牌(sign)。
+  这里唯一的出口是 north。
+  振远镖局开山祖师「霹雳刀」陈剑秋(Master guardman)
+  振远镖局第二代趟子手 趟子手(Bfighter)
+>
+
+> l sign
+※ 招牌写著：镖。
+> 趟子手喊道：振远镖局..., 盛名远扬...
+
+> here
+什么？
+>
+
+> id
+编译时段错误：/cmds/usr/id.c:38:1: warning: Unused local variable 'j'
+   38 | }
+      | ^
+
+编译时段错误：/cmds/usr/id.c:38:1: warning: Unused local variable 'obj'
+   38 | }
+      | ^
+
+编译时段错误：/cmds/usr/id.c:38:1: warning: Unused local variable 'id'
+   38 | }
+      | ^
+
+你身上携带物品的别称如下(右方) :
+布衣                 = cloth
+银子                 = silver, ingot, silver_money
+钱                   = coin, coins, coin_money
+>
+
+> i
+编译时段错误：/cmds/usr/inventory.c:32:1: warning: Unused local variable 'i'
+   32 | }
+      | ^
+
+你身上带著下列这些东西(负重 2%)：
+□布衣(Cloth)
+  十两银子(Silver)
+  五文钱(Coin)
+>
+
+> help start
+□ 如何上手
+
+相信大多数的人第一次来到东方故事Ⅱ的时候，尤其是先前已经玩过其他 MUD 的
+老玩家们，一定会发现这里的游戏制度和其他 MUD 有很大的差异，而许多玩家最
+关心的问题想必是「如何练功？」 ，这份文件的目的就是简单地说明一下如何在
+东方故事Ⅱ中成为强者。
+
+极简攻略：
+1. 喝水和吃食物很重要,可以恢复精气神，涉及指令drink, eat。
+2. 拜师(有master字样的NPC)学艺，涉及指令apprentice, learn(需要潜能)，practice,外加练功的各种指令（特别是涨内力）。
+3. 和合适的NPC对战(装备武功别太狠，否则打死了NPC，就没对手了)可以快速涨潜能和经验值。
+4. 多用help，但又别全信。
+
+newbie          新手指南，徵稿中....
+hints           老手经验谈，同样地，徵稿中....
+stats           人物的能力，score 指令中各项数值的意义。
+combat          为什麽要战斗？以及战斗带给你的好处与坏处。
+quest           Mud 并不是练功游戏，这个才是重点。
+wizzing         玩而优则写——如果你不甘心只是当一个玩家。
+rules           游戏规则，不要让你的权利睡著了。
+
+By Annihilator (02-20-95)
+
+>
+
+> save
+当你下次连线进来时，会从这里开始。
+档案储存完毕。
+>
+
+> quit
+你丢下一件布衣。
+因为这样东西并不值钱，所以人们并不会注意到它的存在。
+欢迎下次再来！

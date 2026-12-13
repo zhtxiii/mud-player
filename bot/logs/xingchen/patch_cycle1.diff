@@ -1,0 +1,76 @@
+--- /home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py
++++ /home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py (patched)
+@@ -2275,2 +2275,3 @@
+     armed = [False]                    # the line stands at c['wimpy']: the session start set it so
++    fresh = [False]                    # rest() has just ended with a reading of its own and the body has not moved since
+ 
+@@ -2315,5 +2316,10 @@
+         nonlocal active, t_act, lefts, fought
++        where = None
+         for _ in range(3):
+-            ask(p, pt['out'], 0.3, 1.5)
+-            if p.room() != pt['room']:
++            # the header of the room the step led to is in the answer itself; a look for it cost half a
++            # second a stay (2026-12-07 20:40).  A step that led nowhere has no header in its answer: looked
++            r = ask(p, pt['out'], 0.3, 1.5)
++            m = re.search(r'▲\s*(\S+)', r)
++            where = m.group(1) if m else p.room()
++            if where != pt['room']:
+                 break
+@@ -2325,3 +2331,2 @@
+         lefts += 1
+-        where = p.room()
+         out = where != pt['room']                # (None: counted as out, as before)
+@@ -2329,3 +2334,3 @@
+             line_to(False)
+-        time.sleep(1.5)                           # its enemy list is cleaned in its next heartbeats
++        time.sleep(0.5)                           # its enemy list is cleaned in its next heartbeats
+         return out
+@@ -2352,4 +2357,4 @@
+             else:
+-                time.sleep(5)
+-        return False
++                time.sleep(2.5)                  # was five: the inner strength grows about one a second, a long
++        return False                            # sleep overshot the moment of the next recover
+ 
+@@ -2367,3 +2372,5 @@
+         for i in range(1, k + 1):
+-            if started and p.room() != pt['room']:
++            # looked at before the second kill - that is where the body fled on 2026-12-07 08:43 - and whenever
++            # the last kill was not answered by the prey; before every kill it cost a look of half a second
++            if started and (i == 2 or '喝道' not in r) and p.room() != pt['room']:
+                 # the body fled between two kills (2026-12-07 08:43: the gin below the line at the first
+@@ -2502,2 +2509,3 @@
+                     break
++                fresh[0] = True                 # its last line was an hp with kee and gin up to the marks
+             elif c['practice'] and t - t_pract >= c['practice_gap'] * 60 and T.practice_open(sk, st) \
+@@ -2526,12 +2534,19 @@
+         if not active:
+-            if p.room() != pt['room'] and pt.get('recover') and p.room() != pt['recover'] \
+-                    and not go_to(p, pt['recover']):
+-                prey_lost(pt['room'])              # fled into another room: the way in begins next door all the same
+-                result = 'lost'
+-                break
+-            if p.room() != pt['room'] and not rested():
+-                if not rest():
+-                    break                          # the deadline, or the STOP file: not into the room unrested
+-                log('prey: rested next door before going in (kee %d)' % T.kee_now())
+-            if p.room() != pt['room'] and not go_to(p, pt['room']):
++            if fresh[0]:
++                # the stop for the kee is over and rest() has just read kee and gin: the body has not moved
++                # since, so the room is not looked at four times and nothing is read twice on the way back
++                # (2026-12-07 20:40: of the fourteen seconds a stay took outside, about seven were such)
++                fresh[0] = False
++                here = 'out'                     # not the room of the prey (leave() made sure of that)
++            else:
++                here = p.room()
++                if here != pt['room'] and pt.get('recover') and here != pt['recover'] and not go_to(p, pt['recover']):
++                    prey_lost(pt['room'])          # fled into another room: the way in begins next door all the same
++                    result = 'lost'
++                    break
++                if here != pt['room'] and not rested():
++                    if not rest():
++                        break                      # the deadline, or the STOP file: not into the room unrested
++                    log('prey: rested next door before going in (kee %d)' % T.kee_now())
++            if here != pt['room'] and not go_to(p, pt['room']):
+                 prey_lost(pt['room'])

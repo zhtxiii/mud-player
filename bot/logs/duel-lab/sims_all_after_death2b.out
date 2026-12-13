@@ -1,0 +1,316 @@
+=== test_camp_sim.py 22:58:16
+1 fight: 'time'; starts 12; kills ['kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3']; restocks [None]; visits ['军营入口', '小兵营帐2', '小兵营帐2', '小兵营帐2', '小兵营帐2']; exp 23380; kee 137; in 军营入口
+    event: prey 小兵 x3: 12 fights, 1.3 min in the fight of 1.3, out 4 times, kee low 45 %, 0 practices, +380 exp (17582/h in the fight; time)
+    log: prey: kee 71, food 30 - out to recover
+    log: prey: kee 74, food 90 - out to recover
+    log: prey: kee 74, food 90 - out to recover
+    log: prey: a stop next door took 0.0 s of rest (1.0 casts, 0 of 3 ended by the floor) and 0.0 s on the way in; a stay 19.5 s
+OK   three at once, stop, bite outside the room, again
+1b from beside it: 'time'; restocks []; visits ['小兵营帐2']; kills ['kill guard 1', 'kill guard 2', 'kill guard 3']
+OK   no walk to the inn from beyond the chain
+2 one missing: 'time'; kills ['kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3']; on []; log ['prey: guard 3 not in 小兵营帐2 (这里没有这个人。)', 'prey: 2 of 3 小兵 set on us (kee 120)', 'prey: guard 3 not in 小兵营帐2 (这里没有这个人。)', 'prey: 2 of 3 小兵 set on us (kee 120)']
+OK   a body missing: the others
+3 nobody: 'lost'; kills asked 9; in 军营入口; log ['prey: guard 3 not in 小兵营帐2 (这里没有这个人。)', "prey: kill -> '这里没有这个人。'"]
+OK   nobody there
+4 a stranger: 'lost'; in 军营入口; on []; log ['prey: "看起来樵夫" - someone else sets on us: out']
+OK   a stranger
+5 the 老兵 hurt: 'lost'; in 军营入口; on []; log ['prey: 小兵 x3 hurt by a blow of ours - out']
+OK   the prey hurt (老兵)
+6 lesson due: 'gin'; in 军营入口; on []
+OK   lesson due
+6b knocked out: 'lost'; kills 3
+OK   knocked out
+6c fled: 'time'; kills ['kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3']; log ['prey: not in 小兵营帐2 but 隘口中道 (kee 110) - back', 'prey: not in 小兵营帐2 but 隘口中道 (kee 116) - back', 'prey: not in 小兵营帐2 but 隘口中道 (kee 110) - back', 'prey: not in 小兵营帐2 but 隘口中道 (kee 116) - back']
+OK   fled by the body
+6e fled between the kills: 'time'; starts 10; kills ['kill guard 1', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3']; log ['prey: the body left 小兵营帐2 between the kills (1 of 3 小兵 set on us) - back']
+OK   fled between the kills: the rest of the kills is not sent
+6d no pay: 'lost'; in 军营入口; on []; log ['prey: 小兵 x3 pays no more: +0 exp in 0.3 min of the fight (0/h; the model 491/h; experience 23000, dodge power 23000) - out']
+OK   the pay is over: out after the watch
+7 no bun: 'time'; tried in ['军营入口']; log ["prey: eat -> '你身上没有这样的东西。' (in 军营入口)"]
+OK   no bun: tried once
+exp 22000: visitor 4817/h | camp  474/h (kee need 11526, have 7197) | bouts 483/h | chosen 游客
+exp 23000: visitor 5098/h | camp  491/h (kee need 11207, have 7197) | bouts 487/h | chosen 游客
+exp 24000: visitor   15/h | camp  507/h (kee need 10901, have 7197) | bouts 491/h | chosen 瓜农
+exp 30000: visitor   15/h | camp  613/h (kee need 9302, have 7197) | bouts 512/h | chosen None
+exp 40000: visitor   15/h | camp  806/h (kee need 7325, have 7197) | bouts 538/h | chosen 渔夫
+exp 42800: visitor   15/h | camp    0/h (kee need 0, have 0) | bouts 544/h | chosen 渔夫
+exp 44000: visitor   15/h | camp    0/h (kee need 0, have 0) | bouts 544/h | chosen 渔夫
+OK   the numbers
+OK   the dodge power is the experience itself: the camp pays at 42,500 and not at 42,666
+8b prey_only: at 40,000 None (all of PREY: 渔夫), at 44,000 None; the camp raw 1276/h at 30,000
+OK   prey_only: a prey not named there is not chosen (with all of PREY it is)
+OK   prey_calib: a measurement in place of the entry's calib, hot
+OK   prey_k: fewer bodies at once pay less, hot
+OK   rooms without a route are not chosen
+OK   a camp left alone for some hours is not chosen
+OK   ... the melon growers of the village are taken instead
+OK   ... and with every other room left alone too: the calibrated camp does not oust the bouts
+9 refill: [('营火区',), ('南门广场', '傍厅')]; after: ('南门广场', '傍厅')
+OK   water rooms by the side of the chain
+OK   stranger: 小兵 and 老兵 are the prey
+ALL OK
+rc=0 23:03:47
+=== test_prey_sim.py 23:03:47
+1 fight: 'time'; fights 8; rooms ['曲桥5', '曲桥3', '曲桥3']; exp 14004; kee 101; reads 18
+    event: prey 游客 x4: 8 fights, 0.9 min in the fight of 0.9, out 2 times, kee low 45 %, 0 practices, +240 exp (16628/h in the fight; time; unpaid fight 0 min, 17955/h of the fight since the first pay)
+    log: prey: kee 71, food 200 - out to recover
+    log: prey: a stop next door took 0.0 s of rest (3.0 casts, 0 of 1 ended by the floor) and 0.0 s on the way in; a stay 26.0 s
+OK   four at once, recover, four again
+1b stale threats: 'time'; fights 8; rooms ['曲桥5', '曲桥3', '曲桥3']; log ['prey: kee 71, food 200 - out to recover', 'prey: a stop next door took 0.0 s of rest (3.0 casts, 0 of 1 ended by the floor) and 0.0 s on the way in; a stay 20.0 s']
+OK   stale threats dropped
+2 would not pay: 'none'; asked []
+OK   would not pay
+2a unpaid fight: 'time'; starts 12; exp 23900; asked ['look', 'look', 'look', 'look']; unpaid 56 s; log ['prey: a stop next door took 0.0 s of rest (1.5 casts, 0 of 2 ended by the floor) and 0.0 s on the way in; a stay 20.0 s']
+OK   unpaid by design: the watch for the end of a pay keeps still
+2b cloth only: 'none'; asked []; chosen None; log ['prey: armor 1 - a blow of his that lands would wound']
+OK   cloth only
+3 no prey: 'lost'; kills asked 12; bad_rooms []
+OK   no prey
+4 fled: 'time'; fights 16; back in 曲桥5; log ['prey: not in 曲桥3 but 乔阴县福林大街4 (kee 110) - back', 'prey: rested next door before going in (kee 120)', 'prey: not in 曲桥3 but 乔阴县福林大街4 (kee 116) - back', 'prey: rested next door before going in (kee 120)']
+OK   fled by the body
+4b a stranger: 'lost'; in 曲桥5; fighting False; bad_rooms []; log ['prey: "看起来樵夫" - someone else sets on us: out']
+OK   a stranger
+4c the prey hurt: 'lost'; in 曲桥5; fighting False; bad_rooms []; log ['prey: 游客 x4 hurt by a blow of ours - out']
+OK   the prey hurt
+5 knocked out: 'lost'; kills asked 4
+OK   knocked out
+5b unrested at the door: 'time'; starts 8; kills at [(155, 80), (155, 80), (155, 80)]; visits ['曲桥5', '曲桥3', '曲桥3']; log ['prey: rested next door before going in (kee 120)']
+OK   the room of prey is entered rested: the kee at prey_back and the gin at PREY_GIN
+6 lesson due: 'gin'; in 曲桥5; fighting False
+OK   lesson due
+6b practice: 'time'; turns 7, the dagger after each 7; fights 32; log ['prey: 1 turns of practice next door (kee 120)', 'prey: 2 turns of practice next door (kee 120)', 'prey: 3 turns of practice next door (kee 120)', 'prey: 4 turns of practice next door (kee 120)', 'prey: 5 turns of practice next door (kee 120)', 'prey: 6 turns of practice next door (kee 120)', 'prey: 7 turns of practice next door (kee 120)']
+OK   practice break
+6c hungry: 'time'; upkeep calls ['曲桥3']; fights 16; left 4; log ['prey: out - water 200, food 0']
+OK   no bun to be had: one way out only, one bite tried
+exp 13764: prey 2863/h (kee need 14204, have 7197) | bouts 567/h | chosen 游客
+exp 18000: prey 3803/h (kee need 10934, have 7197) | bouts 465/h | chosen 游客
+exp 22000: prey 4817/h (kee need 8773, have 7197) | bouts 483/h | chosen 游客
+exp 22500: prey 4956/h (kee need 8541, have 7197) | bouts 485/h | chosen 游客
+exp 23900: prey 15/h (kee need 8216, have 7197) | bouts 491/h | chosen 瓜农
+exp 60000: prey 15/h (kee need 8094, have 7197) | bouts 512/h | chosen 渔夫
+OK   the numbers
+OK   ... and not until prey_only names it: with the three measured prey alone it is the bouts at 60,000
+8 grow watch: 'time' then 'lost'; in 曲桥5; unpaid counted 0 s; log ['prey: 游客 x4 unpaid (+0 experience in 1 min of the fight; experience 23900, dodge power 23900, his at first 23290) - out']
+OK   unpaid for good: out after the watch, over the blocks
+8b a paying fight: 'time'; unpaid counted 16 s; in 曲桥5
+OK   ... and not while it pays
+8c the trickle of hard blows only: 'lost'; exp 23910; unpaid counted 0 s; log ['prey: 游客 x4 unpaid (+10 experience in 1 min of the fight; experience 23910, dodge power 23910, his at first 23290) - out']
+OK   ... but the trickle of hard blows does not keep it quiet
+8d too slow afterwards: 'lost'; exp 24050; log ['prey: 游客 x4 too slow (+30 experience in 1 min of the fight; 2247 an hour of the fight; experience 24050, dodge power 24050, his at first 23290) - out']; grow {'off': 64.12222838401794}
+OK   a ladder that pays too little is left alone
+OK   a room without a route is not chosen
+OK   a room left alone for some hours is not chosen
+OK   ... and chosen again once the hours are over
+9 prey_back_min 76: 'time'; kills at kee [155, 155, 155, 155, 146, 146, 146, 146, 119, 119, 119, 119]; early [119, 119, 119, 119]; force left 1
+OK   the room is entered from prey_back_min once the inner strength is spent
+10 a sip at the stop: 'time'; sips 1; water 110; in 曲桥5; fights 8; out for water False
+OK   a sip of water at the stop, not a way out of the room
+11 a bite not understood: 'time'; bites asked 9; the first answer ['prey: kee 71, food 30 - out to recover']; log ["prey: eat -> '什么？' (in 曲桥5)"]
+OK   a bite not understood is tried again, not given up for the block
+11b no bun: 'time'; bites asked 1; upkeep calls 1
+OK   no bun carried: given up at once
+12 the gin refilled: 'time'; regenerate asked 3; at the kills (kee, gin) [(155, 140), (155, 140), (155, 140), (155, 140), (146, 140)]; log ['prey: the gin refilled at 1 stops with 3 regenerate']
+OK   the gin low after the teacher: refilled next door, in at once
+12b the key off: 'time'; regenerate asked 0; at the first kill (kee, gin) [(155, 80)]
+OK   the key off: no regenerate, in from PREY_GIN as before
+ALL OK
+rc=0 23:17:13
+=== test_shuttle_sim.py 23:17:13
+1. shuttle, 200 s: result 'time' in 10.4 game-min; fights 95, landed 80, learns 28, exercises 7 (levels 1), regens 0, capped 26; pot 96 gin 83 kee 235 pool 79/63; room hall
+    an hour of the game: 463 landed, 162 lessons (potential spent), 40 exercises; at the hall (pot, gin %): [(100, 100), (100, 100), (100, 57)]
+    event: shuttle bag: 3 legs, +80 exp, +26 pot, 28 lessons, 7 exercises (1 levels), inner strength 62 -> 63 in 3.5 min (time)
+    after what (the bag's own lines left out): lesson lesson lesson shuttle
+    OK
+2. the gin rule off: result 'time' in 7.8 game-min; fights 62, landed 52, learns 22, exercises 4 (levels 0), regens 0, capped 4; pot 96 gin 81 kee 235 pool 114/62; room hall
+    an hour of the game: 398 landed, 168 lessons (potential spent), 31 exercises; at the hall (pot, gin %): [(100, 100), (100, 61), (100, 52), (97, 42)]
+    event: shuttle bag: 4 legs, +52 exp, +26 pot, 22 lessons, 4 exercises (0 levels), inner strength 62 -> 62 in 2.6 min (time)
+    after what (the bag's own lines left out): lesson lesson lesson lesson shuttle
+    OK
+3. no exercise: result 'time' in 3.8 game-min; fights 35, landed 29, learns 19, exercises 0 (levels 0), regens 3, capped 0; pot 80 gin 80 kee 235 pool 14/62; room hall
+    an hour of the game: 456 landed, 299 lessons (potential spent), 0 exercises; at the hall (pot, gin %): [(99, 100)]
+    event: shuttle bag: 1 legs, +29 exp, +10 pot, 19 lessons, 0 exercises (0 levels), inner strength 62 -> 62 in 1.3 min (time)
+    after what (the bag's own lines left out): lesson shuttle
+    OK
+4. bags absent: result 'none' in 0.4 game-min; fights 2, landed 0, learns 0, exercises 1 (levels 0), regens 0, capped 0; pot 70 gin 160 kee 94 pool 81/62; room bag
+    event: shuttle bag: 2 legs, +0 exp, +0 pot, 0 lessons, 1 exercises (0 levels), inner strength 62 -> 62 in 0.1 min (none)
+    log: bag: 芙云 not in 客房6 (你想攻击谁？)
+    log: bag: 昭蓉 not in 内厅2 (你想攻击谁？)
+    after what (the bag's own lines left out): shuttle
+    OK
+5. no way to the hall: result 'lost' in 3.6 game-min; fights 37, landed 31, learns 0, exercises 4 (levels 0), regens 0, capped 1; pot 100 gin 220 kee 94 pool 114/62; room bag
+    event: shuttle bag: 1 legs, +31 exp, +30 pot, 0 lessons, 4 exercises (0 levels), inner strength 62 -> 62 in 1.2 min (lost)
+    log: lesson: no way to 淳风武馆大厅 (in 客房6) - ten minutes
+    after what (the bag's own lines left out): shuttle
+    OK
+6. routine, key on: result 'time' in 6.7 game-min; fights 60, landed 50, learns 19, exercises 4 (levels 0), regens 0, capped 8; pot 93 gin 82 kee 235 pool 114/62; room hall
+    an hour of the game: 446 landed, 170 lessons (potential spent), 36 exercises; at the hall (pot, gin %): [(100, 100), (100, 73)]
+    event: shuttle bag: 2 legs, +50 exp, +23 pot, 19 lessons, 4 exercises (0 levels), inner strength 62 -> 62 in 2.2 min (time)
+    after what (the bag's own lines left out): lesson lesson shuttle
+    OK
+7. routine, key on, nothing pays: result 'spar-stub' in 0.4 game-min; fights 2, landed 0, learns 0, exercises 1 (levels 0), regens 0, capped 0; pot 70 gin 160 kee 94 pool 81/62; room bag
+    event: shuttle bag: 2 legs, +0 exp, +0 pot, 0 lessons, 1 exercises (0 levels), inner strength 62 -> 62 in 0.1 min (none)
+    log: bag: 芙云 not in 客房6 (你想攻击谁？)
+    log: bag: 昭蓉 not in 内厅2 (你想攻击谁？)
+    after what (the bag's own lines left out): shuttle
+    OK
+8. routine, key on, no way to the hall: result 'spar-stub' in 3.6 game-min; fights 37, landed 31, learns 0, exercises 4 (levels 0), regens 0, capped 1; pot 100 gin 220 kee 94 pool 114/62; room bag
+    event: shuttle bag: 1 legs, +31 exp, +30 pot, 0 lessons, 4 exercises (0 levels), inner strength 62 -> 62 in 1.2 min (lost)
+    log: lesson: no way to 淳风武馆大厅 (in 客房6) - ten minutes
+    after what (the bag's own lines left out): shuttle
+    OK
+9. the old man first: result 'time' in 5.0 game-min; fights 40, landed 34, learns 31, exercises 4 (levels 0), regens 0, capped 24; pot 89 gin 83 kee 136 pool 97/62; room hall
+    an hour of the game: 408 landed, 372 lessons (potential spent), 48 exercises; at the hall (pot, gin %): [(95, 90), (100, 95)]
+    event: shuttle bag: 4 legs, +84 exp, +19 pot, 31 lessons, 4 exercises (0 levels), inner strength 62 -> 62 in 1.7 min (time)
+    after what (the bag's own lines left out): old lesson old lesson old lesson lesson shuttle
+    OK
+10. lesson paused: result 'none', fights 0, event ['-: 0 legs, +0 exp, +0 pot, 0 lessons, 0 exercises (0 levels), inner strength 62 -> 62 in 0.0 min (none)']
+    OK
+11. a bag that brings nothing: result 'none' in 1.3 game-min; fights 14, landed 11, learns 0, exercises 1 (levels 0), regens 0, capped 0; pot 40 gin 190 kee 146 pool 81/62; room bag
+    event: shuttle bag: 2 legs, +11 exp, +0 pot, 0 lessons, 1 exercises (0 levels), inner strength 62 -> 62 in 0.4 min (none)
+    after what (the bag's own lines left out): shuttle
+    OK
+12. level with the base sword: result 'time' in 6.4 game-min; fights 58, landed 48, learns 19, exercises 4 (levels 0), regens 0, capped 6; pot 93 gin 72 kee 235 pool 114/62; room hall
+    an hour of the game: 449 landed, 178 lessons (potential spent), 37 exercises; at the hall (pot, gin %): [(100, 100), (100, 68)]
+    event: shuttle bag: 2 legs, +48 exp, +23 pot, 19 lessons, 4 exercises (0 levels), inner strength 62 -> 62 in 2.1 min (time)
+    after what (the bag's own lines left out): lesson lesson shuttle
+    OK
+13. the plan, sword 53 / 封山剑法 54 with lesson_sword True then False; 54 with the base sword; 40 with the art; 102 and 103 (the cap by cap_raw: 103): (('sword', 54), ('fonxansword', 55), ('fonxansword', 55), ('fonxansword', 103), ('fonxansword', 103), None)
+    OK
+14. routine, key on, at the cap: result 'spar-stub' in 0.0 game-min; fights 0, landed 0, learns 0, exercises 0 (levels 0), regens 0, capped 0; pot 70 gin 150 kee 230 pool 40/62; room bag
+    OK
+15. routine, key on, a level below the cap: result 'spar-stub' in 4.0 game-min; fights 37, landed 31, learns 12, exercises 4 (levels 0), regens 0, capped 1; pot 88 gin 81 kee 142 pool 114/62; room hall
+    an hour of the game: 468 landed, 181 lessons (potential spent), 60 exercises; at the hall (pot, gin %): [(100, 100)]
+    event: shuttle bag: 1 legs, +31 exp, +18 pot, 12 lessons, 4 exercises (0 levels), inner strength 62 -> 62 in 1.3 min (none)
+    after what (the bag's own lines left out): lesson shuttle
+    OK
+16. the cap reached in the round: result 'none' in 4.0 game-min; fights 37, landed 31, learns 12, exercises 4 (levels 0), regens 0, capped 1; pot 88 gin 81 kee 142 pool 114/62; room hall
+    an hour of the game: 468 landed, 181 lessons (potential spent), 60 exercises; at the hall (pot, gin %): [(100, 100)]
+    event: shuttle bag: 1 legs, +31 exp, +18 pot, 12 lessons, 4 exercises (0 levels), inner strength 62 -> 62 in 1.3 min (none)
+    after what (the bag's own lines left out): lesson shuttle
+    OK
+17. a teacher that answers nothing: result 'none' in 4.4 game-min; fights 37, landed 31, learns 0, exercises 5 (levels 0), regens 0, capped 1; pot 100 gin 220 kee 128 pool 122/62; room hall
+    event: shuttle bag: 2 legs, +31 exp, +30 pot, 0 lessons, 5 exercises (0 levels), inner strength 62 -> 62 in 1.5 min (none)
+    after what (the bag's own lines left out): lesson lesson shuttle
+    OK
+18. 读书识字 in the shuttle: result 'time' in 12.5 game-min; fights 112, landed 93, learns 34, exercises 8 (levels 1), regens 0, capped 38; pot 91 gin 78 kee 124 pool 100/63; room hall
+    an hour of the game: 447 landed, 163 lessons (potential spent), 38 exercises; at the hall (pot, gin %): [(94, 74), (100, 100), (100, 84)]
+    event: shuttle bag: 3 legs, +93 exp, +21 pot, 34 lessons, 8 exercises (1 levels), inner strength 62 -> 63 in 4.2 min (time)
+    log: literacy: 魏无极 has taken the fee of five silver
+    after what (the bag's own lines left out): fee lit lit lit lit lit lit lesson lesson lesson lesson shuttle
+    OK
+19. the jade quest, then studies: result 'time' in 10.4 game-min; fights 78, landed 66, learns 26, exercises 5 (levels 0), regens 0, capped 22; pot 88 gin 82 kee 235 pool 118/62; room hall
+    an hour of the game: 382 landed, 151 lessons (potential spent), 29 exercises; at the hall (pot, gin %): [(98, 100), (100, 100), (90, 45)]
+    event: shuttle bag: 3 legs, +66 exp, +18 pot, 26 lessons, 5 exercises (0 levels), inner strength 62 -> 62 in 3.4 min (time)
+    after what (the bag's own lines left out): jade study? study study? study study? study study? study study? study lesson study? study study? study study? study study? study lesson study? study lesson shuttle
+    OK
+20. the jade: nothing to study for at the goal: result 'time' in 5.4 game-min; fights 47, landed 39, learns 16, exercises 4 (levels 0), regens 0, capped 1; pot 92 gin 73 kee 235 pool 114/62; room hall
+    an hour of the game: 435 landed, 179 lessons (potential spent), 45 exercises; at the hall (pot, gin %): [(100, 100), (96, 55)]
+    event: shuttle bag: 2 legs, +39 exp, +22 pot, 16 lessons, 4 exercises (0 levels), inner strength 62 -> 62 in 1.8 min (time)
+    after what (the bag's own lines left out): lesson lesson shuttle
+    OK
+21. the jade: the sen floor: result 'time' in 5.4 game-min; fights 47, landed 39, learns 16, exercises 4 (levels 0), regens 0, capped 1; pot 92 gin 73 kee 235 pool 114/62; room hall
+    an hour of the game: 435 landed, 179 lessons (potential spent), 45 exercises; at the hall (pot, gin %): [(100, 100), (96, 55)]
+    event: shuttle bag: 2 legs, +39 exp, +22 pot, 16 lessons, 4 exercises (0 levels), inner strength 62 -> 62 in 1.8 min (time)
+    after what (the bag's own lines left out): lesson lesson shuttle
+    OK
+22. the drunk has wine of his own: result 'time' in 6.4 game-min; fights 50, landed 42, learns 17, exercises 4 (levels 0), regens 0, capped 0; pot 95 gin 81 kee 235 pool 116/62; room hall
+    an hour of the game: 395 landed, 160 lessons (potential spent), 38 exercises; at the hall (pot, gin %): [(100, 100), (100, 61)]
+    event: shuttle bag: 2 legs, +42 exp, +25 pot, 17 lessons, 4 exercises (0 levels), inner strength 62 -> 62 in 2.1 min (time)
+    log: jade: the drunk still has wine of his own - again in 10 min
+    after what (the bag's own lines left out): lesson lesson shuttle
+    OK
+23. no way to 书院: result 'lost' in 3.6 game-min; fights 37, landed 31, learns 0, exercises 4 (levels 0), regens 0, capped 1; pot 100 gin 220 kee 94 pool 114/62; room bag
+    event: shuttle bag: 1 legs, +31 exp, +30 pot, 0 lessons, 4 exercises (0 levels), inner strength 62 -> 62 in 1.2 min (lost)
+    log: literacy: no way to 书院 (in 客房6) - ten minutes
+    after what (the bag's own lines left out): shuttle
+    OK
+24. the rules of 读书识字, the jade and the study: (True, False, False, False, True, False, False, False, False, False, True, False, False)
+    OK
+25. a second exercise in every leg: result 'time' in 10.4 game-min; fights 95, landed 80, learns 28, exercises 7 (levels 1), regens 0, capped 26; pot 96 gin 83 kee 235 pool 79/63; room hall
+    an hour of the game: 463 landed, 162 lessons (potential spent), 40 exercises; at the hall (pot, gin %): [(100, 100), (100, 100), (100, 57)]
+    event: shuttle bag: 3 legs, +80 exp, +26 pot, 28 lessons, 7 exercises (1 levels), inner strength 62 -> 63 in 3.5 min (time)
+    after what (the bag's own lines left out): lesson lesson lesson shuttle
+    OK
+26. no round between two bouts above the share: result 'time' in 10.4 game-min; fights 96, landed 79, learns 29, exercises 3 (levels 0), regens 0, capped 25; pot 95 gin 81 kee 235 pool 110/62; room hall
+    an hour of the game: 457 landed, 168 lessons (potential spent), 17 exercises; at the hall (pot, gin %): [(98, 100), (100, 100), (100, 61)]
+    event: shuttle bag: 3 legs, +79 exp, +25 pot, 29 lessons, 3 exercises (0 levels), inner strength 62 -> 62 in 3.5 min (time)
+    after what (the bag's own lines left out): lesson lesson lesson shuttle
+    OK
+27. the exercise beside the bag: 2 exercises in 0.6 min beside 芙云 (time): inner strength 62 -> 62 (cap 340), kee 94/235, exp 109716; fights 20, landed 16, pot 100, in 客房6
+    OK
+28. the goal reached in the block: 1 exercises in 0.4 min beside 芙云 (cap): inner strength 62 -> 63 (cap 340), kee 127/235, exp 109710; 25 s, gained 1
+    OK
+29. both bags lost, then the hall: 0 exercises in 0.0 min beside 芙云 (lost): inner strength 62 -> 62 (cap 340), kee 230/235, exp 109700 | 1 exercises in 0.1 min beside 昭蓉 (lost): inner strength 62 -> 62 (cap 340), kee 94/235, exp 109700 | 2 exercises in 0.7 min: inner strength 62 -> 62 (cap 340), kee 139/235, exp 109700; exercises 3, in 淳风武馆大厅
+    OK
+30. no cast while the exercise goes on (the main loop's lesson visit): at the maximum (lessons, casts) (10, 0), above the maximum (10, 0), exercise over (17, 3)
+    OK
+31. lessons through casts at the cap: result 'time' in 12.6 game-min; landed 86, learns 108 (≈ 513 an hour), regens 35; pool 126/330; the hall's visits: [('51', '0.3', '48'), ('49', '0.3', '49'), ('8', '0.0', '48')]
+    OK
+ALL OK (31 checks run)
+rc=0 00:05:36
+=== test_pick_sim.py 00:05:36
+the model: 郑屠夫 529/h, 船夫 532/h (cor 20 both)
+         郑屠夫 at cor 13: 351/h; 船夫 at cor 30: 776/h
+OK   nothing counted yet: the model decides
+OK   the counted composure is used
+OK   a slow body is left for one not counted yet
+OK   the fast one is taken
+OK   ... until the other is found faster
+OK   half a minute of bouts is no count yet
+OK   a count older than twenty minutes is dropped
+OK   standing in the room of the slow one does not keep us there (its bonus is a quarter, the difference is half)
+OK   the counts are saved and read back
+ALL OK
+rc=0 00:05:36
+=== test_bag_sim.py 00:05:36
+bag: result 'time', fights asked 100, drains 198, practices 0
+    event: bag 芙云: 100 bouts, 99 landed (59400/h), 0 refused, 0 practices, +99 exp +99 pot in 0.1 min (time)
+    OK
+absent: result 'lost', fights asked 1, drains 1, practices 0
+    event: bag 芙云: 0 bouts, 0 landed (0/h), 0 refused, 0 practices, +0 exp +0 pot in 0.0 min (lost)
+    log: bag: 芙云 not in 客房6 (你想攻击谁？)
+    OK
+strikes: result 'lost', fights asked 1, drains 2, practices 0
+    event: bag 芙云: 1 bouts, 0 landed (0/h), 0 refused, 0 practices, +0 exp +0 pot in 0.0 min (lost)
+    log: bag: 芙云 landed a blow - it is no bag, left alone (客房6)
+    OK
+tired (below 90 % first): result 'time', fights asked 6, drains 198, practices 0
+    event: bag 芙云: 4 bouts, 3 landed (899/h), 2 refused, 0 practices, +3 exp +3 pot in 0.2 min (time)
+    OK
+pot at the cap: result 'pot', fights asked 0, drains 1, practices 0
+    event: bag 芙云: 0 bouts, 0 landed (0/h), 0 refused, 0 practices, +0 exp +38 pot in 0.0 min (pot)
+    OK
+practice: result 'time', fights asked 0, drains 15, practices 15
+    event: bag 芙云: 0 bouts, 0 landed (0/h), 0 refused, 15 practices, +0 exp +0 pot in 0.0 min (time)
+    OK
+exp  11600: 芙云 8, 昭蓉 1 -> None
+exp  44000: 芙云 57, 昭蓉 7 -> 芙云
+exp  72000: 芙云 108, 昭蓉 17 -> 芙云
+exp 100000: 芙云 158, 昭蓉 28 -> 芙云
+exp 130000: 芙云 206, 昭蓉 42 -> 芙云
+exp 160000: 芙云 0, 昭蓉 58 -> 昭蓉
+exp 200000: 芙云 0, 昭蓉 79 -> 昭蓉
+exp 250000: 芙云 0, 昭蓉 105 -> 昭蓉
+at 72k the best bag is 芙云
+ALL OK
+rc=0 00:05:52
+=== test_pot_sim.py 00:05:52
+stays: result 'stop', fights in ['青石峪', '青石峪', '青石峪', '青石峪'], moves [], looks 1, we in 青石峪
+    event: 老者: 4 bouts, 3 of ours landed, 1 of his (1800/h), +0 exp +0 pot in 0.0 min, followed 0, waited 0; sword 30 unarmed 20 (stop)
+    OK
+followed: result 'stop', fights in ['青石峪', '竹林', '青石峪', '桐柏山', '青石峪', '青石峪'], moves [('westdown', '竹林'), ('eastup', '青石峪'), ('southup', '桐柏山'), ('northdown', '青石峪')], looks 5, we in 青石峪
+    event: 老者: 6 bouts, 5 of ours landed, 1 of his (3000/h), +0 exp +0 pot in 0.0 min, followed 4, waited 0; sword 30 unarmed 20 (stop)
+    OK
+no-fight room: result 'stop', fights in ['青石峪', '竹林', '青石峪', '青石峪'], moves [('westdown', '竹林'), ('west', '草堂')], looks 4, we in 青石峪
+    event: 老者: 4 bouts, 3 of ours landed, 1 of his (1800/h), +0 exp +0 pot in 0.0 min, followed 2, waited 1; sword 30 unarmed 20 (stop)
+    log: pot: no fights in 草堂
+    log: pot: he is back
+    OK
+lost for good: result 'lost', fights in ['青石峪', '青石小路9', '青石小路10', '土路2'], moves [('northdown', '青石小路9'), ('northdown', '青石小路10'), ('north', '土路2')], looks 6, we in 青石峪
+    event: 老者: 4 bouts, 4 of ours landed, 0 of his (2400/h), +0 exp +0 pot in 0.1 min, followed 3, waited 1; sword 30 unarmed 20 (lost)
+    log: pot: he went 西 from 土路2 - not followed
+    log: pot: lost him near 土路2
+    OK
+ALL OK
+rc=0 00:05:55
+DONE

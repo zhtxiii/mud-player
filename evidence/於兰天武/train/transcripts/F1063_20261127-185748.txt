@@ -1,0 +1,68 @@
+里程碑 F1063：训练暂停（在石英岩石阶2）：经验 1063
+记录时间（本机时钟）：2026-11-27 18:57:48
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：顾星尘（id: xingchen）
+
+> uptime
+东方故事Ⅱ已经执行了六小时四十八分五十秒
+
+> 
+> hp
+▼ 【 剑  士 】封山剑派第十四代弟子 顾星尘(Xingchen)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 113/ 113 (100%)  内力： 108/  54 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 42
+ 饮水：  83/  400      经验： 1063
+> 
+> skills
+你目前所学过的技能：
+
+□fonxanforce (fonxanforce)    - 初学乍练 5/0
+□fonxansword (fonxansword)    - 初学乍练 7/46
+  force (force)                - 粗通皮毛 13/174
+  parry (parry)                - 粗通皮毛 14/90
+□spring-blade (spring-blade)  - 粗通皮毛 13/106
+  sword (sword)                - 初学乍练 2/1
+  unarmed (unarmed)            - 初学乍练 6/12
+
+> 
+> i
+你身上带著下列这些东西(负重 4%)：
+  竹剑(Bamboo sword)
+  匕首(Dagger)
+  匕首(Dagger)
+  包子(Dumpling)
+  包子(Dumpling)
+  牛皮酒袋(Wineskin)
+□布衣(Cloth)
+  四文钱(Coin)
+> 
+> enable
+以下是你目前使用中的特殊技能。
+  内功 (force)        ： fonxanforce           有效等级： 11
+  拳脚 (unarmed)      ： 无                    有效等级：  3
+  剑法 (sword)        ： fonxansword           有效等级：  8
+  招架 (parry)        ： spring-blade          有效等级： 20
+> 
+> skills
+你目前所学过的技能：
+
+□fonxanforce (fonxanforce)    - 初学乍练 5/0
+□fonxansword (fonxansword)    - 初学乍练 7/46
+  force (force)                - 粗通皮毛 13/174
+  parry (parry)                - 粗通皮毛 14/90
+□spring-blade (spring-blade)  - 粗通皮毛 13/106
+  sword (sword)                - 初学乍练 2/1
+  unarmed (unarmed)            - 初学乍练 6/12
+
+> 
+> save
+档案储存完毕。
+> 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\x\xingchen.o
+副本：C:\Users\project\mud\evidence\於兰天武\train\save-snapshots\F1063_20261127-185748_xingchen.o
+SHA-256：8fe68d98241ac48d010ada4cb1c76a06ca17d440568bf73fa26103b1b1559398
+关键字段：{'combat_exp': 1063, 'potential': 269, 'learned_points': 227, 'bellicosity': 1, 'betrayer': 1, 'max_force': 54, 'force': 108, 'max_kee': 113, 'eff_kee': 113, 'kee': 113, 'sen': 100, 'gin': 100, 'water': 83, 'MKS': 1, 'score': 0, 'mud_age': 30060, 'age': 14, 'family': '(["enter_time":1795754550,"title":"弟子","privs":0,"master_id":"master swordsman","family_name":"封山剑派","master_name":"柳淳风","generation":14,])'}

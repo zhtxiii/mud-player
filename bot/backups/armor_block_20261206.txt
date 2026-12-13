@@ -1,0 +1,163 @@
+# ---- the armor of the duel (one trip, 2026-12-06) ------------------------------------------------------
+# The duel model (tx_duel.py) at the figures the training aims at: with armor 1 (the cloth) 8.4 % of
+# the bouts kill and ours are 89.7 % of the decided ones; with armor 46 3.3 % and 95.7 % (the gate
+# wants 90).  For sale, in 京师: 象皮战靴 (armor 15, dodge +5, 12,000 文; 李记鞋店) and 紫铜战盔
+# (armor 30, dodge -8, 10,000 文; 京师武器店 - a body armor, the cloth stays on: two slots).
+#  * 京师 is reached through /d/canyon/road (碎石小路, southwest of 青石官道): `climb chain` there
+#    and in 黄石隘口尾 back (add_action in the room sources, so the graph has neither edge; costs
+#    gin 20, kee 30, sen 10 and passes anyway), then seven rooms south to /d/village/road1.  The
+#    gate 京师北门 is in the hazard list of the old bot; its three guards hold a sword without an
+#    art: they never strike (they only stop `out` without a token: their init).
+#  * The shops give no change (feature/finance.c can_afford: what is paid in silver and coins must
+#    cover the price modulo 10,000): 12,000 is 1 gold and 20 silver.  The bank 安记钱庄 of the home
+#    town changes gold into silver (`convert 1 gold to silver`, std/room/bank.c).
+#  * The gold: the two 卧龙岗强盗 carry one each.  They attack whoever enters without their mark
+#    (greeting -> kill_passenger -> kill_ob), but their blade has no art: they never strike.  A
+#    `kill` of ours with the sword ends them; the corpses are searched for the gold.
+#  * A logout drops what is worn and carried (cmds/usr/quit.c -> do_drop: move() unequips first),
+#    and every login gives a new cloth (logind.c enter_world) - so gear_up picks the armor up
+#    again from the floor of the hall at the start of a session and wears it.
+CHAIN = (('碎石小路', 'climb chain', '黄石隘口尾'), ('黄石隘口尾', 'climb chain', '碎石小路'))
+GATES = ('京师北门',)
+BANK = '安记钱庄'
+BANDITS = dict(room='卧龙岗', id='gangster', name='卧龙岗强盗')
+ARMOR = [('李记鞋店', 'seller', 'elephant boots', 'boots', '战靴', 12000),
+         ('京师武器店', 'weaponor', '紫铜战盔', 'armor', '战盔', 10000)]
+
+
+def money(p):
+    """{gold, silver, coin} carried, read from the inventory listing (一两黄金 / 五两银子 / 一百文钱)."""
+    out = {'gold': 0, 'silver': 0, 'coin': 0}
+    t = ANSI.sub('', carried(p))
+    for word, key in (('黄金', 'gold'), ('银子', 'silver'), ('文钱', 'coin')):
+        m = re.search(r'([一二三四五六七八九十百千零两]+)两?' + word, t)
+        if m:
+            out[key] = cn_int(m.group(1))
+    return out
+
+
+def cn_int(s):
+    """一二三 -> 123; 十五, 二十, 一百零九, 一千二百."""
+    s = s.replace('两', '二')
+    digits = {c: i + 1 for i, c in enumerate('一二三四五六七八九')}
+    total, cur = 0, 0
+    for ch in s:
+        if ch in digits:
+            cur = digits[ch]
+        elif ch == '十':
+            total += (cur or 1) * 10
+            cur = 0
+        elif ch == '百':
+            total += (cur or 1) * 100
+            cur = 0
+        elif ch == '千':
+            total += (cur or 1) * 1000
+            cur = 0
+    return total + cur
+
+
+def kill_bandits(p, sk, st, c, out, deadline):
+    """The bandits of 卧龙岗 with the sword in hand, then the gold out of their corpses.
+    Returns the number of gold coins taken (0 when nothing was to be done or it went wrong)."""
+    v = BANDITS
+    living = re.compile(re.escape(v['name']) + r'\(')          # the listing names a living one 名字(Id)
+    if not go_to(p, v['room']):
+        return 0
+    was = p.rushing
+    p.rushing = True                      # they "attack" on sight (never a blow): no Danger
+    gold = 0
+    try:
+        t = ask(p, 'look', 0.3, 2.0)
+        n0 = len(living.findall(t))
+        log('armor: %d %s in %s' % (n0, v['name'], v['room']))
+        if n0 == 0:
+            return 0
+        if not T.sword_stance(p, sk, force=True):
+            return 0
+        st = hp(p)
+        T.kee_now(st)
+        eff = st['kee'][1]
+        r = ask(p, 'kill %s' % v['id'], 0.3, 2.0)
+        t0 = t_look = time.time()
+        done = False
+        while time.time() < min(deadline, t0 + 240) and not stopped():
+            if not p.alive():
+                raise ConnectionError('closed')
+            w = watch(EV.drain(0.2, 0.5))
+            if w in ('down', 'fled', 'dead'):
+                log('armor: %s while fighting the bandits' % w)
+                break
+            t = time.time()
+            if t - t_look >= 3:
+                t_look = t
+                st = hp(p)
+                T.kee_now(st)
+                if st['kee'][0] < 0.45 * eff:
+                    log('armor: kee %d - leaving the bandits' % st['kee'][0])
+                    break
+                tl = ask(p, 'look', 0.2, 1.0)
+                if not living.search(tl):            # none left on its feet
+                    done = True
+                    break
+        if done:
+            time.sleep(1.0)
+            for i in range(1, n0 + 1):
+                r = ask(p, 'get gold from corpse %d' % i, 0.15, 0.8)
+                if '黄金' in r or 'Gold' in r:
+                    gold += 1
+            if gold == 0:
+                r = ask(p, 'get gold from corpse', 0.15, 0.8)      # one corpse is "corpse", not "corpse 1"
+                gold = 1 if ('黄金' in r or 'Gold' in r) else 0
+            log('armor: %d gold out of %d corpses' % (gold, n0))
+    finally:
+        p.rushing = was
+        T.shield_stance(p, sk)
+    return gold
+
+
+def armor_trip(p, sk, st, c, out, deadline):
+    """The gold of the bandits, one of it changed into silver, the walk to 京师 and back with
+    象皮战靴 and 紫铜战盔 worn.  `--test armor 40`.  Returns 'done', 'part' (not everything
+    bought), 'poor' (the gold was not to be had), 'lost' (no way), 'stop'."""
+    for a, d, b in CHAIN:
+        p.world.setdefault(a, {})[d] = b
+        p.world.setdefault(b, {})[d] = a
+    t_block = time.time()
+    st = upkeep(p, st, c, HALL)
+    have = money(p)
+    log('armor trip: money %s' % have)
+    if have['gold'] < 2:
+        got = kill_bandits(p, sk, st, c, out, min(deadline, time.time() + 600))
+        have = money(p)
+        log('armor trip: %d gold taken, now %s' % (got, have))
+    if have['gold'] * 10000 + have['silver'] * 100 + have['coin'] < 22000:
+        event('gear', 'armor trip: not enough money (%s)' % have)
+        go_to(p, HALL)
+        return 'poor'
+    if have['silver'] * 100 + have['coin'] < 2000 and not go_to(p, BANK):
+        return 'lost'
+    if have['silver'] * 100 + have['coin'] < 2000:
+        r = ask(p, 'convert 1 gold to silver', 0.3, 1.5)
+        log('armor trip: convert -> %r; %s' % (r.strip()[-60:], money(p)))
+    bought = []
+    for room, seller, item, wear_id, name, price in ARMOR:
+        if stopped() or time.time() > deadline:
+            break
+        if not go_to(p, room, allow=GATES):
+            log('armor trip: no way to %s (in %s)' % (room, p.room()))
+            break
+        r = ask(p, 'buy %s from %s' % (item, seller), 0.4, 2.0)
+        out.extend(['> buy %s from %s' % (item, seller), ANSI.sub('', r).strip()])
+        if '买下' not in r:
+            log('armor trip: %s -> %r' % (item, r.strip()[-70:]))
+            continue
+        r = ask(p, 'wear %s' % wear_id, 0.3, 1.5)
+        bought.append(name)
+        log('armor trip: bought and put on %s (%s)' % (name, ANSI.sub('', r).strip()[-40:]))
+    go_to(p, HALL, allow=GATES)
+    have = money(p)
+    event('gear', 'armor trip: bought %s; money left %s; in %s; %.1f min' % (
+        ' and '.join(bought) or 'nothing', have, p.room(), (time.time() - t_block) / 60.0))
+    return 'done' if len(bought) == len(ARMOR) else ('part' if bought else 'lost')
+
+

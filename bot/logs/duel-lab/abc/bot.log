@@ -1,0 +1,1410 @@
+20:10:52 refresh: at the service in 城隍庙
+20:11:14 refresh #1: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！  he: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770}
+20:13:59 refresh: 1 requests served
+20:13:59 refresh: the service ends
+20:14:26 refresh: at the service in 城隍庙
+20:15:15 refresh #1: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770}
+20:15:31 refresh #2: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 26, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#20673 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+20:15:54 refresh #3: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770}
+20:16:24 refresh #4: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770}
+20:17:26 refresh #5: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770}
+20:17:42 refresh #6: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 26, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#20673 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+20:18:03 refresh #7: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770}
+20:18:34 refresh #8: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770}
+20:19:59 refresh #9: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770}
+20:20:14 refresh #10: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 26, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#20271 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+20:20:42 refresh: 10 requests served
+20:20:42 refresh: the service ends
+20:20:53 refresh: at the service in 城隍庙
+20:28:37 refresh #1: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770}
+20:32:51 refresh #2: storage made anew 重新编译 /d/snow/weapon_storage.c：成功！ > > 重新编译 /d/snow/weapon_storage.c：成功！
+20:33:07 refresh #3: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770}
+20:33:24 refresh #4: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 26, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21232 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+20:33:39 refresh #5: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+20:34:08 refresh #6: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+20:34:33 refresh #7: storage made anew 重新编译 /d/snow/weapon_storage.c：成功！ > > 重新编译 /d/snow/weapon_storage.c：成功！
+20:34:49 refresh #8: storage made anew 重新编译 /d/snow/weapon_storage.c：成功！ > > 重新编译 /d/snow/weapon_storage.c：成功！
+20:35:03 refresh #9: storage made anew 重新编译 /d/snow/weapon_storage.c：成功！ > > 重新编译 /d/snow/weapon_storage.c：成功！
+20:36:21 refresh #10: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770}
+20:36:31 refresh #11: storage made anew 重新编译 /d/snow/weapon_storage.c：成功！ > > 重新编译 /d/snow/weapon_storage.c：成功！
+20:36:37 refresh #12: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21324 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+20:36:58 refresh #13: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+20:37:29 refresh #14: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+20:37:45 refresh #15: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21232 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+20:38:05 refresh #16: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+20:38:22 refresh #17: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21388 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+20:38:44 refresh #18: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+20:39:15 refresh #19: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+20:39:31 refresh #20: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21358 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+20:39:51 refresh #21: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+20:40:07 refresh #22: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21337 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+20:40:28 refresh #23: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+20:40:59 refresh #24: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+20:41:14 refresh #25: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': 0, 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+20:42:21 refresh #26: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+20:42:51 refresh #27: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+20:43:22 refresh #28: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > 重新编译 /d/waterfog/guildhall.c：成功！
+20:43:54 refresh #29: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+20:44:10 refresh #30: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21337 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+20:44:30 refresh #31: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+20:44:30 refresh: 31 requests served
+20:44:30 refresh: the service ends
+20:44:44 refresh: at the service in 城隍庙
+20:45:06 refresh #1: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > 试剑己捡起一件象皮战靴。 > 重新编译 /d/waterfog/guildhall.c：成功！ > 试剑己捡起一件象皮战靴。  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770}
+20:45:44 refresh #2: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位壮士，捐点香火钱积点阴德吧。 试剑戊捡起一把竹剑。  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770}
+20:46:07 refresh #3: fight made anew 
+>
+试剑己对著你说道：在下试剑己，领教小兄弟的高招！
+
+
+你往试剑己的左手一抓！
+结果造成轻微的抓伤！
+AP：500000，DP：2166，PP：37634，伤害力：16
+( 试剑己看起来可能有些累了。 )
+
+你哈哈大笑，说道：承让了！
+
+20:46:26 refresh #4: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+20:46:42 refresh #5: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21337 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+20:48:03 refresh: 5 requests served
+20:48:03 refresh: the service ends
+20:48:37 refresh: at the service in 城隍庙
+20:49:07 refresh #1: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770, 'sen': 220, 'max_sen': 220, 'str': 30, 'cps': 30}
+20:49:23 refresh #2: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21232 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+20:49:51 refresh #3: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770, 'sen': 220, 'max_sen': 220, 'str': 30, 'cps': 30}
+20:50:20 refresh #4: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+20:50:54 refresh #5: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位壮士，捐点香火钱积点阴德吧。 试剑己捡起一把竹剑。
+20:51:05 refresh: 5 requests served
+20:51:05 refresh: the service ends
+20:51:19 refresh: at the service in 城隍庙
+20:51:55 refresh #1: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770, 'sen': 220, 'max_sen': 220, 'str': 30, 'cps': 30}
+20:52:11 refresh #2: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21232 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+20:57:11 refresh #3: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770, 'sen': 220, 'max_sen': 220, 'str': 30, 'cps': 30}
+20:57:24 refresh #4: storage made anew 重新编译 /d/snow/weapon_storage.c：成功！ > > 重新编译 /d/snow/weapon_storage.c：成功！
+20:57:31 refresh #5: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 26, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21358 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:01:36 refresh #6: storage NOT made anew somebody is in the room: shijianyi, shijianyi
+21:01:38 refresh #7: busy made anew   read: {'busy': 0, 'parry': 171}
+21:01:47 refresh #8: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:01:56 refresh #9: storage made anew 重新编译 /d/snow/weapon_storage.c：成功！ > > 重新编译 /d/snow/weapon_storage.c：成功！
+21:02:04 refresh #10: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 31, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21744 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:02:06 refresh #11: busy made anew   read: {'busy': 0, 'parry': 171}
+21:02:08 refresh #12: busy made anew   read: {'busy': 0, 'parry': 171}
+21:02:09 refresh #13: busy made anew   read: {'busy': 0, 'parry': 171}
+21:02:26 refresh #14: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:02:37 refresh #15: busy made anew   read: {'busy': 0, 'parry': 171}
+21:02:38 refresh #16: busy made anew   read: {'busy': 0, 'parry': 171}
+21:02:39 refresh #17: busy made anew   read: {'busy': 0, 'parry': 171}
+21:02:57 refresh #18: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:03:08 refresh #19: busy made anew   read: {'busy': 0, 'parry': 171}
+21:03:09 refresh #20: busy made anew   read: {'busy': 0, 'parry': 41}
+21:03:10 refresh #21: busy made anew   read: {'busy': 0, 'parry': 41}
+21:04:13 refresh #22: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 试剑甲连线进入这个世界。
+21:04:23 refresh #23: busy made anew   read: {'busy': 0, 'parry': 171}
+21:04:24 refresh #24: busy made anew   read: {'busy': 0, 'parry': 171}
+21:04:26 refresh #25: busy made anew   read: {'busy': 0, 'parry': 171}
+21:04:44 refresh #26: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 试剑乙连线进入这个世界。
+21:05:00 refresh #27: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21388 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:05:01 refresh #28: busy made anew   read: {'busy': 0, 'parry': 171}
+21:05:03 refresh #29: busy made anew   read: {'busy': 0, 'parry': 41}
+21:05:04 refresh #30: busy made anew   read: {'busy': 0, 'parry': 41}
+21:05:05 refresh #31: busy made anew   read: {'busy': 0, 'parry': 41}
+21:06:10 refresh #32: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 试剑丁连线进入这个世界。
+21:06:27 refresh #33: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 31, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21358 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:06:28 refresh #34: busy made anew   read: {'busy': 0, 'parry': 171}
+21:06:29 refresh #35: busy made anew   read: {'busy': 0, 'parry': 171}
+21:06:31 refresh #36: busy made anew   read: {'busy': 0, 'parry': 171}
+21:06:48 refresh #37: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:07:14 refresh #38: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 12, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21324 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:07:16 refresh #39: busy made anew   read: {'busy': 0, 'parry': 171}
+21:07:17 refresh #40: busy made anew   read: {'busy': 0, 'parry': 171}
+21:07:18 refresh #41: busy made anew   read: {'busy': 0, 'parry': 171}
+21:07:20 refresh #42: busy made anew   read: {'busy': 0, 'parry': 171}
+21:07:38 refresh #43: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 试剑戊连线进入这个世界。
+21:07:54 refresh #44: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 31, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21388 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:07:55 refresh #45: busy made anew   read: {'busy': 0, 'parry': 171}
+21:07:56 refresh #46: busy made anew   read: {'busy': 0, 'parry': 171}
+21:07:58 refresh #47: busy made anew   read: {'busy': 0, 'parry': 171}
+21:07:59 refresh #48: busy made anew   read: {'busy': 0, 'parry': 171}
+21:08:17 refresh #49: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:08:27 refresh #50: busy made anew   read: {'busy': 0, 'parry': 171}
+21:08:28 refresh #51: busy made anew   read: {'busy': 0, 'parry': 171}
+21:08:30 refresh #52: busy made anew   read: {'busy': 0, 'parry': 171}
+21:08:49 refresh #53: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 试剑甲连线进入这个世界。
+21:09:05 refresh #54: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 31, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21324 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:09:06 refresh #55: busy made anew   read: {'busy': 0, 'parry': 171}
+21:09:08 refresh #56: busy made anew   read: {'busy': 0, 'parry': 171}
+21:09:09 refresh #57: busy made anew   read: {'busy': 0, 'parry': 171}
+21:09:10 refresh #58: busy made anew   read: {'busy': 0, 'parry': 171}
+21:09:28 refresh #59: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:09:38 refresh #60: busy made anew   read: {'busy': 0, 'parry': 171}
+21:09:40 refresh #61: busy made anew   read: {'busy': 0, 'parry': 171}
+21:09:41 refresh #62: busy made anew   read: {'busy': 0, 'parry': 171}
+21:09:42 refresh #63: busy made anew   read: {'busy': 0, 'parry': 171}
+21:10:00 refresh #64: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:10:10 refresh #65: busy made anew   read: {'busy': 0, 'parry': 171}
+21:10:11 refresh #66: busy made anew   read: {'busy': 0, 'parry': 171}
+21:10:13 refresh #67: busy made anew   read: {'busy': 0, 'parry': 171}
+21:10:30 refresh #68: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:10:40 refresh #69: busy made anew   read: {'busy': 0, 'parry': 171}
+21:10:42 refresh #70: busy made anew   read: {'busy': 0, 'parry': 171}
+21:10:43 refresh #71: busy made anew   read: {'busy': 0, 'parry': 171}
+21:10:44 refresh #72: busy made anew   read: {'busy': 0, 'parry': 171}
+21:11:03 refresh #73: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 试剑丁连线进入这个世界。
+21:11:13 refresh #74: busy made anew   read: {'busy': 0, 'parry': 171}
+21:11:14 refresh #75: busy made anew   read: {'busy': 0, 'parry': 171}
+21:11:16 refresh #76: busy made anew   read: {'busy': 0, 'parry': 171}
+21:11:36 refresh #77: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:11:52 refresh #78: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 31, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21744 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:11:53 refresh #79: busy made anew   read: {'busy': 0, 'parry': 171}
+21:11:55 refresh #80: busy made anew   read: {'busy': 0, 'parry': 171}
+21:11:56 refresh #81: busy made anew   read: {'busy': 0, 'parry': 171}
+21:12:12 refresh #82: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:12:19 refresh: 82 requests served
+21:12:19 refresh: the service ends
+21:12:27 refresh: at the service in 城隍庙
+21:12:28 refresh #1: busy made anew   read: {'busy': 0, 'parry': 171}
+21:12:52 refresh #2: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770, 'sen': 220, 'max_sen': 220, 'str': 30, 'cps': 30}
+21:13:03 refresh #3: busy made anew   read: {'busy': 0, 'parry': 171}
+21:13:04 refresh #4: busy made anew   read: {'busy': 0, 'parry': 171}
+21:13:06 refresh #5: busy made anew   read: {'busy': 0, 'parry': 171}
+21:13:25 refresh #6: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位壮士，捐点香火钱积点阴德吧。
+21:13:41 refresh #7: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 31, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21324 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:13:43 refresh #8: busy made anew   read: {'busy': 0, 'parry': 171}
+21:13:53 refresh #9: storage made anew 重新编译 /d/snow/weapon_storage.c：成功！ > > 重新编译 /d/snow/weapon_storage.c：成功！
+21:14:55 refresh #10: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位壮士，捐点香火钱积点阴德吧。 试剑丙捡起一把竹剑。  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770, 'sen': 220, 'max_sen': 220, 'str': 30, 'cps': 30}
+21:15:11 refresh #11: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 31, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21744 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:15:13 refresh #12: busy made anew   read: {'busy': 0, 'parry': 171}
+21:15:14 refresh #13: busy made anew   read: {'busy': 0, 'parry': 171}
+21:15:15 refresh #14: busy made anew   read: {'busy': 0, 'parry': 171}
+21:15:17 refresh #15: busy made anew   read: {'busy': 0, 'parry': 171}
+21:15:35 refresh #16: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:15:51 refresh #17: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 31, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21388 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:15:53 refresh #18: busy made anew   read: {'busy': 0, 'parry': 171}
+21:15:54 refresh #19: busy made anew   read: {'busy': 0, 'parry': 171}
+21:15:55 refresh #20: busy made anew   read: {'busy': 0, 'parry': 171}
+21:15:57 refresh #21: busy made anew   read: {'busy': 0, 'parry': 171}
+21:16:15 refresh #22: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:16:31 refresh #23: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21757 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:16:33 refresh #24: busy made anew   read: {'busy': 0, 'parry': 171}
+21:16:34 refresh #25: busy made anew   read: {'busy': 0, 'parry': 171}
+21:16:35 refresh #26: busy made anew   read: {'busy': 0, 'parry': 171}
+21:16:54 refresh #27: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:17:10 refresh #28: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 31, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21358 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:17:12 refresh #29: busy made anew   read: {'busy': 0, 'parry': 171}
+21:17:13 refresh #30: busy made anew   read: {'busy': 0, 'parry': 171}
+21:17:14 refresh #31: busy made anew   read: {'busy': 0, 'parry': 171}
+21:17:16 refresh #32: busy made anew   read: {'busy': 0, 'parry': 171}
+21:17:34 refresh #33: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:17:45 refresh #34: busy made anew   read: {'busy': 0, 'parry': 171}
+21:17:46 refresh #35: busy made anew   read: {'busy': 0, 'parry': 171}
+21:17:47 refresh #36: busy made anew   read: {'busy': 0, 'parry': 171}
+21:17:49 refresh #37: busy made anew   read: {'busy': 0, 'parry': 171}
+21:18:07 refresh #38: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:18:23 refresh #39: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 31, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21324 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:18:24 refresh #40: busy made anew   read: {'busy': 0, 'parry': 171}
+21:18:26 refresh #41: busy made anew   read: {'busy': 0, 'parry': 171}
+21:18:27 refresh #42: busy made anew   read: {'busy': 0, 'parry': 171}
+21:18:28 refresh #43: busy made anew   read: {'busy': 0, 'parry': 171}
+21:18:47 refresh #44: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:18:57 refresh #45: busy made anew   read: {'busy': 0, 'parry': 171}
+21:18:59 refresh #46: busy made anew   read: {'busy': 0, 'parry': 171}
+21:19:00 refresh #47: busy made anew   read: {'busy': 0, 'parry': 171}
+21:19:19 refresh #48: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:19:29 refresh #49: busy made anew   read: {'busy': 0, 'parry': 171}
+21:19:30 refresh #50: busy made anew   read: {'busy': 0, 'parry': 171}
+21:19:32 refresh #51: busy made anew   read: {'busy': 0, 'parry': 171}
+21:19:33 refresh #52: busy made anew   read: {'busy': 0, 'parry': 171}
+21:19:53 refresh #53: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位壮士，捐点香火钱积点阴德吧。 试剑甲捡起一把竹剑。
+21:20:04 refresh #54: busy made anew   read: {'busy': 0, 'parry': 171}
+21:20:05 refresh #55: busy made anew   read: {'busy': 0, 'parry': 171}
+21:20:06 refresh #56: busy made anew   read: {'busy': 0, 'parry': 171}
+21:20:25 refresh #57: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:20:41 refresh #58: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 31, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21358 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:20:43 refresh #59: busy made anew   read: {'busy': 0, 'parry': 171}
+21:20:44 refresh #60: busy made anew   read: {'busy': 0, 'parry': 171}
+21:20:45 refresh #61: busy made anew   read: {'busy': 0, 'parry': 171}
+21:20:47 refresh #62: busy made anew   read: {'busy': 0, 'parry': 171}
+21:21:05 refresh #63: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:21:16 refresh #64: busy made anew   read: {'busy': 0, 'parry': 171}
+21:21:17 refresh #65: busy made anew   read: {'busy': 0, 'parry': 171}
+21:21:18 refresh #66: busy made anew   read: {'busy': 0, 'parry': 171}
+21:21:37 refresh #67: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:21:47 refresh #68: busy made anew   read: {'busy': 0, 'parry': 171}
+21:21:49 refresh #69: busy made anew   read: {'busy': 0, 'parry': 171}
+21:21:50 refresh #70: busy made anew   read: {'busy': 0, 'parry': 171}
+21:21:51 refresh #71: busy made anew   read: {'busy': 0, 'parry': 171}
+21:22:11 refresh #72: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位壮士，捐点香火钱积点阴德吧。
+21:22:27 refresh #73: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#22110 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:22:29 refresh #74: busy made anew   read: {'busy': 0, 'parry': 171}
+21:22:30 refresh #75: busy made anew   read: {'busy': 0, 'parry': 171}
+21:22:31 refresh #76: busy made anew   read: {'busy': 0, 'parry': 171}
+21:22:33 refresh #77: busy made anew   read: {'busy': 0, 'parry': 171}
+21:22:51 refresh #78: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:23:02 refresh #79: busy made anew   read: {'busy': 0, 'parry': 171}
+21:23:03 refresh #80: busy made anew   read: {'busy': 0, 'parry': 171}
+21:23:04 refresh #81: busy made anew   read: {'busy': 0, 'parry': 171}
+21:23:23 refresh #82: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:23:33 refresh #83: busy made anew   read: {'busy': 0, 'parry': 171}
+21:23:35 refresh #84: busy made anew   read: {'busy': 0, 'parry': 171}
+21:23:36 refresh #85: busy made anew   read: {'busy': 0, 'parry': 171}
+21:23:55 refresh #86: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > 重新编译 /d/waterfog/guildhall.c：成功！
+21:24:05 refresh #87: busy made anew   read: {'busy': 0, 'parry': 171}
+21:24:07 refresh #88: busy made anew   read: {'busy': 0, 'parry': 171}
+21:24:08 refresh #89: busy made anew   read: {'busy': 0, 'parry': 171}
+21:24:35 refresh #90: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > 重新编译 /d/waterfog/guildhall.c：成功！  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770, 'sen': 220, 'max_sen': 220, 'str': 30, 'cps': 30}
+21:24:46 refresh #91: busy made anew   read: {'busy': 0, 'parry': 171}
+21:24:47 refresh #92: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+21:24:48 refresh #93: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+21:26:07 refresh #94: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:26:23 refresh #95: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 31, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21388 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:26:25 refresh #96: busy made anew   read: {'busy': 0, 'parry': 171}
+21:26:26 refresh #97: busy made anew   read: {'busy': 0, 'parry': 171}
+21:26:28 refresh #98: busy made anew   read: {'busy': 0, 'parry': 171}
+21:26:29 refresh #99: busy made anew   read: {'busy': 0, 'parry': 171}
+21:26:44 refresh #100: storage made anew 重新编译 /d/snow/weapon_storage.c：成功！ > > 重新编译 /d/snow/weapon_storage.c：成功！
+21:26:54 refresh #101: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > 重新编译 /d/waterfog/guildhall.c：成功！
+21:27:09 refresh #102: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 31, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21744 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:27:11 refresh #103: busy made anew   read: {'busy': 0, 'parry': 171}
+21:27:12 refresh #104: busy made anew   read: {'busy': 0, 'parry': 171}
+21:27:14 refresh #105: busy made anew   read: {'busy': 0, 'parry': 171}
+21:27:15 refresh #106: busy made anew   read: {'busy': 0, 'parry': 171}
+21:27:34 refresh #107: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:27:50 refresh #108: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 31, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21358 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:27:51 refresh #109: busy made anew   read: {'busy': 0, 'parry': 171}
+21:27:53 refresh #110: busy made anew   read: {'busy': 0, 'parry': 171}
+21:27:54 refresh #111: busy made anew   read: {'busy': 0, 'parry': 171}
+21:27:55 refresh #112: busy made anew   read: {'busy': 0, 'parry': 171}
+21:28:14 refresh #113: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:28:24 refresh #114: busy made anew   read: {'busy': 0, 'parry': 171}
+21:28:25 refresh #115: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+21:28:27 refresh #116: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+21:28:28 refresh #117: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+21:29:51 refresh #118: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:30:02 refresh #119: busy made anew   read: {'busy': 0, 'parry': 171}
+21:30:03 refresh #120: busy made anew   read: {'busy': 0, 'parry': 171}
+21:30:04 refresh #121: busy made anew   read: {'busy': 0, 'parry': 171}
+21:30:05 refresh #122: busy made anew   read: {'busy': 0, 'parry': 171}
+21:30:24 refresh #123: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:30:40 refresh #124: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#22364 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:30:42 refresh #125: busy made anew   read: {'busy': 0, 'parry': 171}
+21:30:43 refresh #126: busy made anew   read: {'busy': 0, 'parry': 171}
+21:30:45 refresh #127: busy made anew   read: {'busy': 0, 'parry': 171}
+21:30:46 refresh #128: busy made anew   read: {'busy': 0, 'parry': 171}
+21:31:04 refresh #129: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:31:15 refresh #130: busy made anew   read: {'busy': 0, 'parry': 171}
+21:31:16 refresh #131: busy made anew   read: {'busy': 0, 'parry': 171}
+21:31:17 refresh #132: busy made anew   read: {'busy': 0, 'parry': 171}
+21:31:19 refresh #133: busy made anew   read: {'busy': 0, 'parry': 171}
+21:32:46 refresh #134: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:33:01 refresh #135: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': 0, 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:33:03 refresh #136: busy made anew   read: {'busy': 0, 'parry': 171}
+21:33:04 refresh #137: busy made anew   read: {'busy': 0, 'parry': 171}
+21:33:06 refresh #138: busy made anew   read: {'busy': 0, 'parry': 171}
+21:33:24 refresh #139: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > 重新编译 /d/waterfog/guildhall.c：成功！
+21:33:35 refresh #140: busy made anew   read: {'busy': 0, 'parry': 171}
+21:33:45 refresh #141: storage made anew 重新编译 /d/snow/weapon_storage.c：成功！ > > 重新编译 /d/snow/weapon_storage.c：成功！
+21:39:47 refresh #142: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > 试剑丙连线进入这个世界。 > 重新编译 /d/waterfog/guildhall.c：成功！ > 试剑丙连线进入这个世界。
+21:39:58 refresh #143: busy made anew   read: {'busy': 0, 'parry': 171}
+21:39:59 refresh #144: busy made anew   read: {'busy': 0, 'parry': 171}
+21:40:00 refresh #145: busy made anew   read: {'busy': 0, 'parry': 171}
+21:40:18 refresh #146: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:40:29 refresh #147: busy made anew   read: {'busy': 0, 'parry': 171}
+21:40:30 refresh #148: busy made anew   read: {'busy': 0, 'parry': 171}
+21:40:31 refresh #149: busy made anew   read: {'busy': 0, 'parry': 171}
+21:40:58 refresh #150: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 试剑丁连线进入这个世界。  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770, 'sen': 220, 'max_sen': 220, 'str': 30, 'cps': 30}
+21:41:14 refresh #151: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#22469 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:41:16 refresh #152: busy made anew   read: {'busy': 0, 'parry': 171}
+21:41:17 refresh #153: busy made anew   read: {'busy': 0, 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+21:41:19 refresh #154: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+21:41:20 refresh #155: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+21:42:44 refresh #156: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:43:00 refresh #157: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21388 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:43:01 refresh #158: busy made anew   read: {'busy': 0, 'parry': 171}
+21:43:03 refresh #159: busy made anew   read: {'busy': 0, 'parry': 171}
+21:43:04 refresh #160: busy made anew   read: {'busy': 0, 'parry': 171}
+21:43:22 refresh #161: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:43:32 refresh #162: busy made anew   read: {'busy': 0, 'parry': 171}
+21:43:33 refresh #163: busy made anew   read: {'busy': 0, 'parry': 171}
+21:43:35 refresh #164: busy made anew   read: {'busy': 0, 'parry': 171}
+21:43:36 refresh #165: busy made anew   read: {'busy': 0, 'parry': 171}
+21:43:53 refresh #166: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:44:09 refresh #167: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21324 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:44:10 refresh #168: busy made anew   read: {'busy': 0, 'parry': 171}
+21:44:12 refresh #169: busy made anew   read: {'busy': 0, 'parry': 171}
+21:44:13 refresh #170: busy made anew   read: {'busy': 0, 'parry': 171}
+21:44:14 refresh #171: busy made anew   read: {'busy': 0, 'parry': 171}
+21:44:31 refresh #172: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:44:41 refresh #173: busy made anew   read: {'busy': 0, 'parry': 171}
+21:44:42 refresh #174: busy made anew   read: {'busy': 0, 'parry': 171}
+21:44:43 refresh #175: busy made anew   read: {'busy': 0, 'parry': 171}
+21:44:45 refresh #176: busy made anew   read: {'busy': 0, 'parry': 171}
+21:45:01 refresh #177: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:45:11 refresh #178: busy made anew   read: {'busy': 0, 'parry': 171}
+21:45:13 refresh #179: busy made anew   read: {'busy': 0, 'parry': 171}
+21:45:14 refresh #180: busy made anew   read: {'busy': 0, 'parry': 171}
+21:45:30 refresh #181: hall made anew ：成功！ > 试剑丙丢下一件象皮战靴。 试剑丙丢下一个包子。 试剑丙丢下一个包子。 试剑丙丢下一件紫铜战盔。 试剑丙丢下一个包子。 试剑丙丢下一个牛皮酒袋。 试剑丙丢下一把匕首。 试剑丙丢下一把竹剑。 试剑丙丢下一件布衣。 试剑丙离开游戏。
+21:45:41 refresh #182: busy made anew   read: {'busy': 0, 'parry': 171}
+21:45:42 refresh #183: busy made anew   read: {'busy': 0, 'parry': 41}
+21:45:44 refresh #184: busy made anew   read: {'busy': 0, 'parry': 41}
+21:49:06 refresh: 184 requests served
+21:49:06 refresh: the service ends
+21:49:15 refresh: at the service in 城隍庙
+21:50:30 refresh #1: storage made anew 重新编译 /d/snow/weapon_storage.c：成功！ > > 重新编译 /d/snow/weapon_storage.c：成功！
+21:50:45 refresh #2: storage made anew 重新编译 /d/snow/weapon_storage.c：成功！ > > 重新编译 /d/snow/weapon_storage.c：成功！
+21:51:52 refresh #3: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770, 'sen': 220, 'max_sen': 220, 'str': 30, 'cps': 30}
+21:52:09 refresh #4: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21324 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+21:52:10 refresh #5: busy made anew   read: {'busy': 0, 'parry': 171}
+21:52:11 refresh #6: busy made anew   read: {'busy': 0, 'parry': 171}
+21:52:13 refresh #7: busy made anew   read: {'busy': 0, 'parry': 171}
+21:52:35 refresh #8: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:52:51 refresh #9: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#22612 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+21:52:53 refresh #10: busy made anew   read: {'busy': 0, 'parry': 171}
+21:52:54 refresh #11: busy made anew   read: {'busy': 0, 'parry': 171}
+21:52:55 refresh #12: busy made anew   read: {'busy': 0, 'parry': 171}
+21:52:57 refresh #13: busy made anew   read: {'busy': 0, 'parry': 171}
+21:53:11 refresh #14: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:53:21 refresh #15: busy made anew   read: {'busy': 0, 'parry': 171}
+21:53:23 refresh #16: busy made anew   read: {'busy': 0, 'parry': 171}
+21:53:24 refresh #17: busy made anew   read: {'busy': 0, 'parry': 171}
+21:53:25 refresh #18: busy made anew   read: {'busy': 0, 'parry': 171}
+21:53:39 refresh #19: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:53:56 refresh #20: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#22611 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+21:53:58 refresh #21: busy made anew   read: {'busy': 0, 'parry': 171}
+21:53:59 refresh #22: busy made anew   read: {'busy': 0, 'parry': 171}
+21:54:00 refresh #23: busy made anew   read: {'busy': 0, 'parry': 171}
+21:54:02 refresh #24: busy made anew   read: {'busy': 0, 'parry': 171}
+21:54:16 refresh #25: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:54:32 refresh #26: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21388 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+21:54:34 refresh #27: busy made anew   read: {'busy': 0, 'parry': 171}
+21:54:35 refresh #28: busy made anew   read: {'busy': 0, 'parry': 171}
+21:54:36 refresh #29: busy made anew   read: {'busy': 0, 'parry': 171}
+21:54:38 refresh #30: busy made anew   read: {'busy': 0, 'parry': 171}
+21:54:52 refresh #31: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:55:02 refresh #32: busy made anew   read: {'busy': 0, 'parry': 171}
+21:55:04 refresh #33: busy made anew   read: {'busy': 0, 'parry': 171}
+21:55:05 refresh #34: busy made anew   read: {'busy': 0, 'parry': 171}
+21:55:06 refresh #35: busy made anew   read: {'busy': 0, 'parry': 171}
+21:55:21 refresh #36: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:55:37 refresh #37: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21324 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+21:55:38 refresh #38: busy made anew   read: {'busy': 0, 'parry': 171}
+21:55:40 refresh #39: busy made anew   read: {'busy': 0, 'parry': 171}
+21:55:41 refresh #40: busy made anew   read: {'busy': 0, 'parry': 171}
+21:55:42 refresh #41: busy made anew   read: {'busy': 0, 'parry': 171}
+21:55:57 refresh #42: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:56:07 refresh #43: busy made anew   read: {'busy': 0, 'parry': 171}
+21:56:08 refresh #44: busy made anew   read: {'busy': 0, 'parry': 171}
+21:56:10 refresh #45: busy made anew   read: {'busy': 0, 'parry': 171}
+21:56:11 refresh #46: busy made anew   read: {'busy': 0, 'parry': 171}
+21:56:25 refresh #47: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:56:36 refresh #48: busy made anew   read: {'busy': 0, 'parry': 171}
+21:56:36 refresh: 48 requests served
+21:56:36 refresh: the service ends
+21:56:46 refresh: at the service in 城隍庙
+21:57:04 refresh #1: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770, 'sen': 220, 'max_sen': 220, 'str': 30, 'cps': 30}
+21:57:14 refresh #2: busy made anew   read: {'busy': 0, 'parry': 171}
+21:57:16 refresh #3: busy made anew   read: {'busy': 0, 'parry': 171}
+21:57:17 refresh #4: busy made anew   read: {'busy': 0, 'parry': 171}
+21:57:18 refresh #5: busy made anew   read: {'busy': 0, 'parry': 171}
+21:57:30 refresh #6: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:57:40 refresh #7: busy made anew   read: {'busy': 0, 'parry': 171}
+21:57:41 refresh #8: busy made anew   read: {'busy': 0, 'parry': 171}
+21:57:43 refresh #9: busy made anew   read: {'busy': 0, 'parry': 171}
+21:57:44 refresh #10: busy made anew   read: {'busy': 0, 'parry': 171}
+21:57:56 refresh #11: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+21:58:12 refresh #12: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#22364 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+21:58:14 refresh #13: busy made anew   read: {'busy': 0, 'parry': 171}
+21:58:15 refresh #14: busy made anew   read: {'busy': 0, 'parry': 171}
+21:58:16 refresh #15: busy made anew   read: {'busy': 0, 'parry': 171}
+21:58:18 refresh #16: busy made anew   read: {'busy': 0, 'parry': 171}
+21:58:30 refresh #17: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+21:58:46 refresh #18: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21388 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+21:58:47 refresh #19: busy made anew   read: {'busy': 0, 'parry': 171}
+21:58:49 refresh #20: busy made anew   read: {'busy': 0, 'parry': 171}
+21:58:50 refresh #21: busy made anew   read: {'busy': 0, 'parry': 171}
+21:58:51 refresh #22: busy made anew   read: {'busy': 0, 'parry': 171}
+21:59:03 refresh #23: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。 > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+21:59:19 refresh #24: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21324 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+21:59:21 refresh #25: busy made anew   read: {'busy': 0, 'parry': 171}
+21:59:22 refresh #26: busy made anew   read: {'busy': 0, 'parry': 171}
+21:59:23 refresh #27: busy made anew   read: {'busy': 0, 'parry': 171}
+21:59:35 refresh #28: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+21:59:45 refresh #29: busy made anew   read: {'busy': 0, 'parry': 171}
+21:59:46 refresh #30: busy made anew   read: {'busy': 0, 'parry': 171}
+21:59:48 refresh #31: busy made anew   read: {'busy': 0, 'parry': 171}
+21:59:49 refresh #32: busy made anew   read: {'busy': 0, 'parry': 171}
+22:00:01 refresh #33: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+22:00:11 refresh #34: busy made anew   read: {'busy': 0, 'parry': 171}
+22:00:13 refresh #35: busy made anew   read: {'busy': 0, 'parry': 171}
+22:00:14 refresh #36: busy made anew   read: {'busy': 0, 'parry': 171}
+22:00:26 refresh #37: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+22:00:42 refresh #38: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21744 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+22:00:44 refresh #39: busy made anew   read: {'busy': 0, 'parry': 171}
+22:00:45 refresh #40: busy made anew   read: {'busy': 0, 'parry': 171}
+22:00:46 refresh #41: busy made anew   read: {'busy': 0, 'parry': 171}
+22:00:47 refresh #42: busy made anew   read: {'busy': 0, 'parry': 171}
+22:00:59 refresh #43: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+22:01:09 refresh #44: busy made anew   read: {'busy': 0, 'parry': 171}
+22:01:11 refresh #45: busy made anew   read: {'busy': 0, 'parry': 171}
+22:01:12 refresh #46: busy made anew   read: {'busy': 0, 'parry': 171}
+22:01:13 refresh #47: busy made anew   read: {'busy': 0, 'parry': 171}
+22:01:25 refresh #48: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+22:01:35 refresh #49: busy made anew   read: {'busy': 0, 'parry': 171}
+22:01:36 refresh #50: busy made anew   read: {'busy': 0, 'parry': 171}
+22:01:38 refresh #51: busy made anew   read: {'busy': 0, 'parry': 171}
+22:01:39 refresh #52: busy made anew   read: {'busy': 0, 'parry': 171}
+22:01:51 refresh #53: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+22:02:01 refresh #54: busy made anew   read: {'busy': 0, 'parry': 171}
+22:02:03 refresh #55: busy made anew   read: {'busy': 0, 'parry': 171}
+22:02:04 refresh #56: busy made anew   read: {'busy': 0, 'parry': 171}
+22:02:17 refresh #57: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+22:02:33 refresh #58: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21744 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+22:02:35 refresh #59: busy made anew   read: {'busy': 0, 'parry': 171}
+22:02:36 refresh #60: busy made anew   read: {'busy': 0, 'parry': 171}
+22:02:37 refresh #61: busy made anew   read: {'busy': 0, 'parry': 171}
+22:02:52 refresh #62: hall NOT made anew in the room: 试剑
+22:02:59 refresh #63: hall NOT made anew in the room: 试剑
+22:03:07 refresh #64: hall NOT made anew in the room: 试剑
+22:03:11 refresh: 64 requests served
+22:03:11 refresh: the service ends
+22:04:19 refresh: at the service in 城隍庙
+22:05:15 refresh #1: hisbusy NOT made anew  || 成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+22:05:58 refresh: 1 requests served
+22:05:58 refresh: the service ends
+22:06:09 refresh: at the service in 城隍庙
+22:06:37 refresh #1: hisbusy made anew 邪神功，全身骨节发出一阵爆豆般的声响！ | 於兰天武微一凝神，运起天邪神功，全身骨节发出一阵爆豆般的声响！ | AP：5000，DP：9288，PP：0 || guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+22:06:54 refresh: 1 requests served
+22:06:54 refresh: the service ends
+22:07:05 refresh: at the service in 城隍庙
+22:07:35 refresh #1: hisbusy made anew 爆豆般的声响！ | AP：5000，DP：9288，PP：0 | AP：5000，DP：9288，PP：0 | AP：5000，DP：9288，PP：0 || c：成功！ > 重新编译 /d/waterfog/guildhall.c：成功！
+22:07:56 refresh #2: hisbusy made anew AP：5000，DP：9288，PP：0 | AP：5000，DP：9288，PP：0 | AP：5000，DP：9288，PP：6943，伤害力：20 || 成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+22:08:38 refresh #3: hisbusy made anew 於兰天武微一凝神，运起天邪神功，全身骨节发出一阵爆豆般的声响！ | AP：5000，DP：9288，PP：6943，伤害力：25 || 成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+22:08:59 refresh #4: hisbusy made anew 爆豆般的声响！ | AP：5000，DP：9288，PP：0 | AP：5000，DP：9288，PP：0 | AP：5000，DP：9288，PP：0 || guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+22:09:24 refresh #5: hisbusy made anew 的声响！ | AP：5000，DP：9288，PP：6943 | AP：5000，DP：9288，PP：0 | AP：5000，DP：9288，PP：0 || guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+22:09:43 refresh #6: hisbusy made anew ！ | AP：5000，DP：9288，PP：0 | AP：5000，DP：9288，PP：6943 | AP：5000，DP：9288，PP：6943 || guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+22:25:09 refresh: 6 requests served
+22:25:09 refresh: the service ends
+22:25:19 refresh: at the service in 鬼门关
+22:25:20 refresh: destroyed at home: None
+22:44:13 refresh: 0 requests served
+22:44:13 refresh: the service ends
+22:44:26 refresh: at the service in 鬼门关
+22:44:30 death: back to life by the 小店
+22:44:30 refresh: a ghost - ghost_home() says '小店'
+22:44:31 refresh: destroyed at home: {}
+22:45:33 refresh: 0 requests served
+22:45:33 refresh: the service ends
+22:45:45 refresh: at the service in 城隍庙
+22:45:46 refresh: destroyed at home: {}
+22:46:58 refresh: 0 requests served
+22:46:58 refresh: the service ends
+22:47:14 refresh: at the service in 城隍庙
+22:47:42 refresh: destroyed at home: {'战靴': 5, '战盔': 5, '竹剑': 5, '匕首': 6, '酒袋': 6, '包子': 19}
+22:48:55 refresh #1: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。 试剑己走了过来。  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770, 'sen': 220, 'max_sen': 220, 'str': 30, 'cps': 30}
+22:48:59 refresh #2: storage made anew 重新编译 /d/snow/weapon_storage.c：成功！ > > 重新编译 /d/snow/weapon_storage.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。 试剑丁走了过来。 试剑乙走了过来。
+22:49:10 refresh #3: storage made anew 重新编译 /d/snow/weapon_storage.c：成功！ > > 重新编译 /d/snow/weapon_storage.c：成功！
+22:49:22 refresh #4: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#22364 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+22:49:25 refresh #5: storage made anew 重新编译 /d/snow/weapon_storage.c：成功！ > > 重新编译 /d/snow/weapon_storage.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+22:49:27 refresh #6: busy made anew   read: {'busy': 0, 'parry': 171}
+22:49:37 refresh #7: storage made anew 重新编译 /d/snow/weapon_storage.c：成功！ > > 重新编译 /d/snow/weapon_storage.c：成功！
+22:49:40 refresh #8: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+22:49:51 refresh #9: busy made anew   read: {'busy': 0, 'parry': 171}
+22:49:52 refresh #10: busy made anew   read: {'busy': 0, 'parry': 171}
+22:49:52 refresh: 10 requests served
+22:49:52 refresh: the service ends
+22:50:03 refresh: at the service in 城隍庙
+22:50:05 refresh: destroyed at home: {}
+22:50:41 refresh #1: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770, 'sen': 220, 'max_sen': 220, 'str': 30, 'cps': 30}
+22:50:57 refresh #2: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#22364 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+22:50:59 refresh #3: busy made anew   read: {'busy': 0, 'parry': 171}
+22:51:00 refresh #4: busy made anew   read: {'busy': 0, 'parry': 171}
+22:51:02 refresh #5: busy made anew   read: {'busy': 0, 'parry': 171}
+22:51:14 refresh #6: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+22:51:30 refresh #7: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23359 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+22:51:32 refresh #8: busy made anew   read: {'busy': 0, 'parry': 171}
+22:51:33 refresh #9: busy made anew   read: {'busy': 0, 'parry': 171}
+22:51:35 refresh #10: busy made anew   read: {'busy': 0, 'parry': 171}
+22:51:36 refresh #11: busy made anew   read: {'busy': 0, 'parry': 41}
+22:51:44 refresh #12: hall NOT made anew in the room: 尸体, 试剑
+22:51:51 refresh #13: hall NOT made anew in the room: 尸体, 试剑
+22:51:59 refresh #14: hall NOT made anew in the room: 尸体, 试剑
+22:52:06 refresh #15: hall NOT made anew in the room: 尸体, 试剑
+22:52:14 refresh #16: hall NOT made anew in the room: 尸体, 试剑
+22:52:21 refresh #17: hall NOT made anew in the room: 尸体, 试剑
+22:52:29 refresh #18: hall NOT made anew in the room: 尸体, 试剑
+22:52:36 refresh #19: hall NOT made anew in the room: 尸体, 试剑
+22:52:44 refresh #20: hall NOT made anew in the room: 尸体, 试剑
+22:52:51 refresh #21: hall NOT made anew in the room: 尸体, 试剑
+22:52:59 refresh #22: hall NOT made anew in the room: 尸体, 试剑
+22:53:06 refresh #23: hall NOT made anew in the room: 尸体, 试剑
+22:53:14 refresh #24: hall NOT made anew in the room: 尸体, 试剑
+22:53:21 refresh #25: hall NOT made anew in the room: 尸体, 试剑
+22:53:29 refresh #26: hall NOT made anew in the room: 尸体, 试剑
+22:53:36 refresh #27: hall NOT made anew in the room: 尸体, 试剑
+22:53:44 refresh #28: hall NOT made anew in the room: 尸体
+22:53:51 refresh #29: hall NOT made anew in the room: 尸体
+22:53:59 refresh #30: hall NOT made anew in the room: 尸体
+22:54:06 refresh #31: hall NOT made anew in the room: 尸体
+22:54:14 refresh #32: hall NOT made anew in the room: 尸体
+22:54:21 refresh #33: hall NOT made anew in the room: 尸体
+22:54:28 refresh #34: hall NOT made anew in the room: 尸体
+22:54:36 refresh #35: hall NOT made anew in the room: 尸体
+22:54:40 refresh: 35 requests served
+22:54:40 refresh: the service ends
+22:54:54 refresh: at the service in 城隍庙
+22:54:55 refresh: destroyed at home: {}
+22:54:57 refresh #1: hall NOT made anew in the room: 尸体
+22:55:04 refresh #2: hall NOT made anew in the room: 尸体
+22:55:12 refresh #3: hall NOT made anew in the room: 尸体
+22:55:19 refresh #4: hall NOT made anew in the room: 尸体
+22:55:27 refresh #5: hall NOT made anew in the room: 尸体
+22:55:34 refresh #6: hall NOT made anew in the room: 尸体
+22:55:42 refresh #7: hall NOT made anew in the room: 骸骨
+22:55:49 refresh #8: hall NOT made anew in the room: 骸骨
+22:55:57 refresh #9: hall NOT made anew in the room: 骸骨
+22:56:04 refresh #10: hall NOT made anew in the room: 骸骨
+22:56:12 refresh #11: hall NOT made anew in the room: 骸骨
+22:56:19 refresh #12: hall NOT made anew in the room: 骸骨
+22:56:27 refresh #13: hall NOT made anew in the room: 骸骨
+22:56:34 refresh #14: hall NOT made anew in the room: 骸骨
+22:56:42 refresh #15: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+22:56:59 refresh #16: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23410 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+22:57:01 refresh #17: busy made anew   read: {'busy': 0, 'parry': 171}
+22:57:02 refresh #18: busy made anew   read: {'busy': 0, 'parry': 171}
+22:57:03 refresh #19: busy made anew   read: {'busy': 0, 'parry': 171}
+22:57:23 refresh #20: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770, 'sen': 220, 'max_sen': 220, 'str': 30, 'cps': 30}
+22:57:40 refresh #21: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23373 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+22:57:42 refresh #22: busy made anew   read: {'busy': 0, 'parry': 171}
+22:57:43 refresh #23: busy made anew   read: {'busy': 0, 'parry': 171}
+22:57:44 refresh #24: busy made anew   read: {'busy': 0, 'parry': 171}
+22:57:45 refresh #25: busy made anew   read: {'busy': 0, 'parry': 171}
+22:57:57 refresh #26: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+22:58:13 refresh #27: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#22364 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+22:58:15 refresh #28: busy made anew   read: {'busy': 0, 'parry': 171}
+22:58:16 refresh #29: busy made anew   read: {'busy': 0, 'parry': 171}
+22:58:18 refresh #30: busy made anew   read: {'busy': 0, 'parry': 171}
+22:58:29 refresh #31: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+22:58:45 refresh #32: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23410 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+22:58:47 refresh #33: busy made anew   read: {'busy': 0, 'parry': 171}
+22:58:48 refresh #34: busy made anew   read: {'busy': 0, 'parry': 171}
+22:58:50 refresh #35: busy made anew   read: {'busy': 0, 'parry': 171}
+22:59:01 refresh #36: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+22:59:17 refresh #37: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': 0, 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+22:59:19 refresh #38: busy made anew   read: {'busy': 0, 'parry': 171}
+22:59:20 refresh #39: busy made anew   read: {'busy': 0, 'parry': 171}
+22:59:22 refresh #40: busy made anew   read: {'busy': 0, 'parry': 171}
+22:59:33 refresh #41: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+22:59:44 refresh #42: busy made anew   read: {'busy': 0, 'parry': 171}
+22:59:45 refresh #43: busy made anew   read: {'busy': 0, 'parry': 171}
+22:59:47 refresh #44: busy made anew   read: {'busy': 0, 'parry': 171}
+22:59:59 refresh #45: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:00:16 refresh #46: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23417 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:00:18 refresh #47: busy made anew   read: {'busy': 0, 'parry': 171}
+23:00:19 refresh #48: busy made anew   read: {'busy': 0, 'parry': 171}
+23:00:22 refresh #49: storage made anew 重新编译 /d/snow/weapon_storage.c：成功！ > > 重新编译 /d/snow/weapon_storage.c：成功！
+23:00:24 refresh #50: busy made anew   read: {'busy': 0, 'parry': 171}
+23:00:34 refresh #51: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:00:51 refresh #52: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23359 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:00:52 refresh #53: busy made anew   read: {'busy': 0, 'parry': 171}
+23:00:53 refresh #54: busy made anew   read: {'busy': 0, 'parry': 171}
+23:00:55 refresh #55: busy made anew   read: {'busy': 0, 'parry': 171}
+23:01:06 refresh #56: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:01:17 refresh #57: busy made anew   read: {'busy': 0, 'parry': 171}
+23:01:18 refresh #58: busy made anew   read: {'busy': 0, 'parry': 171}
+23:01:19 refresh #59: busy made anew   read: {'busy': 0, 'parry': 171}
+23:01:40 refresh #60: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770, 'sen': 220, 'max_sen': 220, 'str': 30, 'cps': 30}
+23:01:50 refresh #61: busy made anew   read: {'busy': 0, 'parry': 171}
+23:01:51 refresh #62: busy made anew   read: {'busy': 0, 'parry': 171}
+23:01:52 refresh #63: busy made anew   read: {'busy': 0, 'parry': 171}
+23:02:04 refresh #64: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:02:15 refresh #65: busy made anew   read: {'busy': 0, 'parry': 171}
+23:02:16 refresh #66: busy made anew   read: {'busy': 0, 'parry': 171}
+23:02:17 refresh #67: busy made anew   read: {'busy': 0, 'parry': 171}
+23:02:19 refresh #68: busy made anew   read: {'busy': 0, 'parry': 171}
+23:02:31 refresh #69: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:02:41 refresh #70: busy made anew   read: {'busy': 0, 'parry': 171}
+23:02:42 refresh #71: busy made anew   read: {'busy': 0, 'parry': 171}
+23:02:43 refresh #72: busy made anew   read: {'busy': 0, 'parry': 171}
+23:02:45 refresh #73: busy made anew   read: {'busy': 0, 'parry': 171}
+23:02:57 refresh #74: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:03:07 refresh #75: busy made anew   read: {'busy': 0, 'parry': 171}
+23:03:09 refresh #76: busy made anew   read: {'busy': 0, 'parry': 171}
+23:03:10 refresh #77: busy made anew   read: {'busy': 0, 'parry': 171}
+23:03:22 refresh #78: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:03:32 refresh #79: busy made anew   read: {'busy': 0, 'parry': 171}
+23:03:33 refresh #80: busy made anew   read: {'busy': 0, 'parry': 171}
+23:03:35 refresh #81: busy made anew   read: {'busy': 0, 'parry': 171}
+23:03:36 refresh #82: busy made anew   read: {'busy': 0, 'parry': 171}
+23:03:48 refresh #83: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:04:04 refresh #84: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23565 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:04:06 refresh #85: busy made anew   read: {'busy': 0, 'parry': 171}
+23:04:07 refresh #86: busy made anew   read: {'busy': 0, 'parry': 171}
+23:04:09 refresh #87: busy made anew   read: {'busy': 0, 'parry': 171}
+23:04:10 refresh #88: busy made anew   read: {'busy': 0, 'parry': 171}
+23:04:22 refresh #89: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:04:32 refresh #90: busy made anew   read: {'busy': 0, 'parry': 171}
+23:04:33 refresh #91: busy made anew   read: {'busy': 0, 'parry': 171}
+23:04:35 refresh #92: busy made anew   read: {'busy': 0, 'parry': 171}
+23:04:47 refresh #93: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:05:03 refresh #94: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23410 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:05:05 refresh #95: busy made anew   read: {'busy': 0, 'parry': 171}
+23:05:06 refresh #96: busy made anew   read: {'busy': 0, 'parry': 171}
+23:05:08 refresh #97: busy made anew   read: {'busy': 0, 'parry': 171}
+23:05:09 refresh #98: busy made anew   read: {'busy': 0, 'parry': 171}
+23:05:24 refresh #99: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:05:34 refresh #100: busy made anew   read: {'busy': 0, 'parry': 171}
+23:05:35 refresh #101: busy made anew   read: {'busy': 0, 'parry': 171}
+23:05:37 refresh #102: busy made anew   read: {'busy': 0, 'parry': 171}
+23:05:38 refresh #103: busy made anew   read: {'busy': 0, 'parry': 171}
+23:05:51 refresh #104: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:06:02 refresh #105: busy made anew   read: {'busy': 0, 'parry': 171}
+23:06:03 refresh #106: busy made anew   read: {'busy': 0, 'parry': 171}
+23:06:04 refresh #107: busy made anew   read: {'busy': 0, 'parry': 171}
+23:06:16 refresh #108: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:06:26 refresh #109: busy made anew   read: {'busy': 0, 'parry': 171}
+23:06:28 refresh #110: busy made anew   read: {'busy': 0, 'parry': 171}
+23:06:29 refresh #111: busy made anew   read: {'busy': 0, 'parry': 171}
+23:06:41 refresh #112: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:06:57 refresh #113: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23359 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:06:59 refresh #114: busy made anew   read: {'busy': 0, 'parry': 171}
+23:07:00 refresh #115: busy made anew   read: {'busy': 0, 'parry': 171}
+23:07:02 refresh #116: busy made anew   read: {'busy': 0, 'parry': 171}
+23:07:13 refresh #117: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:07:30 refresh #118: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#22364 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:07:31 refresh #119: busy made anew   read: {'busy': 0, 'parry': 171}
+23:07:33 refresh #120: busy made anew   read: {'busy': 0, 'parry': 171}
+23:07:34 refresh #121: busy made anew   read: {'busy': 0, 'parry': 171}
+23:07:35 refresh #122: busy made anew   read: {'busy': 0, 'parry': 171}
+23:07:47 refresh #123: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:07:58 refresh #124: busy made anew   read: {'busy': 0, 'parry': 171}
+23:07:59 refresh #125: busy made anew   read: {'busy': 0, 'parry': 171}
+23:08:00 refresh #126: busy made anew   read: {'busy': 0, 'parry': 171}
+23:08:12 refresh #127: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:08:23 refresh #128: busy made anew   read: {'busy': 0, 'parry': 171}
+23:08:24 refresh #129: busy made anew   read: {'busy': 0, 'parry': 171}
+23:08:25 refresh #130: busy made anew   read: {'busy': 0, 'parry': 171}
+23:08:37 refresh #131: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:08:48 refresh #132: busy made anew   read: {'busy': 0, 'parry': 171}
+23:08:49 refresh #133: busy made anew   read: {'busy': 0, 'parry': 41}
+23:08:51 refresh #134: busy made anew   read: {'busy': 0, 'parry': 41}
+23:08:57 refresh #135: hall NOT made anew in the room: 尸体, 试剑
+23:09:04 refresh #136: hall NOT made anew in the room: 尸体, 试剑
+23:09:12 refresh #137: hall NOT made anew in the room: 尸体, 试剑
+23:09:19 refresh #138: hall NOT made anew in the room: 尸体, 试剑
+23:09:26 refresh #139: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:09:38 refresh #140: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770, 'sen': 220, 'max_sen': 220, 'str': 30, 'cps': 30}
+23:09:48 refresh #141: busy made anew   read: {'busy': 0, 'parry': 171}
+23:09:49 refresh #142: busy made anew   read: {'busy': 0, 'parry': 171}
+23:09:51 refresh #143: busy made anew   read: {'busy': 0, 'parry': 171}
+23:09:52 refresh #144: busy made anew   read: {'busy': 0, 'parry': 171}
+23:10:04 refresh #145: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:10:21 refresh #146: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23565 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:10:23 refresh #147: busy made anew   read: {'busy': 0, 'parry': 171}
+23:10:24 refresh #148: busy made anew   read: {'busy': 0, 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+23:10:26 refresh #149: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+23:10:38 refresh #150: hall NOT made anew in the room: 试剑
+23:10:46 refresh #151: hall NOT made anew in the room: 试剑
+23:10:53 refresh #152: hall NOT made anew in the room: 试剑
+23:11:01 refresh #153: hall NOT made anew in the room: 试剑
+23:11:08 refresh #154: hall NOT made anew in the room: 试剑
+23:11:16 refresh #155: hall NOT made anew in the room: 试剑
+23:11:23 refresh #156: hall NOT made anew in the room: 试剑
+23:11:30 refresh #157: hall NOT made anew in the room: 试剑
+23:11:38 refresh #158: hall NOT made anew in the room: 试剑
+23:11:45 refresh #159: hall NOT made anew in the room: 试剑
+23:11:53 refresh #160: hall NOT made anew in the room: 试剑
+23:12:00 refresh #161: hall NOT made anew in the room: 试剑
+23:12:07 refresh #162: hall NOT made anew in the room: 试剑
+23:12:15 refresh #163: hall NOT made anew in the room: 试剑
+23:12:24 refresh #164: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:12:40 refresh #165: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#22364 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:12:42 refresh #166: busy made anew   read: {'busy': 0, 'parry': 171}
+23:12:44 refresh #167: busy made anew   read: {'busy': '试剑甲穿上一件象皮战靴。 找不到指定的物件。 > > 试剑甲穿上一件象皮战靴。 找不到指定的物件。 > 试剑甲穿上一件紫铜战盔。', 'parry': '找不到指定的物件。 > 找不到指定的物件。'}
+23:12:45 refresh #168: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+23:12:58 refresh #169: hall NOT made anew in the room: 试剑
+23:13:05 refresh #170: hall NOT made anew in the room: 试剑
+23:13:13 refresh #171: hall NOT made anew in the room: 试剑
+23:13:20 refresh #172: hall NOT made anew in the room: 试剑
+23:13:29 refresh #173: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:13:40 refresh #174: busy made anew   read: {'busy': 0, 'parry': 171}
+23:13:41 refresh #175: busy made anew   read: {'busy': 0, 'parry': 171}
+23:13:42 refresh #176: busy made anew   read: {'busy': 0, 'parry': 171}
+23:13:55 refresh #177: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:14:05 refresh #178: busy made anew   read: {'busy': 0, 'parry': 171}
+23:14:07 refresh #179: busy made anew   read: {'busy': 0, 'parry': 171}
+23:14:08 refresh #180: busy made anew   read: {'busy': 0, 'parry': 171}
+23:14:20 refresh #181: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:14:37 refresh #182: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23359 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:14:39 refresh #183: busy made anew   read: {'busy': 0, 'parry': 171}
+23:14:40 refresh #184: busy made anew   read: {'busy': 0, 'parry': 171}
+23:14:41 refresh #185: busy made anew   read: {'busy': 0, 'parry': 171}
+23:14:42 refresh #186: busy made anew   read: {'busy': 0, 'parry': 171}
+23:14:55 refresh #187: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:15:12 refresh #188: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23417 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:15:13 refresh #189: busy made anew   read: {'busy': 0, 'parry': 171}
+23:15:15 refresh #190: busy made anew   read: {'busy': 0, 'parry': 171}
+23:15:16 refresh #191: busy made anew   read: {'busy': 0, 'parry': 171}
+23:15:17 refresh #192: busy made anew   read: {'busy': 0, 'parry': 171}
+23:15:29 refresh #193: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:15:40 refresh #194: busy made anew   read: {'busy': 0, 'parry': 171}
+23:15:42 refresh #195: busy made anew   read: {'busy': 0, 'parry': 171}
+23:15:43 refresh #196: busy made anew   read: {'busy': 0, 'parry': 171}
+23:15:55 refresh #197: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:16:11 refresh #198: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23565 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:16:13 refresh #199: busy made anew   read: {'busy': 0, 'parry': 171}
+23:16:14 refresh #200: busy made anew   read: {'busy': 0, 'parry': 171}
+23:16:15 refresh #201: busy made anew   read: {'busy': 0, 'parry': 171}
+23:16:29 refresh #202: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:16:39 refresh #203: busy made anew   read: {'busy': 0, 'parry': 171}
+23:16:41 refresh #204: busy made anew   read: {'busy': 0, 'parry': 171}
+23:16:42 refresh #205: busy made anew   read: {'busy': 0, 'parry': 171}
+23:16:54 refresh #206: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:17:11 refresh #207: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23565 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:17:12 refresh #208: busy made anew   read: {'busy': 0, 'parry': 171}
+23:17:14 refresh #209: busy made anew   read: {'busy': 0, 'parry': 171}
+23:17:15 refresh #210: busy made anew   read: {'busy': 0, 'parry': 171}
+23:17:27 refresh #211: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:17:37 refresh #212: busy made anew   read: {'busy': 0, 'parry': 171}
+23:17:39 refresh #213: busy made anew   read: {'busy': 0, 'parry': 171}
+23:17:40 refresh #214: busy made anew   read: {'busy': 0, 'parry': 171}
+23:17:52 refresh #215: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:18:03 refresh #216: busy made anew   read: {'busy': 0, 'parry': 171}
+23:18:04 refresh #217: busy made anew   read: {'busy': 0, 'parry': 171}
+23:18:05 refresh #218: busy made anew   read: {'busy': 0, 'parry': 171}
+23:18:17 refresh #219: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:18:34 refresh #220: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23373 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:18:36 refresh #221: busy made anew   read: {'busy': 0, 'parry': 171}
+23:18:37 refresh #222: busy made anew   read: {'busy': 0, 'parry': 171}
+23:18:38 refresh #223: busy made anew   read: {'busy': 0, 'parry': 171}
+23:18:50 refresh #224: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:19:01 refresh #225: busy made anew   read: {'busy': 0, 'parry': 171}
+23:19:02 refresh #226: busy made anew   read: {'busy': 0, 'parry': 171}
+23:19:03 refresh #227: busy made anew   read: {'busy': 0, 'parry': 171}
+23:19:15 refresh #228: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:19:32 refresh #229: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23565 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:19:33 refresh #230: busy made anew   read: {'busy': 0, 'parry': 171}
+23:19:35 refresh #231: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+23:19:36 refresh #232: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+23:19:37 refresh #233: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+23:19:50 refresh #234: hall NOT made anew in the room: 试剑
+23:19:58 refresh #235: hall NOT made anew in the room: 试剑
+23:20:06 refresh #236: hall NOT made anew in the room: 试剑
+23:20:13 refresh #237: hall NOT made anew in the room: 试剑
+23:20:21 refresh #238: hall NOT made anew in the room: 试剑
+23:20:28 refresh #239: hall NOT made anew in the room: 试剑
+23:20:36 refresh #240: hall NOT made anew in the room: 试剑
+23:20:43 refresh #241: hall NOT made anew in the room: 试剑
+23:20:51 refresh #242: hall NOT made anew in the room: 试剑
+23:20:58 refresh #243: hall NOT made anew in the room: 试剑
+23:21:08 refresh #244: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:21:25 refresh #245: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23417 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:21:26 refresh #246: busy made anew   read: {'busy': 0, 'parry': 171}
+23:21:28 refresh #247: busy made anew   read: {'busy': 0, 'parry': 171}
+23:21:29 refresh #248: busy made anew   read: {'busy': 0, 'parry': 171}
+23:21:41 refresh #249: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:21:51 refresh #250: busy made anew   read: {'busy': 0, 'parry': 171}
+23:21:53 refresh #251: busy made anew   read: {'busy': 0, 'parry': 41}
+23:21:54 refresh #252: busy made anew   read: {'busy': 0, 'parry': 41}
+23:22:00 refresh #253: hall NOT made anew in the room: 尸体, 试剑
+23:22:08 refresh #254: hall NOT made anew in the room: 尸体, 试剑
+23:22:15 refresh #255: hall NOT made anew in the room: 尸体, 试剑
+23:22:23 refresh #256: hall NOT made anew in the room: 尸体, 试剑
+23:22:30 refresh #257: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:22:33 refresh #258: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:22:50 refresh #259: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23565 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:22:51 refresh #260: busy made anew   read: {'busy': 0, 'parry': 171}
+23:22:53 refresh #261: busy made anew   read: {'busy': 0, 'parry': 171}
+23:22:54 refresh #262: busy made anew   read: {'busy': 0, 'parry': 171}
+23:23:06 refresh #263: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:23:23 refresh #264: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23359 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:23:25 refresh #265: busy made anew   read: {'busy': 0, 'parry': 171}
+23:23:26 refresh #266: busy made anew   read: {'busy': 0, 'parry': 171}
+23:23:27 refresh #267: busy made anew   read: {'busy': 0, 'parry': 171}
+23:23:29 refresh #268: busy made anew   read: {'busy': 0, 'parry': 171}
+23:23:40 refresh #269: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:23:56 refresh #270: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23417 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:23:58 refresh #271: busy made anew   read: {'busy': 0, 'parry': 171}
+23:23:59 refresh #272: busy made anew   read: {'busy': 0, 'parry': 171}
+23:24:01 refresh #273: busy made anew   read: {'busy': 0, 'parry': 171}
+23:24:13 refresh #274: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:24:23 refresh #275: busy made anew   read: {'busy': 0, 'parry': 171}
+23:24:25 refresh #276: busy made anew   read: {'busy': 0, 'parry': 171}
+23:24:26 refresh #277: busy made anew   read: {'busy': 0, 'parry': 171}
+23:24:27 refresh #278: busy made anew   read: {'busy': 0, 'parry': 171}
+23:24:39 refresh #279: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:24:50 refresh #280: busy made anew   read: {'busy': 0, 'parry': 171}
+23:24:51 refresh #281: busy made anew   read: {'busy': 0, 'parry': 171}
+23:24:52 refresh #282: busy made anew   read: {'busy': 0, 'parry': 171}
+23:25:04 refresh #283: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:25:21 refresh #284: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23410 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:25:22 refresh #285: busy made anew   read: {'busy': 0, 'parry': 171}
+23:25:24 refresh #286: busy made anew   read: {'busy': 0, 'parry': 171}
+23:25:25 refresh #287: busy made anew   read: {'busy': 0, 'parry': 171}
+23:25:26 refresh #288: busy made anew   read: {'busy': 0, 'parry': 171}
+23:25:38 refresh #289: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:25:48 refresh #290: busy made anew   read: {'busy': 0, 'parry': 171}
+23:25:50 refresh #291: busy made anew   read: {'busy': 0, 'parry': 171}
+23:25:51 refresh #292: busy made anew   read: {'busy': 0, 'parry': 41}
+23:25:58 refresh #293: hall NOT made anew in the room: 尸体, 试剑
+23:26:05 refresh #294: hall NOT made anew in the room: 尸体, 试剑
+23:26:13 refresh #295: hall NOT made anew in the room: 尸体, 试剑
+23:26:20 refresh #296: hall NOT made anew in the room: 尸体, 试剑
+23:26:27 refresh #297: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:26:30 refresh #298: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:26:41 refresh #299: busy made anew   read: {'busy': 0, 'parry': 171}
+23:26:42 refresh #300: busy made anew   read: {'busy': 0, 'parry': 171}
+23:26:44 refresh #301: busy made anew   read: {'busy': 0, 'parry': 171}
+23:26:55 refresh #302: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:27:12 refresh #303: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23565 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:27:14 refresh #304: busy made anew   read: {'busy': 0, 'parry': 171}
+23:27:15 refresh #305: busy made anew   read: {'busy': 0, 'parry': 171}
+23:27:17 refresh #306: busy made anew   read: {'busy': 0, 'parry': 171}
+23:27:28 refresh #307: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:27:39 refresh #308: busy made anew   read: {'busy': 0, 'parry': 171}
+23:27:40 refresh #309: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+23:27:41 refresh #310: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+23:27:43 refresh #311: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+23:27:55 refresh #312: hall NOT made anew in the room: 试剑
+23:28:03 refresh #313: hall NOT made anew in the room: 试剑
+23:28:10 refresh #314: hall NOT made anew in the room: 试剑
+23:28:18 refresh #315: hall NOT made anew in the room: 试剑
+23:28:25 refresh #316: hall NOT made anew in the room: 试剑
+23:28:32 refresh #317: hall NOT made anew in the room: 试剑
+23:28:40 refresh #318: hall NOT made anew in the room: 试剑
+23:28:47 refresh #319: hall NOT made anew in the room: 试剑
+23:28:55 refresh #320: hall NOT made anew in the room: 试剑
+23:29:02 refresh #321: hall NOT made anew in the room: 试剑
+23:29:10 refresh #322: hall NOT made anew in the room: 试剑
+23:29:17 refresh #323: hall NOT made anew in the room: 试剑
+23:29:25 refresh #324: hall NOT made anew in the room: 试剑
+23:29:32 refresh #325: hall NOT made anew in the room: 试剑
+23:29:40 refresh #326: hall NOT made anew in the room: 试剑
+23:29:47 refresh #327: hall NOT made anew in the room: 试剑
+23:29:55 refresh #328: hall NOT made anew in the room: 试剑
+23:30:02 refresh #329: hall NOT made anew in the room: 试剑
+23:30:10 refresh #330: hall NOT made anew in the room: 试剑
+23:30:17 refresh #331: hall NOT made anew in the room: 试剑
+23:30:25 refresh #332: hall NOT made anew in the room: 试剑
+23:30:32 refresh #333: hall NOT made anew in the room: 试剑
+23:30:40 refresh #334: hall NOT made anew in the room: 试剑
+23:30:47 refresh #335: hall NOT made anew in the room: 试剑
+23:30:55 refresh #336: hall NOT made anew in the room: 试剑
+23:31:02 refresh #337: hall NOT made anew in the room: 试剑
+23:31:10 refresh #338: hall NOT made anew in the room: 试剑
+23:31:17 refresh #339: hall NOT made anew in the room: 试剑
+23:31:25 refresh #340: hall NOT made anew in the room: 试剑
+23:31:32 refresh #341: hall NOT made anew in the room: 试剑
+23:31:40 refresh #342: hall NOT made anew in the room: 试剑
+23:31:47 refresh #343: hall NOT made anew in the room: 试剑
+23:31:55 refresh #344: hall NOT made anew in the room: 试剑
+23:32:04 refresh #345: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:32:21 refresh #346: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#22364 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:32:22 refresh #347: busy made anew   read: {'busy': 0, 'parry': 171}
+23:32:24 refresh #348: busy made anew   read: {'busy': 0, 'parry': 171}
+23:32:25 refresh #349: busy made anew   read: {'busy': 0, 'parry': 171}
+23:32:45 refresh #350: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770, 'sen': 220, 'max_sen': 220, 'str': 30, 'cps': 30}
+23:32:55 refresh #351: busy made anew   read: {'busy': 0, 'parry': 171}
+23:32:57 refresh #352: busy made anew   read: {'busy': 0, 'parry': 171}
+23:32:58 refresh #353: busy made anew   read: {'busy': 0, 'parry': 171}
+23:33:10 refresh #354: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:33:20 refresh #355: busy made anew   read: {'busy': 0, 'parry': 171}
+23:33:22 refresh #356: busy made anew   read: {'busy': 0, 'parry': 171}
+23:33:23 refresh #357: busy made anew   read: {'busy': 0, 'parry': 171}
+23:33:24 refresh #358: busy made anew   read: {'busy': 0, 'parry': 171}
+23:33:36 refresh #359: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:33:53 refresh #360: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23373 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:33:54 refresh #361: busy made anew   read: {'busy': 0, 'parry': 171}
+23:33:56 refresh #362: busy made anew   read: {'busy': 0, 'parry': 171}
+23:33:57 refresh #363: busy made anew   read: {'busy': 0, 'parry': 171}
+23:33:58 refresh #364: busy made anew   read: {'busy': 0, 'parry': 171}
+23:34:10 refresh #365: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:34:20 refresh #366: busy made anew   read: {'busy': 0, 'parry': 171}
+23:34:22 refresh #367: busy made anew   read: {'busy': 0, 'parry': 41}
+23:34:23 refresh #368: busy made anew   read: {'busy': 0, 'parry': 41}
+23:34:30 refresh #369: hall NOT made anew in the room: 尸体, 试剑
+23:34:37 refresh #370: hall NOT made anew in the room: 尸体, 试剑
+23:34:45 refresh #371: hall NOT made anew in the room: 尸体, 试剑
+23:34:52 refresh #372: hall NOT made anew in the room: 尸体, 试剑
+23:34:58 refresh #373: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:35:02 refresh #374: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:35:20 refresh #375: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23410 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:35:21 refresh #376: busy made anew   read: {'busy': 0, 'parry': 171}
+23:35:22 refresh #377: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+23:35:24 refresh #378: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+23:35:25 refresh #379: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+23:35:38 refresh #380: hall NOT made anew in the room: 试剑
+23:35:45 refresh #381: hall NOT made anew in the room: 试剑
+23:35:53 refresh #382: hall NOT made anew in the room: 试剑
+23:36:00 refresh #383: hall NOT made anew in the room: 试剑
+23:36:08 refresh #384: hall NOT made anew in the room: 试剑
+23:36:15 refresh #385: hall NOT made anew in the room: 试剑
+23:36:23 refresh #386: hall NOT made anew in the room: 试剑
+23:36:30 refresh #387: hall NOT made anew in the room: 试剑
+23:36:38 refresh #388: hall NOT made anew in the room: 试剑
+23:36:46 refresh #389: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:36:57 refresh #390: busy made anew   read: {'busy': 0, 'parry': 171}
+23:36:58 refresh #391: busy made anew   read: {'busy': 0, 'parry': 171}
+23:36:59 refresh #392: busy made anew   read: {'busy': 0, 'parry': 171}
+23:37:11 refresh #393: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:37:28 refresh #394: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23359 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:37:29 refresh #395: busy made anew   read: {'busy': 0, 'parry': 171}
+23:37:31 refresh #396: busy made anew   read: {'busy': 0, 'parry': 171}
+23:37:32 refresh #397: busy made anew   read: {'busy': 0, 'parry': 171}
+23:37:33 refresh #398: busy made anew   read: {'busy': 0, 'parry': 171}
+23:37:45 refresh #399: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:38:02 refresh #400: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23410 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:38:04 refresh #401: busy made anew   read: {'busy': 0, 'parry': 171}
+23:38:05 refresh #402: busy made anew   read: {'busy': 0, 'parry': 171}
+23:38:07 refresh #403: busy made anew   read: {'busy': 0, 'parry': 171}
+23:38:08 refresh #404: busy made anew   read: {'busy': 0, 'parry': 171}
+23:38:20 refresh #405: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:38:36 refresh #406: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23373 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:38:38 refresh #407: busy made anew   read: {'busy': 0, 'parry': 171}
+23:38:39 refresh #408: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+23:38:40 refresh #409: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+23:38:53 refresh #410: hall NOT made anew in the room: 试剑
+23:39:01 refresh #411: hall NOT made anew in the room: 试剑
+23:39:08 refresh #412: hall NOT made anew in the room: 试剑
+23:39:16 refresh #413: hall NOT made anew in the room: 试剑
+23:39:23 refresh #414: hall NOT made anew in the room: 试剑
+23:39:31 refresh #415: hall NOT made anew in the room: 试剑
+23:39:40 refresh #416: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:39:57 refresh #417: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23417 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:39:58 refresh #418: busy made anew   read: {'busy': 0, 'parry': 171}
+23:40:00 refresh #419: busy made anew   read: {'busy': 0, 'parry': 171}
+23:40:02 refresh #420: busy made anew   read: {'busy': 0, 'parry': 171}
+23:40:14 refresh #421: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:40:31 refresh #422: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23373 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:40:32 refresh #423: busy made anew   read: {'busy': 0, 'parry': 171}
+23:40:34 refresh #424: busy made anew   read: {'busy': 0, 'parry': 171}
+23:40:35 refresh #425: busy made anew   read: {'busy': 0, 'parry': 171}
+23:40:42 refresh #426: hall NOT made anew in the room: 尸体, 试剑
+23:40:50 refresh #427: hall NOT made anew in the room: 尸体, 试剑
+23:40:57 refresh #428: hall NOT made anew in the room: 尸体, 试剑
+23:41:05 refresh #429: hall NOT made anew in the room: 尸体, 试剑
+23:41:20 refresh #430: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770, 'sen': 220, 'max_sen': 220, 'str': 30, 'cps': 30}
+23:41:24 refresh #431: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:41:34 refresh #432: busy made anew   read: {'busy': 0, 'parry': 171}
+23:41:36 refresh #433: busy made anew   read: {'busy': 0, 'parry': 171}
+23:41:37 refresh #434: busy made anew   read: {'busy': 0, 'parry': 171}
+23:41:49 refresh #435: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:41:59 refresh #436: busy made anew   read: {'busy': 0, 'parry': 171}
+23:42:00 refresh #437: busy made anew   read: {'busy': 0, 'parry': 171}
+23:42:02 refresh #438: busy made anew   read: {'busy': 0, 'parry': 171}
+23:42:03 refresh #439: busy made anew   read: {'busy': 0, 'parry': 171}
+23:42:23 refresh #440: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770, 'sen': 220, 'max_sen': 220, 'str': 30, 'cps': 30}
+23:42:33 refresh #441: busy made anew   read: {'busy': 0, 'parry': 171}
+23:42:35 refresh #442: busy made anew   read: {'busy': 0, 'parry': 171}
+23:42:36 refresh #443: busy made anew   read: {'busy': 0, 'parry': 171}
+23:42:37 refresh #444: busy made anew   read: {'busy': 0, 'parry': 171}
+23:42:49 refresh #445: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:43:06 refresh #446: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23417 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:43:08 refresh #447: busy made anew   read: {'busy': 0, 'parry': 171}
+23:43:09 refresh #448: busy made anew   read: {'busy': 0, 'parry': 171}
+23:43:10 refresh #449: busy made anew   read: {'busy': 0, 'parry': 171}
+23:43:12 refresh #450: busy made anew   read: {'busy': 0, 'parry': 171}
+23:43:23 refresh #451: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:43:40 refresh #452: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23373 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:43:41 refresh #453: busy made anew   read: {'busy': 0, 'parry': 171}
+23:43:42 refresh #454: busy made anew   read: {'busy': 0, 'parry': 171}
+23:43:44 refresh #455: busy made anew   read: {'busy': 0, 'parry': 171}
+23:43:59 refresh #456: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:44:15 refresh #457: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#22364 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:44:17 refresh #458: busy made anew   read: {'busy': 0, 'parry': 171}
+23:44:18 refresh #459: busy made anew   read: {'busy': 0, 'parry': 171}
+23:44:19 refresh #460: busy made anew   read: {'busy': 0, 'parry': 171}
+23:44:31 refresh #461: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:44:42 refresh #462: busy made anew   read: {'busy': 0, 'parry': 171}
+23:44:43 refresh #463: busy made anew   read: {'busy': 0, 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+23:44:44 refresh #464: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+23:44:46 refresh #465: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+23:44:58 refresh #466: hall NOT made anew in the room: 试剑
+23:45:06 refresh #467: hall NOT made anew in the room: 试剑
+23:45:13 refresh #468: hall NOT made anew in the room: 试剑
+23:45:21 refresh #469: hall NOT made anew in the room: 试剑
+23:45:28 refresh #470: hall NOT made anew in the room: 试剑
+23:45:37 refresh #471: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:45:48 refresh #472: busy made anew   read: {'busy': 0, 'parry': 171}
+23:45:49 refresh #473: busy made anew   read: {'busy': 0, 'parry': 171}
+23:45:50 refresh #474: busy made anew   read: {'busy': 0, 'parry': 171}
+23:46:02 refresh #475: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:46:19 refresh #476: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23410 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:46:20 refresh #477: busy made anew   read: {'busy': 0, 'parry': 171}
+23:46:22 refresh #478: busy made anew   read: {'busy': 0, 'parry': 171}
+23:46:23 refresh #479: busy made anew   read: {'busy': 0, 'parry': 171}
+23:46:43 refresh #480: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770, 'sen': 220, 'max_sen': 220, 'str': 30, 'cps': 30}
+23:47:00 refresh #481: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23359 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:47:01 refresh #482: busy made anew   read: {'busy': 0, 'parry': 171}
+23:47:03 refresh #483: busy made anew   read: {'busy': 0, 'parry': 171}
+23:47:04 refresh #484: busy made anew   read: {'busy': 0, 'parry': 171}
+23:47:05 refresh #485: busy made anew   read: {'busy': 0, 'parry': 171}
+23:47:17 refresh #486: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:47:28 refresh #487: busy made anew   read: {'busy': 0, 'parry': 171}
+23:47:29 refresh #488: busy made anew   read: {'busy': 0, 'parry': 171}
+23:47:30 refresh #489: busy made anew   read: {'busy': 0, 'parry': 171}
+23:47:32 refresh #490: busy made anew   read: {'busy': 0, 'parry': 171}
+23:47:43 refresh #491: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:48:00 refresh #492: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#22364 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:48:01 refresh #493: busy made anew   read: {'busy': 0, 'parry': 171}
+23:48:03 refresh #494: busy made anew   read: {'busy': 0, 'parry': 171}
+23:48:04 refresh #495: busy made anew   read: {'busy': 0, 'parry': 171}
+23:48:16 refresh #496: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:48:26 refresh #497: busy made anew   read: {'busy': 0, 'parry': 171}
+23:48:27 refresh #498: busy made anew   read: {'busy': 0, 'parry': 171}
+23:48:29 refresh #499: busy made anew   read: {'busy': 0, 'parry': 171}
+23:48:30 refresh #500: busy made anew   read: {'busy': 0, 'parry': 171}
+23:48:42 refresh #501: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:48:52 refresh #502: busy made anew   read: {'busy': 0, 'parry': 171}
+23:48:53 refresh #503: busy made anew   read: {'busy': 0, 'parry': 171}
+23:48:55 refresh #504: busy made anew   read: {'busy': 0, 'parry': 171}
+23:48:56 refresh #505: busy made anew   read: {'busy': 0, 'parry': 171}
+23:49:08 refresh #506: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:49:18 refresh #507: busy made anew   read: {'busy': 0, 'parry': 171}
+23:49:20 refresh #508: busy made anew   read: {'busy': 0, 'parry': 171}
+23:49:21 refresh #509: busy made anew   read: {'busy': 0, 'parry': 171}
+23:49:22 refresh #510: busy made anew   read: {'busy': 0, 'parry': 171}
+23:49:34 refresh #511: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:49:44 refresh #512: busy made anew   read: {'busy': 0, 'parry': 171}
+23:49:46 refresh #513: busy made anew   read: {'busy': 0, 'parry': 171}
+23:49:47 refresh #514: busy made anew   read: {'busy': 0, 'parry': 171}
+23:49:59 refresh #515: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:50:09 refresh #516: busy made anew   read: {'busy': 0, 'parry': 171}
+23:50:11 refresh #517: busy made anew   read: {'busy': 0, 'parry': 171}
+23:50:12 refresh #518: busy made anew   read: {'busy': 0, 'parry': 171}
+23:50:24 refresh #519: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:50:41 refresh #520: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23373 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:50:42 refresh #521: busy made anew   read: {'busy': 0, 'parry': 171}
+23:50:44 refresh #522: busy made anew   read: {'busy': 0, 'parry': 171}
+23:50:45 refresh #523: busy made anew   read: {'busy': 0, 'parry': 171}
+23:50:46 refresh #524: busy made anew   read: {'busy': 0, 'parry': 171}
+23:50:58 refresh #525: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:51:08 refresh #526: busy made anew   read: {'busy': 0, 'parry': 171}
+23:51:10 refresh #527: busy made anew   read: {'busy': 0, 'parry': 171}
+23:51:11 refresh #528: busy made anew   read: {'busy': 0, 'parry': 171}
+23:51:12 refresh #529: busy made anew   read: {'busy': 0, 'parry': 171}
+23:51:32 refresh #530: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770, 'sen': 220, 'max_sen': 220, 'str': 30, 'cps': 30}
+23:51:48 refresh #531: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23565 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:51:50 refresh #532: busy made anew   read: {'busy': 0, 'parry': 171}
+23:51:51 refresh #533: busy made anew   read: {'busy': 0, 'parry': 171}
+23:51:53 refresh #534: busy made anew   read: {'busy': 0, 'parry': 171}
+23:51:54 refresh #535: busy made anew   read: {'busy': 0, 'parry': 171}
+23:52:06 refresh #536: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:52:22 refresh #537: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23417 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:52:24 refresh #538: busy made anew   read: {'busy': 0, 'parry': 171}
+23:52:25 refresh #539: busy made anew   read: {'busy': 0, 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+23:52:26 refresh #540: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+23:52:28 refresh #541: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+23:52:40 refresh #542: hall NOT made anew in the room: 试剑
+23:52:48 refresh #543: hall NOT made anew in the room: 试剑
+23:52:55 refresh #544: hall NOT made anew in the room: 试剑
+23:53:03 refresh #545: hall NOT made anew in the room: 试剑
+23:53:10 refresh #546: hall NOT made anew in the room: 试剑
+23:53:18 refresh #547: hall NOT made anew in the room: 试剑
+23:53:25 refresh #548: hall NOT made anew in the room: 试剑
+23:53:33 refresh #549: hall NOT made anew in the room: 试剑
+23:53:40 refresh #550: hall NOT made anew in the room: 试剑
+23:53:48 refresh #551: hall NOT made anew in the room: 试剑
+23:53:55 refresh #552: hall NOT made anew in the room: 试剑
+23:54:03 refresh #553: hall NOT made anew in the room: 试剑
+23:54:10 refresh #554: hall NOT made anew in the room: 试剑
+23:54:19 refresh #555: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:54:30 refresh #556: busy made anew   read: {'busy': 0, 'parry': 171}
+23:54:31 refresh #557: busy made anew   read: {'busy': 0, 'parry': 171}
+23:54:32 refresh #558: busy made anew   read: {'busy': 0, 'parry': 171}
+23:54:44 refresh #559: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:54:55 refresh #560: busy made anew   read: {'busy': 0, 'parry': 171}
+23:54:56 refresh #561: busy made anew   read: {'busy': 0, 'parry': 171}
+23:54:58 refresh #562: busy made anew   read: {'busy': 0, 'parry': 171}
+23:55:09 refresh #563: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:55:25 refresh #564: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23359 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:55:27 refresh #565: busy made anew   read: {'busy': 0, 'parry': 171}
+23:55:28 refresh #566: busy made anew   read: {'busy': 0, 'parry': 171}
+23:55:30 refresh #567: busy made anew   read: {'busy': 0, 'parry': 171}
+23:55:42 refresh #568: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:55:53 refresh #569: busy made anew   read: {'busy': 0, 'parry': 171}
+23:55:54 refresh #570: busy made anew   read: {'busy': 0, 'parry': 171}
+23:55:55 refresh #571: busy made anew   read: {'busy': 0, 'parry': 171}
+23:56:07 refresh #572: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:56:18 refresh #573: busy made anew   read: {'busy': 0, 'parry': 171}
+23:56:19 refresh #574: busy made anew   read: {'busy': 0, 'parry': 171}
+23:56:20 refresh #575: busy made anew   read: {'busy': 0, 'parry': 171}
+23:56:32 refresh #576: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+23:56:49 refresh #577: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23373 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:56:51 refresh #578: busy made anew   read: {'busy': 0, 'parry': 171}
+23:56:52 refresh #579: busy made anew   read: {'busy': 0, 'parry': 171}
+23:56:54 refresh #580: busy made anew   read: {'busy': 0, 'parry': 171}
+23:56:55 refresh #581: busy made anew   read: {'busy': 0, 'parry': 171}
+23:57:07 refresh #582: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+23:57:17 refresh #583: busy made anew   read: {'busy': 0, 'parry': 171}
+23:57:18 refresh #584: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+23:57:20 refresh #585: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+23:57:21 refresh #586: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+23:57:34 refresh #587: hall NOT made anew in the room: 试剑
+23:57:41 refresh #588: hall NOT made anew in the room: 试剑
+23:57:49 refresh #589: hall NOT made anew in the room: 试剑
+23:57:56 refresh #590: hall NOT made anew in the room: 试剑
+23:58:04 refresh #591: hall NOT made anew in the room: 试剑
+23:58:11 refresh #592: hall NOT made anew in the room: 试剑
+23:58:19 refresh #593: hall NOT made anew in the room: 试剑
+23:58:26 refresh #594: hall NOT made anew in the room: 试剑
+23:58:34 refresh #595: hall NOT made anew in the room: 试剑
+23:58:41 refresh #596: hall NOT made anew in the room: 试剑
+23:58:49 refresh #597: hall NOT made anew in the room: 试剑
+23:58:56 refresh #598: hall NOT made anew in the room: 试剑
+23:59:03 refresh #599: hall NOT made anew in the room: 试剑
+23:59:11 refresh #600: hall NOT made anew in the room: 试剑
+23:59:18 refresh #601: hall NOT made anew in the room: 试剑
+23:59:26 refresh #602: hall NOT made anew in the room: 试剑
+23:59:33 refresh #603: hall NOT made anew in the room: 试剑
+23:59:41 refresh #604: hall NOT made anew in the room: 试剑
+23:59:48 refresh #605: hall NOT made anew in the room: 试剑
+23:59:56 refresh #606: hall NOT made anew in the room: 试剑
+00:00:03 refresh #607: hall NOT made anew in the room: 试剑
+00:00:11 refresh #608: hall NOT made anew in the room: 试剑
+00:00:18 refresh #609: hall NOT made anew in the room: 试剑
+00:00:26 refresh #610: hall NOT made anew in the room: 试剑
+00:00:33 refresh #611: hall NOT made anew in the room: 试剑
+00:00:41 refresh #612: hall NOT made anew in the room: 试剑
+00:00:48 refresh #613: hall NOT made anew in the room: 试剑
+00:00:56 refresh #614: hall NOT made anew in the room: 试剑
+00:01:03 refresh #615: hall NOT made anew in the room: 试剑
+00:01:11 refresh #616: hall NOT made anew in the room: 试剑
+00:01:18 refresh #617: hall NOT made anew in the room: 试剑
+00:01:26 refresh #618: hall NOT made anew in the room: 试剑
+00:01:33 refresh #619: hall NOT made anew in the room: 试剑
+00:01:50 refresh #620: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770, 'sen': 220, 'max_sen': 220, 'str': 30, 'cps': 30}
+00:02:01 refresh #621: busy made anew   read: {'busy': 0, 'parry': 171}
+00:02:02 refresh #622: busy made anew   read: {'busy': 0, 'parry': 171}
+00:02:03 refresh #623: busy made anew   read: {'busy': 0, 'parry': 171}
+00:02:15 refresh #624: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+00:02:31 refresh #625: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23410 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+00:02:33 refresh #626: busy made anew   read: {'busy': 0, 'parry': 171}
+00:02:34 refresh #627: busy made anew   read: {'busy': 0, 'parry': 171}
+00:02:36 refresh #628: busy made anew   read: {'busy': 0, 'parry': 171}
+00:02:47 refresh #629: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+00:02:57 refresh #630: busy made anew   read: {'busy': 0, 'parry': 171}
+00:02:59 refresh #631: busy made anew   read: {'busy': 0, 'parry': 171}
+00:03:00 refresh #632: busy made anew   read: {'busy': 0, 'parry': 171}
+00:03:01 refresh #633: busy made anew   read: {'busy': 0, 'parry': 171}
+00:03:13 refresh #634: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+00:03:30 refresh #635: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23417 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+00:03:31 refresh #636: busy made anew   read: {'busy': 0, 'parry': 171}
+00:03:33 refresh #637: busy made anew   read: {'busy': 0, 'parry': 171}
+00:03:34 refresh #638: busy made anew   read: {'busy': 0, 'parry': 171}
+00:03:46 refresh #639: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+00:03:56 refresh #640: busy made anew   read: {'busy': 0, 'parry': 171}
+00:03:58 refresh #641: busy made anew   read: {'busy': 0, 'parry': 171}
+00:03:59 refresh #642: busy made anew   read: {'busy': 0, 'parry': 171}
+00:04:00 refresh #643: busy made anew   read: {'busy': 0, 'parry': 171}
+00:04:12 refresh #644: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+00:04:29 refresh #645: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23565 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+00:04:31 refresh #646: busy made anew   read: {'busy': 0, 'parry': 171}
+00:04:32 refresh #647: busy made anew   read: {'busy': 0, 'parry': 171}
+00:04:33 refresh #648: busy made anew   read: {'busy': 0, 'parry': 171}
+00:04:35 refresh #649: busy made anew   read: {'busy': 0, 'parry': 171}
+00:04:54 refresh #650: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770, 'sen': 220, 'max_sen': 220, 'str': 30, 'cps': 30}
+00:05:05 refresh #651: busy made anew   read: {'busy': 0, 'parry': 171}
+00:05:06 refresh #652: busy made anew   read: {'busy': 0, 'parry': 171}
+00:05:07 refresh #653: busy made anew   read: {'busy': 0, 'parry': 171}
+00:05:09 refresh #654: busy made anew   read: {'busy': 0, 'parry': 171}
+00:05:20 refresh #655: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。 > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+00:05:38 refresh #656: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#22364 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+00:05:39 refresh #657: busy made anew   read: {'busy': 0, 'parry': 171}
+00:05:41 refresh #658: busy made anew   read: {'busy': 0, 'parry': 171}
+00:05:42 refresh #659: busy made anew   read: {'busy': 0, 'parry': 171}
+00:06:02 refresh #660: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770, 'sen': 220, 'max_sen': 220, 'str': 30, 'cps': 30}
+00:06:12 refresh #661: busy made anew   read: {'busy': 0, 'parry': 171}
+00:06:13 refresh #662: busy made anew   read: {'busy': 0, 'parry': 171}
+00:06:15 refresh #663: busy made anew   read: {'busy': 0, 'parry': 171}
+00:06:26 refresh #664: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+00:06:37 refresh #665: busy made anew   read: {'busy': 0, 'parry': 171}
+00:06:38 refresh #666: busy made anew   read: {'busy': 0, 'parry': 171}
+00:06:39 refresh #667: busy made anew   read: {'busy': 0, 'parry': 171}
+00:06:41 refresh #668: busy made anew   read: {'busy': 0, 'parry': 171}
+00:06:52 refresh #669: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+00:07:03 refresh #670: busy made anew   read: {'busy': 0, 'parry': 171}
+00:07:04 refresh #671: busy made anew   read: {'busy': 0, 'parry': 171}
+00:07:06 refresh #672: busy made anew   read: {'busy': 0, 'parry': 171}
+00:07:07 refresh #673: busy made anew   read: {'busy': 0, 'parry': 171}
+00:07:19 refresh #674: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+00:07:29 refresh #675: busy made anew   read: {'busy': 0, 'parry': 171}
+00:07:31 refresh #676: busy made anew   read: {'busy': 0, 'parry': 171}
+00:07:32 refresh #677: busy made anew   read: {'busy': 0, 'parry': 171}
+00:07:43 refresh #678: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+00:07:54 refresh #679: busy made anew   read: {'busy': 0, 'parry': 171}
+00:07:56 refresh #680: busy made anew   read: {'busy': 0, 'parry': 171}
+00:07:57 refresh #681: busy made anew   read: {'busy': 0, 'parry': 171}
+00:08:00 refresh: 681 requests served
+00:08:00 refresh: the service ends
+08:38:13 refresh: at the service in 城隍庙
+08:38:14 refresh: destroyed at home: {}
+08:39:56 refresh #1: storage made anew 重新编译 /d/snow/weapon_storage.c：成功！ > > 重新编译 /d/snow/weapon_storage.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+08:40:52 refresh #2: storage made anew 重新编译 /d/snow/weapon_storage.c：成功！ > > 重新编译 /d/snow/weapon_storage.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+08:41:58 refresh #3: storage made anew 重新编译 /d/snow/weapon_storage.c：成功！ > > 重新编译 /d/snow/weapon_storage.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+08:44:45 refresh #4: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+08:45:01 refresh #5: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 15, 'attack': 0, 'defense': 3, 'weapon': '/d/snow/npc/obj/bamboo_sword#26427 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 51}
+08:45:03 refresh #6: busy made anew   read: {'busy': 0, 'parry': 171}
+08:45:04 refresh #7: busy made anew   read: {'busy': 0, 'parry': 171}
+08:45:06 refresh #8: busy made anew   read: {'busy': 0, 'parry': 171}
+08:45:07 refresh #9: busy made anew   read: {'busy': 0, 'parry': 171}
+08:45:27 refresh #10: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770, 'sen': 220, 'max_sen': 220, 'str': 30, 'cps': 30}
+08:45:37 refresh #11: busy made anew   read: {'busy': 0, 'parry': 171}
+08:45:39 refresh #12: busy made anew   read: {'busy': 0, 'parry': 171}
+08:45:40 refresh #13: busy made anew   read: {'busy': 0, 'parry': 171}
+08:45:52 refresh #14: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+08:46:02 refresh #15: busy made anew   read: {'busy': 0, 'parry': 171}
+08:46:04 refresh #16: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+08:46:05 refresh #17: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+08:46:06 refresh #18: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+08:49:00 refresh #19: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+08:49:16 refresh #20: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 15, 'attack': 0, 'defense': 3, 'weapon': '/d/snow/npc/obj/bamboo_sword#26427 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 51}
+08:49:18 refresh #21: busy made anew   read: {'busy': 0, 'parry': 171}
+08:49:19 refresh #22: busy made anew   read: {'busy': 0, 'parry': 171}
+08:49:20 refresh #23: busy made anew   read: {'busy': 0, 'parry': 171}
+08:49:32 refresh #24: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+08:49:42 refresh #25: busy made anew   read: {'busy': 0, 'parry': 171}
+08:49:44 refresh #26: busy made anew   read: {'busy': 0, 'parry': 171}
+08:49:45 refresh #27: busy made anew   read: {'busy': 0, 'parry': 171}
+08:49:46 refresh #28: busy made anew   read: {'busy': 0, 'parry': 171}
+08:49:58 refresh #29: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+08:50:09 refresh #30: busy made anew   read: {'busy': 0, 'parry': 171}
+08:50:10 refresh #31: busy made anew   read: {'busy': 0, 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+08:50:11 refresh #32: busy made anew   read: {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}
+08:52:28 refresh #33: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+08:52:44 refresh #34: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 15, 'attack': 0, 'defense': 3, 'weapon': '/d/snow/npc/obj/bamboo_sword#26427 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 51}
+08:52:46 refresh #35: busy made anew   read: {'busy': 0, 'parry': 171}
+08:52:47 refresh #36: busy made anew   read: {'busy': 0, 'parry': 171}
+08:52:49 refresh #37: busy made anew   read: {'busy': 0, 'parry': 171}
+08:53:00 refresh #38: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+08:53:11 refresh #39: busy made anew   read: {'busy': 0, 'parry': 171}
+08:53:12 refresh #40: busy made anew   read: {'busy': 0, 'parry': 171}
+08:53:14 refresh #41: busy made anew   read: {'busy': 0, 'parry': 171}
+08:53:15 refresh #42: busy made anew   read: {'busy': 0, 'parry': 171}
+08:53:27 REFRESH CRASH: Traceback (most recent call last): |   File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/duel_lab.py", line 1314, in cmd_refresh |     except Exception as e: |   File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/duel_lab.py", line 641, in serve_refresh |     os.remove(os.path.join(REFRESH_DIR, name)) |     ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ | FileNotFoundError: [Errno 2] No such file or directory: '/home/user/project/mud_player/mud-migration-20261130/bot/logs/duel-lab/refresh/1796950403.976275-231012' | 
+08:53:27 refresh: the service ends
+08:59:00 refresh: at the service in 城隍庙
+08:59:03 refresh: destroyed at home: {'牛皮盾': 1, '匕首': 1, '酒袋': 1}
+08:59:55 refresh #1: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770, 'sen': 220, 'max_sen': 220, 'str': 30, 'cps': 30}
+08:59:59 refresh #2: storage made anew 重新编译 /d/snow/weapon_storage.c：成功！ > > 重新编译 /d/snow/weapon_storage.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+09:00:22 refresh #3: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 15, 'attack': 0, 'defense': 3, 'weapon': '/d/snow/npc/obj/bamboo_sword#26427 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 51}
+09:00:23 refresh #4: busy made anew   read: {'busy': 0, 'parry': 171}
+09:00:24 refresh #5: busy made anew   read: {'busy': 0, 'parry': 171}
+09:00:26 refresh #6: busy made anew   read: {'busy': 0, 'parry': 171}
+09:00:27 refresh #7: busy made anew   read: {'busy': 0, 'parry': 171}
+09:00:39 refresh #8: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位壮士，捐点香火钱积点阴德吧。
+09:00:49 refresh #9: busy made anew   read: {'busy': 0, 'parry': 171}
+09:00:50 refresh #10: busy made anew   read: {'busy': 0, 'parry': 171}
+09:00:52 refresh #11: busy made anew   read: {'busy': 0, 'parry': 171}
+09:01:05 refresh #12: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+09:01:15 refresh #13: busy made anew   read: {'busy': 0, 'parry': 171}
+09:01:16 refresh #14: busy made anew   read: {'busy': 0, 'parry': 171}
+09:01:18 refresh #15: busy made anew   read: {'busy': 0, 'parry': 171}
+09:01:19 refresh #16: busy made anew   read: {'busy': 0, 'parry': 171}
+09:01:56 refresh #17: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+09:02:12 refresh #18: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 15, 'attack': 0, 'defense': 3, 'weapon': '/d/snow/npc/obj/bamboo_sword#26427 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 51}
+09:02:14 refresh #19: busy made anew   read: {'busy': 0, 'parry': 171}
+09:02:15 refresh #20: busy made anew   read: {'busy': 0, 'parry': 171}
+09:02:16 refresh #21: busy made anew   read: {'busy': 0, 'parry': 171}
+09:02:18 refresh #22: busy made anew   read: {'busy': 0, 'parry': 171}
+09:02:30 refresh #23: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+09:02:40 refresh #24: busy made anew   read: {'busy': 0, 'parry': 171}
+09:02:42 refresh #25: busy made anew   read: {'busy': 0, 'parry': 171}
+09:02:43 refresh #26: busy made anew   read: {'busy': 0, 'parry': 171}
+09:02:44 refresh #27: busy made anew   read: {'busy': 0, 'parry': 171}
+09:03:21 refresh #28: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+09:03:37 refresh #29: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 15, 'attack': 0, 'defense': 3, 'weapon': '/d/snow/npc/obj/bamboo_sword#26427 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 51}
+09:03:39 refresh #30: busy made anew   read: {'busy': 0, 'parry': 171}
+09:03:40 refresh #31: busy made anew   read: {'busy': 0, 'parry': 171}
+09:03:42 refresh #32: busy made anew   read: {'busy': 0, 'parry': 171}
+09:04:18 refresh #33: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+09:04:34 refresh #34: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 15, 'attack': 0, 'defense': 3, 'weapon': '/d/snow/npc/obj/bamboo_sword#26427 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 51}
+09:04:36 refresh #35: busy made anew   read: {'busy': 0, 'parry': 171}
+09:04:37 refresh #36: busy made anew   read: {'busy': 0, 'parry': 171}
+09:04:39 refresh #37: busy made anew   read: {'busy': 0, 'parry': 171}
+09:04:40 refresh #38: busy made anew   read: {'busy': 0, 'parry': 171}
+09:04:51 refresh #39: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+09:05:02 refresh #40: busy made anew   read: {'busy': 0, 'parry': 171}
+09:05:03 refresh #41: busy made anew   read: {'busy': 0, 'parry': 171}
+09:05:04 refresh #42: busy made anew   read: {'busy': 0, 'parry': 171}
+09:05:06 refresh #43: busy made anew   read: {'busy': 0, 'parry': 171}
+09:06:39 refresh #44: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+09:06:49 refresh #45: busy made anew   read: {'busy': 0, 'parry': 171}
+09:06:50 refresh #46: busy made anew   read: {'busy': 0, 'parry': 171}
+09:06:52 refresh #47: busy made anew   read: {'busy': 0, 'parry': 171}
+09:06:53 refresh #48: busy made anew   read: {'busy': 0, 'parry': 171}
+09:07:29 refresh #49: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+09:07:46 refresh #50: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 15, 'attack': 0, 'defense': 3, 'weapon': '/d/snow/npc/obj/bamboo_sword#26427 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 51}
+09:07:47 refresh #51: busy made anew   read: {'busy': 0, 'parry': 171}
+09:07:49 refresh #52: busy made anew   read: {'busy': 0, 'parry': 171}
+09:07:50 refresh #53: busy made anew   read: {'busy': 0, 'parry': 171}
+09:07:51 refresh #54: busy made anew   read: {'busy': 0, 'parry': 171}
+09:08:27 refresh #55: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+09:08:44 refresh #56: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 15, 'attack': 0, 'defense': 3, 'weapon': '/d/snow/npc/obj/bamboo_sword#26427 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 51}
+09:08:45 refresh #57: busy made anew   read: {'busy': 0, 'parry': 171}
+09:08:47 refresh #58: busy made anew   read: {'busy': 0, 'parry': 171}
+09:08:48 refresh #59: busy made anew   read: {'busy': 0, 'parry': 171}
+09:08:49 refresh #60: busy made anew   read: {'busy': 0, 'parry': 171}
+09:09:02 refresh #61: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。 试剑己穿上一件象皮战靴。
+09:09:12 refresh #62: busy made anew   read: {'busy': 0, 'parry': 171}
+09:09:13 refresh #63: busy made anew   read: {'busy': 0, 'parry': 171}
+09:09:15 refresh #64: busy made anew   read: {'busy': 0, 'parry': 171}
+09:09:27 refresh #65: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+09:09:43 refresh #66: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 15, 'attack': 0, 'defense': 3, 'weapon': '/d/snow/npc/obj/bamboo_sword#26625 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 187, 'eff_kee': 187, 'max_sen': 100, 'sen': 100, 'armor': 51}
+09:09:45 refresh #67: busy made anew   read: {'busy': 0, 'parry': 171}
+09:09:46 refresh #68: busy made anew   read: {'busy': 0, 'parry': 171}
+09:09:47 refresh #69: busy made anew   read: {'busy': 0, 'parry': 171}
+09:10:08 refresh #70: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770, 'sen': 220, 'max_sen': 220, 'str': 30, 'cps': 30}
+09:10:18 refresh #71: busy made anew   read: {'busy': 0, 'parry': 171}
+09:10:20 refresh #72: busy made anew   read: {'busy': 0, 'parry': 171}
+09:10:21 refresh #73: busy made anew   read: {'busy': 0, 'parry': 171}
+09:10:33 refresh #74: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+09:10:43 refresh #75: busy made anew   read: {'busy': 0, 'parry': 171}
+09:10:45 refresh #76: busy made anew   read: {'busy': 0, 'parry': 171}
+09:10:46 refresh #77: busy made anew   read: {'busy': 0, 'parry': 171}
+09:10:47 refresh #78: busy made anew   read: {'busy': 0, 'parry': 171}
+09:11:33 refresh #79: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+09:11:49 refresh #80: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 15, 'attack': 0, 'defense': 3, 'weapon': '/d/snow/npc/obj/bamboo_sword#26625 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 187, 'eff_kee': 187, 'max_sen': 100, 'sen': 100, 'armor': 51}
+09:11:51 refresh #81: busy made anew   read: {'busy': 0, 'parry': 171}
+09:11:52 refresh #82: busy made anew   read: {'busy': 0, 'parry': 171}
+09:11:53 refresh #83: busy made anew   read: {'busy': 0, 'parry': 171}
+09:11:54 refresh #84: busy made anew   read: {'busy': 0, 'parry': 171}
+09:12:07 refresh #85: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+09:12:17 refresh #86: busy made anew   read: {'busy': 0, 'parry': 171}
+09:12:18 refresh #87: busy made anew   read: {'busy': 0, 'parry': 171}
+09:12:20 refresh #88: busy made anew   read: {'busy': 0, 'parry': 171}
+09:12:21 refresh #89: busy made anew   read: {'busy': 0, 'parry': 171}
+09:12:41 refresh #90: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！  read: {'force': 4000, 'powerup': 0, 'attack': 0, 'defense': 0, 'blade': 120, 'dodge': 125, 'parry': 50, 'bellicosity': 0, 'cor': 30, 'exp': 1000000, 'kee': 770, 'max_kee': 770, 'sen': 220, 'max_sen': 220, 'str': 30, 'cps': 30}
+09:12:52 refresh #91: busy made anew   read: {'busy': 0, 'parry': 171}
+09:12:53 refresh #92: busy made anew   read: {'busy': 0, 'parry': 41}
+09:12:54 refresh #93: busy made anew   read: {'busy': 0, 'parry': 41}
+09:12:55 refresh #94: busy made anew   read: {'busy': 0, 'parry': 41}
+09:13:30 refresh #95: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+09:14:08 refresh #96: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+09:14:24 refresh #97: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 15, 'attack': 0, 'defense': 3, 'weapon': '/d/snow/npc/obj/bamboo_sword#26625 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 187, 'eff_kee': 187, 'max_sen': 100, 'sen': 100, 'armor': 51}
+09:14:26 refresh #98: busy made anew   read: {'busy': 0, 'parry': 171}
+09:14:27 refresh #99: busy made anew   read: {'busy': 0, 'parry': 41}
+09:14:29 refresh #100: busy made anew   read: {'busy': 0, 'parry': 41}
+09:14:30 refresh #101: busy made anew   read: {'busy': 0, 'parry': 41}
+09:15:05 refresh #102: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+09:18:03 refresh #103: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+09:18:16 refresh #104: busy made anew   read: {'busy': 0, 'parry': 169}
+09:18:17 refresh #105: busy made anew   read: {'busy': 0, 'parry': 169}
+09:18:19 refresh #106: busy made anew   read: {'busy': 0, 'parry': 41}
+09:18:54 refresh #107: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！
+09:21:49 refresh #108: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+09:22:05 refresh #109: me made anew   read: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 15, 'attack': 0, 'defense': 3, 'weapon': '/d/snow/npc/obj/bamboo_sword#26625 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 187, 'eff_kee': 187, 'max_sen': 100, 'sen': 100, 'armor': 51}
+09:22:06 refresh #110: busy made anew   read: {'busy': 0, 'parry': 171}
+09:22:08 refresh #111: busy made anew   read: {'busy': 0, 'parry': 171}
+09:22:09 refresh #112: busy made anew   read: {'busy': 0, 'parry': 171}
+09:22:10 refresh #113: busy made anew   read: {'busy': 0, 'parry': 171}
+09:22:23 refresh #114: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+09:22:33 refresh #115: busy made anew   read: {'busy': 0, 'parry': 171}
+09:22:34 refresh #116: busy made anew   read: {'busy': 0, 'parry': 171}
+09:22:36 refresh #117: busy made anew   read: {'busy': 0, 'parry': 171}
+09:22:37 refresh #118: busy made anew   read: {'busy': 0, 'parry': 171}
+09:22:49 refresh #119: hall made anew 重新编译 /d/waterfog/guildhall.c：成功！ > > 重新编译 /d/waterfog/guildhall.c：成功！ > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+09:22:59 refresh #120: busy made anew   read: {'busy': 0, 'parry': 171}
+09:23:00 refresh #121: busy made anew   read: {'busy': 0, 'parry': 171}
+09:23:02 refresh #122: busy made anew   read: {'busy': 0, 'parry': 171}
+09:29:09 refresh: destroyed at home: {'牛皮盾': 1, '竹剑': 1, '匕首': 2, '酒袋': 2, '包子': 2}
+09:31:56 refresh: 122 requests served
+09:31:56 refresh: the service ends

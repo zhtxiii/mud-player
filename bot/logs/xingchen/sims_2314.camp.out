@@ -1,0 +1,50 @@
+1 fight: 'time'; starts 12; kills ['kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3']; restocks [None]; visits ['军营入口', '小兵营帐2', '小兵营帐2', '小兵营帐2', '小兵营帐2']; exp 23380; kee 137; in 军营入口
+    event: prey 小兵 x3: 12 fights, 1.3 min in the fight of 1.3, out 4 times, kee low 45 %, 0 practices, +380 exp (17580/h in the fight; time)
+    log: prey: kee 71, food 30 - out to recover
+    log: prey: kee 74, food 90 - out to recover
+    log: prey: kee 74, food 90 - out to recover
+    log: prey: a stop next door took 0.0 s of rest (1.0 casts, 0 of 3 ended by the floor) and 0.0 s on the way in; a stay 19.5 s
+OK   three at once, stop, bite outside the room, again
+1b from beside it: 'time'; restocks []; visits ['小兵营帐2']; kills ['kill guard 1', 'kill guard 2', 'kill guard 3']
+OK   no walk to the inn from beyond the chain
+2 one missing: 'time'; kills ['kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3']; on []; log ['prey: guard 3 not in 小兵营帐2 (这里没有这个人。)', 'prey: 2 of 3 小兵 set on us (kee 120)', 'prey: guard 3 not in 小兵营帐2 (这里没有这个人。)', 'prey: 2 of 3 小兵 set on us (kee 120)']
+OK   a body missing: the others
+3 nobody: 'lost'; kills asked 9; in 军营入口; log ['prey: guard 3 not in 小兵营帐2 (这里没有这个人。)', "prey: kill -> '这里没有这个人。'"]
+OK   nobody there
+4 a stranger: 'lost'; in 军营入口; on []; log ['prey: "看起来樵夫" - someone else sets on us: out']
+OK   a stranger
+5 the 老兵 hurt: 'lost'; in 军营入口; on []; log ['prey: 小兵 x3 hurt by a blow of ours - out']
+OK   the prey hurt (老兵)
+6 lesson due: 'gin'; in 军营入口; on []
+OK   lesson due
+6b knocked out: 'lost'; kills 3
+OK   knocked out
+6c fled: 'time'; kills ['kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3']; log ['prey: not in 小兵营帐2 but 隘口中道 (kee 110) - back', 'prey: not in 小兵营帐2 but 隘口中道 (kee 116) - back', 'prey: not in 小兵营帐2 but 隘口中道 (kee 110) - back', 'prey: not in 小兵营帐2 but 隘口中道 (kee 116) - back']
+OK   fled by the body
+6e fled between the kills: 'time'; starts 10; kills ['kill guard 1', 'kill guard 1', 'kill guard 2', 'kill guard 3', 'kill guard 1', 'kill guard 2', 'kill guard 3']; log ['prey: the body left 小兵营帐2 between the kills (1 of 3 小兵 set on us) - back']
+OK   fled between the kills: the rest of the kills is not sent
+6d no pay: 'lost'; in 军营入口; on []; log ['prey: 小兵 x3 pays no more: +0 exp in 0.3 min of the fight (0/h; the model 491/h; experience 23000, dodge power 23000) - out']
+OK   the pay is over: out after the watch
+7 no bun: 'time'; tried in ['军营入口']; log ["prey: eat -> '你身上没有这样的东西。' (in 军营入口)"]
+OK   no bun: tried once
+exp 22000: visitor 4817/h | camp  474/h (kee need 11526, have 7197) | bouts 483/h | chosen 游客
+exp 23000: visitor 5098/h | camp  491/h (kee need 11207, have 7197) | bouts 487/h | chosen 游客
+exp 24000: visitor   15/h | camp  507/h (kee need 10901, have 7197) | bouts 491/h | chosen 瓜农
+exp 30000: visitor   15/h | camp  613/h (kee need 9302, have 7197) | bouts 512/h | chosen None
+exp 40000: visitor   15/h | camp  806/h (kee need 7325, have 7197) | bouts 538/h | chosen 渔夫
+exp 42800: visitor   15/h | camp    0/h (kee need 0, have 0) | bouts 544/h | chosen 渔夫
+exp 44000: visitor   15/h | camp    0/h (kee need 0, have 0) | bouts 544/h | chosen 渔夫
+OK   the numbers
+OK   the dodge power is the experience itself: the camp pays at 42,500 and not at 42,666
+8b prey_only: at 40,000 None (all of PREY: 渔夫), at 44,000 None; the camp raw 1276/h at 30,000
+OK   prey_only: a prey not named there is not chosen (with all of PREY it is)
+OK   prey_calib: a measurement in place of the entry's calib, hot
+OK   prey_k: fewer bodies at once pay less, hot
+OK   rooms without a route are not chosen
+OK   a camp left alone for some hours is not chosen
+OK   ... the melon growers of the village are taken instead
+OK   ... and with every other room left alone too: the calibrated camp does not oust the bouts
+9 refill: [('营火区',), ('南门广场', '傍厅')]; after: ('南门广场', '傍厅')
+OK   water rooms by the side of the chain
+OK   stranger: 小兵 and 老兵 are the prey
+ALL OK

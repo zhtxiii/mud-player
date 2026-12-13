@@ -1,0 +1,177 @@
+=== test_death_sim.py 22:44:04
+OK   A  the usual case: everything out of the corpse, home, armor 46
+     in 淳风武馆大厅; carried ['Armor', 'Bamboo sword', 'Cloth', 'Coin', 'Dagger', 'Dumpling', 'Dumpling', 'Elephant boots', 'Gold', 'Silver', 'Wineskin']; worn ['armor', 'boots', 'cloth']; armor 46; deaths 1; 11 s
+OK      the room read first (城隍庙: nothing sent for a ghost), then hp before the body was read alive (then the look of the walk); `get all from corpse` once; cloth, boots, helmet worn again; the snapshot after the salvage
+     the first move is command 4 of 51; before it ['hp', 'look']; snapshot [(50, 'R-death1')]
+OK      the walk on the real map: 城隍庙 → 水烟阁正厅 (18 steps) → 淳风武馆大厅 (21); logged and in the events
+     moves 39; events [('death', '顾星尘 died in 水烟阁正厅'), ('salvage', '水烟阁正厅: all of it back; armor 46')]; log ['salvage: all of it back in 水烟阁正厅; armor 46']
+OK   A0 still a ghost (the corpse 20 s old), 白无常 there: the 小店 all the same - back in seconds, then the same
+     9 s; commands ['look', 'north', 'look', 'north', 'look', 'west', 'look', 'ask simlab about 回家', 'look']; the corpse 29 s old at the end
+OK   A1 a ghost and 白无常 away: the 小店 - back in seconds, everything out of the corpse, home, armor 46
+     9 s; moves 42 (3 of the dead, 39 of the way home); log ['salvage: all of it back in 水烟阁正厅; armor 46']
+OK   K  the 小店 does not send us back: east, south to 酆都城门, 黑无常 brings us back 25 s on - everything back
+     37 s; commands ['ask simlab about 回家', 'east', 'south', 'south', 'west', 'west']; log ["death: the 小店 did not send us back: '> \\n> ▲ 小店\\n这里是 小店。\\n\\n>'", 'death: back to life by 黑无常']
+OK   L  neither way and nobody to wait for: the old wait (two tries here), salvage cannot reach the room - logged, no exception
+     70 s; in 酆都城门; log ['go_to: no route from 酆都城门 to 水烟阁正厅', 'salvage: cannot reach 水烟阁正厅 (in 酆都城门)', 'go_to: no route from 酆都城门 to 淳风武馆大厅']
+OK   B  a rotten corpse (200 s): what was not worn comes back; the helmet, the boots and the cloth are lost and logged; armor 0; home
+     carried ['Bamboo sword', 'Coin', 'Dagger', 'Dumpling', 'Dumpling', 'Gold', 'Silver', 'Wineskin']; armor 0; log ["salvage: not to be had in 水烟阁正厅: ['布衣', '战靴', '战盔']", "salvage: missing ['布衣', '战靴', '战盔'] in 水烟阁正厅; armor 0"]
+OK   C  no corpse any more: `get all from corpse` and `from skeleton` find nothing, the floor by name - all back
+     by name ['get armor', 'get boots', 'get cloth', 'get coin', 'get dagger', 'get dumpling', 'get gold', 'get silver', 'get sword', 'get wineskin']
+OK   D  DIED_IN None: the room from p.cur (曲桥3), the whole list needed - all back, home
+     moves 63; log ['salvage: all of it back in 曲桥3; armor 46']
+OK   J  a stale DIED_IN (the hall) and a death elsewhere (p.cur): the room of the last walk, the whole list needed
+     log ['salvage: all of it back in 曲桥3; armor 46']
+OK   E  neither DIED_IN nor p.cur: logged, home without a walk
+     log ['salvage: the room of the death is not known - what we carried stays with the corpse']; armor 1; commands 10
+OK   F  no dagger and no coins before the fight: not needed, all back, home
+     log ['salvage: all of it back in 水烟阁正厅; armor 46']
+OK   G  the first `get all from corpse` refused as busy: asked again (a pause in between), all back
+     between the two asks ['i']; 14 s
+OK   H  a room that cannot be reached: logged, home all the same
+     log ['go_to: no route from 城隍庙 to 没有这个房间', 'salvage: cannot reach 没有这个房间 (in 城隍庙)']
+OK   I  salvage() where the corpse lies: no walk, `get all from corpse` right after the look; True
+     sent ['look', 'get all from corpse', 'i', 'wear cloth', 'wear boots', 'wear armor', 'i', 'look']
+ALL OK
+rc=0 22:47:51 0 FAIL so far
+=== test_duel_sim.py 22:47:51
+OK   A  his power-up 0.5 s after the command, glued to the prompt, our three strikes miss: window, surrendered 3.0 .. 3.4 s after his line
+     outcome 'window', the surrender 3.10 s after his line, 3.8 s in all, delivered [(0.5, 'line'), (1.2, 'line'), (2.2, 'line'), (3.2, 'line')]; his line in the record without the prompt: ['於兰天武微一凝神，运起天邪神功，全身骨节发出一阵爆豆般的声响！']
+OK      counts() on the lines of bout A: 3 strikes of ours, all after his power-up; 1 power-up (it was glued)
+     ours 3 (after his power-up 3), his 0, power-ups 1
+OK   G  his power-up in the answer to `fight` (glued to the prompt): window, surrendered 3.0 .. 3.4 s after the command
+     outcome 'window', the surrender 3.01 s after the command was sent
+OK   H  his power-up, our blow lands in the window: win, no surrender
+     outcome 'win', sent ['fight champion']
+OK   B1 our blow lands in the answer to `fight`, the line glued to the prompt: win
+     outcome 'win', first lines ['你对著於兰天武说道：在下顾星尘，领教前辈的高招！', '於兰天武说道：既然壮士赐教，老夫只好奉陪。', '你使一招「空山鸟语」，手中竹剑向於兰天武的右臂刺去！', '只听到「嗤」的一声，竹剑已经在於兰天武的右臂上刺出一个伤口。']
+OK   B2 our blow lands in the first heartbeat the loop reads: win
+     outcome 'win'
+OK   C2 we win, he says the loser's words (这场比试算我输了，佩服，佩服), glued to the prompt: win
+     outcome 'win'
+OK   C  his blow lands, he says 承让: hit
+     outcome 'hit'
+OK   C3 his blow lands, we say the loser's words (你脸色微变…佩服，佩服): hit
+     outcome 'hit'
+OK   C4 his blow knocks us out (眼前一黑): hit
+     outcome 'hit'
+OK   D1 killed in the loop: Dead is raised, the lines kept
+     outcome 'dead'
+OK   D2 killed in the answer to `fight`: Dead is raised
+     outcome 'dead'
+OK   I1 his blow lands, we say 佩服 (the bout is over), 你死了 follows a heartbeat later: Dead is raised, both kept
+     outcome 'dead', 3.3 s
+OK   I2 his blow lands and we live on: hit, answered after the heartbeat in which 你死了 would have come
+     outcome 'hit', 3.3 s
+OK   I3 knocked out by his blow, 你死了 follows: Dead is raised
+     outcome 'dead'
+OK   I4 his blow lands, he says 承让, 你死了 follows: Dead is raised
+     outcome 'dead'
+OK   J1 a bout decided in the answer: the record holds the answer once
+     outcome 'win', the winning line 1 times, the greeting 1 times
+OK   J2 the answer once, then what the loop read (his power-up, our blow)
+     outcome 'win', first line ['你对著於兰天武说道：在下顾星尘，领教前辈的高招！']
+OK   J3 what stood in Events before the fight (the listing of an `i`) is not in the record; the answer once
+     outcome 'win', first lines ['你对著於兰天武说道：在下顾星尘，领教前辈的高招！', '於兰天武说道：既然壮士赐教，老夫只好奉陪。']
+OK   E  he does not take the fight: refused
+     outcome 'refused'
+OK   F  nothing decided: none, surrendered
+     outcome 'none'
+ALL OK
+rc=0 22:48:30 0 FAIL so far
+=== test_prey_sim.py 22:48:30
+1 fight: 'time'; fights 8; rooms ['曲桥5', '曲桥3', '曲桥3']; exp 14004; kee 101; reads 18
+    event: prey 游客 x4: 8 fights, 0.9 min in the fight of 0.9, out 2 times, kee low 45 %, 0 practices, +240 exp (16623/h in the fight; time; unpaid fight 0 min, 17979/h of the fight since the first pay)
+    log: prey: kee 71, food 200 - out to recover
+    log: prey: a stop next door took 0.0 s of rest (3.0 casts, 0 of 1 ended by the floor) and 0.0 s on the way in; a stay 26.0 s
+OK   four at once, recover, four again
+1b stale threats: 'time'; fights 8; rooms ['曲桥5', '曲桥3', '曲桥3']; log ['prey: kee 71, food 200 - out to recover', 'prey: a stop next door took 0.0 s of rest (3.0 casts, 0 of 1 ended by the floor) and 0.0 s on the way in; a stay 20.0 s']
+OK   stale threats dropped
+2 would not pay: 'none'; asked []
+OK   would not pay
+2a unpaid fight: 'time'; starts 12; exp 23900; asked ['look', 'look', 'look', 'look']; unpaid 56 s; log ['prey: a stop next door took 0.0 s of rest (1.5 casts, 0 of 2 ended by the floor) and 0.0 s on the way in; a stay 20.0 s']
+OK   unpaid by design: the watch for the end of a pay keeps still
+2b cloth only: 'none'; asked []; chosen None; log ['prey: armor 1 - a blow of his that lands would wound']
+OK   cloth only
+3 no prey: 'lost'; kills asked 12; bad_rooms []
+OK   no prey
+4 fled: 'time'; fights 16; back in 曲桥5; log ['prey: not in 曲桥3 but 乔阴县福林大街4 (kee 110) - back', 'prey: rested next door before going in (kee 120)', 'prey: not in 曲桥3 but 乔阴县福林大街4 (kee 116) - back', 'prey: rested next door before going in (kee 120)']
+OK   fled by the body
+4b a stranger: 'lost'; in 曲桥5; fighting False; bad_rooms []; log ['prey: "看起来樵夫" - someone else sets on us: out']
+OK   a stranger
+4c the prey hurt: 'lost'; in 曲桥5; fighting False; bad_rooms []; log ['prey: 游客 x4 hurt by a blow of ours - out']
+OK   the prey hurt
+5 knocked out: 'lost'; kills asked 4
+OK   knocked out
+5b unrested at the door: 'time'; starts 8; kills at [(155, 80), (155, 80), (155, 80)]; visits ['曲桥5', '曲桥3', '曲桥3']; log ['prey: rested next door before going in (kee 120)']
+OK   the room of prey is entered rested: the kee at prey_back and the gin at PREY_GIN
+6 lesson due: 'gin'; in 曲桥5; fighting False
+OK   lesson due
+6b practice: 'time'; turns 7, the dagger after each 7; fights 32; log ['prey: 1 turns of practice next door (kee 120)', 'prey: 2 turns of practice next door (kee 120)', 'prey: 3 turns of practice next door (kee 120)', 'prey: 4 turns of practice next door (kee 120)', 'prey: 5 turns of practice next door (kee 120)', 'prey: 6 turns of practice next door (kee 120)', 'prey: 7 turns of practice next door (kee 120)']
+OK   practice break
+6c hungry: 'time'; upkeep calls ['曲桥3']; fights 16; left 4; log ['prey: out - water 200, food 0']
+OK   no bun to be had: one way out only, one bite tried
+exp 13764: prey 2863/h (kee need 14204, have 7197) | bouts 567/h | chosen 游客
+exp 18000: prey 3803/h (kee need 10934, have 7197) | bouts 465/h | chosen 游客
+exp 22000: prey 4817/h (kee need 8773, have 7197) | bouts 483/h | chosen 游客
+exp 22500: prey 4956/h (kee need 8541, have 7197) | bouts 485/h | chosen 游客
+exp 23900: prey 15/h (kee need 8216, have 7197) | bouts 491/h | chosen 瓜农
+exp 60000: prey 15/h (kee need 8094, have 7197) | bouts 512/h | chosen 渔夫
+OK   the numbers
+OK   ... and not until prey_only names it: with the three measured prey alone it is the bouts at 60,000
+8 grow watch: 'time' then 'lost'; in 曲桥5; unpaid counted 0 s; log ['prey: 游客 x4 unpaid (+0 experience in 1 min of the fight; experience 23900, dodge power 23900, his at first 23290) - out']
+OK   unpaid for good: out after the watch, over the blocks
+rc=124 22:55:30 0 FAIL so far
+=== test_armor_sim.py 22:55:30
+1 whole trip: 'done'; worn ['wear boots', 'wear armor']; money {'gold': 1, 'silver': 85, 'coin': 109}
+   visits ['卧龙岗', '安记钱庄', '李记鞋店', '京师武器店', '淳风武馆大厅']; kills 3; corpse-gets ['get gold from corpse 1', 'get gold from corpse 2', 'get gold from corpse 3', 'get gold from corpse 4', 'get gold', 'get gold from corpse 1', 'get gold from corpse 2', 'get gold from corpse 3', 'get gold from corpse 4', 'get gold from corpse 5', 'get gold from corpse 6', 'get gold']
+    event: gear armor trip: bought 战靴 and 战盔; money left {'gold': 1, 'silver': 85, 'coin': 109}; in 淳风武馆大厅; 0.2 min
+    log: armor trip: money {'gold': 0, 'silver': 5, 'coin': 109}
+    log: armor: 2 卧龙岗强盗 in 卧龙岗
+    log: armor: 2 gold out of 4 corpses
+    log: armor: 2 卧龙岗强盗 in 卧龙岗
+    log: armor: 2 gold out of 6 corpses
+    log: armor trip: 4 gold taken, now {'gold': 4, 'silver': 5, 'coin': 109}
+    log: armor trip: convert -> '你从身上取出一两黄金，换成一百两银子。'; {'gold': 3, 'silver': 105, 'coin': 109}
+    log: armor trip: bought and put on 战靴 (Ok.)
+    log: armor trip: bought and put on 战盔 (Ok.)
+OK   whole trip
+1b two coins only: 'poor'; money {'gold': 2, 'silver': 5, 'coin': 109}; visits ['卧龙岗', '淳风武馆大厅']
+    event: gear armor trip: not enough money ({'gold': 2, 'silver': 5, 'coin': 109})
+    log: armor trip: money {'gold': 0, 'silver': 5, 'coin': 109}
+    log: armor: 2 卧龙岗强盗 in 卧龙岗
+    log: armor: 2 gold out of 2 corpses
+    log: armor trip: 2 gold taken, now {'gold': 2, 'silver': 5, 'coin': 109}
+OK   two coins only
+2 rich already: 'done'; visits ['李记鞋店', '京师武器店', '淳风武馆大厅']; money {'gold': 0, 'silver': 80, 'coin': 109}
+OK   rich already
+3 no bandits: 'poor'; visits ['卧龙岗', '淳风武馆大厅']
+OK   no bandits
+4 shops fail: 'lost'; worn []; visits ['李记鞋店', '京师武器店', '淳风武馆大厅']
+OK   shops fail
+5 kill_bandits: 4 gold; kills asked 3
+OK   kill_bandits with a reset
+5b kill_bandits without a reset: 2 gold; looks 20
+OK   kill_bandits without a reset
+6 coin on the ground: 'done'; money {'gold': 0, 'silver': 85, 'coin': 109}
+OK   coin on the ground
+8 one gold in hand: 'done'; worn ['wear boots', 'wear armor']; money {'gold': 1, 'silver': 65, 'coin': 109}; kills asked 1; looks 3
+OK   one gold in hand
+9 boots worn already: 'done'; worn ['wear armor']; money {'gold': 1, 'silver': 100, 'coin': 109}
+OK   boots worn already
+7 route: 33 steps; chain True; hazards on it ['京师北门']; back 26 steps; chain back True
+OK   route
+ALL OK
+rc=0 22:56:18 0 FAIL so far
+=== test_upkeep_sim.py 22:56:18
+1 restock: True; coins 12, buns 4, floor 0; get all x3, buys 4; visits ['饮风客栈', '曲桥5']
+OK   restock picks the floor up first
+2 nothing to be had: buns 0; visits ['饮风客栈', '曲桥5'] then ['饮风客栈', '曲桥5']; log ['upkeep: no buns to be had (in 曲桥5, 12 coins) - not again for ten minutes']; next in 600 s
+OK   no bun: once, then ten minutes of peace
+OK   ... and tried again once the ten minutes are over
+3 buns carried: visits []; eaten [1]
+OK   buns carried: eaten, no walk
+4 water low: T.water ['曲桥5']; visits []
+OK   water low: fetched
+ALL OK
+rc=0 22:56:18 0 FAIL so far
+DONE

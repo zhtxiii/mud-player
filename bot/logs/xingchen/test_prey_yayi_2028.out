@@ -1,0 +1,24 @@
+20:28:54 --- session start (test prey, 8 min): exp by save 43328
+20:29:03 gear: ['你身上带著下列这些东西(负重 42%)：', '□紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  一两黄金(Gold)', '  六十五两银子(Silver)', '  四十二文钱(Coin)']
+20:29:03 gear: armor 46
+20:29:04 start: exp 43328 pot 82 kee 144/195 gin 160/180 sword 48 F 41 parry 39 | powers (134828, 43528, 115328) | 十八岁, bellicosity 749, 751 kills
+20:29:04 model (tx_duel.py, his inner strength 3000): exp 43328, 剑法 48, 封山剑法 41, 招架 39, 有效气上限 195, 内力上限 61 -> 胜 0.033 一场, 死 0.497 一场, 分出胜负的场次中我方 0.062
+20:29:23 prey: rested next door before going in (kee 174)
+20:29:28 prey: out - water 69, food 44
+20:30:05 prey: kee 94, food 40 - out to recover
+20:30:42 prey: kee 109, food 96 - out to recover
+20:31:16 prey: kee 116, food 92 - out to recover
+20:31:50 prey: kee 106, food 89 - out to recover
+20:32:47 prey: kee 106, food 84 - out to recover
+20:33:46 prey: kee 111, food 77 - out to recover
+20:34:06 prey: out - water 69, food 74
+20:34:20 prey: 衙役 x4 fled
+20:34:21 prey: not in 县府衙门 but 十字路口3 (kee 95) - back
+20:34:40 prey: rested next door before going in (kee 166)
+20:34:51 prey: kee 116, food 70 - out to recover
+20:35:33 prey: kee 100, food 66 - out to recover
+20:36:32 prey: kee 113, food 60 - out to recover
+20:37:08 prey: 衙役 x4: 52 fights, 3.1 min in the fight of 8.1, out 12 times, kee low 48 %, 0 practices, +75 exp (1467/h in the fight; time)
+20:37:09 prey test: 'time' (in 十字路口3)
+20:37:30 snapshot R43403 训练暂停（在淳风武馆大厅）：经验 43403 exp=43403
+20:37:32 saved and quit (淳风武馆大厅)

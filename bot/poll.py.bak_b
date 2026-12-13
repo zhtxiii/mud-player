@@ -1,0 +1,72 @@
+"""poll.py - periodic check of the unattended run; exits early when something is wrong.
+
+Usage: python -I poll.py <minutes>   (run in the background: its exit re-invokes the agent)
+Exit code 1 = needs attention (reason printed), 0 = all fine, time is up.
+"""
+import datetime
+import os
+import subprocess
+import sys
+import time
+
+sys.stdout.reconfigure(encoding='utf-8', errors='replace')
+LOG = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'logs')
+mins = float(sys.argv[1]) if len(sys.argv) > 1 else 15
+
+
+def ts(s):
+    h, m, sec = map(int, s.split(':'))
+    return h * 3600 + m * 60 + sec
+
+
+def now():
+    return ts(time.strftime('%H:%M:%S'))
+
+
+def check(t0):
+    probs = []
+    try:
+        rows = [r for r in (l.strip().split(',') for l in open(os.path.join(LOG, 'stats.csv'), encoding='utf-8'))
+                if len(r) == 7 and r[1].isdigit()]
+    except OSError:
+        return ['stats.csv unreadable']
+    if not rows:
+        return ['no stats']
+    last = rows[-1]
+    age = (now() - ts(last[0])) % 86400
+    if age > 180:
+        probs.append('no new samples for %ds' % age)
+    for span, floor in ((10, 0.015), (30, 0.035)):
+        pts = [(ts(r[0]), int(r[1])) for r in rows if 0 <= (now() - ts(r[0])) % 86400 <= span * 60]
+        if len(pts) > 3 and (time.time() - t0) > span * 60:
+            v0 = min(pts)[1]
+            rate = (int(last[1]) - v0) / float(span * 60)
+            if rate < floor:
+                probs.append('slow: +%d exp in %d min (%.3f/hb)' % (int(last[1]) - v0, span, rate))
+    try:
+        lines = open(os.path.join(LOG, 'bot.log'), encoding='utf-8', errors='replace').read().rstrip('\n').split('\n')
+    except OSError:
+        lines = []
+    cut = time.strftime('%H:%M:%S', time.localtime(t0))
+    bad = [l for l in lines if l[:8] >= cut and any(w in l for w in (
+        'CRASH', 'DANGER', 'ALERT', 'ROBOT-CHECK', 'refused', 'no route', 'cannot reach', 'stuck', 'failed', 'missing', 'DIED'))]
+    for l in bad[-4:]:
+        probs.append(l[:150])
+    if int(last[6]) < 12 and 'water' not in ' '.join(probs):
+        probs.append('water low: %s' % last[6])
+    r = subprocess.run(['tasklist', '/FI', 'IMAGENAME eq python.exe', '/FO', 'CSV', '/NH'], capture_output=True, text=True, errors='replace')
+    if r.stdout.count('python.exe') < 2:
+        probs.append('watchdog/bot process missing')
+    return probs
+
+
+t0 = time.time()
+while True:
+    probs = check(t0)
+    el = time.time() - t0
+    if probs or el >= mins * 60:
+        rows = [l.strip().split(',') for l in open(os.path.join(LOG, 'stats.csv'), encoding='utf-8') if len(l.strip().split(',')) == 7]
+        print('%s after %.0f min: %s' % (time.strftime('%H:%M:%S'), el / 60, rows[-1] if rows else '?'))
+        print('PROBLEMS: ' + ('; '.join(probs) if probs else 'none'))
+        sys.exit(1 if probs else 0)
+    time.sleep(30)

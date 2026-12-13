@@ -1,0 +1,2 @@
+camp: rc=1 13 OK, 2 bad, 271 s; last: TypeError: not enough arguments for format string
+prey: rc=0 23 OK, 0 bad, 538 s; last: ALL OK

@@ -1,0 +1,7 @@
+12:22:30 phase 1 start: {'gin': 100, 'kee': 7, 'eff_kee': 100, 'sen': 100, 'water': 0, 'pot': 14, 'exp': 763}
+12:23:00 buy wineskin from waiter -> 你的钱不够。 >
+12:23:00 inventory after shopping: ['你身上带著下列这些东西(负重 3%)：', '匕首(Dagger)', '匕首(Dagger)', '□布衣(Cloth)', '四文钱(Coin)']
+12:23:01 no water bag carried after recovery
+12:23:01 could not get ready
+12:23:14 snapshot S763 第一阶段暂停：经验 763 exp=763
+exit=1

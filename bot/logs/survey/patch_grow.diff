@@ -1,0 +1,116 @@
+--- tx_run.py
++++ tx_run.py (patched)
+@@ -300,2 +300,11 @@
+ 
++def dodge_apply():
++    """apply/dodge of the armor worn (found 2026-12-06 22:30).  The helmet of 紫铜战盔 carries armor_prop/dodge
++    -8 and the boots of 象皮战靴 +5 (d/city/npc/obj/armor1.c, xiang_boot.c); wear() adds every armor_prop
++    into apply (feature/equip.c) and query_skill counts apply/dodge (feature/skill.c).  With both on the
++    dodge level of the fight is dodge/2 - 3: 11, not 14, at dodge 29 - the power 400, not 900.  That was
++    the visitor paying up to 22,890 where the model, counting 900, put the end at 22,300."""
++    return -3 if R.get('armor', 1) >= 46 else 0
++
++
+ def powers(sk, E):
+@@ -303,3 +312,3 @@
+     ap = E + cube(lv(sk, 'sword') // 2 + lv(sk, 'fonxansword')) if T.sword_mode(sk) else E // 2
+-    md = E + cube(lv(sk, 'dodge') // 2)
++    md = E + cube(max(0, lv(sk, 'dodge') // 2 + dodge_apply()))
+     pp = E + cube(lv(sk, 'parry') // 2 + max(lv(sk, 'fonxansword'), lv(sk, 'spring-blade')))
+@@ -1916,10 +1925,21 @@
+ 
+-# A of the visitor: the first reading of the file (exp 5,000 + 38^3/3 = 23,290) put the end of its pay at
+-# experience 22,390 (our dodge power = exp + (dodge / 2)^3 / 3, 900 at dodge 28) - and on 2026-12-06 at 21:50 the
+-# unit went back to the bouts although the fight had just paid 1,510 an hour up to 22,800.  What the blows say:
+-# the share of his blows we dodge was 49.6 +- 1 % over 2,432 blows at a dodge power of 22,200 .. 23,400, which
+-# puts his attack power at 23,300 +- 500 - and it paid at 22,800 (dodge power 23,700), so it is above that:
+-# 23,800 here.  The model does not know the line exactly: _prey_fight watches what the fight really pays.
+-PREY = [dict(room='曲桥3', id='visitor', name='游客', copies=4, A=23800, exp=5000, cor=50, hit=19,
+-             out='east', back='west'),       # the room to recover in (曲桥5: two 书生, peaceful) and the way back
++# The visitor (E record 十五 and 十八).  His attack power is what the file says: exp 5,000 + 38^3/3 = 23,290
++# (unarmed 76 without an art, so the level is 38).  The first model put the end of his pay at 22,390
++# because it gave our dodge power the level dodge/2 = 14; the armor takes 3 off that (dodge_apply), so it
++# is experience + 400 and the end was 22,890 - the fight paid 1,510 an hour up to 22,761 on 2026-12-06
++# 21:33-21:50, as it should.
++# Past that line combatd.c do_attack turns the fight around: an NPC that fails to hit while HIS attack
++# power is below our dodge power gains experience, and his attack skill grows with every blow of his we
++# turn aside (improve_skill(unarmed, random(int)); a level of the base skill every 77^2 = 5,900 points,
++# two of them are +1 of the level in his attack power = about +1,500: half an hour at int 20, an hour at
++# int 10 - int is drawn 10..30 when the body is made).  While he is below our line nothing is paid; once
++# he is above it again, every blow turned aside is paid until our experience has climbed his gain, and
++# then he grows again.  So all four of 曲桥3 are set on at once (k): they grow side by side in the unpaid
++# time, and the paid time pays four fights.  `grow` is what his attack power gains an hour of fight, in
++# experience of ours; prey_plan makes the steady state of the two.  The game's own rule for NPCs at
++# work: nothing in the mudlib is changed, the client only sends `kill visitor N`.
++# He is the lightest prey there is (str 20: 10 .. 19 a blow), so the kee lasts longest here; with four
++# it still runs out, hence the stops next door with a bite (eat), as with the camp.
++PREY = [dict(room='曲桥3', id='visitor', name='游客', copies=4, k=4, A=23290, exp=5000, cor=50, hit=19,
++             out='east', back='west', eat=True, minutes=30, grow=3500),   # the room to recover in (曲桥5: two 书生, peaceful) and the way back
+         # 2026-12-06 evening (E record 十八): the three bare-handed soldiers of the canyon camp.  小兵营帐2 holds
+@@ -1942,3 +1962,6 @@
+                              # what prey_plan promised means the pay is over (where the line of combatd.c really lies
+-                             # the model has been wrong once, see A of the visitor); the sim shortens the seconds
++                             # the model has been wrong once, see A of the visitor); the sim shortens the seconds.
++                             # Not for prey that grows: its fight is unpaid by design for a time.
++GROW_WATCH = 100 * 60        # prey that grows: this many seconds of fight without one point of experience mean
++                             # the growth does not work as read - out, and the room is left alone for six hours
+ PREY_ARMOR = 46              # the boots and the helmet (R['armor']): a kill fight wounds with every blow that
+@@ -1974,6 +1997,9 @@
+     ap, md, pp = powers(sk, E)
+-    if md >= pt['A']:
++    grow = pt.get('grow')
++    if md >= pt['A'] and not grow:
+         return 0.0, 0.0, 0.0
+-    D = defence(pt['A'], md, pp, bare=True)
+-    r = min(1.0, pt.get('k', 1) * pt['cor'] / 66.0)   # his blows a second: k bodies at once (cor over 3 x our cps)
++    # a prey that grows is paid again from a little above our dodge power: that is his power there
++    D = defence(md if md >= pt['A'] else pt['A'], md, pp, bare=True)
++    k = pt.get('k', 1)
++    r = min(float(k), k * pt['cor'] / 66.0)           # his blows a second: k bodies at once (cor over 3 x our cps)
+     dmg = max(1.0, 0.75 * pt['hit'] * dmg_mult(E, pt['exp']))
+@@ -1987,3 +2013,8 @@
+         duty = 1.0 - pt['stop']                   # enough over the hour: what the stops cost is `stop`
+-    return 3600.0 * r * D * 0.59 * duty, need, have
++    rate = 3600.0 * r * D * 0.59 * duty
++    if md >= pt['A']:
++        # the steady state of a prey that grows: the paid time climbs his gain at `rate` an hour of fight,
++        # the unpaid time makes it at `grow` - f x rate = (1 - f) x grow
++        rate = rate * grow / (rate + grow)
++    return rate, need, have
+ 
+@@ -2053,2 +2084,3 @@
+     nofood = False                                 # a bite was not to be had (no bun carried): not tried again
++    grow = pt.get('grow')                          # a prey that grows is unpaid by design: watched by GROW_WATCH
+     if pt.get('chain'):
+@@ -2164,3 +2196,18 @@
+             run = fought + ((t - t_act) if active and t_act is not None else 0.0)
+-            if model > 0 and run >= PAY_WATCH[0] and (st['exp'][0] - exp0) * 3600.0 / run < PAY_WATCH[1] * model:
++            if grow:
++                # not unpaid for good: the seconds of fight since the last point of experience, counted over
++                # the blocks (R['grow']); every point of experience begins the count again
++                gw = R.setdefault('grow', {})
++                if gw.get('exp') != st['exp'][0]:
++                    gw['exp'] = st['exp'][0]
++                    gw['base'] = 0.0
++                gw['fought'] = gw.get('base', 0.0) + run
++                if gw['fought'] >= GROW_WATCH:
++                    log('prey: %s unpaid for %.0f min of the fight (experience %d, dodge power %d, his at first %d) - out' % (
++                        label, gw['fought'] / 60.0, st['exp'][0], powers(sk, st['exp'][0])[1], pt['A']))
++                    prey_lost(pt['room'], 6.0)
++                    result = 'lost'
++                    break
++            if model > 0 and not grow and run >= PAY_WATCH[0] \
++                    and (st['exp'][0] - exp0) * 3600.0 / run < PAY_WATCH[1] * model:
+                 # combatd.c: a blow of his that we turn aside is paid only while our dodge power is below his
+@@ -2260,5 +2307,9 @@
+     mins = (time.time() - t_block) / 60.0
+-    event('prey', '%s: %d fights, %.1f min in the fight of %.1f, out %d times, kee low %d %%, %d practices, %+d exp (%.0f/h in the fight; %s)' % (
++    unpaid = ''
++    if grow:                                      # the count of the unpaid fight goes on in the next block
++        R['grow']['base'] = R['grow'].get('fought', 0.0)
++        unpaid = '; unpaid fight %.0f min' % (R['grow']['base'] / 60.0)
++    event('prey', '%s: %d fights, %.1f min in the fight of %.1f, out %d times, kee low %d %%, %d practices, %+d exp (%.0f/h in the fight; %s%s)' % (
+         label, fights, fought / 60.0, mins, lefts, low, practised, max(0, st['exp'][0] - exp0),
+-        (st['exp'][0] - exp0) * 3600.0 / max(fought, 1.0), result))
++        (st['exp'][0] - exp0) * 3600.0 / max(fought, 1.0), result, unpaid))
+     save_state()

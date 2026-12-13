@@ -1,0 +1,34 @@
+--- /home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py
++++ /home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py (patched)
+@@ -156,2 +156,5 @@
+     bag_minutes=15,          # how long one block with a bag may last (11 .. 34 rooms from the partners)
++    bag_share=0.5,           # the share of the clock a paying bag gets (until 2026-12-07 it was the bouts' share, mix[0]).
++                             # Hot: with the prey ladder on, a bag is for the end - a lesson is worth three times the
++                             # points at 230k experience that it is at 29k (learn.c), and potential cannot be kept
+     bag_lost_min=20,         # a bag that was not in its room: this many minutes without it
+@@ -1840,3 +1843,3 @@
+     if bag is not None:
+-        share['bag'] = c['mix'][0]
++        share['bag'] = c.get('bag_share', c['mix'][0])
+     prey = best_prey(sk, st, c)            # prey to `kill` while its fight pays more than the bouts: their share
+@@ -2088,4 +2091,19 @@
+         # in the same second now and then.
++        # Measured 2026-12-07 08:05-08:13 at 29.7k with one of them (`--test prey 8 衙役`, prey_k 1): the kill is
++        # understood, the 侍卫 do not stir, the kee holds - too few of his blows to be worth anything there.
+         dict(room='县府衙门', id='judge guard', name='衙役', k=4, copies=4, A=341333, exp=8000, cor=18, hit=18,
+-             out='south', back='north', recover='十字路口3', eat=True, minutes=30, keep=60)]
++             out='south', back='north', recover='十字路口3', eat=True, minutes=30, keep=60),
++        # 2026-12-07 (E record 十八.r): the rung after the 衙役.  张百万家2 (u/cloud/rich; 21 rooms from the hall over
++        # 卧龙岗, whose two robbers hold blades no art of theirs is on) holds five 保镖 (u/cloud/npc/room_gua.c): str 29,
++        # int 14, cor 56 - the file sets them -, unarmed 200 without an art (the level is 100), parry 140, dodge 220,
++        # exp 10,000: attack power 343,300, so it pays to where our dodge power passes it (well past the duel's gate).
++        # Attitude heroism, no chat.  A blow is str alone, 14 .. 29, cut by thirds while our experience is above
++        # 10,000 (do_attack): x 0.56 at 50k, 0.43 at 100k, 0.31 at 200k.  cor 56 is what they have over the 衙役 -
++        # 0.85 blows a second a body against 0.27 - and what makes them dangerous low down: in the model 44 % of their
++        # blows got through at 50k and one body lands 4 kee a second, so not before 100k, measured first (prey_k 1).
++        # keep 65: five bodies strike in the same second now and then.  The north exit leads to 张百万家 (家丁 with
++        # blades that have an art, 张百万): the recovery room is the street south, 绮云镇街道2; water 19 rooms off at
++        # 南门广场 (绮云镇 has no well); the inn is at home.
++        dict(room='张百万家2', id='guard', name='保镖', k=4, copies=5, A=343333, exp=10000, cor=56, hit=29,
++             out='south', back='north', recover='绮云镇街道2', eat=True, minutes=30, keep=65)]
+ PAY_WATCH = (240, 0.35)      # the fight itself is watched: after this many seconds in it, less than this share of

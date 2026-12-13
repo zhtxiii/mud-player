@@ -1,0 +1,7 @@
+16:32:01 --- session start (test spar, 12 min): exp by save 3397
+16:32:07 gear: ['你身上带著下列这些东西(负重 4%)：', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  二十七文钱(Coin)']
+16:32:22 start: exp 3397 pot 2 kee 154/155 gin 140/140 sword 30 F 23 parry 16 | powers (21597, 3397, 13297)
+16:44:22 spar: 伙计: 65 bouts, 55 lost, 0 refused, +128 exp in 12 min (650/h, 10.9 s a bout)
+16:44:35 snapshot R3525 训练暂停（在淳风武馆大厅）：经验 3525 exp=3525
+16:44:36 saved and quit (淳风武馆大厅)
+exit=0

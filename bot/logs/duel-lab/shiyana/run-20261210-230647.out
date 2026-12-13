@@ -1,0 +1,17 @@
+2026-12-10 23:06:47 lab: the save of make put back before the login
+23:06:57 gear: ['你身上带著下列这些东西(负重 44%)：', '□紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  五百文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+23:06:57 gear: armor 46
+23:07:00 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.641 一场, 死 0.059 一场, 分出胜负的场次中我方 0.915
+23:10:05 lab: the hall was made anew (184.5 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+23:10:21 lab: read of me before the bout: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#23565 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100, 'armor': 46}
+23:10:26 lab: read of us while the bout was on: [(1.5, {'busy': 0, 'parry': 171}), (2.8, {'busy': 0, 'parry': '找不到指定的物件。 > > 找不到指定的物件。'}), (4.1, {'busy': '找不到指定的物件。 > > 找不到指定的物件。', 'parry': '找不到指定的物件。 > > 找不到指定的物件。'})]
+23:10:26 duel: bout 1: hit (my strikes 1, after his power-up 0; his 2; power-ups 0; exp 215000 before)
+23:10:36 lab: hp after the bout unreadable (KeyError('kee'))
+23:10:36 lab: bout 1 hit (the hall made anew, his inner strength 4000): 4.1 s in the bout, 201.5 s waiting for it; effective kee 307 -> None - {'hit': 1}
+23:10:36 lab: the body is down - waiting for it to come round (30 - 112 s, feature/damage.c)
+23:12:24 lab: wounded - the session ends here (the next one begins whole, from the save of make)
+23:12:25 lab: 1 bouts, {'hit': 1}
+23:12:25 lab: 1 bouts: {'hit': 1}
+23:12:25 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215002, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 43, 内力上限 350 -> 胜 0.641 一场, 死 0.258 一场, 分出胜负的场次中我方 0.713
+23:12:32 snapshot R215002 训练暂停（在城隍庙）：经验 215002 exp=215002
+23:12:33 saved and quit (城隍庙)

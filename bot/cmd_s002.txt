@@ -1,0 +1,142 @@
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+hp
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+hp
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+hp
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+hp
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+get coin
+buy wineskin from waiter
+buy wineskin from waiter
+buy dumpling from waiter
+buy dumpling from waiter
+buy dagger from waiter
+wield dagger
+drink wineskin
+drink wineskin
+drink wineskin
+i
+hp
+east
+north
+east
+open door
+east
+look
+east
+look
+apprentice master
+skills
+learn parry from master
+learn parry from master
+learn parry from master
+learn parry from master
+skills
+hp
+set wimpy 50

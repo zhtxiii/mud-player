@@ -1,0 +1,37 @@
+check-in after 55 minutes
+progress: (('F', '7'), ('base_force', '13'), ('exp', '1321'), ('farm', '204/216'), ('force', '54/54'), ('pot', '100'))
+-> '你必须先找一把剑才能练剑法。\n>'
+16:06:13 base block in 淳风武馆大厅: 0 kee turns (exercise/practice), 0 lessons; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (54, 54, 0), 'water': (62, 400), 'food': (23, 400), 'pot': (100,), 'exp': (1321,)}
+16:06:16 >> base  (exp 1321 pot 100 kee 113 force 54/54 sword 2 F 7 parry 14 base_force 13 cel 0 attack 1421 punch 1321 | lesson ('fonxansword', 23) | fist 玄真 0.13 | brawl 伙计 x8 D 0.50 k 1 149/h sword)
+16:06:19 practice -> '你必须先找一把剑才能练剑法。\n>'
+16:06:30 practice -> '你必须先找一把剑才能练剑法。\n>'
+16:06:43 practice -> '你必须先找一把剑才能练剑法。\n>'
+16:06:54 practice -> '你必须先找一把剑才能练剑法。\n>'
+16:07:06 practice -> '你必须先找一把剑才能练剑法。\n>'
+16:07:17 practice -> '你必须先找一把剑才能练剑法。\n>'
+16:07:28 practice -> '你必须先找一把剑才能练剑法。\n>'
+16:07:40 practice -> '你必须先找一把剑才能练剑法。\n>'
+16:07:51 practice -> '你必须先找一把剑才能练剑法。\n>'
+16:07:57 base block in 淳风武馆大厅: 0 kee turns (exercise/practice), 0 lessons; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (54, 54, 0), 'water': (83, 400), 'food': (14, 400), 'pot': (100,), 'exp': (1321,)}
+16:07:59 >> base  (exp 1321 pot 100 kee 113 force 54/54 sword 2 F 7 parry 14 base_force 13 cel 0 attack 1421 punch 1321 | lesson ('fonxansword', 23) | fist 玄真 0.13 | brawl 伙计 x8 D 0.50 k 1 149/h sword)
+16:08:03 practice -> '你必须先找一把剑才能练剑法。\n>'
+16:08:14 practice -> '你必须先找一把剑才能练剑法。\n>'
+16:08:25 practice -> '你必须先找一把剑才能练剑法。\n>'
+16:08:37 practice -> '你必须先找一把剑才能练剑法。\n>'
+16:08:48 practice -> '你必须先找一把剑才能练剑法。\n>'
+16:09:00 practice -> '你必须先找一把剑才能练剑法。\n>'
+16:09:11 practice -> '你必须先找一把剑才能练剑法。\n>'
+16:09:22 practice -> '你必须先找一把剑才能练剑法。\n>'
+16:09:34 practice -> '你必须先找一把剑才能练剑法。\n>'
+16:09:39 base block in 淳风武馆大厅: 0 kee turns (exercise/practice), 0 lessons; {'gin': (100, 100, 100, 100), 'kee': (113, 113, 100, 100), 'sen': (100, 100, 100, 100), 'force': (54, 54, 0), 'water': (73, 400), 'food': (4, 400), 'pot': (100,), 'exp': (1321,)}
+16:09:42 >> base  (exp 1321 pot 100 kee 113 force 54/54 sword 2 F 7 parry 14 base_force 13 cel 0 attack 1421 punch 1321 | lesson ('fonxansword', 23) | fist 玄真 0.13 | brawl 伙计 x8 D 0.50 k 1 149/h sword)
+16:09:45 practice -> '你必须先找一把剑才能练剑法。\n>'
+16:09:56 practice -> '你必须先找一把剑才能练剑法。\n>'
+16:10:08 practice -> '你必须先找一把剑才能练剑法。\n>'
+16:10:19 practice -> '你必须先找一把剑才能练剑法。\n>'
+16:10:31 practice -> '你必须先找一把剑才能练剑法。\n>'
+16:10:42 practice -> '你必须先找一把剑才能练剑法。\n>'
+16:10:53 practice -> '你必须先找一把剑才能练剑法。\n>'
+16:11:05 practice -> '你必须先找一把剑才能练剑法。\n>'
+16:11:16 practice -> '你必须先找一把剑才能练剑法。\n>'
+

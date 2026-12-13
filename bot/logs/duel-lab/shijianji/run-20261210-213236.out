@@ -1,0 +1,12 @@
+2026-12-10 21:32:36 lab: the save of make put back before the login
+21:34:07 gear: ['你身上带著下列这些东西(负重 43%)：', '□紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '□竹剑(Bamboo sword)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '□布衣(Cloth)', '  三百八十五文钱(Coin)', '  八十两银子(Silver)']
+21:34:07 gear: armor 46
+21:34:10 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215004, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 24, 内力上限 350 -> 胜 0.635 一场, 死 0.255 一场, 分出胜负的场次中我方 0.714
+21:34:11 go_to: no route from 最後乐园 to 城隍庙
+21:34:11 LAB CRASH: Traceback (most recent call last): |   File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/duel_lab.py", line 889, in cmd_run |     st = wait_whole_home(X, p, t_end, c)     # whole; the bouts follow as fast as the hall is free |   File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/duel_lab.py", line 677, in wait_whole_home |     st = X.upkeep(p, st, c, X.HALL) |   File "/home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py", line 661, in upkeep |     raise RuntimeError('no water (in %s)' % p.room()) | RuntimeError: no water (in 最後乐园) | 
+21:34:11 lab: 0 bouts, {}
+21:34:11 lab: 0 bouts: {}
+21:34:12 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215004, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 24, 内力上限 350 -> 胜 0.635 一场, 死 0.255 一场, 分出胜负的场次中我方 0.714
+21:34:12 go_to: no route from 最後乐园 to 城隍庙
+21:34:18 snapshot R215004 训练暂停（在最後乐园）：经验 215004 exp=215004
+21:34:20 saved and quit (最後乐园)

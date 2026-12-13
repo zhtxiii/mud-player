@@ -1,0 +1,65 @@
+里程碑 F946：封山剑派阶段暂停：经验 946
+记录时间（本机时钟）：2026-11-27 12:47:25
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：顾星尘（id: xingchen）
+
+> uptime
+东方故事Ⅱ已经执行了三十八分二十七秒
+
+> 
+> hp
+▼ 【 剑  士 】封山剑派第十四代弟子 顾星尘(Xingchen)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  92/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 7
+ 饮水：  81/  400      经验： 947
+> 你缓缓地移动脚步，想要找出家丁的破绽。
+> skills
+你目前所学过的技能：
+
+  parry (parry)                - 粗通皮毛 14/89
+□spring-blade (spring-blade)  - 粗通皮毛 13/106
+
+> 
+> i
+你身上带著下列这些东西(负重 3%)：
+□匕首(Dagger)
+  匕首(Dagger)
+  包子(Dumpling)
+  包子(Dumpling)
+  牛皮酒袋(Wineskin)
+□布衣(Cloth)
+  四文钱(Coin)
+> 你正盯著家丁的一举一动，随时准备发动攻势。
+
+家丁对准你的头部用力挥出一拳！
+结果被你挡开了。
+你见家丁攻击失误，趁机发动攻击！
+> enable
+以下是你目前使用中的特殊技能。
+  招架 (parry)        ： spring-blade          有效等级： 20
+> 你目不转睛地盯著家丁的动作，寻找进攻的最佳时机。
+
+家丁往你的右手狠狠地踢了一脚！
+但是被你格开了。
+你见家丁攻击失误，趁机发动攻击！
+家丁慢慢地移动著脚步，伺机出手。
+> skills
+你目前所学过的技能：
+
+  parry (parry)                - 粗通皮毛 14/89
+□spring-blade (spring-blade)  - 粗通皮毛 13/106
+
+> 家丁慢慢地移动著脚步，伺机出手。
+> save
+档案储存完毕。
+> 
+家丁往你的左肩狠狠地踢了一脚！
+但是被你格开了。
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\x\xingchen.o
+副本：C:\Users\project\mud\evidence\於兰天武\train\save-snapshots\F946_20261127-124725_xingchen.o
+SHA-256：d59a98a5c25bb4b4180e46458d4ccc5dbb0303c44e7b2a4915b9f8a0238d657a
+关键字段：{'combat_exp': 947, 'potential': 131, 'learned_points': 124, 'bellicosity': 1, 'betrayer': 1, 'max_kee': 100, 'eff_kee': 100, 'kee': 92, 'sen': 100, 'gin': 100, 'water': 81, 'MKS': 1, 'score': 0, 'mud_age': 10327, 'age': 14, 'family': '(["enter_time":1795754550,"privs":0,"title":"弟子","master_id":"master swordsman","family_name":"封山剑派","master_name":"柳淳风","generation":14,])'}

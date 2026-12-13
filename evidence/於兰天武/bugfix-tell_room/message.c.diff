@@ -1,0 +1,13 @@
+--- evidence/於兰天武/bugfix-tell_room/message.c.before	2026-11-27 12:08:29.752229700 +0800
++++ MUD-ES2/mudlib/adm/simul_efun/message.c	2026-11-27 12:08:54.601648200 +0800
+@@ -35,7 +35,9 @@
+ 
+ varargs void tell_room(mixed ob, string str, object *exclude)
+ {
+-	if( ob ) message("tell_room", str, ob, exclude);
++	// FluffOS 2026 rejects an int 0 for the `exclude` argument of message(); a caller that
++	// leaves it out used to break every time (e.g. the automatic logout of a link-dead player).
++	if( ob ) message("tell_room", str, ob, exclude ? exclude : ({}));
+ }
+ 
+ void shout(string str)

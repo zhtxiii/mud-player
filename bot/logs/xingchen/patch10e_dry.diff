@@ -1,0 +1,55 @@
+--- /home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py
++++ /home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py (patched)
+@@ -143,3 +143,6 @@
+     regen_pot=50,            # ... while this much potential is still unspent: lower, the inner
+-                            # strength is left for `exert recover` and practice in the bouts
++                            # strength is left for `exert recover` and practice in the bouts; and none
++                            # at all (101) while the all-the-time exercise goes on, in every lesson
++                            # path (regen_floor, patch_cycle10e, 2026-12-10): the strength above the
++                            # maximum is the exercise's own work
+     lesson_pot_fast=93,      # a visit to the teacher also when the potential has come this near its
+@@ -826,3 +829,13 @@
+ 
+-def regenerate(p, st, c):
++def regen_floor(sk, st, c):
++    """The unspent potential a cast of `exert regenerate` asks for: regen_pot - or 101, none, while the
++    all-the-time exercise goes on (patch_cycle10e, 2026-12-10): the strength above its maximum is the
++    exercise's own work (exercise.c, heal_up fills up to the maximum and no further) and every cast takes
++    20 of it.  Until now the shuttle set regen_pot 101 for its hall visit alone, and the main loop's own
++    lesson_visit was protected only while the strength was ABOVE the maximum (patch_cycle9h) - beside a
++    bag the maximum grows by one at every level and the strength is then exactly AT it."""
++    return 101 if exercise_wanted(sk, st, c) else c['regen_pot']
++
++
++def regenerate(p, st, c, sk=None):
+     """`exert regenerate` at the teacher's: 20 inner strength for (基本内功/2 + 封山内功)/3 + 10
+@@ -831,2 +844,3 @@
+     potential is lost past 100.  The inner strength grows back by 基本内功 / 2 in 10 s (heal_up).
++    With `sk` (the lesson paths): regen_floor - no cast while the all-the-time exercise goes on.
+     Returns whether a lesson can go on now."""
+@@ -834,4 +848,5 @@
+         return False
++    floor = regen_floor(sk, st, c) if sk is not None else c['regen_pot']
+     for _ in range(8):
+-        if st['force'][0] < 20 or st['pot'][0] < c['regen_pot']:
++        if st['force'][0] < 20 or st['pot'][0] < floor:
+             break
+@@ -862,3 +877,3 @@
+         if st['gin'][0] < 0.38 * st['gin'][1]:
+-            if not regenerate(p, st, c):
++            if not regenerate(p, st, c, sk):
+                 break
+@@ -928,3 +943,4 @@
+         st = upkeep(p, st, c, HALL)
+-        strong = c['regenerate'] and bool(st.get('force')) and st['force'][0] >= 20 and st['pot'][0] >= c['regen_pot']
++        strong = c['regenerate'] and bool(st.get('force')) and st['force'][0] >= 20 \\
++            and st['pot'][0] >= regen_floor(sk, st, c)      # no cast while the exercise goes on (patch_cycle10e)
+         if not stuck and (st['gin'][0] >= 0.38 * st['gin'][1] or strong):
+@@ -2086,5 +2102,4 @@
+                 # 160 an hour at most; once the maximum is where it should be, the casts come back
+-                cs = dict(c, lesson_sword=False)      # the potential goes into the inner art and 封山剑法 (patch_cycle9c)
+-                if exercise_wanted(sk, st, c):
+-                    cs['regen_pot'] = 101
++                cs = dict(c, lesson_sword=False,      # the potential goes into the inner art and 封山剑法 (patch_cycle9c)
++                          regen_pot=regen_floor(sk, st, c))   # ... and the exercise's strength is not cast away (patch_cycle10e)
+                 taught = R['lessons']

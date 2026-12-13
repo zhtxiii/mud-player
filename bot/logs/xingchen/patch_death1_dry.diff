@@ -1,0 +1,140 @@
+--- /home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py
++++ /home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py (patched)
+@@ -527,2 +527,7 @@
+ 
++DIED_IN = [None]           # (room, inventory listing before the fight) of the fight that is on - tx_duel.visit,
++                          # prey_fight; cleared at the top of a turn of the loop.  A death leaves all we carried
++                          # in a corpse in that room (after_death -> salvage)
++
++
+ class Events:
+@@ -2733,2 +2738,3 @@
+     p.rushing = True                 # the prey attacks to kill by design: "想杀死你" must not raise Danger
++    DIED_IN[0] = (pt['room'], carried(p))     # where a death would leave all we carry (after_death, patch_death1)
+     # the body leaves by itself at this share of kee, sen or gin: the entry's line, or prey_wimpy - in
+@@ -3817,9 +3823,75 @@
+ 
++SALVAGE = (('sword', 'Bamboo sword'), ('dagger', 'Dagger'), ('wineskin', 'Wineskin'), ('cloth', '布衣'),
++            ('boots', '战靴'), ('armor', '战盔'), ('gold', 'Gold'), ('silver', 'Silver'), ('coin', 'Coin'),
++            ('dumpling', '包子'))   # (the id it is got by, what the inventory lists): what has to come back from a corpse
++
++
++def salvage(p, where, carried_before, out):
++    """After a death: everything we carried lies in the corpse in the room we fell in (feature/
++    damage.c die: CHAR_D->make_corpse puts the whole inventory into the corpse, the corpse into
++    the room), and the loop needs it: the sword, the dagger, the water bag, the buns, the money
++    the buns and the armor are bought with.  obj/corpse.c: a corpse for two minutes, a skeleton
++    for one more, then it is gone.  What it wears comes off only while it is an unrotten corpse
++    (feature/equip.c unequip: its owner must be a character) - later it is lost whatever is
++    done, which is why this runs before anything else is recorded.  So: back to the room and
++    everything taken out of the corpse (of the skeleton when the corpse is gone); what is still
++    missing after that is picked up from the floor by name, once, and logged when it is not
++    there.  `carried_before` (the listing before the fight) says what has to come back; None:
++    everything in SALVAGE.  Then the cloth, the boots and the helmet are put on again and
++    R['armor'] read from the listing.  True when all of it is back.
++    (patch_death1, 2026-12-10: the character has not died since the migration - run by
++    tools/test_death_sim.py and by `--test salvage` only.)"""
++    if not where:
++        log('salvage: the room of the death is not known - what we carried stays with the corpse')
++        return False
++    if p.room() != where and not go_to(p, where):
++        log('salvage: cannot reach %s (in %s)' % (where, p.room()))
++        return False
++    need = [key for _cmd, key in SALVAGE if carried_before is None or key in carried_before]
++    for attempt in range(4):
++        r = ask(p, 'get all from corpse', 0.4, 2.0)      # the id "corpse" stays while the corpse rots
++        out.extend(['', '> get all from corpse', r.strip()])
++        if '你找不到' in r:
++            r = ask(p, 'get all from skeleton', 0.4, 2.0)
++            out.extend(['', '> get all from skeleton', r.strip()])
++        have = carried(p)
++        miss = [key for key in need if key not in have]
++        if not miss or '还没有完成' not in r or attempt == 3:
++            break
++        time.sleep(3)                                    # busy ("你上一个动作还没有完成"): nothing was taken, ask again
++    if miss:
++        # no corpse any more (obj/corpse.c: five minutes), or held fast by a rotten one: the floor by name, once
++        for cmd, key in SALVAGE:
++            if key in miss:
++                r = ask(p, 'get %s' % cmd, 0.3, 1.2)
++                out.extend(['', '> get %s' % cmd, r.strip()])
++        have = carried(p)
++        miss = [key for key in need if key not in have]
++        if miss:
++            log('salvage: not to be had in %s: %s' % (where, miss))
++    for name, cmd in (('布衣', 'wear cloth'), ('战靴', 'wear boots'), ('战盔', 'wear armor')):
++        if any(name in l and not l.strip().startswith('□') for l in have.splitlines()):
++            ask(p, cmd, 0.3, 1.0)
++    have = carried(p)
++    # the cloth is the 1 the duel model counts, the boots and the helmet the rest (as gear_up reads it)
++    R['armor'] = sum(pts for name, pts in (('布衣', 1),) + WORN
++                     if any(name in l and l.strip().startswith('□') for l in have.splitlines()))
++    left = [key for key in need if key not in have]
++    text = 'all of it back' if not left else 'missing %s' % left
++    log('salvage: %s in %s; armor %d' % (text, where, R['armor']))
++    event('salvage', '%s: %s; armor %d' % (where, text, R['armor']))
++    return not left
++
++
+ def after_death(p, out):
+     """What death leaves: the ghost is led back by 白无常 within half a minute (d/death),
+-    the mappings are gone, exp -10 %, each skill a level.  Recorded, then on."""
++    the mappings are gone, exp -10 %, each skill a level.  Everything we carried lies in the
++    corpse where we fell: taken back first (salvage, patch_death1).  Recorded, then on."""
+     R['deaths'] += 1
+-    event('death', '顾星尘 died')
+-    for _ in range(30):
+-        time.sleep(5)
++    # the record of the fight that was on - trusted only where it was made, else the room of the last walk
++    where = DIED_IN[0] if DIED_IN[0] and p.cur in (None, DIED_IN[0][0]) else (p.cur, None)
++    DIED_IN[0] = None
++    event('death', '顾星尘 died in %s' % (where[0],))
++    for _ in range(100):               # 白无常 takes 25 s; then one heal_up tick (5 .. 14 s) - the corpse
++        time.sleep(3)                  # that wears our helmet and boots is only a character for two minutes
+         st = hp(p)
+@@ -3827,2 +3899,6 @@
+             break
++    T.S['stance'] = T.S['sword_mapped'] = T.S['parry_mapped'] = T.S['fist_mapped'] = None
++    R['armor'] = 1                   # what was worn came off with the corpse: read afresh by salvage
++    salvage(p, where[0], where[1], out)
++    go_to(p, HALL)
+     try:
+@@ -3831,6 +3907,3 @@
+         log('after_death: snapshot %r' % (e,))
+-    T.S['stance'] = T.S['sword_mapped'] = T.S['parry_mapped'] = T.S['fist_mapped'] = None
+     read_force_map(p)
+-    R['armor'] = 1                   # what was worn lies in the corpse where we fell
+-    go_to(p, HALL)
+     save_state()
+@@ -4162,2 +4235,21 @@
+             return 0
++        if test == 'salvage':                         # the way back from the dead, without a death
++            import tx_duel
++            # the dagger is left on the floor of the hall of 水烟阁; from 城隍庙, where the dead come
++            # back, salvage() fetches it as it would once no corpse is left (the floor, by name)
++            T.bare_stance(p)
++            before = None
++            if go_to(p, tx_duel.HALL):
++                before = carried(p)                   # the listing before the "fight"
++                log('salvage test: the dagger left in the hall: %r' % ask(p, 'drop dagger', 0.3, 1.5).strip()[-60:])
++            if not go_to(p, '城隍庙'):
++                log('salvage test: cannot reach 城隍庙 (in %s)' % p.room())
++            r = salvage(p, tx_duel.HALL, before, out)
++            if 'Dagger' in (before or '') and 'Dagger' not in carried(p) and go_to(p, tx_duel.HALL):
++                ask(p, 'get dagger', 0.3, 1.5)        # the test failed: the dagger must not stay here
++            log('salvage test: %r; armor %r; in %s' % (r, R.get('armor'), p.room()))
++            go_to(p, HALL)
++            log('salvage test: home in %s; gear %s' % (p.room(), [
++                l.strip() for l in carried(p).splitlines() if l.strip() and l.strip() != '>']))
++            return 0
+         if test == 'pot':                           # `--test pot 6`: bare-handed with the old man
+@@ -4200,2 +4292,3 @@
+             c = cfg()
++            DIED_IN[0] = None               # no fight is on at the top of a turn; one that is taken up records its room anew
+             if not p.alive():
+--- /home/user/project/mud_player/mud-migration-20261130/bot/tx_duel.py
++++ /home/user/project/mud_player/mud-migration-20261130/bot/tx_duel.py (patched)
+@@ -376,2 +376,3 @@
+             if n == 0:
++                X.DIED_IN[0] = (HALL, X.carried(p))      # where a death would leave all we carry (X.after_death)
+                 snapshot(p.c, 'D%d' % st['exp'][0], '挑战於兰天武之前：经验 %d' % st['exp'][0],

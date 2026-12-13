@@ -1,0 +1,6874 @@
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 13:58:36
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 13:58:47
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 13:58:56
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 13:59:05
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 13:59:13
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 13:59:22
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 13:59:31
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 13:59:40
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 13:59:49
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 13:59:58
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 14:00:06
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 14:00:15
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 14:00:24
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 14:00:33
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 14:00:42
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 14:00:51
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 14:01:00
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 14:03:11
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+
+> fight xuan 1 (several at once) in 石英岩石阶2
+你提起拳头往玄真的後心捶去！
+结果一击命中，玄真的後心登时肿了一块老高！
+( 玄真看起来可能有些累了。 )
+
+你哈哈大笑，说道：承让了！
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 14:09:52
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+
+> learn force from swordsman
+编译时段错误：/cmds/std/learn.c:132:1: warning: Unused local variable 'master'
+  132 | }
+      | ^
+
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> fight xuan 1 (several at once) in 石英岩石阶2
+你对准玄真的右手用力挥出一拳！
+结果在他的右手造成一处瘀青。
+( 玄真看起来可能有些累了。 )
+
+玄真向後一纵，躬身做揖说道：阁下武艺不凡，果然高明！
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 14:17:10
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 14:22:22
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+
+> fight xuan 1 (several at once) in 石英岩石阶2
+你挥拳攻击玄真的左肩！
+结果一击命中，玄真的左肩登时肿了一块老高！
+( 玄真看起来可能有些累了。 )
+
+你双手一拱，笑著说道：承让！
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 14:28:13
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+
+> fight xuan 1 (several at once) in 石英岩石阶2
+你对准玄真的左肩用力挥出一拳！
+结果一击命中，玄真的左肩登时肿了一块老高！
+( 玄真看起来可能有些累了。 )
+
+玄真向後一纵，躬身做揖说道：阁下武艺不凡，果然高明！
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 14:33:34
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+
+> fight xuan 1 (several at once) in 石英岩石阶2
+你挥拳攻击玄真的头部！
+结果在他的头部造成一处瘀青。
+( 玄真看起来可能有些累了。 )
+
+你双手一拱，笑著说道：承让！
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 14:40:44
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+
+> fight xuan 1 (several at once) in 石英岩石阶2
+你的「unarmed」进步了！
+
+你对准玄真的头部用力挥出一拳！
+结果一击命中，玄真的头部登时肿了一块老高！
+( 玄真看起来可能有些累了。 )
+
+玄真向後一纵，躬身做揖说道：阁下武艺不凡，果然高明！
+
+> fight xuan 1 (several at once) in 石英岩石阶2
+你对准玄真的左脚用力挥出一拳！
+结果在他的左脚造成一处瘀青。
+( 玄真看起来可能有些累了。 )
+
+你哈哈大笑，说道：承让了！
+
+> learn force from swordsman
+编译时段错误：/cmds/std/learn.c:132:1: warning: Unused local variable 'master'
+  132 | }
+      | ^
+
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「force」进步了！
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「force」进步了！
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> fight xuan 1 (several at once) in 石英岩石阶2
+你对准玄真的右腿用力挥出一拳！
+结果一击命中，玄真的右腿登时肿了一块老高！
+( 玄真看起来可能有些累了。 )
+
+玄真脸色微变，说道：佩服，佩服！
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 15:37:24
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+
+> fight xuan 1 (several at once) in 石英岩石阶2
+你提起拳头往玄真的左臂捶去！
+结果在他的左臂造成一处瘀青。
+( 玄真看起来可能有些累了。 )
+
+你哈哈大笑，说道：承让了！
+
+> fight xuan 1 (several at once) in 石英岩石阶2
+你提起拳头往玄真的左腿捶去！
+结果在他的左腿造成一处瘀青。
+( 玄真看起来可能有些累了。 )
+
+玄真脸色微变，说道：佩服，佩服！
+
+> learn force from swordsman
+编译时段错误：/cmds/std/learn.c:132:1: warning: Unused local variable 'master'
+  132 | }
+      | ^
+
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「force」进步了！
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> fight xuan 1 (several at once) in 石英岩石阶2
+你往玄真的头部狠狠地踢了一脚！
+结果在他的头部造成一处瘀青。
+( 玄真似乎有些疲惫，但是仍然十分有活力。 )
+
+你哈哈大笑，说道：承让了！
+
+> fight xuan 1 (several at once) in 石英岩石阶2
+你对著玄真说道：在下顾星尘，领教道兄的高招！
+
+玄真说道：既然小老弟赐教，贫道只好奉陪。
+
+> 
+你往玄真的左腿一抓！
+结果造成轻微的抓伤！
+( 玄真看起来可能有些累了。 )
+
+玄真脸色微变，说道：佩服，佩服！
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 16:37:04
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「sword」进步了！
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> fight xuan 1 (several at once) in 石英岩石阶2
+你往玄真的左手狠狠地踢了一脚！
+结果在他的左手造成一处瘀青。
+( 玄真似乎有些疲惫，但是仍然十分有活力。 )
+
+玄真向後一纵，躬身做揖说道：阁下武艺不凡，果然高明！
+
+> fight xuan 1 (several at once) in 石英岩石阶2
+你对准玄真的右腿用力挥出一拳！
+结果一击命中，玄真的右腿登时肿了一块老高！
+( 玄真看起来可能有些累了。 )
+
+你双手一拱，笑著说道：承让！
+
+> fight xuan 1 (several at once) in 石英岩石阶2
+你挥拳攻击玄真的右手！
+结果一击命中，玄真的右手登时肿了一块老高！
+( 玄真看起来可能有些累了。 )
+
+玄真向後一纵，躬身做揖说道：阁下武艺不凡，果然高明！
+
+> learn fonxansword from swordsman
+编译时段错误：/cmds/std/learn.c:132:1: warning: Unused local variable 'master'
+  132 | }
+      | ^
+
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「fonxansword」进步了！
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「fonxansword」进步了！
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「fonxansword」进步了！
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> fight xuan 1 (several at once) in 石英岩石阶2
+你的竹剑凭空一指，一招「童子引路」刺向玄真的胸口！
+结果在他胸口刺出一个创口。
+( 玄真看起来可能受了点轻伤。 )
+
+你哈哈大笑，说道：承让了！
+
+> fight xuan 1 (several at once) in 石英岩石阶2
+你使一招「峰回路转」，手中竹剑如一条银蛇般刺向玄真的右腿！
+结果「噗」地一声刺入了玄真右腿寸许！
+( 玄真受了几处伤，不过似乎并不碍事。 )
+
+你胜了这招，向後跃开三尺，笑道：承让！
+
+> fight xuan 1 (several at once) in 石英岩石阶2
+你一招「御风而行」，身形陡然滑出数尺，手中竹剑斩向玄真的右手！
+结果「嗤」地一声划出一道伤口！
+( 玄真受了几处伤，不过似乎并不碍事。 )
+
+你胜了这招，向後跃开三尺，笑道：承让！
+
+> fight xuan 1 (several at once) in 石英岩石阶2
+你的「sword」进步了！
+
+你横剑上前，身形一转手中竹剑使一招「空谷秋虹」画出一道光弧斩向玄真的左腿！
+结果在他左腿划出一道细长的血痕。
+( 玄真受了几处伤，不过似乎并不碍事。 )
+
+玄真向後一纵，躬身做揖说道：阁下武艺不凡，果然高明！
+
+> fight xuan 1 (several at once) in 石英岩石阶2
+你纵身一跃，手中竹剑一招「金光泻地」对准玄真的右手斜斜刺出一剑！
+结果在他右手刺出一个创口。
+( 玄真受了几处伤，不过似乎并不碍事。 )
+
+玄真向後退了几步，说道：这场比试算我输了，佩服，佩服！
+
+> fight xuan 1 (several at once) in 石英岩石阶2
+你的竹剑凭空一指，一招「童子引路」刺向玄真的左手！
+结果「噗」地一声刺入了玄真左手寸许！
+( 玄真受了几处伤，不过似乎并不碍事。 )
+
+玄真向後退了几步，说道：这场比试算我输了，佩服，佩服！
+
+> fight xuan 1 (several at once) in 石英岩石阶2
+你纵身一跃，手中竹剑一招「金光泻地」对准玄真的小腹斜斜刺出一剑！
+结果「噗」地一声刺入了玄真小腹寸许！
+( 玄真受了几处伤，不过似乎并不碍事。 )
+
+玄真脸色微变，说道：佩服，佩服！
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 18:37:01
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 18:58:24
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 19:02:53
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 19:15:48
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-27 19:17:57
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-28 14:12:22
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-28 14:15:00
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-28 14:16:48
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+
+> learn fonxansword from swordsman
+编译时段错误：/cmds/std/learn.c:132:1: warning: Unused local variable 'master'
+  132 | }
+      | ^
+
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+
+> learn fonxansword from swordsman
+你必须先找一把剑才能练剑法。
+>
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-28 16:13:21
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「fonxansword」进步了！
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「fonxansword」进步了！
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「fonxansword」进步了！
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「fonxansword」进步了！
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「fonxansword」进步了！
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「fonxansword」进步了！
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「fonxansword」进步了！
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-28 16:55:39
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-28 16:57:49
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-28 16:59:38
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-28 17:01:27
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-28 17:01:56
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-28 17:02:24
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-28 17:02:52
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-28 17:03:20
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-28 17:03:49
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-28 17:04:28
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-28 17:26:36
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「fonxansword」进步了！
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「fonxansword」进步了！
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「fonxansword」进步了！
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「fonxansword」进步了！
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-28 18:27:44
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-28 19:36:23
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「fonxansword」进步了！
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「fonxansword」进步了！
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn fonxansword from swordsman
+你向柳淳风请教有关「fonxansword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-28 20:38:33
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「unarmed」进步了！
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「unarmed」进步了！
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「unarmed」进步了！
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「unarmed」进步了！
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「unarmed」进步了！
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「unarmed」进步了！
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「unarmed」进步了！
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「unarmed」进步了！
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn unarmed from swordsman
+你向柳淳风请教有关「unarmed」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「unarmed」进步了！
+>
+
+> learn liuh-ken from swordsman
+你向柳淳风请教有关「liuh-ken」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「liuh-ken」进步了！
+>
+
+> learn liuh-ken from swordsman
+你向柳淳风请教有关「liuh-ken」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「liuh-ken」进步了！
+>
+
+> learn liuh-ken from swordsman
+你向柳淳风请教有关「liuh-ken」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「liuh-ken」进步了！
+>
+
+> learn liuh-ken from swordsman
+你向柳淳风请教有关「liuh-ken」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「liuh-ken」进步了！
+>
+
+> learn liuh-ken from swordsman
+你向柳淳风请教有关「liuh-ken」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn liuh-ken from swordsman
+你向柳淳风请教有关「liuh-ken」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「liuh-ken」进步了！
+>
+
+> learn liuh-ken from swordsman
+你向柳淳风请教有关「liuh-ken」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn liuh-ken from swordsman
+你向柳淳风请教有关「liuh-ken」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn liuh-ken from swordsman
+你向柳淳风请教有关「liuh-ken」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「liuh-ken」进步了！
+>
+
+> learn liuh-ken from swordsman
+你向柳淳风请教有关「liuh-ken」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn liuh-ken from swordsman
+你向柳淳风请教有关「liuh-ken」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn liuh-ken from swordsman
+你向柳淳风请教有关「liuh-ken」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「liuh-ken」进步了！
+>
+
+> learn liuh-ken from swordsman
+你向柳淳风请教有关「liuh-ken」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn liuh-ken from swordsman
+你向柳淳风请教有关「liuh-ken」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn liuh-ken from swordsman
+你向柳淳风请教有关「liuh-ken」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「liuh-ken」进步了！
+>
+
+> learn liuh-ken from swordsman
+你向柳淳风请教有关「liuh-ken」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn liuh-ken from swordsman
+你向柳淳风请教有关「liuh-ken」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn liuh-ken from swordsman
+你向柳淳风请教有关「liuh-ken」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「liuh-ken」进步了！
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「sword」进步了！
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「sword」进步了！
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「sword」进步了！
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「sword」进步了！
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「sword」进步了！
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「sword」进步了！
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「sword」进步了！
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「sword」进步了！
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「sword」进步了！
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「sword」进步了！
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「sword」进步了！
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「sword」进步了！
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「sword」进步了！
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「sword」进步了！
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「sword」进步了！
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「sword」进步了！
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「sword」进步了！
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-29 06:58:59
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「sword」进步了！
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「force」进步了！
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「force」进步了！
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「force」进步了！
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「force」进步了！
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「force」进步了！
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「force」进步了！
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「force」进步了！
+>
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-29 10:44:59
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-29 15:57:34
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-29 16:58:45
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-29 17:05:35
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你今天太累了，结果什麽也没有学到。
+>
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-29 18:06:34
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn sword from swordsman
+你向柳淳风请教有关「sword」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「sword」进步了！
+>
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-29 19:05:40
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-29 20:14:52
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-29 20:23:15
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-29 20:27:29
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-29 20:31:28
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-29 21:23:57
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-29 21:27:34
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-29 21:33:23
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-29 22:33:08
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+>
+
+> learn force from swordsman
+你向柳淳风请教有关「force」的疑问。
+你听了柳淳风的指导，似乎有些心得。
+你的「force」进步了！
+>
+记录 F：训练阶段（打坐、学艺、练剑、陪练、刷潜能）
+记录时间（本机时钟）：2026-11-30 05:11:56
+角色：顾星尘。以下是游戏指令和游戏的回答（节选）。

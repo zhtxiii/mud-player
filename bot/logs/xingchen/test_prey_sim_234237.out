@@ -1,0 +1,45 @@
+1 fight: 'time'; fights 8; rooms ['曲桥3', '曲桥3']; exp 14004; kee 101; reads 21
+    event: prey 游客 x4: 8 fights, 0.9 min in the fight of 0.9, out 2 times, kee low 45 %, 0 practices, +240 exp (16632/h in the fight; time; unpaid fight 0 min)
+    log: prey: kee 71, food 200 - out to recover
+OK   four at once, recover, four again
+1b stale threats: 'time'; fights 8; rooms ['曲桥3', '曲桥3']; log ['prey: kee 71, food 200 - out to recover']
+OK   stale threats dropped
+2 would not pay: 'none'; asked []
+OK   would not pay
+2a unpaid fight: 'time'; starts 12; exp 23900; asked ['look', 'look', 'look', 'kill visitor 1']; unpaid 56 s; log ['prey: kee 74, food 200 - out to recover']
+OK   unpaid by design: the watch for the end of a pay keeps still
+2b cloth only: 'none'; asked []; chosen None; log ['prey: armor 1 - a blow of his that lands would wound']
+OK   cloth only
+3 no prey: 'lost'; kills asked 12; bad_rooms []
+OK   no prey
+4 fled: 'time'; fights 28; back in 曲桥5; log ['prey: not in 曲桥3 but 乔阴县福林大街4 (kee 119) - back', 'prey: not in 曲桥3 but 乔阴县福林大街4 (kee 107) - back', 'prey: not in 曲桥3 but 乔阴县福林大街4 (kee 95) - back', 'prey: not in 曲桥3 but 乔阴县福林大街4 (kee 83) - back', 'prey: not in 曲桥3 but 乔阴县福林大街4 (kee 71) - back', 'prey: not in 曲桥3 but 乔阴县福林大街4 (kee 60) - back']
+OK   fled by the body
+4b a stranger: 'lost'; in 曲桥5; fighting False; bad_rooms []; log ['prey: "看起来樵夫" - someone else sets on us: out']
+OK   a stranger
+4c the prey hurt: 'lost'; in 曲桥5; fighting False; bad_rooms []; log ['prey: 游客 x4 hurt by a blow of ours - out']
+OK   the prey hurt
+5 knocked out: 'lost'; kills asked 4
+OK   knocked out
+6 lesson due: 'gin'; in 曲桥5; fighting False
+OK   lesson due
+6b practice: 'time'; turns 4, the dagger after each 4; fights 20; log ['prey: 1 turns of practice next door (kee 120)', 'prey: 2 turns of practice next door (kee 120)', 'prey: 3 turns of practice next door (kee 120)', 'prey: 4 turns of practice next door (kee 120)', 'prey: kee 71, food 200 - out to recover']
+OK   practice break
+6c hungry: 'time'; upkeep calls ['曲桥3']; fights 12; left 4; log ['prey: out - water 200, food 0']
+OK   no bun to be had: one way out only, one bite tried
+exp 13764: prey 2890/h (kee need 14090, have 7197) | bouts 567/h | chosen 游客
+exp 18000: prey 3834/h (kee need 10856, have 7197) | bouts 466/h | chosen 游客
+exp 22000: prey 4852/h (kee need 8715, have 7197) | bouts 484/h | chosen 游客
+exp 22500: prey 4992/h (kee need 8485, have 7197) | bouts 486/h | chosen 游客
+exp 23900: prey 2076/h (kee need 8301, have 7197) | bouts 492/h | chosen 游客
+exp 60000: prey 2061/h (kee need 8125, have 7197) | bouts 513/h | chosen 游客
+OK   the numbers
+8 grow watch: 'time' then 'lost'; in 曲桥5; unpaid counted 41 s; log ['prey: 游客 x4 unpaid for 1 min of the fight (+0 experience; experience 23900, dodge power 24200, his at first 23290) - out']
+OK   unpaid for good: out after the watch, over the blocks
+8b a paying fight: 'time'; unpaid counted 16 s; in 曲桥5
+OK   ... and not while it pays
+8c the trickle of hard blows only: 'lost'; exp 23910; unpaid counted 40 s; log ['prey: 游客 x4 unpaid for 1 min of the fight (+10 experience; experience 23910, dodge power 24210, his at first 23290) - out']
+OK   ... but the trickle of hard blows does not keep it quiet
+OK   a room without a route is not chosen
+OK   a room left alone for some hours is not chosen
+OK   ... and chosen again once the hours are over
+ALL OK

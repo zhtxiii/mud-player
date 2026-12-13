@@ -1,0 +1,31 @@
+check-in after 55 minutes
+progress: (('F', '23'), ('base_force', '20'), ('exp', '2711'), ('farm', '1672/1684'), ('force', '0/61'), ('pot', '100'))
+l
+02:35:04 quest: 岩蛭 not in the table - waiting 60 s for the expiry
+02:36:15 quest: 岩蛭 not in the table - waiting 0 s for the expiry
+02:36:26 quest: 岩蛭 not in the table - waiting 0 s for the expiry
+02:36:38 quest: 岩蛭 not in the table - waiting 3 s for the expiry
+02:36:52 quest: 玄真 not in the table - waiting 210 s for the expiry
+02:40:33 quest: 玄真 not in the table - waiting 60 s for the expiry
+02:41:44 quest: 玄真 not in the table - waiting 8 s for the expiry
+02:42:03 quest: 玄真 not in the table - waiting 210 s for the expiry
+02:45:44 quest: 玄真 not in the table - waiting 60 s for the expiry
+02:46:55 quest block: 0 done, 0 skipped, 0 failed, +0 exp in 21 min (0/h)
+02:46:57 >> quest  (exp 2690 pot 100 kee 23 force 0/61 sword 28 F 23 parry 15 base_force 20 cel 0 attack 19490 punch 4890 | lesson None | fist 芳绫 0.16 | brawl 伙计 x8 D 0.76 k 1 15/h dagger)
+02:49:21 quest: 蜘蛛 not in the table - waiting 210 s for the expiry
+02:54:23 quest: pot at the cap - off to the lessons
+02:54:23 quest block: 0 done, 0 skipped, 1 failed, +0 exp in 7 min (0/h)
+02:54:26 >> quest  (exp 2690 pot 100 kee 98 force 0/61 sword 28 F 23 parry 15 base_force 20 cel 0 attack 19490 punch 4890 | lesson None | fist 芳绫 0.16 | brawl 伙计 x8 D 0.76 k 1 15/h dagger)
+02:55:50 quest: pot at the cap - off to the lessons
+02:55:50 quest block: 0 done, 0 skipped, 1 failed, +0 exp in 2 min (0/h)
+02:55:53 >> quest  (exp 2690 pot 100 kee 133 force 0/61 sword 28 F 23 parry 15 base_force 20 cel 0 attack 19490 punch 4890 | lesson None | fist 芳绫 0.16 | brawl 伙计 x8 D 0.76 k 1 15/h dagger)
+02:57:32 quest: pot at the cap - off to the lessons
+02:57:32 quest block: 0 done, 0 skipped, 1 failed, +8 exp in 2 min (240/h)
+02:57:34 >> quest  (exp 2698 pot 100 kee 55 force 0/61 sword 28 F 23 parry 15 base_force 20 cel 0 attack 19498 punch 4898 | lesson None | fist 芳绫 0.16 | brawl 伙计 x8 D 0.76 k 1 15/h dagger)
+03:04:54 quest: pot at the cap - off to the lessons
+03:04:54 quest block: 0 done, 0 skipped, 1 failed, +6 exp in 7 min (49/h)
+03:04:56 >> quest  (exp 2704 pot 100 kee 48 force 0/61 sword 28 F 23 parry 15 base_force 20 cel 0 attack 19504 punch 4904 | lesson None | fist 芳绫 0.17 | brawl 伙计 x8 D 0.76 k 1 15/h dagger)
+03:15:53 quest: pot at the cap - off to the lessons
+03:15:53 quest block: 0 done, 0 skipped, 1 failed, +7 exp in 11 min (38/h)
+03:15:55 >> quest  (exp 2711 pot 100 kee 60 force 0/61 sword 28 F 23 parry 15 base_force 20 cel 0 attack 19511 punch 4911 | lesson None | fist 芳绫 0.17 | brawl 伙计 x8 D 0.76 k 1 15/h dagger)
+

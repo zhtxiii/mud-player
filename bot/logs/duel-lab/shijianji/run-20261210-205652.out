@@ -1,0 +1,36 @@
+2026-12-10 20:56:52 lab: the save of make put back before the login
+20:56:56 gear: no sword to be found
+20:57:02 gear: ['你身上带著下列这些东西(负重 7%)：', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '□布衣(Cloth)', '  三百八十五文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+20:57:02 gear: armor 1
+21:01:59 lab: the bamboo sword is had in 兵器储藏室
+21:02:05 armor trip: money {'gold': 2, 'silver': 100, 'coin': 385}
+21:02:19 armor trip: bought and put on 战靴 (鞋？。
+
+> 你穿上一件象皮战靴。
+> 李掌柜道：这位壮士，您需要什么样的鞋？。)
+21:02:26 armor trip: bought and put on 战盔 (上一件紫铜战盔。
+> 万晓生忽然间似乎想起了远在美国的朋友和当年同闯江湖的情形。)
+21:02:36 gear: armor trip: bought 战靴 and 战盔; money left {'gold': 0, 'silver': 80, 'coin': 385}; in 城隍庙; 0.6 min
+21:02:36 lab: armor trip 'done'; armor 46
+21:02:37 lab: at the start model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.635 一场, 死 0.066 一场, 分出胜负的场次中我方 0.905
+21:16:15 lab: the hall was made anew (818.6 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+21:16:31 lab: read of me before the bout: {'busy': 0, 'sword': 157, 'parry': 171, 'dodge': 17, 'attack': 0, 'defense': 0, 'weapon': '/d/snow/npc/obj/bamboo_sword#21757 ("竹剑")', 'bellicosity': 749, 'cor': 18, 'cps': 22, 'exp': 215000, 'kee': 307, 'eff_kee': 307, 'max_sen': 100, 'sen': 100}
+21:16:36 lab: read of us while the bout was on: [(1.5, {'busy': 0, 'parry': 171}), (2.8, {'busy': 0, 'parry': 171}), (4.1, {'busy': 0, 'parry': 171})]
+21:16:36 duel: bout 1: hit (my strikes 1, after his power-up 0; his 1; power-ups 0; exp 215000 before)
+21:16:36 lab: bout 1 hit (the hall made anew, his inner strength 4000): 4.1 s in the bout, 834.6 s waiting for it; effective kee 307 -> 307 - {'hit': 1}
+21:19:53 lab: the hall was made anew (189.2 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+21:20:07 lab: read of us while the bout was on: [(1.5, {'busy': 0, 'parry': 171}), (3.0, {'busy': 0, 'parry': 171}), (4.3, {'busy': 0, 'parry': 171})]
+21:20:07 duel: bout 2: win (my strikes 1, after his power-up 0; his 1; power-ups 0; exp 215001 before)
+21:20:07 lab: bout 2 win (the hall made anew, his inner strength 4000): 4.3 s in the bout, 198.6 s waiting for it; effective kee 307 -> 307 - {'hit': 1, 'win': 1}
+21:31:05 lab: the hall was made anew (649.9 s); he: not read this time (the helper reads him in one of ten; 4000 when he is made anew)
+21:31:21 lab: read of us while the bout was on: [(1.3, {'busy': 0, 'parry': 171}), (2.6, {'busy': 0, 'parry': 171}), (3.9, {'busy': 0, 'parry': 171}), (5.2, {'busy': 0, 'parry': 171})]
+21:31:21 duel: bout 3: hit (my strikes 5, after his power-up 0; his 5; power-ups 0; exp 215002 before)
+21:31:31 lab: hp after the bout unreadable (KeyError('kee'))
+21:31:31 lab: bout 3 hit (the hall made anew, his inner strength 4000): 6.9 s in the bout, 658.8 s waiting for it; effective kee 307 -> None - {'hit': 2, 'win': 1}
+21:31:31 lab: the body is down - the session ends here; the gear lies where the body fell
+21:31:33 lab: 3 bouts, {'hit': 2, 'win': 1}
+21:31:33 lab: 3 bouts: {'hit': 2, 'win': 1}
+21:31:46 lab: the figures at the end are unreadable (KeyError('exp'))
+21:32:25 end_session: hp unreadable (ConnectionError('hp not answered: {}'))
+21:32:31 snapshot R215000 训练暂停（在None）：经验 215000 exp=215000
+21:32:36 saved and quit (None)

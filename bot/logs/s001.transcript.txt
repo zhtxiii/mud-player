@@ -1,0 +1,102 @@
+==== session 2026-11-25 07:47:16: entered world ====
+
+==== @ev M0|角色创建完成，经验值 0 ====
+snapshot exp=0
+
+>>>>> list
+编译时段错误：/std/weapon/dagger.c:19:21: warning: Expression has no side effects, and the value is unused
+   19 |   set("actions", (: WEAPON_D, "query_action" :) );
+      |                     ^
+/include/globals.h:33:9: note: expanded from macro 'WEAPON_D'
+   33 | #define WEAPON_D  "/adm/daemons/weapond"
+      |         ^
+  note: while loading '/std/weapon/dagger' inherited by '/obj/example/dagger'
+
+你可以购买下列这些东西：
+烤鸡腿(chicken leg)：    30文钱
+匕首(dagger)：    50文钱
+牛皮酒袋(wineskin)：    20文钱
+包子(dumpling)：    15文钱
+> 
+>>>>> get coin
+编译时段错误：/cmds/std/get.c:111:1: warning: Unused local variable 'enemy'
+  111 | }
+      | ^
+
+你捡起一些钱。
+> 
+>>>>> get coin
+你捡起一些钱。
+> 
+>>>>> i
+编译时段错误：/cmds/usr/inventory.c:32:1: warning: Unused local variable 'i'
+   32 | }
+      | ^
+
+你身上带著下列这些东西(负重 2%)：
+  二文钱(Coin)
+□布衣(Cloth)
+> 
+>>>>> hp
+▼ 【 平  民 】普通百姓 云无心(Yunwuxin)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 100
+ 饮水：   0/  400      经验： 0
+> 
+>>>>> look waiter
+编译时段错误：/adm/daemons/combatd.c:463:1: warning: Unused local variable 'cost'
+  463 | }
+      | ^
+
+编译时段错误：/adm/daemons/combatd.c:500:1: warning: Unused local variable 'ob'
+  500 | }
+      | ^
+
+编译时段错误：/adm/daemons/combatd.c:754:1: warning: Unused local variable 'test'
+  754 | }
+      | ^
+
+
+▼ 店小二(Waiter)
+这位店小二正笑咪咪地忙著，还不时拿起挂在脖子上的抹布擦脸。
+他看起来约二十多岁。
+他五官端正，相貌平常。
+他看起来气血充盈，并没有受伤。
+你可以购买下列这些东西：
+烤鸡腿(chicken leg)：    30文钱
+匕首(dagger)：    50文钱
+牛皮酒袋(wineskin)：    20文钱
+包子(dumpling)：    15文钱
+> ==== @1 ====
+编译时段错误：/adm/daemons/combatd.c:463:1: warning: Unused local variable 'cost'
+  463 | }
+      | ^
+
+编译时段错误：/adm/daemons/combatd.c:500:1: warning: Unused local variable 'ob'
+  500 | }
+      | ^
+
+编译时段错误：/adm/daemons/combatd.c:754:1: warning: Unused local variable 'test'
+  754 | }
+      | ^
+
+
+▼ 店小二(Waiter)
+这位店小二正笑咪咪地忙著，还不时拿起挂在脖子上的抹布擦脸。
+他看起来约二十多岁。
+他五官端正，相貌平常。
+他看起来气血充盈，并没有受伤。
+你可以购买下列这些东西：
+烤鸡腿(chicken leg)：    30文钱
+匕首(dagger)：    50文钱
+牛皮酒袋(wineskin)：    20文钱
+包子(dumpling)：    15文钱
+> 
+>>>>> quit
+你丢下一件布衣。
+因为这样东西并不值钱，所以人们并不会注意到它的存在。
+欢迎下次再来！
+==== connection closed ====
+==== exp = None ====

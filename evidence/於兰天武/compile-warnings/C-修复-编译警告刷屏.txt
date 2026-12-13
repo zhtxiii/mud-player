@@ -1,0 +1,50 @@
+C-修复-编译警告刷屏（2026-11-28 18:05，用户报告并要求修复）
+
+一、现象
+  玩家在游戏里逛到新房间、第一次使用指令/购买武器时，屏幕上不断出现
+  "编译时段错误：/cmds/std/xxx.c:NN:1: warning: Unused local variable ..." 等。
+  驱动日志（run\driver.out.log、run\log\debug.log）里同样堆积。
+
+二、机制（全部来自源码）
+  1. FluffOS 懒加载：文件第一次被用到时才编译；adm/obj/master.c 的 log_error(file, message)
+     是编译消息的出口。
+  2. master.c 第 118 行：`if(this_player(1)) efun::write("编译时段错误：" + message+"\n");`
+     —— 谁触发了编译，警告就发给谁（this_player(1)），没有任何过滤：连同真实编译错误一起，
+     所有 "warning:" 都发到玩家屏幕。
+  3. 警告源（本次发现的全部）：
+     a) BIG5 时代遗留的「字尾 5C」反斜杠：功\能、许\多、盖\住 等 —— 老代码作者在若干
+        汉字（BIG5 第二字节为 0x5C 的字：功/许/盖/夫/德/调/收/恢/提/疗/衣/修/导/房/仅/跟/
+        是/闻/进/你/还/让/不/秘/可/著/低/子/的/第/造/了/住/，/？/」）后面多打了一个 \，
+        编译器按"未知转义"警告并丢弃，输出不变、警告常在。全库共 95 处、76 个文件。
+     b) replace_program() 在含有函数引用的文件里被驱动拒绝（"cannot replace a program
+        with function references, ignored"）：d/latemoon/{entrance,gate,latemoon7}.c、
+        d/snow/{school1,school2}.c、d/snow/npc/old_farmer.c，共 6 处有效调用
+        （path3.c、crazy_dog.c、farmer.c、square.c、temple1.c、cloud/entrance.c 里的
+        调用本来就被注释掉，不产生警告，未动）。
+     c) 未用局部变量（Unused local variable），共 14 个文件：
+        adm/obj/master.c 之外 —— adm/simul_efun/path.c(resolve_path: t2,t3,t4)、
+        adm/daemons/logind.c(enter_world: room)、adm/daemons/combatd.c(do_attack: cost,
+        fight: ob, killer_reward: test)、adm/daemons/ftpd.c(get_path: 视实际而定)、
+        cmds/std/{enable(get.c learn.c unwield.c)}.c、cmds/usr/{id,inventory,score}.c、
+        daemon/class/dancer/master.c(use_poison: msg)。
+     d) include/net/ftpdsupp.h 的 string file 声明移进 #ifdef GUEST_WIZARD_FTP 分支。
+     e) 未修（有意保留）：/std/weapon/{sword,blade,dagger,staff,whip,throwing}.c 的
+        "Expression has no side effects"（set("actions", (: WEAPON_D, "query_action" :))，
+        原作者已尝试过临时变量方案但警告仍在，属 FluffOS 对 call_other 闭包的编译期提示，
+        不影响任何行为）；adm/daemons/network/services/mail_q.c 的 \b 是合法转义，无需处理。
+
+三、修改
+  1. master.c log_error：带 "warning:" 的消息只写日志文件；真正的编译错误仍然发给
+     触发编译的玩家（否则加载失败没有任何解释）。
+  2. 上述 a–d 全部按"只删警告、不改行为"原则修改：95 处反斜杠删除（编译器本来就丢弃）、
+     6 处 replace_program 调用删除（驱动本来就拒绝）、未用变量声明删除（不碰任何逻辑）。
+  3. 每个被改文件的原样备份在 compile-warnings/backup/（相对路径同名）；
+     两个扫描工具 bot/tx_scan_warn.py（逃逸+replace_program）可复查。
+
+四、影响范围
+  - 全部为编译期消息与声明清理，不改变任何运行行为（反斜杠编译时即被丢弃、
+    replace_program 调用本来就被拒绝、未用变量不参与逻辑）。
+  - 与打败於兰天武的目标无关，对挑战没有任何帮助。
+  - 生效方式：重启驱动（本机 FluffOS 不自动重载）。2026-11-28 18:05 重启。
+  - 仓库 git status 现有约 100 个改动文件（含本次 + 此前的 guildhall.c/message.c/score.c），
+    均未提交；稀疏检出的两个 D 与此无关。

@@ -1,0 +1,6 @@
+RUN LOG SHOWS 'CRASH'
+17:26:29 CRASH: Traceback (most recent call last): |   File "C:\Users\project\mud\bot\tx_sched.py", line 1396, in main |     brawl_block(p, c['spar'], brawl[1], out, c) |     ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |   File "C:\Users\project\mud\bot\tx_sched.py", line 1062, in brawl_block |     raise ConnectionError('closed') | ConnectionError: closed | 
+17:26:29 end_session: ConnectionError('not connected')
+2026-11-28 17:26:29 supervisor: exit=2 after 1322 s
+2026-11-28 17:26:33 supervisor: launch 2
+

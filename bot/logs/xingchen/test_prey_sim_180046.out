@@ -1,0 +1,36 @@
+1 fight: 'time'; fights 2; rooms ['曲桥3', '曲桥3']; exp 14004; kee 101; reads 21
+    event: prey 游客: 2 fights, 0.9 min in the fight of 0.9, out 2 times, kee low 45 %, 0 practices, +240 exp (16633/h in the fight; time)
+    log: prey: kee 71 - out to recover
+OK   fight, recover, fight
+1b stale threats: 'time'; fights 2; rooms ['曲桥3', '曲桥3']; log ['prey: kee 71 - out to recover']
+OK   stale threats dropped
+2 would not pay: 'none'; asked []
+OK   would not pay
+2b cloth only: 'none'; asked []; chosen None; log ['prey: armor 1 - a blow of his that lands would wound']
+OK   cloth only
+3 no prey: 'lost'; kills asked 1; bad_rooms []
+OK   no prey
+4 fled: 'time'; fights 7; back in 曲桥5; log ['prey: not in 曲桥3 but 乔阴县福林大街4 (kee 119) - back', 'prey: not in 曲桥3 but 乔阴县福林大街4 (kee 107) - back', 'prey: not in 曲桥3 but 乔阴县福林大街4 (kee 95) - back', 'prey: not in 曲桥3 but 乔阴县福林大街4 (kee 83) - back', 'prey: not in 曲桥3 but 乔阴县福林大街4 (kee 71) - back', 'prey: not in 曲桥3 but 乔阴县福林大街4 (kee 60) - back']
+OK   fled by the body
+4b a stranger: 'lost'; in 曲桥5; fighting False; bad_rooms []; log ['prey: "看起来樵夫" - someone else sets on us: out']
+OK   a stranger
+4c the prey hurt: 'lost'; in 曲桥5; fighting False; bad_rooms []; log ['prey: 游客 hurt by a blow of ours - out']
+OK   the prey hurt
+5 knocked out: 'lost'; kills asked 1
+OK   knocked out
+6 lesson due: 'gin'; in 曲桥5; fighting False
+OK   lesson due
+6b practice: 'time'; turns 4, the dagger after each 4; fights 5; log ['prey: 1 turns of practice next door (kee 120)', 'prey: 2 turns of practice next door (kee 120)', 'prey: 3 turns of practice next door (kee 120)', 'prey: 4 turns of practice next door (kee 120)', 'prey: kee 71 - out to recover']
+OK   practice break
+6c hungry: 'time'; upkeep calls ['曲桥3']; fights 2; left 3; log ['prey: out - water 200, food 0']
+OK   no bun to be had: one way out only
+exp 13764: prey 1416/h (kee need 3485, have 5937) | bouts 568/h | chosen 游客
+exp 18000: prey 1447/h (kee need 2688, have 5937) | bouts 467/h | chosen 游客
+exp 22000: prey 1470/h (kee need 2160, have 5937) | bouts 485/h | chosen 游客
+exp 22500: prey 1473/h (kee need 2103, have 5937) | bouts 487/h | chosen 游客
+exp 23000: prey 0/h (kee need 0, have 0) | bouts 489/h | chosen None
+OK   the numbers
+OK   a room without a route is not chosen
+OK   a room left alone for some hours is not chosen
+OK   ... and chosen again once the hours are over
+ALL OK

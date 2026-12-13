@@ -1,0 +1,7 @@
+RUN LOG SHOWS 'exit='
+19:22:04 snapshot F1124 训练暂停（在后院书房）：经验 1124 exp=1124
+19:22:06 saved and quit (后院书房)
+2026-11-27 19:22:06 supervisor: exit=0 after 250 s
+2026-11-27 19:22:06 supervisor: STOP file present - not relaunching
+2026-11-27 19:22:06 supervisor: exit=stopped
+

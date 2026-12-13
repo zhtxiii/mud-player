@@ -1,0 +1,22 @@
+check-in after 55 minutes
+progress: (('F', '24'), ('base_force', '20'), ('exp', '2646'), ('farm', '1472/1484'), ('force', '1/61'), ('pot', '100'))
+ 100 - off to the lessons
+17:04:04 farm block in 禁闭房 vs 芳绫 (chance 0.18): 14 hits in 107 strikes (20/min), 1 refused, 5 min; {'gin': (120, 120, 100, 100), 'kee': (135, 135, 100, 100), 'sen': (100, 100, 100, 100), 'force': (61, 61, 0), 'water': (74, 400), 'food': (0, 400), 'pot': (97,), 'exp': (2646,)}
+17:04:06 >> base  (exp 2646 pot 97 kee 135 force 61/61 sword 28 F 23 parry 15 base_force 20 cel 0 attack 19446 punch 5246 | lesson None | fist 芳绫 0.18 | brawl 伙计 x8 D 0.76 k 1 46/h dagger)
+17:04:06 CRASH: Traceback (most recent call last): |   File "C:\Users\project\mud\bot\tx_sched.py", line 1454, in main |     if lesson[0] == 'fonxansword' and not sword_carried(p): |        ~~~~~~^^^ | TypeError: 'NoneType' object is not subscriptable | 
+17:04:07 SAFE IDLE until the STOP file (the body stays online)
+2026-11-29 17:05:22 supervisor: exit=2 after 398 s
+2026-11-29 17:05:22 supervisor: STOP file present ('hold: lesson none guard 17:05:17'): waiting up to 45 minutes
+2026-11-29 17:05:22 supervisor: STOP is final ('hold: lesson none gu') - not relaunching
+2026-11-29 17:05:22 supervisor: exit=stopped
+2026-11-29 17:05:34 supervisor: launch 1
+17:05:38 >> base  (exp 2646 pot 97 kee 135 force 61/61 sword 28 F 23 parry 15 base_force 20 cel 0 attack 19446 punch 5246 | lesson None | fist 芳绫 0.18 | brawl 伙计 x8 D 0.76 k 1 46/h dagger)
+17:05:40 inner art mapped: fonxanforce (Ok)
+17:29:56 base block in 禁闭房: 40 kee turns (exercise/practice), 0 lessons; {'gin': (120, 120, 100, 100), 'kee': (49, 135, 36, 100), 'sen': (100, 100, 100, 100), 'force': (1, 61, 0), 'water': (76, 400), 'food': (0, 400), 'pot': (99,), 'exp': (2646,)}
+17:29:59 >> base  (exp 2646 pot 99 kee 49 force 1/61 sword 28 F 23 parry 15 base_force 20 cel 0 attack 19446 punch 5246 | lesson None | fist 芳绫 0.18 | brawl 伙计 x8 D 0.76 k 1 46/h dagger)
+17:55:04 base block in 禁闭房: 41 kee turns (exercise/practice), 0 lessons; {'gin': (120, 120, 100, 100), 'kee': (31, 135, 22, 100), 'sen': (100, 100, 100, 100), 'force': (1, 61, 0), 'water': (82, 400), 'food': (0, 400), 'pot': (100,), 'exp': (2646,)}
+17:55:07 >> base  (exp 2646 pot 100 kee 31 force 1/61 sword 28 F 24 parry 15 base_force 20 cel 0 attack 20846 punch 5246 | lesson ('sword', 29) | fist 芳绫 0.18 | brawl 伙计 x8 D 0.77 k 1 48/h dagger)
+17:57:21 lesson sword not taught: '你向柳淳风请教有关「sword」的疑问。\n你今天太累了，结果什麽也没有学到。\n>'
+17:59:29 lesson sword not taught: '你向柳淳风请教有关「sword」的疑问。\n你今天太累了，结果什麽也没有学到。\n>'
+18:01:41 lesson sword not taught: '你向柳淳风请教有关「sword」的疑问。\n你今天太累了，结果什麽也没有学到。\n>'
+

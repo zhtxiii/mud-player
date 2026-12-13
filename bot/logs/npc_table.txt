@@ -1,0 +1,486 @@
+dp=0       ap=0       exp=0        kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    乾瘪老太婆 | - | d/choyin/npc/crone.c
+        in d/choyin/dragon_temple.c x1
+dp=0       ap=333     exp=0        kee=None str=24  cor=26  cps=None con=None aA=10  aD=None aArm=3   -           孤魂野鬼 | - | d/choyin/npc/ghost.c
+        in d/choyin/e_gate.c x1
+        in d/choyin/n_gate.c x1
+dp=0       ap=0       exp=1        kee=500  str=1   cor=None cps=None con=None aA=None aD=None aArm=None friendly    小娟 | - | d/chuenyu/xiaojuan2.c
+        in d/chuenyu/dungeon.c x1
+dp=0       ap=0       exp=0        kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           小孩 | - | d/green/npc/kid2.c
+        in d/green/path2.c x2
+dp=0       ap=0       exp=0        kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    小孩 | - | d/green/npc/kid3.c
+        in d/green/path8.c x2
+dp=0       ap=0       exp=0        kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    小孩 | - | d/green/npc/kid4.c
+        in d/green/cave0.c x2
+dp=0       ap=0       exp=0        kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           妇人 | - | d/green/npc/woman1.c
+        in d/green/house0.c x1
+        in d/green/shop0.c x1
+dp=0       ap=0       exp=0        kee=None str=30  cor=None cps=None con=20  aA=None aD=None aArm=None -           采石工 | - | d/green/npc/worker2.c
+        in d/green/station0.c x3
+        in d/green/station1.c x2
+dp=0       ap=333     exp=0        kee=None str=24  cor=26  cps=None con=None aA=10  aD=None aArm=3   -           野狗 | - | d/snow/npc/dog.c
+        in d/snow/eroad2.c x2
+dp=0       ap=0       exp=1        kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    庙祝 | - | d/snow/npc/keeper.c
+        in d/snow/temple.c x1
+dp=0       ap=0       exp=0        kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None peaceful    魏无极 | literate60 | d/snow/npc/teacher.c
+        in d/snow/school.c x1
+dp=0       ap=0       exp=0        kee=None str=27  cor=None cps=None con=None aA=None aD=None aArm=None friendly    苦力 | - | d/snow/npc/worker.c
+        in d/snow/square.c x4
+dp=0       ap=0       exp=0        kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           农妇 | - | d/village/npc/woman1.c
+        in d/village/fmhousback.c x1
+dp=2       ap=2       exp=5        kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    店小二 | - | d/city/npc/waiter.c
+        in d/city/jiulou.c x1
+        in d/city/jiulou_2.c x1
+dp=2       ap=2       exp=5        kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    茶博士 | - | u/cloud/npc/tea_waiter.c
+        in u/cloud/tearoom.c x1
+dp=5       ap=5       exp=10       kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None peaceful    官家小姐 | - | d/choyin/npc/girl.c
+        in d/choyin/bridge4.c x1
+dp=5       ap=5       exp=10       kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None peaceful    妇人 | - | d/choyin/npc/lady.c
+        in d/choyin/altar.c x1
+dp=5       ap=5       exp=10       kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None peaceful    丫鬟 | - | d/choyin/npc/maid.c
+        in d/choyin/bridge4.c x2
+dp=5       ap=5       exp=10       kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None peaceful    书生 | - | d/choyin/npc/scholar.c
+        in d/choyin/bridge2.c x2
+dp=5       ap=5       exp=10       kee=None str=27  cor=None cps=None con=None aA=None aD=None aArm=None -           收破烂的 | - | d/snow/npc/scavenger.c
+        in d/snow/mstreet2.c x1
+dp=5       ap=5       exp=10       kee=None str=10  cor=None cps=None con=None aA=None aD=None aArm=None friendly    李师师 | literate100 | u/cloud/npc/girl.c
+        in u/cloud/jiyuan2.c x1
+dp=5       ap=41676   exp=10       kee=None str=10  cor=None cps=None con=None aA=None aD=None aArm=None friendly    鸨母 | parry50,unarmed100 | u/cloud/npc/mother.c
+        in u/cloud/jiyuan.c x1
+dp=10      ap=10      exp=20       kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    农夫 | - | d/snow/npc/farmer.c
+        in d/snow/sroad2.c x2
+dp=15      ap=15      exp=30       kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    卖饼大叔 | - | d/choyin/npc/cake_vendor.c
+        in d/choyin/n_street1.c x1
+dp=15      ap=15      exp=30       kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    卖糖葫芦的 | - | d/choyin/npc/cucurbit_seller.c
+        in d/choyin/s_street1.c x1
+dp=15      ap=15      exp=30       kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    卖包子的 | - | d/choyin/npc/dumpling_seller.c
+        in d/choyin/n_street3.c x1
+        in d/choyin/s_street1.c x1
+dp=15      ap=15      exp=30       kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    卖饼大叔 | - | d/city/npc/caker.c
+        in d/city/bridge.c x1
+dp=15      ap=15      exp=30       kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    卖包子的 | - | d/city/npc/dumpling_seller.c
+        in d/city/bridge.c x1
+dp=27      ap=27      exp=55       kee=120  str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    老婆婆 | - | d/green/npc/oldwoman.c
+        in d/green/house2.c x1
+dp=35      ap=35      exp=70       kee=200  str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    老公公 | - | d/green/npc/oldman.c
+        in d/green/house2.c x1
+dp=50      ap=50      exp=100      kee=None str=27  cor=None cps=None con=None aA=None aD=None aArm=None -           乞丐 | - | d/snow/npc/beggar.c
+        in u/cloud/monky.c x2
+dp=50      ap=1225    exp=100      kee=None str=26  cor=30  cps=None con=None aA=15  aD=6   aArm=2   aggressive  疯狗 | - | d/snow/npc/crazy_dog.c
+        in d/snow/sroad4.c x1
+dp=50      ap=50      exp=100      kee=None str=30  cor=None cps=None con=30  aA=None aD=None aArm=None heroism     醉汉 | - | d/snow/npc/drunk.c
+        in d/snow/mstreet2.c x1
+dp=50      ap=50      exp=100      kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           武馆弟子 | - | d/snow/npc/trainee.c
+        in d/snow/school2.c x6
+dp=50      ap=50      exp=100      kee=None str=25  cor=23  cps=23  con=27  aA=None aD=None aArm=None friendly    仆役 | - | d/waterfog/npc/servant.c
+        in d/waterfog/storage.c x2
+dp=51      ap=5       exp=10       kee=None str=25  cor=None cps=None con=20  aA=None aD=None aArm=None -           工匠的小孩 | - | d/green/npc/kid1.c
+        in d/green/field1.c x1
+dp=59      ap=25      exp=50       kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           妇人 | - | d/green/npc/woman2.c
+        in d/green/house0.c x1
+dp=70      ap=70      exp=140      kee=None str=30  cor=None cps=None con=None aA=None aD=None aArm=None -           樵夫 | - | d/snow/npc/woodcutter.c
+        in d/snow/herbshop.c x1
+dp=71      ap=39      exp=30       kee=None str=None cor=None cps=None con=None aA=3   aD=None aArm=None friendly    沈万年 | - | d/green/npc/shen.c
+        in d/green/shop0.c x1
+dp=141     ap=102     exp=100      kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           婢女 | dodge10,force50,unarmed5 | d/latemoon/npc/servant.c
+        in d/latemoon/latemoon1.c x2
+dp=141     ap=1225    exp=100      kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None heroism     伙计 | dodge10,parry10,unarmed30 | u/cloud/npc/doctor.c
+        in u/cloud/drugstore.c x1
+dp=200     ap=200     exp=400      kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           王铁匠 | - | d/snow/npc/smith.c
+        in d/snow/smithy.c x1
+dp=241     ap=5408    exp=200      kee=None str=16  cor=24  cps=12  con=None aA=None aD=None aArm=None friendly    扫地僧 | cloudstaff15,dodge10,force20>lotusforce,lotusforce15,staff20>cloudstaff,unarmed25 | d/sanyen/npc/work_bonze.c
+        in d/sanyen/tower.c x1
+dp=250     ap=250     exp=500      kee=200  str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    村长 | - | d/green/npc/oldman2.c
+        in d/green/house4.c x1
+dp=250     ap=5708    exp=500      kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    宝官 | parry70,unarmed50 | u/cloud/npc/judge.c
+        in u/cloud/duchang.c x1
+dp=300     ap=300     exp=600      kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    进香客 | - | d/temple/npc/guest.c
+        in d/temple/ladder2.c x1
+dp=433     ap=50      exp=100      kee=None str=30  cor=None cps=None con=20  aA=None aD=None aArm=None -           工匠 | - | d/green/npc/worker1.c
+        in d/green/house1.c x1
+dp=500     ap=500     exp=1000     kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None peaceful    汤掌柜 | - | d/choyin/npc/boss.c
+        in d/choyin/hotel1.c x1
+dp=500     ap=500     exp=1000     kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None peaceful    钱掌柜 | - | d/city/npc/boss.c
+        in d/city/jiulou.c x1
+dp=500     ap=500     exp=1000     kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None peaceful    丫鬟 | - | d/city/shangshu/npc/maid.c
+        in d/city/shangshu/chufang.c x1
+dp=500     ap=500     exp=1000     kee=None str=20  cor=17  cps=None con=None aA=None aD=None aArm=None friendly    小金鼠 | - | d/latemoon/park/npc/dodo1.c
+        in d/latemoon/park/moroom.c x1
+dp=541     ap=541     exp=500      kee=None str=23  cor=17  cps=22  con=None aA=None aD=None aArm=None peaceful    家丁 | dodge10,parry10,unarmed10 | d/choyin/npc/servant.c
+        in d/choyin/hotel2.c x3
+dp=541     ap=833     exp=500      kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None aggressive  土匪 | dodge10,parry10,sword20 | d/oldpine/npc/fat_bandit.c
+        in d/oldpine/pine1.c x1
+        in d/oldpine/spath1.c x1
+dp=641     ap=641     exp=600      kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None aggressive  土匪探哨 | dodge10,parry10,sword10 | d/oldpine/npc/bandit.c
+        in d/oldpine/spath1.c x3
+dp=833     ap=541     exp=500      kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    茶工 | dodge20,parry20,throwing10,unarmed10 | u/cloud/npc/worker.c
+        in u/cloud/eroad4.c x6
+dp=941     ap=1014    exp=900      kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None aggressive  土匪 | dodge10,parry15,sword15 | d/oldpine/npc/tall_bandit.c
+        in d/oldpine/pine1.c x1
+        in d/oldpine/spath1.c x1
+dp=1114    ap=1333    exp=1000     kee=350  str=25  cor=None cps=None con=None aA=None aD=None aArm=None heroism     玄和 | dodge15,force20,parry18,spells15,unarmed20 | d/temple/npc/little_taoist2.c
+        in d/temple/inneryard.c x1
+dp=1333    ap=1002    exp=1000     kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           婢女 | dodge20,force50,unarmed5 | d/latemoon/npc/servant2.c
+        in d/latemoon/room/room4.c x1
+dp=1376    ap=1133    exp=800      kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    小沙弥 | buddhism50,dodge25,force30>lotusforce,lotusforce30,unarmed20 | d/sanyen/npc/little_bonze.c
+        in d/sanyen/back_temple.c x1
+dp=1614    ap=1833    exp=1500     kee=350  str=25  cor=None cps=None con=None aA=None aD=None aArm=None heroism     玄真 | dodge15,force20,parry18,spells15,staff20 | d/temple/npc/little_taoist1.c
+        in d/temple/ladder1.c x1
+dp=1625    ap=1625    exp=500      kee=None str=12  cor=None cps=None con=None aA=None aD=None aArm=None friendly    小园工 | dodge30,parry30,sword30 | d/chuenyu/npc/smallgardener.c
+        in d/chuenyu/north_garden.c x2
+        in d/chuenyu/south_garden.c x2
+dp=1625    ap=1625    exp=500      kee=None str=12  cor=None cps=None con=None aA=None aD=None aArm=None friendly    裁缝 | dodge30,parry30,sword30 | u/cloud/npc/tailor.c
+        in u/cloud/tailory.c x1
+dp=2337    ap=1033    exp=700      kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    女佣人 | dodge35,parry25,throwing20,unarmed10 | d/chuenyu/npc/cleangirl.c
+        in d/chuenyu/east_blackge.c x1
+dp=2500    ap=19291   exp=5000     kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    商人 | bloodystrike20,iron-cloth50,unarmed30>bloodystrike | d/city/npc/trader.c
+        in d/city/street4.c x1
+dp=2541    ap=3076    exp=2500     kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None peaceful    老道士 | dodge10,parry15,whip25 | d/temple/npc/old_taoist.c
+        in d/temple/restroom1.c x1
+dp=2625    ap=43166   exp=1500     kee=None str=27  cor=None cps=None con=None aA=None aD=None aArm=None heroism     船夫 | dodge30,parry50,unarmed100 | u/cloud/npc/boater.c
+        in u/cloud/dukou.c x1
+dp=2737    ap=4649    exp=1100     kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    烧饭僧 | blade45,buddhism40,dodge35,force40>lotusforce,lotusforce50,unarmed40 | d/sanyen/npc/cook_bonze.c
+        in d/sanyen/kitchen.c x1
+dp=3666    ap=10000   exp=1000     kee=200  str=80  cor=80  cps=5   con=40  aA=30  aD=20  aArm=30  -           岩蛭 | - | d/goathill/npc/worm.c
+        in d/goathill/cavern1.c x2
+        in d/goathill/cavern2.c x3
+        in d/goathill/cavern4.c x2
+dp=4125    ap=17291   exp=3000     kee=None str=26  cor=None cps=None con=None aA=None aD=None aArm=None heroism     李火狮 | dodge30,liuh-ken20,unarmed30>liuh-ken | d/snow/npc/fist_trainer.c
+        in d/snow/school2.c x1
+dp=4666    ap=4666    exp=2000     kee=None str=26  cor=22  cps=26  con=None aA=None aD=None aArm=None friendly    知客僧 | dodge40,force40,unarmed40 | d/sanyen/npc/greeting.c
+        in d/sanyen/front_yard.c x2
+        in d/sanyen/gate.c x2
+dp=5000    ap=40375   exp=10000    kee=None str=26  cor=30  cps=None con=None aA=45  aD=40  aArm=45  aggressive  狼狗 | - | d/oldpine/npc/wolf_dog.c
+        in d/oldpine/pine7.c x1
+dp=5125    ap=5125    exp=4000     kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=30  -           昭仪 | blade10>spring-blade,dodge30,force50,spring-blade7,unarmed30 | d/latemoon/npc/girl.c
+        in d/latemoon/latebook.c x1
+dp=5125    ap=5125    exp=4000     kee=None str=26  cor=24  cps=12  con=None aA=None aD=None aArm=None friendly    跛僧人 | buddhism60,dodge30,force90>lotusforce,lotusforce90,unarmed30 | d/sanyen/npc/cripple.c
+        in d/sanyen/inner_yard.c x1
+dp=5166    ap=5166    exp=2500     kee=None str=20  cor=26  cps=26  con=None aA=None aD=None aArm=None peaceful    贵公子 | dodge40,parry40,sword40,unarmed40 | d/choyin/npc/youngman.c
+        in d/choyin/hotel2.c x1
+dp=5208    ap=0       exp=0        kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           大老鼠 | dodge50 | d/chuenyu/npc/highrat.c
+        in d/chuenyu/tortureroom.c x2
+        in d/chuenyu/tortureroom2.c x2
+        in d/chuenyu/tunnel1.c x1
+dp=5208    ap=2666    exp=0        kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    旅客 | dodge50,unarmed40 | d/snow/npc/traveller.c
+        in d/snow/inn.c x2
+dp=5208    ap=2666    exp=0        kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    旅客 | dodge50,throwing30,unarmed40 | d/snow/npc/trav_blade.c
+        in d/snow/square.c x3
+dp=5333    ap=5333    exp=5000     kee=None str=30  cor=None cps=None con=30  aA=None aD=None aArm=None heroism     明心 | dodge20,force25>gouyee,gouyee30,magic27>taoism,necromancy28,parry20,spells25>necromancy,taoism30,unarmed20 | d/temple/npc/taoist2.c
+        in d/temple/trainroom.c x1
+dp=5349    ap=8361    exp=1800     kee=None str=30  cor=None cps=None con=None aA=None aD=None aArm=None heroism     药僧 | buddhism60,dodge45,force50>lotusforce,lotusforce58,unarmed55 | d/sanyen/npc/drug_bonze.c
+        in d/sanyen/heal_room.c x1
+dp=5408    ap=100     exp=200      kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           蜜蜂 | dodge50 | d/chuenyu/npc/bee.c
+        in d/chuenyu/west_garden.c x2
+dp=5666    ap=24333   exp=3000     kee=400  str=80  cor=80  cps=5   con=40  aA=40  aD=30  aArm=40  -           肥岩蛭 | - | d/goathill/npc/fat_worm.c
+        in d/goathill/cavern2.c x1
+dp=6008    ap=3466    exp=800      kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    杜宽 | dodge50,literate70,unarmed40 | d/snow/npc/post_officer.c
+        in d/snow/postoffice.c x1
+dp=6208    ap=10000   exp=1000     kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    杂货贩 | dodge50,throwing30,unarmed60 | u/cloud/npc/seller.c
+        in u/cloud/zaihuoy.c x1
+dp=6266    ap=8808    exp=3600     kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None aggressive  土匪喽罗 | dodge40,parry40,sword50 | d/oldpine/npc/bandit_guard.c
+        in d/oldpine/keep1.c x4
+        in d/oldpine/keep2.c x2
+dp=6637    ap=6637    exp=5000     kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           圆春 | dodge25>stormdance,force50,stormdance5,tenderzhi5,unarmed25>tenderzhi | d/latemoon/room/npc/spring2.c
+        in d/latemoon/room/lcenter.c x1
+dp=7208    ap=11000   exp=2000     kee=None str=28  cor=27  cps=25  con=None aA=None aD=None aArm=None heroism     紫衣家丁 | dodge50,hammer60,parry50 | d/chuenyu/npc/jiading3.c
+        in d/chuenyu/rope_bridge.c x2
+dp=8666    ap=78000   exp=6000     kee=None str=None cor=None cps=None con=None aA=40  aD=None aArm=None aggressive  土匪爪牙 | blade40,dodge40,parry40 | d/goathill/npc/bandit.c
+        in d/goathill/mroad4.c x3
+dp=8666    ap=6333    exp=6000     kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           黑衣人 | dodge40,parry20,sword20,throwing20,unarmed20 | d/oldpine/npc/spy.c
+        in d/oldpine/tree1.c x1
+dp=9666    ap=16000   exp=7000     kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           袭人 | dodge40,force40,tenderzhi10,unarmed40>tenderzhi | d/latemoon/park/npc/shiren.c
+        in d/latemoon/park/pavilion1.c x1
+dp=10000   ap=92000   exp=20000    kee=600  str=48  cor=52  cps=22  con=None aA=60  aD=None aArm=40  killer      巨型犬 | - | d/chuenyu/npc/wolfdog.c
+        in d/chuenyu/east_garden.c x3
+dp=10000   ap=500     exp=1000     kee=None str=20  cor=None cps=None con=None aA=None aD=None aArm=None peaceful    小白兔 | - | d/latemoon/park/npc/rabbit.c
+        in d/latemoon/park/paroad2.c x2
+dp=10208   ap=14000   exp=5000     kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           美珊 | dodge40>stormdance,force50,stormdance5,tenderzhi10,unarmed40>tenderzhi | d/latemoon/park/npc/maysan.c
+        in d/latemoon/park/moon4.c x1
+dp=10208   ap=14000   exp=5000     kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           惜春 | dodge40>stormdance,force50,stormdance5,tenderzhi10,unarmed40>tenderzhi | d/latemoon/room/npc/spring1.c
+        in d/latemoon/room/room4.c x1
+dp=10300   ap=10300   exp=1300     kee=400  str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    杨掌柜 | dodge60,literate70,unarmed60 | d/snow/npc/herbalist.c
+        in d/snow/herbshop.c x1
+dp=11125   ap=11125   exp=10000    kee=None str=None cor=22  cps=None con=None aA=None aD=None aArm=None peaceful    清虚 | dodge30,force30>gouyee,gouyee40,magic35>taoism,necromancy30,parry25,spells35>necromancy,taoism40,unarmed30 | d/temple/npc/taoist.c
+        in d/temple/trainroom.c x1
+dp=11125   ap=101541  exp=10000    kee=None str=28  cor=27  cps=25  con=None aA=None aD=None aArm=None -           趟子手 | blade50>spring-blade,dodge30,force20,literate10,parry50,spring-blade40,unarmed60 | u/cloud/npc/bfighter.c
+        in u/cloud/biaoju.c x1
+dp=12666   ap=51666   exp=10000    kee=None str=27  cor=None cps=None con=None aA=None aD=None aArm=None heroism     卧龙岗强盗 | blade40,dodge40,parry50,unarmed100 | u/cloud/npc/gangster.c
+        in u/cloud/dragonhill/hummock.c x2
+dp=12666   ap=31333   exp=10000    kee=None str=29  cor=26  cps=29  con=27  aA=None aD=None aArm=None friendly    化缘和尚 | chanting30,cloudstaff20,dodge40,force60>lotusforce,literate50,lotusforce20,parry60>cloudstaff,staff60,unarmed80 | u/cloud/npc/monk.c
+        in u/cloud/monky.c x1
+dp=13000   ap=76000   exp=4000     kee=600  str=80  cor=80  cps=5   con=40  aA=60  aD=25  aArm=40  -           大岩蛭 | - | d/goathill/npc/big_worm.c
+        in d/goathill/cavern3.c x2
+        in d/goathill/cavern4.c x1
+dp=15000   ap=15000   exp=30000    kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    卖艺壮汉 | - | d/city/npc/vendor.c
+        in d/city/bridge.c x1
+dp=15000   ap=51333   exp=30000    kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    行人 | parry40,spicyclaw20,unarmed40>spicyclaw | d/city/npc/walker.c
+        in d/city/street2.c x2
+        in d/city/street4.c x1
+dp=15000   ap=144333  exp=30000    kee=260  str=10  cor=50  cps=None con=None aA=70  aD=70  aArm=60  aggressive  金银花蛇 | - | d/oldpine/npc/venomsnake.c
+        in d/oldpine/epath3.c x2
+        in d/oldpine/stone.c x1
+dp=15000   ap=11208   exp=6000     kee=None str=26  cor=14  cps=29  con=None aA=None aD=None aArm=None friendly    僧人 | dodge60,force60,unarmed50 | d/sanyen/npc/bonze.c
+        in d/sanyen/road2.c x1
+dp=15208   ap=12666   exp=10000    kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           婢女 | dodge50,force50,unarmed40 | d/latemoon/room/npc/servant.c
+        in d/latemoon/room/eastroom.c x1
+        in d/latemoon/room/westroom.c x1
+dp=15291   ap=10000   exp=1000     kee=1000 str=30  cor=35  cps=None con=None aA=None aD=None aArm=25  heroism     伙计 | dodge70,parry60,unarmed60 | u/cloud/npc/box_waiter.c
+        in u/cloud/woodboxy.c x8
+dp=16291   ap=2333    exp=2000     kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=30  -           芳绫 | dodge30>stormdance,force15,move30,stormdance20,unarmed20,whip20 | d/latemoon/npc/funlin.c
+        in d/latemoon/latemoon6.c x1
+dp=16291   ap=11000   exp=2000     kee=800  str=29  cor=None cps=None con=None aA=None aD=None aArm=20  heroism     林三爷 | dodge70,parry60,unarmed60 | u/cloud/npc/box_boss.c
+        in u/cloud/woodboxy.c x1
+dp=19000   ap=82000   exp=10000    kee=900  str=80  cor=80  cps=5   con=40  aA=60  aD=35  aArm=80  -           巨岩蛭 | - | d/goathill/npc/huge_worm.c
+        in d/goathill/cavern3.c x2
+dp=19291   ap=6125    exp=5000     kee=None str=27  cor=26  cps=25  con=None aA=None aD=None aArm=None heroism     护院 | dodge70,move100,parry70,sword30,unarmed20 | d/chuenyu/npc/guard.c
+        in d/chuenyu/west_blackge.c x2
+dp=21000   ap=112254  exp=12000    kee=None str=27  cor=26  cps=15  con=None aA=20  aD=10  aArm=70  -           杀手 | dodge20>pyrobat-steps,move30,parry40,pyrobat-steps20,six-chaos-sword27,sword40>six-chaos-sword,unarmed40 | d/latemoon/room/npc/killer.c
+        in d/latemoon/room/lstudio.c x1
+dp=21333   ap=0       exp=0        kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           大老鼠 | dodge80 | d/chuenyu/npc/rat.c
+        in d/chuenyu/smallstorage.c x6
+dp=21333   ap=0       exp=0        kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           大老鼠 | dodge80 | d/village/npc/rat.c
+        in d/village/smallstorage.c x6
+dp=21833   ap=1625    exp=500      kee=None str=12  cor=None cps=None con=None aA=None aD=None aArm=None friendly    弈者 | dodge80,throwing30,unarmed10 | u/cloud/npc/chess_player.c
+        in u/cloud/tearoom2.c x1
+dp=22333   ap=500     exp=1000     kee=None str=20  cor=None cps=None con=None aA=None aD=None aArm=None peaceful    金丝雀 | - | d/latemoon/park/npc/bird.c
+        in d/latemoon/park/moon4.c x2
+dp=22333   ap=500     exp=1000     kee=None str=20  cor=None cps=None con=None aA=None aD=None aArm=None peaceful    金丝雀 | - | d/latemoon/upstar/npc/bird.c
+        in d/latemoon/upstar/uplook.c x2
+dp=22666   ap=22666   exp=20000    kee=900  str=None cor=None cps=None con=None aA=None aD=20  aArm=60  peaceful    黑无常 | dodge40,unarmed40 | d/death/npc/bgargoyle.c
+        in d/death/gateway.c x1
+dp=22666   ap=22666   exp=20000    kee=900  str=None cor=None cps=None con=None aA=None aD=None aArm=None peaceful    白无常 | dodge40,unarmed40 | d/death/npc/wgargoyle.c
+        in d/death/gate.c x1
+dp=25000   ap=25000   exp=50000    kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    后备兵 | - | d/canyon/npc/seller.c
+        in d/canyon/blackmarket.c x1
+dp=25208   ap=190666  exp=20000    kee=None str=25  cor=23  cps=23  con=27  aA=None aD=None aArm=None peaceful    水烟阁武士 | celestial50,celestrike50,dodge50,force50>celestial,parry50,unarmed60>celestrike | d/waterfog/npc/guard.c
+        in d/waterfog/entrance.c x2
+        in d/waterfog/sroad3.c x2
+dp=26333   ap=6125    exp=5000     kee=None str=27  cor=26  cps=25  con=None aA=None aD=None aArm=None heroism     狱卒 | dodge80,move100,parry80,sword30,unarmed20 | d/chuenyu/npc/guard2.c
+        in d/chuenyu/tortureroom.c x2
+        in d/chuenyu/tortureroom2.c x2
+dp=28291   ap=299791  exp=14000    kee=None str=None cor=None cps=None con=None aA=60  aD=None aArm=None aggressive  土匪首领 | axe70,dodge70,parry60 | d/goathill/npc/bandit_leader.c
+        in d/goathill/mroad4.c x1
+dp=31375   ap=31375   exp=1000     kee=None str=27  cor=26  cps=25  con=None aA=None aD=None aArm=None peaceful    门房 | dodge90,parry60,unarmed90 | d/city/shangshu/npc/guard.c
+        in d/city/shangshu/gate.c x1
+dp=32375   ap=3125    exp=2000     kee=500  str=20  cor=20  cps=30  con=None aA=None aD=None aArm=30  -           园工 | dodge30,force50,gouyee30,literate10,magic50,necromancy30,parry30,scratching30,spells50>necromancy,sword30,taoism30,unarmed30 | d/chuenyu/npc/gardener.c
+        in d/chuenyu/west_garden.c x1
+dp=35375   ap=23290   exp=5000     kee=1000 str=20  cor=50  cps=None con=None aA=None aD=None aArm=30  friendly    游客 | dodge90,unarmed76 | d/choyin/npc/visitor.c
+        in d/choyin/bridge1.c x4
+        in d/choyin/bridge3.c x4
+dp=40000   ap=656000  exp=80000    kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    商人 | celestial80,celestrike80,unarmed80>celestrike | d/village/npc/trader1.c
+        in d/village/road2.c x2
+dp=41666   ap=0       exp=0        kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           苍蝇 | dodge100 | u/cloud/npc/fly.c
+        in u/cloud/butchery.c x6
+dp=41766   ap=50      exp=100      kee=None str=6   cor=8   cps=None con=None aA=None aD=None aArm=None peaceful    蝴蝶 | - | d/latemoon/npc/butterfly.c
+        in d/latemoon/sroad4.c x1
+        in d/latemoon/sroad5.c x1
+dp=42366   ap=5908    exp=700      kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    采花妞 | dodge100,parry25,throwing50,unarmed10 | d/chuenyu/npc/flowergirl.c
+        in d/chuenyu/littlegarden.c x5
+dp=42366   ap=5908    exp=700      kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    采花妞 | dodge100,parry25,throwing50,unarmed10 | d/village/npc/flowergirl.c
+        in d/village/littlegarden.c x5
+dp=44166   ap=44166   exp=2500     kee=None str=29  cor=None cps=None con=None aA=None aD=None aArm=None heroism     郑屠夫 | dodge100,parry100,unarmed100 | u/cloud/npc/butcher.c
+        in u/cloud/butchery.c x1
+dp=45208   ap=42666   exp=40000    kee=None str=26  cor=None cps=None con=None aA=None aD=None aArm=None peaceful    小兵 | dodge50,parry60,unarmed40 | d/canyon/npc/guard1.c
+        in d/canyon/camp3.c x2
+        in d/canyon/camp4.c x2
+dp=45208   ap=42666   exp=40000    kee=None str=26  cor=None cps=None con=None aA=None aD=None aArm=None peaceful    老兵 | dodge50,parry60,unarmed40 | d/canyon/npc/guard2.c
+        in d/canyon/camp4.c x1
+dp=54291   ap=95458   exp=40000    kee=None str=30  cor=30  cps=None con=None aA=30  aD=20  aArm=None -           疯老头子 | dodge70,force100,necromancy70,spells50>necromancy,unarmed50 | d/oldpine/npc/maniac.c
+        in d/oldpine/epath3.c x1
+        in d/oldpine/passage.c x1
+dp=54291   ap=180625  exp=40000    kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           家丁 | blade70>spring-blade,dodge70,parry90,spring-blade40 | u/cloud/npc/jiading.c
+        in u/cloud/m_house.c x2
+dp=61666   ap=263000  exp=20000    kee=None str=29  cor=30  cps=30  con=None aA=70  aD=20  aArm=None heroism     刘安禄 | blade40,parry40 | d/snow/npc/guard.c
+        in d/snow/school1.c x1
+dp=61666   ap=61666   exp=20000    kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    兵器贩子 | dodge100,sword60,unarmed100 | u/cloud/npc/weaponor.c
+        in u/cloud/weapony.c x1
+dp=63458   ap=29333   exp=8000     kee=None str=29  cor=26  cps=29  con=27  aA=None aD=None aArm=None friendly    瓜农 | chaos-steps30,dodge50>chaos-steps,fonxanforce30,fonxansword30,force60>fonxanforce,parry50>fonxansword,unarmed80 | d/village/npc/meloner.c
+        in d/village/melonguard.c x3
+dp=65208   ap=65208   exp=60000    kee=None str=26  cor=None cps=None con=None aA=None aD=None aArm=None peaceful    小兵 | blade50,dodge50,parry60,unarmed40 | d/canyon/npc/door_guard.c
+        in d/canyon/camp1.c x2
+dp=70922   ap=345791  exp=60000    kee=None str=25  cor=23  cps=23  con=27  aA=None aD=None aArm=None peaceful    水烟阁司事 | celestial70,celestrike60,dodge65,force70>celestial,parry60,unarmed70>celestrike | d/waterfog/npc/watcher.c
+        in d/waterfog/clifftop.c x1
+dp=72000   ap=0       exp=0        kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           老鼠 | dodge120 | d/snow/npc/rat.c
+        in d/snow/inn_2f.c x6
+dp=73000   ap=42666   exp=1000     kee=None str=18  cor=18  cps=21  con=None aA=None aD=None aArm=None heroism     彩衣少女 | dodge40>stormdance,parry20,snowwhip30,stormdance40,whip40>snowwhip | u/cloud/npc/lm_guard.c
+        in d/latemoon/entrance.c x2
+dp=74291   ap=90375   exp=60000    kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           蓝雨梅 | dodge70>stormdance,force50,throwing90,unarmed60 | d/latemoon/npc/yumay.c
+        in d/latemoon/latemoon3.c x1
+dp=84291   ap=161541  exp=70000    kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None peaceful    梦玉楼 | dodge70,force100,snowshade-sword30,stormdance10,sword70>snowshade-sword,unarmed50 | d/latemoon/room/npc/tguest.c
+        in d/latemoon/room/guest2.c x1
+dp=89000   ap=90922   exp=80000    kee=None str=27  cor=None cps=None con=None aA=None aD=None aArm=None peaceful    小队长 | dodge60,force60,parry60,sword60,unarmed65 | d/canyon/npc/leader1.c
+        in d/canyon/camp5.c x2
+dp=89000   ap=90922   exp=80000    kee=None str=27  cor=None cps=None con=None aA=None aD=None aArm=None peaceful    老队长 | blade60,dodge60,force60,parry60,unarmed65 | d/canyon/npc/leader2.c
+        in d/canyon/camp6.c x1
+dp=110375  ap=80333   exp=80000    kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None peaceful    上官钰翎 | dodge90,force100,stormdance50,unarmed20 | d/latemoon/park/npc/girl_yu.c
+        in d/latemoon/park/moroom.c x1
+dp=114291  ap=485875  exp=100000   kee=None str=27  cor=26  cps=25  con=None aA=70  aD=30  aArm=70  peaceful    守城官兵 | dodge70,move100,parry70,sword70,unarmed70 | d/choyin/npc/cityguard.c
+        in d/choyin/e_gate.c x2
+        in d/choyin/n_gate.c x2
+        in d/choyin/s_gate.c x2
+dp=114291  ap=343000  exp=100000   kee=None str=None cor=None cps=None con=None aA=60  aD=20  aArm=None peaceful    酒楼守卫 | dodge70,force65,parry60,sword60 | d/choyin/npc/guard.c
+        in d/choyin/hotel3.c x3
+dp=114291  ap=485875  exp=100000   kee=None str=27  cor=26  cps=25  con=None aA=70  aD=30  aArm=70  heroism     县城官兵 | dodge70,move100,parry70,sword70,unarmed70 | obj/npc/garrison.c
+        in d/choyin/n_gate.c x2
+        in u/cloud/nwroad3.c x2
+dp=117333  ap=4125    exp=3000     kee=None str=None cor=None cps=None con=28  aA=None aD=None aArm=None heroism     飞贼 | dodge140,move100,parry100,stealing70,unarmed30 | u/cloud/npc/thief.c
+        in u/cloud/park.c x1
+dp=121333  ap=109000  exp=100000   kee=1000 str=30  cor=70  cps=None con=None aA=30  aD=10  aArm=50  aggressive  护草神兽 | - | d/choyin/npc/lion.c
+        in d/choyin/lionroom.c x1
+dp=129333  ap=185666  exp=15000    kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=100 -           苗郁淑 | dodge40>stormdance,force50,stormdance50,tenderzhi60,unarmed40>tenderzhi | d/latemoon/room/npc/yushou.c
+        in d/latemoon/room/lcenter.c x1
+dp=130375  ap=920125  exp=100000   kee=None str=27  cor=26  cps=25  con=None aA=90  aD=40  aArm=90  peaceful    京师守城兵 | dodge90,move100,parry90,sword90,unarmed90 | d/city/npc/guard.c
+        in d/city/eastdoor1.c x3
+        in d/city/eastdoor2.c x3
+        in d/city/northdoor.c x3
+        in d/city/southdoor.c x3
+dp=134291  ap=134291  exp=120000   kee=None str=27  cor=None cps=None con=None aA=None aD=None aArm=None peaceful    大队长 | dodge70,force70,parry70,sword70,unarmed65 | d/canyon/npc/captain.c
+        in d/canyon/camp6.c x1
+dp=140625  ap=0       exp=0        kee=None str=44  cor=24  cps=18  con=None aA=None aD=None aArm=None -           老者 | dodge150,force1,parry1,unarmed1 | d/choyin/npc/oldman.c
+        in d/choyin/rockyu.c x1
+dp=140625  ap=0       exp=0        kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           蛐蛐 | dodge150 | d/chuenyu/npc/frog.c
+        in d/chuenyu/smallyard.c x2
+dp=141325  ap=42366   exp=700      kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    卖花姑娘 | dodge150,parry25,throwing100,unarmed40 | d/chuenyu/npc/flower_seller.c
+        in d/chuenyu/sunnyroad.c x1
+dp=141541  ap=91666   exp=50000    kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None peaceful    芙云 | dodge70>stormdance,force100,stormdance30,sword100,unarmed50 | d/latemoon/room/npc/guest.c
+        in d/latemoon/room/guest1.c x1
+dp=143125  ap=44166   exp=2500     kee=None str=29  cor=None cps=None con=None aA=None aD=None aArm=None heroism     厨子 | dagger100,dodge150,parry100 | d/chuenyu/npc/cook.c
+        in d/chuenyu/kitchen.c x1
+dp=160625  ap=224708  exp=20000    kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=70  -           龙韶吟 | dodge50>stormdance,force100,stormdance50,tenderzhi50,unarmed70>tenderzhi | d/latemoon/room/npc/shaoin.c
+        in d/latemoon/room/flower1.c x1
+dp=161666  ap=161666  exp=120000   kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    万晓生 | dodge100,sword100,unarmed100 | d/city/npc/weaponor.c
+        in d/city/weapon.c x1
+dp=180375  ap=1166208 exp=150000   kee=None str=30  cor=26  cps=25  con=30  aA=100 aD=None aArm=100 friendly    黄霸 | dodge90,force60>serpentforce,hammer90,parry80,serpentforce70 | d/goathill/npc/bandit_hwang.c
+        in d/goathill/temple1.c x1
+dp=184333  ap=210625  exp=70000    kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           金仪彤 | dodge40>stormdance,force50,stormdance50,tenderzhi50,unarmed50>tenderzhi | d/latemoon/room/npc/eton.c
+        in d/latemoon/room/bathroom.c x1
+dp=184666  ap=55666   exp=14000    kee=None str=20  cor=20  cps=30  con=None aA=None aD=None aArm=40  -           僵尸侍者 | dodge80,force50,gouyee60,literate10,magic60,necromancy60,parry80,scratching20,spells60>necromancy,sword100,taoism60,unarmed100 | d/temple/npc/trainer.c
+        in d/temple/temple1.c x1
+dp=190666  ap=160625  exp=20000    kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    采花少女 | dodge70>stormdance,force15,parry30,stormdance45,throwing150,unarmed120 | d/latemoon/park/npc/flwgirl.c
+        in d/latemoon/park/moon5.c x4
+dp=190666  ap=160625  exp=20000    kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    渔夫 | dodge70>stormdance,force15,parry30,stormdance45,throwing150,unarmed120 | d/village/npc/fisher.c
+        in d/village/lakeside.c x3
+dp=220666  ap=91666   exp=50000    kee=None str=None cor=None cps=30  con=None aA=None aD=None aArm=30  -           僵尸护法 | dodge100,force30>gouyee,gouyee60,literate50,magic30,necromancy60,parry100,spells60>necromancy,sword100,taoism70,unarmed50 | d/temple/npc/tfighter.c
+        in d/temple/temple1.c x1
+dp=244708  ap=425875  exp=40000    kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=70  -           虞琼衣 | dodge70>stormdance,force100,stormdance50,tenderzhi70,unarmed70>tenderzhi | d/latemoon/room/npc/yuchoun.c
+        in d/latemoon/room/corridor7.c x1
+dp=254708  ap=383333  exp=50000    kee=None str=None cor=None cps=None con=None aA=70  aD=None aArm=None aggressive  土匪首领 | blade60,dodge70,parry70 | d/oldpine/npc/bandit_leader.c
+        in d/oldpine/keep2.c x1
+        in d/oldpine/keep3.c x3
+dp=264291  ap=554224  exp=250000   kee=None str=28  cor=28  cps=28  con=None aA=60  aD=30  aArm=None -           武官 | dodge70,parry70,sword75,unarmed60 | d/choyin/npc/sergeant.c
+        in d/choyin/hotel1.c x1
+dp=274291  ap=1385000 exp=260000   kee=None str=None cor=None cps=None con=None aA=100 aD=None aArm=None aggressive  常老大 | blade100,dodge70,force60,parry100 | d/oldpine/npc/bandit_commander.c
+        in d/oldpine/keep3.c x1
+dp=286791  ap=56458   exp=1000     kee=None str=16  cor=24  cps=11  con=None aA=None aD=None aArm=None friendly    柳绘心 | chaos-steps70,dodge50>chaos-steps,fonxanforce40,fonxansword40,force30,literate70,liuh-ken40,parry40>fonxansword,sword30>fonxansword,unarmed20>liuh-ken | d/snow/npc/girl.c
+        in d/snow/nyard.c x1
+dp=286884  ap=846000  exp=270000   kee=None str=25  cor=23  cps=23  con=27  aA=None aD=None aArm=None peaceful    颜违 | celestial90,celestrike80,dodge75,force100>celestial,parry80,unarmed80>celestrike | d/waterfog/npc/elder7.c
+        in d/waterfog/forehall.c x1
+dp=292000  ap=360625  exp=220000   kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    李掌柜 | dodge120,sword120,unarmed150 | d/city/npc/shoer.c
+        in d/city/boots.c x1
+dp=303708  ap=384791  exp=99000    kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=70  -           曲馥琪 | dodge70>stormdance,force50,stormdance50,tenderzhi70,unarmed50>tenderzhi | d/latemoon/room/npc/fochin.c
+        in d/latemoon/room/kitchen.c x1
+dp=313000  ap=240666  exp=70000    kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None peaceful    庾清尘 | dodge60>stormdance,force50>gouyee,gouyee60,literate90,magic30,necromancy60,parry40>scratching,scratching60,spells70>necromancy,stormdance60,sword40>scratching | d/city/shangshu/npc/qing_chen.c
+        in d/city/shangshu/neizhai.c x1
+dp=314291  ap=302666  exp=300000   kee=None str=20  cor=None cps=None con=None aA=None aD=None aArm=15  peaceful    赫造基 | dodge40,force25>gouyee,gouyee50,literate60,magic60>taoism,necromancy70,parry35,spells80>necromancy,sword40,taoism60,unarmed30 | d/canyon/npc/adviser.c
+        in d/canyon/camp8.c x1
+dp=314333  ap=370666  exp=200000   kee=600  str=44  cor=37  cps=None con=None aA=80  aD=30  aArm=70  aggressive  朦胧鬼影 | - | d/choyin/npc/shadow.c
+        in d/choyin/tomb1.c x3
+dp=333333  ap=0       exp=0        kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           蚂蚁 | dodge200 | d/chuenyu/npc/ant.c
+        in d/chuenyu/smallyard.c x2
+dp=394607  ap=1042794 exp=360000   kee=None str=25  cor=23  cps=23  con=27  aA=None aD=None aArm=100 peaceful    陈坚石 | celestial90,celestrike80,dodge95,force100>celestial,parry80,staff100,unarmed95>celestrike | d/waterfog/npc/elder6.c
+        in d/waterfog/forehall.c x1
+dp=404708  ap=1216208 exp=200000   kee=None str=None cor=None cps=None con=None aA=50  aD=None aArm=70  -           莫欣芳 | dodge70>stormdance,force50,stormdance50,tenderzhi70,unarmed50>tenderzhi | d/latemoon/upstar/npc/shinfun.c
+        in d/latemoon/upstar/uproom2.c x1
+dp=420666  ap=322000  exp=250000   kee=1800 str=40  cor=70  cps=None con=None aA=60  aD=20  aArm=90  aggressive  黑冠巨蟒 | - | d/oldpine/npc/serpent.c
+        in d/oldpine/lake.c x5
+dp=443000  ap=214291  exp=200000   kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           蓝筱薇 | dodge80>stormdance,force70,stormdance50,sword70,unarmed70 | d/latemoon/npc/shaowei.c
+        in d/latemoon/miroom2.c x1
+dp=443000  ap=214291  exp=200000   kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           昭蓉 | dodge80>stormdance,force70,stormdance50,sword70,unarmed70 | d/latemoon/npc/zauron.c
+        in d/latemoon/latemoon2.c x1
+dp=453666  ap=343333  exp=10000    kee=800  str=29  cor=56  cps=None con=None aA=None aD=None aArm=None heroism     保镖 | dodge220,parry140,unarmed200 | u/cloud/npc/room_gua.c
+        in u/cloud/rich.c x5
+dp=454708  ap=1266208 exp=250000   kee=None str=None cor=None cps=None con=None aA=50  aD=None aArm=70  -           邢千慧 | dodge70>stormdance,force50,stormdance50,tenderzhi70,unarmed50>tenderzhi | d/latemoon/upstar/npc/huei.c
+        in d/latemoon/upstar/uproom3.c x1
+dp=500000  ap=1170666 exp=1000000  kee=3000 str=110 cor=40  cps=None con=None aA=80  aD=160 aArm=20  friendly    天邪虎 | - | d/waterfog/npc/celes_tiger.c
+        in d/waterfog/clifftop.c x1
+dp=502666  ap=943666  exp=500000   kee=None str=25  cor=23  cps=28  con=None aA=None aD=None aArm=None peaceful    花匠 | dodge40,force30>gouyee,gouyee60,literate100,magic40,necromancy90,parry40>scratching,scratching90,spells90>necromancy,sword40>scratching,taoism90,unarmed30 | d/city/shangshu/npc/gardener.c
+        in d/city/shangshu/huayuan.c x1
+dp=503666  ap=393333  exp=60000    kee=None str=26  cor=24  cps=12  con=None aA=60  aD=None aArm=None heroism     独眼头陀 | blade80,dodge80,force90>lotusforce,lotusforce90,move60,unarmed80 | d/sanyen/npc/monk.c
+        in d/sanyen/road1.c x1
+dp=584000  ap=341333  exp=8000     kee=None str=18  cor=18  cps=21  con=None aA=None aD=None aArm=None heroism     衙役 | dodge80>fall-steps,fall-steps80,liuh-ken80,staff40,unarmed40>liuh-ken | d/choyin/npc/judge_gu.c
+        in d/choyin/court1.c x4
+dp=586000  ap=295791  exp=10000    kee=None str=27  cor=None cps=None con=None aA=None aD=None aArm=None killer      淳于怀太 | dodge40>pyrobat-steps,liuh-ken20,parry30,pyrobat-steps100,snowwhip80,unarmed60>liuh-ken,whip30>snowwhip | d/chuenyu/npc/chuenyu.c
+        in d/chuenyu/dungeon.c x1
+dp=643000  ap=843666  exp=400000   kee=None str=27  cor=None cps=None con=None aA=None aD=None aArm=None peaceful    李信 | celestial80,celestrike75,dodge60>pyrobat-steps,force80>celestial,parry50>six-chaos-sword,pyrobat-steps60,six-chaos-sword75,sword70>six-chaos-sword,unarmed70>celestrike | d/canyon/npc/vice_general.c
+        in d/canyon/camp7.c x1
+dp=643000  ap=1314666 exp=400000   kee=None str=27  cor=None cps=None con=None aA=None aD=None aArm=None peaceful    庾子建 | blade70>shortsong-blade,dodge60>fall-steps,fall-steps60,force80>wu-shun,parry50>shortsong-blade,shortsong-blade105,wu-shun80 | d/city/shangshu/npc/shangshu.c
+        in d/city/shangshu/keting.c x1
+dp=651041  ap=0       exp=0        kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           蝴蝶 | dodge250 | d/chuenyu/npc/fly.c
+        in d/chuenyu/smallyard.c x2
+dp=651041  ap=0       exp=0        kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None -           信鸽 | dodge250 | d/chuenyu/npc/pigeon.c
+        in d/chuenyu/yiantai.c x2
+dp=670666  ap=572000  exp=500000   kee=1800 str=40  cor=70  cps=None con=None aA=60  aD=20  aArm=90  aggressive  黑冠巨蟒 | - | d/choyin/npc/serpent.c
+        in d/choyin/cloudpool.c x4
+dp=676000  ap=751041  exp=100000   kee=None str=28  cor=27  cps=27  con=27  aA=None aD=None aArm=None peaceful    水烟阁红衣武士 | celestial80,celestrike80,dodge80>pyrobat-steps,force80>celestial,parry80,pyrobat-steps80,unarmed90>celestrike | d/waterfog/npc/elite_guard.c
+        in d/waterfog/east_2f.c x2
+        in d/waterfog/west_2f.c x2
+dp=834607  ap=1925000 exp=800000   kee=None str=25  cor=30  cps=30  con=27  aA=None aD=None aArm=None peaceful    南危水 | celestial100,celestrike90,dodge95,fonxansword100,force100>celestial,parry80>fonxansword,sword100>fonxansword,unarmed95>celestrike | d/waterfog/npc/elder5.c
+        in d/waterfog/forehall.c x1
+dp=885875  ap=614333  exp=500000   kee=None str=20  cor=26  cps=26  con=None aA=None aD=None aArm=None peaceful    无名老妇 | dodge70>stormdance,snowwhip60,stormdance70,tenderzhi70 | d/latemoon/room/npc/old.c
+        in d/latemoon/room/lstudio.c x1
+dp=924666  ap=3806875 exp=10000    kee=None str=27  cor=None cps=None con=None aA=None aD=250 aArm=None peaceful    刘老农 | dodge120>pyrobat-steps,liuh-ken70,parry120,pyrobat-steps80,six-chaos-sword150,sword150>six-chaos-sword,unarmed100>liuh-ken | d/chuenyu/npc/oldliu.c
+        in d/chuenyu/home.c x1
+dp=924666  ap=3806875 exp=10000    kee=None str=27  cor=None cps=None con=None aA=None aD=250 aArm=None peaceful    刘老农 | dodge120>pyrobat-steps,liuh-ken70,parry120,pyrobat-steps80,six-chaos-sword150,sword150>six-chaos-sword,unarmed100>liuh-ken | d/village/npc/oldliu.c
+        in d/village/home.c x1
+dp=1009000 ap=2637666 exp=1000000  kee=None str=28  cor=27  cps=25  con=None aA=None aD=None aArm=None -           陈剑秋 | blade100>spring-blade,dodge60,force20,literate40,parry100,spring-blade120,unarmed60 | u/cloud/npc/b_header.c
+        in u/cloud/biaoju.c x1
+dp=1135000 ap=5000    exp=10000    kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    店小二 | dodge300 | d/snow/npc/waiter.c
+        in d/snow/inn.c x1
+dp=1135000 ap=343333  exp=10000    kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    张百万 | dodge300,literate70,unarmed200 | u/cloud/npc/millinare.c
+        in u/cloud/m_house.c x1
+dp=1140625 ap=500000  exp=1000000  kee=900  str=None cor=None cps=None con=None aA=None aD=None aArm=None peaceful    仙鹤 | dodge150,move150,parry10 | d/choyin/npc/crane.c
+        in d/choyin/craneroom.c x4
+dp=1143000 ap=1551041 exp=900000   kee=None str=29  cor=None cps=None con=None aA=None aD=None aArm=None peaceful    严廷殷 | celestial80,celestrike85,dodge60>pyrobat-steps,force80>celestial,parry50>six-chaos-sword,pyrobat-steps60,six-chaos-sword85,sword80>six-chaos-sword,unarmed80>celestrike | d/canyon/npc/general.c
+        in d/canyon/camp8.c x1
+dp=1170666 ap=2125000 exp=1000000  kee=None str=26  cor=30  cps=30  con=None aA=None aD=None aArm=None peaceful    萧辟尘 | blade40,celestial100,celestrike100,dodge60>pyrobat-steps,force100>celestial,literate60,parry60>six-chaos-sword,perception80,pyrobat-steps50,six-chaos-sword80,stormdance50,sword60>six-chaos-sword,throwing40,unarmed100>celestrike | daemon/class/fighter/master.c
+        in daemon/class/fighter/guildhall.c x1
+dp=1225000 ap=1225000 exp=100000   kee=None str=22  cor=25  cps=25  con=24  aA=None aD=None aArm=None friendly    黑你没商量 | celestial100,celestrike100,chaos-steps100,dodge100>chaos-steps,fonxansword100,force100>celestial,necromancy100,parry100,six-chaos-sword100,spells100>necromancy,unarmed100>celestrike | d/city/npc/microsof.c
+        in d/city/bank.c x1
+dp=1325000 ap=1325000 exp=200000   kee=None str=22  cor=30  cps=30  con=24  aA=None aD=None aArm=None friendly    安惜迩 | celestial100,celestrike100,chaos-steps100,dodge100>chaos-steps,fonxansword100,force100>celestial,necromancy100,parry100,six-chaos-sword100,spells100>necromancy,unarmed100>celestrike | d/snow/npc/annihir.c
+        in d/snow/bank.c x1
+dp=1325000 ap=1325000 exp=200000   kee=None str=22  cor=30  cps=30  con=24  aA=None aD=None aArm=None friendly    故事 | celestial100,celestrike100,chaos-steps100,dodge100>chaos-steps,fonxansword100,force100>celestial,necromancy100,parry100,six-chaos-sword100,spells100>necromancy,unarmed100>celestrike | d/wiz/npc/chpn.c
+        in d/wiz/entrance.c x1
+dp=1443666 ap=4796875 exp=1000000  kee=None str=38  cor=27  cps=29  con=None aA=None aD=None aArm=None peaceful    陈天星 | blade150>spring-blade,celestial80,celestrike80,dodge80>pyrobat-steps,force100>celestial,parry100>spring-blade,pyrobat-steps70,spring-blade150,unarmed100>celestrike | d/city/npc/chen.c
+        in d/city/biaoju.c x1
+dp=1576000 ap=1041666 exp=1000000  kee=5000 str=40  cor=200 cps=30  con=1000 aA=50  aD=10  aArm=100 aggressive  白鳞冰龙 | - | d/village/npc/dragon.c
+        in d/village/lakebottom2.c x6
+dp=1665333 ap=1665333 exp=300000   kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    老板娘 | chaos-steps100,dodge120>chaos-steps,fonxanforce100,fonxansword100,force120>fonxanforce,sword120>fonxansword | d/city/npc/clother.c
+        in d/city/cloth.c x1
+dp=1732333 ap=2125000 exp=1000000  kee=None str=30  cor=30  cps=30  con=30  aA=None aD=None aArm=None peaceful    於兰天武 | blade80>spring-blade,celestial100,celestrike100,dodge80>pyrobat-steps,force100>celestial,parry100,pyrobat-steps90,spring-blade80,sword80,throwing50,unarmed100>celestrike | daemon/class/fighter/champion.c
+        in daemon/class/fighter/guildhall.c x1
+dp=2125000 ap=2125000 exp=1000000  kee=None str=30  cor=30  cps=30  con=30  aA=None aD=None aArm=None friendly    潘军禅 | celestial100,celestrike100,dodge100>pyrobat-steps,force100>celestial,parry100,pyrobat-steps100,six-chaos-sword100,sword100>six-chaos-sword,unarmed100>celestrike | daemon/class/fighter/executioner.c
+        in daemon/class/fighter/guildhall.c x1
+dp=2125000 ap=2125000 exp=1000000  kee=None str=26000 cor=30  cps=30  con=None aA=None aD=None aArm=None peaceful    朱鸿雪 | dodge100>pyrobat-steps,force100>snowshade-force,pyrobat-steps100,snowshade-force100,snowshade-sword100,sword100>snowshade-sword,unarmed100 | u/cloud/npc/god.c
+        in u/cloud/god2.c x1
+dp=2944000 ap=4087000 exp=1000000  kee=None str=45  cor=28  cps=18  con=None aA=None aD=None aArm=None heroism     带刀侍卫 | blade120>shortsong-blade,dodge120>fall-steps,fall-steps120,parry80,shortsong-blade150 | d/choyin/npc/magistra.c
+        in d/choyin/court1.c x2
+        in d/choyin/yamen.c x2
+        in d/choyin/yamen_yard.c x4
+dp=4500000 ap=11666666 exp=9000000  kee=None str=100 cor=100 cps=None con=None aA=200 aD=500 aArm=None -           审判官 | - | d/wiz/npc/judge.c
+        in d/wiz/courthouse.c x1
+dp=4996875 ap=1340625 exp=1200000  kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    紫衣童子 | dodge150>mysterrier,force15,mysterrier150,unarmed150 | d/choyin/npc/lboy.c
+        in d/choyin/platform.c x2
+dp=5041666 ap=6125000 exp=5000000  kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    阮欣郁 | blade100>spring-blade,dodge100,force100,spring-blade100,unarmed20 | d/latemoon/room/npc/shinyu.c
+        in d/latemoon/room/bathroom1.c x1
+dp=5218333 ap=1135000 exp=10000    kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None friendly    媒婆 | dodge500,literate70,unarmed300 | u/cloud/npc/mei_po.c
+        in u/cloud/marry_room.c x1
+dp=5871708 ap=5871708 exp=3000000  kee=None str=21  cor=None cps=None con=None aA=None aD=None aArm=None peaceful    瑷伦 | dodge150>stormdance,force150>iceforce,iceforce130,parry120,snowwhip130,stormdance130,sword120,tenderzhi130,throwing150,unarmed150>tenderzhi,whip150>snowwhip | d/latemoon/room/npc/elon.c
+        in d/latemoon/room/eastroom.c x1
+dp=6125000 ap=5041666 exp=5000000  kee=None str=22  cor=25  cps=20  con=24  aA=None aD=None aArm=None friendly    程不平 | buddhism90,dodge100>pyrobat-steps,force100,literate100,parry100,pyrobat-steps100,spells100,unarmed100 | d/choyin/npc/judgeman.c
+        in d/choyin/yamen.c x1
+dp=6125000 ap=6125000 exp=5000000  kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=None peaceful    安妮儿 | dodge100>pyrobat-steps,force100>snowshade-force,parry100>snowshade-sword,pyrobat-steps100,snowshade-force100,snowshade-sword100,sword100>snowshade-sword,unarmed100 | d/latemoon/room/npc/annihi.c
+        in d/latemoon/room/westroom.c x1
+dp=51125000 ap=51125000 exp=50000000 kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=100 friendly    凤凰 | dodge100>stormdance,force100>iceforce,iceforce100,stormdance100,tenderzhi100,unarmed100>tenderzhi | d/latemoon/room/npc/fireangel.c
+        in d/latemoon/room/bathroom.c x1
+dp=51125000 ap=51125000 exp=50000000 kee=None str=None cor=None cps=None con=None aA=None aD=None aArm=100 friendly    人灵「区冥」 | dodge100>stormdance,force100>iceforce,iceforce100,stormdance100,tenderzhi100,unarmed100>tenderzhi | d/latemoon/upstar/npc/statue.c
+        in d/latemoon/upstar/uproom.c x1

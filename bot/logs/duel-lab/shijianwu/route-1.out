@@ -1,0 +1,16 @@
+2026-12-11 09:30:09 lab: the save of make put back before the login
+09:30:24 gear: ['你身上带著下列这些东西(负重 85%)：', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '□牛皮盾(Leather shield)', '□紫铜战盔(Armor)', '  紫铜战盔(Armor)', '□象皮战靴(Elephant boots)', '  象皮战靴(Elephant boots)', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  四百三十文钱(Coin)', '  一百两银子(Silver)', '  二两黄金(Gold)']
+09:30:24 gear: armor 51
+09:30:47 shield trip: money {'gold': 2, 'silver': 100, 'coin': 0}
+09:31:00 shield trip: coins changed at the bank; now {'gold': 2, 'silver': 99, 'coin': 100}
+09:31:12 shield trip: bought and put on the 牛皮盾 (你装备牛皮盾。
+> 
+> 你装备牛皮盾。)
+09:31:24 gear: shield trip: bought and put on the 牛皮盾; money left {'gold': 2, 'silver': 96, 'coin': 60}; in 淳风武馆大厅
+09:31:24 lab: route test: shield_trip 'done' in 0.6 min; in 淳风武馆大厅; armor 51; money {'gold': 2, 'silver': 96, 'coin': 60}
+09:31:27 lab: route test over: in 城隍庙
+09:31:27 lab: 0 bouts, {}
+09:31:27 lab: 0 bouts: {}
+09:31:27 lab: at the end model (tx_duel.py, his inner strength 4000): exp 215000, 剑法 56, 封山剑法 129, 招架 84, 有效气上限 307, 内力上限 350 -> 胜 0.641 一场, 死 0.059 一场, 分出胜负的场次中我方 0.915
+09:31:34 snapshot R215000 训练暂停（在城隍庙）：经验 215000 exp=215000
+09:31:36 saved and quit (城隍庙)

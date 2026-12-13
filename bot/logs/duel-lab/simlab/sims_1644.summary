@@ -1,0 +1,3 @@
+start 16:44:20 (tx_run.py 64af3a70)
+upkeep rc=0 16:44:20 ALL OK
+INTERRUPTED on purpose at 16:50:32: the chain was stopped for a change in the patch's comments and begun again (sims_1649) - not a failure

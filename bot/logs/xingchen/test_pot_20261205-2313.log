@@ -1,0 +1,7 @@
+23:13:15 --- session start (test pot, 6 min): exp by save 9461
+23:13:23 gear: ['你身上带著下列这些东西(负重 5%)：', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  三百零四文钱(Coin)', '  五两银子(Silver)']
+23:13:25 start: exp 9461 pot 81 kee 155/155 gin 140/140 sword 30 F 24 parry 23 | powers (29161, 9761, 23661) | 十六岁, bellicosity 24, 26 kills
+23:13:25 model (tx_duel.py, his inner strength 3000): exp 9461, 剑法 30, 封山剑法 24, 招架 23, 有效气上限 155, 内力上限 61 -> 胜 0.002 一场, 死 0.739 一场, 分出胜负的场次中我方 0.002
+23:19:26 pot: 老者: 19 bouts, 13 of ours landed, 6 of his (130/h), +9 exp +9 pot in 6.0 min, followed 0; sword 30 unarmed 20 (time)
+23:19:48 snapshot R9470 训练暂停（在淳风武馆大厅）：经验 9470 exp=9470
+23:19:49 saved and quit (淳风武馆大厅)

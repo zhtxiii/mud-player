@@ -1,0 +1,68 @@
+里程碑 F1321：训练暂停（在饮风客栈）：经验 1321
+记录时间（本机时钟）：2026-11-28 17:02:28
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：顾星尘（id: xingchen）
+
+> uptime
+东方故事Ⅱ已经执行了六分五十一秒
+
+> 
+> hp
+▼ 【 剑  士 】封山剑派第十四代弟子 顾星尘(Xingchen)
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 113/ 113 (100%)  内力：  62/  54 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 0
+ 饮水：  36/  400      经验： 1321
+> 
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 6/20
+□fonxanforce (fonxanforce)    - 初学乍练 5/0
+□fonxansword (fonxansword)    - 粗通皮毛 16/170
+  force (force)                - 粗通皮毛 13/174
+  parry (parry)                - 粗通皮毛 14/183
+  spring-blade (spring-blade)  - 粗通皮毛 13/106
+  sword (sword)                - 初学乍练 2/1
+  unarmed (unarmed)            - 初学乍练 7/6
+
+> 
+> i
+你身上带著下列这些东西(负重 2%)：
+  牛皮酒袋(Wineskin)
+  牛皮酒袋(Wineskin)
+□布衣(Cloth)
+  三十七文钱(Coin)
+> 
+> enable
+以下是你目前使用中的特殊技能。
+  内功 (force)        ： fonxanforce           有效等级： 11
+  拳脚 (unarmed)      ： 无                    有效等级：  3
+  轻功 (dodge)        ： 无                    有效等级：  3
+  剑法 (sword)        ： fonxansword           有效等级： 17
+  招架 (parry)        ： fonxansword           有效等级： 23
+> 
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 初学乍练 6/20
+□fonxanforce (fonxanforce)    - 初学乍练 5/0
+□fonxansword (fonxansword)    - 粗通皮毛 16/170
+  force (force)                - 粗通皮毛 13/174
+  parry (parry)                - 粗通皮毛 14/183
+  spring-blade (spring-blade)  - 粗通皮毛 13/106
+  sword (sword)                - 初学乍练 2/1
+  unarmed (unarmed)            - 初学乍练 7/6
+
+> 
+> save
+当你下次连线进来时，会从这里开始。
+档案储存完毕。
+> 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\x\xingchen.o
+副本：C:\Users\project\mud\evidence\於兰天武\train\save-snapshots\F1321_20261128-170228_xingchen.o
+SHA-256：c5530347bd7112566c3290fb18f536637c943a16181551b432b542be354aeaf1
+关键字段：{'combat_exp': 1321, 'potential': 329, 'learned_points': 329, 'bellicosity': 1, 'betrayer': 1, 'max_force': 54, 'force': 62, 'max_kee': 113, 'eff_kee': 113, 'kee': 113, 'sen': 100, 'gin': 100, 'water': 36, 'MKS': 1, 'score': 0, 'mud_age': 40453, 'age': 14, 'family': '(["enter_time":1795754550,"title":"弟子","privs":0,"master_id":"master swordsman","family_name":"封山剑派","master_name":"柳淳风","generation":14,])'}

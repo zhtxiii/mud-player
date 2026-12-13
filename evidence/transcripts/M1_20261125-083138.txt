@@ -1,0 +1,34 @@
+里程碑 M1：首次获得实战经验
+记录时间（本机时钟）：2026-11-25 08:31:38
+服务器：127.0.0.1:4000（本机 FluffOS driver，MUD-ES2 mudlib）
+角色：云无心（id: yunwuxin）
+
+> uptime
+东方故事Ⅱ已经执行了一小时一分四十二秒
+
+> 
+> hp
+▼ 【 剑  士 】封山剑派第十四代弟子 云无心(Yunwuxin)
+ 精：  40/ 100 (100%)  灵力：   0/   0 (+0)
+ 气：  40/ 100 (100%)  内力：   0/   0 (+0)
+ 神：  40/ 100 (100%)  法力：   0/   0 (+0)
+ 食物：   0/  400      潜能： 46
+ 饮水：  84/  400      经验： 2
+> 
+> skills
+你目前所学过的技能：
+
+□liuh-ken (liuh-ken)          - 初学乍练 3/0
+  parry (parry)                - 初学乍练 2/0
+  unarmed (unarmed)            - 初学乍练 3/0
+
+> 
+> save
+档案储存完毕。
+> 
+
+---- 存档快照（游戏 save 指令写出后的只读副本）----
+源文件：C:\Users\project\mud\MUD-ES2\mudlib\data\user\y\yunwuxin.o
+副本：C:\Users\project\mud\evidence\save-snapshots\M1_20261125-083138_yunwuxin.o
+SHA-256：d4b925008c5d2b974631e710c9a196ea2098f494fe1bce6b78e352c6707707b8
+关键字段：{'potential': 56, 'max_kee': 100, 'combat_exp': 2, 'learned_points': 10, 'bellicosity': 0, 'age': 14, 'family': '(["enter_time":1795564358,"privs":0,"title":"弟子","master_id":"master swordsman","family_name":"封山剑派","master_name":"柳淳风","generation":14,])'}

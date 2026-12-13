@@ -1,0 +1,7 @@
+RUN LOG SHOWS 'CRASH'
+17:04:03 farm: the unspent potential is at its cap of 100 - off to the lessons
+17:04:04 farm block in 禁闭房 vs 芳绫 (chance 0.18): 14 hits in 107 strikes (20/min), 1 refused, 5 min; {'gin': (120, 120, 100, 100), 'kee': (135, 135, 100, 100), 'sen': (100, 100, 100, 100), 'force': (61, 61, 0), 'water': (74, 400), 'food': (0, 400), 'pot': (97,), 'exp': (2646,)}
+17:04:06 >> base  (exp 2646 pot 97 kee 135 force 61/61 sword 28 F 23 parry 15 base_force 20 cel 0 attack 19446 punch 5246 | lesson None | fist 芳绫 0.18 | brawl 伙计 x8 D 0.76 k 1 46/h dagger)
+17:04:06 CRASH: Traceback (most recent call last): |   File "C:\Users\project\mud\bot\tx_sched.py", line 1454, in main |     if lesson[0] == 'fonxansword' and not sword_carried(p): |        ~~~~~~^^^ | TypeError: 'NoneType' object is not subscriptable | 
+17:04:07 SAFE IDLE until the STOP file (the body stays online)
+

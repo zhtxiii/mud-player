@@ -1,0 +1,54 @@
+OK   A1 gear_up takes the shield up from the floor and puts it on; armor 51
+OK   A2 no shield anywhere: armor 46, nothing asked of it
+OK   A3 carried and not on: put on; armor 51; nothing walked
+OK   B1 worn already: worn, nothing asked, nothing walked
+OK   B2 carried, not on: put on
+B3 'done'; visits ['安记钱庄', '京师武器店', '淳风武馆大厅']; asked ['convert 1 silver to coin', 'buy leather shield from weaponor', 'wear shield']; money {'gold': 1, 'silver': 61, 'coin': 72}; out ['> buy leather shield from weaponor', '你向万晓生买下一面牛皮盾。']
+    event: gear shield trip: bought and put on the 牛皮盾; money left {'gold': 1, 'silver': 61, 'coin': 72}; in 淳风武馆大厅
+    log: shield trip: money {'gold': 1, 'silver': 65, 'coin': 12}
+    log: shield trip: coins changed at the bank; now {'gold': 1, 'silver': 64, 'coin': 112}
+    log: shield trip: bought and put on the 牛皮盾 (你装备牛皮盾。)
+OK   B3 bought with 12 coins in the purse: the bank, the shop, home; 1 gold 61 silver 72 coins left
+OK   B4 coins enough: the shop and home, no bank
+B5 'done'; asked ['convert 1 gold to silver', 'convert 1 silver to coin', 'buy leather shield from weaponor', 'wear shield']; money {'gold': 0, 'silver': 96, 'coin': 60}
+OK   B5 gold only: to silver, to coins, bought
+    event: gear shield trip: not enough money ({'gold': 0, 'silver': 3, 'coin': 0})
+    log: shield trip: money {'gold': 0, 'silver': 3, 'coin': 0}
+OK   B6 poor: poor, nothing walked, an event says so
+OK   B7 no way to the shop: lost, the purse untouched
+OK   B8 no way to the bank: lost, the purse untouched
+OK   B9 not sold: part, back home through the gate
+OK   B10 the time over after the bank: stop, the shop not gone to
+OK   C1 switched off: not due
+OK   C2 on, armor 46, nothing failed: due
+OK   C3 the shield is on: not due
+OK   C4 the armor is not whole: not due (the armor trip comes first)
+OK   C5 a trip failed less than six hours ago: not due
+OK   C6 a quarter of an hour or less left: not due
+OK   C6b half an hour and more left: due
+    event: gear shield trip: bought and put on the 牛皮盾; money left {'gold': 1, 'silver': 61, 'coin': 72}; in 淳风武馆大厅
+    log: shield trip: money {'gold': 1, 'silver': 65, 'coin': 12}
+    log: shield trip: coins changed at the bank; now {'gold': 1, 'silver': 64, 'coin': 112}
+    log: shield trip: bought and put on the 牛皮盾 (你装备牛皮盾。)
+    log: shield trip at the session start: 'done'; armor 51; in 淳风武馆大厅
+OK   D1 at the start of a session: done, armor 51, saved once, the figures given back, the buy in the record
+OK   D2 poor: six hours before it is asked again, the armor read anew, the session goes on
+OK   D3 not due (too little time left): nothing asked, nothing changed
+OK   D3b not due (switched off): nothing asked
+    log: shield trip: money {'gold': 2, 'silver': 100, 'coin': 109}
+    log: shield trip: Traceback (most recent call last): |   File "/home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py", line 3490, in shield_at_start |     r = shield_trip(p, sk, st, c, out, time.time() + 1200) |   File "/home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py", line 3467, in shield_trip |     r = ask(p, 'buy %s from %s' % (item, seller), 0.4, 2.0) |   File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/test_shield_sim.py", line 125, in <lambda> |     X.ask = lambda pl, cmd, q=0.2, l=2.0: g.answer(cmd) |                                           ~~~~~~~~^^^^^ |   File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/test_shield_sim.py", line 267, in boom |     raise RuntimeError('a fault of this code') | RuntimeError: a fault of this code | 
+    log: shield trip at the session start: 'lost'; armor 46; in 京师武器店
+OK   D4 a fault in the trip: logged, lost, six hours, the figures given back
+OK   D5 the connection gone inside the trip: raised on (the session ends as it would)
+    event: salvage 淳风武馆大厅: all of it back; armor 51
+    log: salvage: all of it back in 淳风武馆大厅; armor 51
+OK   E1 we fell in the hall with everything on: all of it back, the shield put on again, armor 51
+OK   E2 no shield before the fight: all back, armor 46, nothing of a shield asked
+    event: salvage 淳风武馆大厅: missing ['布衣', '战靴', '战盔', '牛皮盾']; armor 0
+    log: salvage: not to be had in 淳风武馆大厅: ['布衣', '战靴', '战盔', '牛皮盾']
+    log: salvage: missing ['布衣', '战靴', '战盔', '牛皮盾'] in 淳风武馆大厅; armor 0
+OK   E3 a skeleton: what it wore is gone, the shield among it - said so, False, armor 0
+OK   E4 listing before the fight not known, no shield was worn: all back, armor 46, no shield asked for
+OK   E5 ... with the shield worn: asked for, not there - said so, False
+OK   E6 ... with the shield worn and in the corpse: back and put on, armor 51
+ALL OK

@@ -1,0 +1,6 @@
+12:53:16 >> farm  (exp 948 pot 0 kee 100 force 0/0 sword 0 F 0 parry 14 unarmed 0 base_force 0 | lesson ('force', 1) | farm 玄真 0.03)
+12:58:23 farm block in 石英岩石阶2 vs 玄真 (chance 0.03): 6 bouts, 3 hits; {'gin': (100, 100, 100), 'kee': (100, 100, 100), 'sen': (100, 100, 100), 'force': (0, 0, 0), 'water': (83, 400), 'pot': (3,), 'exp': (951,)}
+12:58:25 scheduler finished: {'gin': (100, 100, 100), 'kee': (100, 100, 100), 'sen': (100, 100, 100), 'force': (0, 0, 0), 'water': (83, 400), 'pot': (3,), 'exp': (951,)}
+12:58:31 snapshot F948 封山剑派阶段暂停：经验 948 exp=951
+12:58:47 snapshot S951 第一阶段暂停：经验 951 exp=951
+exit=0

@@ -1,0 +1,7 @@
+17:12:38 --- session start (test duel, 0 min): exp by save 3688
+17:12:44 gear: ['你身上带著下列这些东西(负重 5%)：', '  包子(Dumpling)', '  包子(Dumpling)', '  包子(Dumpling)', '  牛皮酒袋(Wineskin)', '  匕首(Dagger)', '  竹剑(Bamboo sword)', '□布衣(Cloth)', '  六十四文钱(Coin)']
+17:12:46 start: exp 3688 pot 1 kee 148/155 gin 140/140 sword 30 F 23 parry 17 | powers (21888, 3688, 13588) | 十六岁, bellicosity 8, 10 kills
+17:12:46 duel: visit - exp 3688, sword 30 F 23 parry 17, kee 148/155
+17:12:57 CRASH: Traceback (most recent call last): |   File "/home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py", line 1380, in main |     r = tx_duel.visit(p, sk, st, cfg(), out, dry=True) |   File "/home/user/project/mud_player/mud-migration-20261130/bot/tx_duel.py", line 158, in visit |     t = X.ask(p, 'look', 0.3, 2.0) |   File "/home/user/project/mud_player/mud-migration-20261130/bot/tx_run.py", line 334, in ask |     EV.check() |     ^^^^^^^^ | AttributeError: 'NoneType' object has no attribute 'check' | 
+17:13:12 snapshot R3688 训练暂停（在淳风武馆大厅）：经验 3688 exp=3688
+17:13:14 saved and quit (淳风武馆大厅)

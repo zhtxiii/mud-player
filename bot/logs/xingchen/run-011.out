@@ -1,0 +1,6 @@
+12:59:14 >> base  (exp 951 pot 3 kee 100 force 0/0 sword 0 F 0 parry 14 unarmed 1 base_force 0 | lesson ('force', 1) | farm 玄真 0.03)
+13:08:33 base block: 25 exercises, 3 lessons; {'gin': (100, 100, 100), 'kee': (20, 100, 100), 'sen': (100, 100, 100), 'force': (3, 2, 0), 'water': (88, 400), 'pot': (0,), 'exp': (951,)}
+13:08:35 scheduler finished: {'gin': (100, 100, 100), 'kee': (30, 100, 100), 'sen': (100, 100, 100), 'force': (3, 2, 0), 'water': (87, 400), 'pot': (0,), 'exp': (951,)}
+13:08:41 snapshot F951 封山剑派阶段暂停：经验 951 exp=951
+13:08:56 snapshot S951 第一阶段暂停：经验 951 exp=951
+exit=0

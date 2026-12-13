@@ -1,0 +1,41 @@
+== armor
+1 whole trip: 'done'; worn ['wear boots', 'wear armor']; money {'gold': 1, 'silver': 85, 'coin': 109}
+   visits ['卧龙岗', '安记钱庄', '李记鞋店', '京师武器店', '淳风武馆大厅']; kills 3; corpse-gets ['get gold from corpse 1', 'get gold from corpse 2', 'get gold from corpse 3', 'get gold from corpse 4', 'get gold', 'get gold from corpse 1', 'get gold from corpse 2', 'get gold from corpse 3', 'get gold from corpse 4', 'get gold from corpse 5', 'get gold from corpse 6', 'get gold']
+    event: gear armor trip: bought 战靴 and 战盔; money left {'gold': 1, 'silver': 85, 'coin': 109}; in 淳风武馆大厅; 0.2 min
+    log: armor trip: money {'gold': 0, 'silver': 5, 'coin': 109}
+    log: armor: 2 卧龙岗强盗 in 卧龙岗
+    log: armor: 2 gold out of 4 corpses
+    log: armor: 2 卧龙岗强盗 in 卧龙岗
+    log: armor: 2 gold out of 6 corpses
+    log: armor trip: 4 gold taken, now {'gold': 4, 'silver': 5, 'coin': 109}
+    log: armor trip: convert -> '你从身上取出一两黄金，换成一百两银子。'; {'gold': 3, 'silver': 105, 'coin': 109}
+    log: armor trip: bought and put on 战靴 (Ok.)
+    log: armor trip: bought and put on 战盔 (Ok.)
+OK   whole trip
+1b two coins only: 'poor'; money {'gold': 2, 'silver': 5, 'coin': 109}; visits ['卧龙岗', '淳风武馆大厅']
+    event: gear armor trip: not enough money ({'gold': 2, 'silver': 5, 'coin': 109})
+    log: armor trip: money {'gold': 0, 'silver': 5, 'coin': 109}
+    log: armor: 2 卧龙岗强盗 in 卧龙岗
+    log: armor: 2 gold out of 2 corpses
+    log: armor trip: 2 gold taken, now {'gold': 2, 'silver': 5, 'coin': 109}
+OK   two coins only
+2 rich already: 'done'; visits ['李记鞋店', '京师武器店', '淳风武馆大厅']; money {'gold': 0, 'silver': 80, 'coin': 109}
+OK   rich already
+3 no bandits: 'poor'; visits ['卧龙岗', '淳风武馆大厅']
+OK   no bandits
+4 shops fail: 'lost'; worn []; visits ['李记鞋店', '京师武器店', '淳风武馆大厅']
+OK   shops fail
+5 kill_bandits: 4 gold; kills asked 3
+OK   kill_bandits with a reset
+5b kill_bandits without a reset: 2 gold; looks 20
+OK   kill_bandits without a reset
+6 coin on the ground: 'done'; money {'gold': 0, 'silver': 85, 'coin': 109}
+OK   coin on the ground
+8 one gold in hand: 'done'; worn ['wear boots', 'wear armor']; money {'gold': 1, 'silver': 65, 'coin': 109}; kills asked 1; looks 3
+OK   one gold in hand
+9 boots worn already: 'done'; worn ['wear armor']; money {'gold': 1, 'silver': 100, 'coin': 109}
+OK   boots worn already
+7 route: 33 steps; chain True; hazards on it ['京师北门']; back 26 steps; chain back True
+OK   route
+ALL OK
+rc 0
