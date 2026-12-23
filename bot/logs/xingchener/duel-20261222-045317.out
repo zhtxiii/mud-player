@@ -1,0 +1,5 @@
+04:53:25 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百一十六两银子(Silver)', '九百三十二文钱(Coin)']
+04:53:28 duel walk: hall reached True; 柳淳风 there: True; ['▲ 淳风武馆大厅', '这里是淳风武馆的正厅，五张太师椅一字排开面对著门口，这是武馆中四位大师傅与馆主柳淳风的座位，和一般武馆不同的是，墙上竟然挂著几幅风骨颇为不俗的书画，显示这里的主人并非大字不识的粗汉，而是文武双全的高人。', '这里明显的出口是 west 和 east。', '剑士留言板(Board) [ 没有任何留言 ]', '封山剑派第十三代掌门人「风雨双侠」柳淳风(Master swordsman)', '>', '> 你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百一十六两银子(Silver)', '九百三十二文钱(Coin)']
+04:53:31 duel: stance NOT ready - 剑法 (sword)        ： fonxansword           有效等级：168 | 招架 (parry)        ： fonxansword           有效等级：155 | 剑法 (sword)        ： fonxansword           有效等级：168 | 招架 (parry)        ： fonxansword           有效等级：155
+04:53:31 duel walk: stance False
+04:53:36 duel: quit in 城隍庙

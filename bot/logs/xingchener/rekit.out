@@ -1,0 +1,8 @@
+07:07:24 rekit: login in 城隍庙: exp 209318 pot 5  气 2997/2997 (100 %)  神 100/100 (100 %)  内力 (11110, 11110, 1)
+07:07:24 rekit: carrying ['你身上带著下列这些东西(负重 6%)：', '□布衣(Cloth)', '九百七十二文钱(Coin)', '九十四两银子(Silver)', '一两黄金(Gold)']
+07:07:30 rekit: list -> 牛皮盾(leather shield)：   340文钱 | 牛皮盾(leather shield)：   340文钱
+07:07:31 rekit: buy leather shield -> 面牛皮盾。 | >  | > | ▲ 兵器屋 | 你现在正站在兵器屋里    靠近门口的地方有一块乌木雕成的招牌(sign)。 | 这里唯一的出口是 west。 | 兵器屋 兵器贩子(Weaponor) | > 你向兵器贩子买下一面牛皮盾。
+07:07:32 rekit: wear shield -> 你装备牛皮盾。 | >  | > 你装备牛皮盾。
+07:07:32 rekit: no 竹剑 today (fetch_gear false); carrying ['你身上带著下列这些东西(负重 11%)：', '□牛皮盾(Leather shield)', '□布衣(Cloth)', '九百三十二文钱(Coin)', '九十一两银子(Silver)', '一两黄金(Gold)']
+07:07:36 blade: no 卧龙岗强盗 in 卧龙岗 before the deadline
+07:07:37 rekit LOST: Danger('an NPC attacked to kill')

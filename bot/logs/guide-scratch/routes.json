@@ -1,0 +1,409 @@
+{
+ "routes": {
+  "雪亭镇中心广场": {
+   "n": 1,
+   "dirs": "west",
+   "rooms": [
+    "d/snow/square"
+   ]
+  },
+  "雪亭镇客栈": {
+   "n": 2,
+   "dirs": "west west",
+   "rooms": [
+    "d/snow/square",
+    "d/snow/inn"
+   ]
+  },
+  "雪亭镇钱庄": {
+   "n": 3,
+   "dirs": "west north west",
+   "rooms": [
+    "d/snow/square",
+    "d/snow/mstreet1",
+    "d/snow/bank"
+   ]
+  },
+  "淳风武馆": {
+   "n": 5,
+   "dirs": "west north east east east",
+   "rooms": [
+    "d/snow/square",
+    "d/snow/mstreet1",
+    "d/snow/school1",
+    "d/snow/school2",
+    "d/snow/schoolhall"
+   ]
+  },
+  "铁匠铺": {
+   "n": 4,
+   "dirs": "west north north west",
+   "rooms": [
+    "d/snow/square",
+    "d/snow/mstreet1",
+    "d/snow/mstreet2",
+    "d/snow/smithy"
+   ]
+  },
+  "十字路口": {
+   "n": 6,
+   "dirs": "west north north north north north",
+   "rooms": [
+    "d/snow/square",
+    "d/snow/mstreet1",
+    "d/snow/mstreet2",
+    "d/snow/mstreet3",
+    "d/snow/mstreet4",
+    "d/snow/crossroad"
+   ]
+  },
+  "南街5": {
+   "n": 6,
+   "dirs": "south west west west west north",
+   "rooms": [
+    "d/snow/eroad1",
+    "d/snow/sroad1",
+    "d/snow/sroad2",
+    "d/snow/sroad3",
+    "d/snow/sroad4",
+    "d/snow/sroad5"
+   ]
+  },
+  "东街3": {
+   "n": 3,
+   "dirs": "south east east",
+   "rooms": [
+    "d/snow/eroad1",
+    "d/snow/eroad2",
+    "d/snow/eroad3"
+   ]
+  },
+  "乔阴县北门": {
+   "n": 22,
+   "dirs": "south west south southeast southup southdown southeast southeast south south east south east south south south south south south south south east",
+   "rooms": [
+    "d/snow/eroad1",
+    "d/snow/sroad1",
+    "u/cloud/dragonhill/nroad",
+    "u/cloud/dragonhill/nhillfoot",
+    "u/cloud/dragonhill/hummock",
+    "u/cloud/dragonhill/shillfoot",
+    "u/cloud/dragonhill/sroad",
+    "u/cloud/entrance",
+    "u/cloud/nwroad1",
+    "u/cloud/nwroad2",
+    "u/cloud/nwroad3",
+    "u/cloud/zaihuoy",
+    "u/cloud/nroad2",
+    "u/cloud/cross",
+    "u/cloud/sroad1",
+    "u/cloud/dukou",
+    "u/cloud/sunhill/northriver",
+    "u/cloud/sunhill/midriver",
+    "u/cloud/sunhill/southriver",
+    "u/cloud/sunhill/dukou",
+    "u/cloud/sunhill/road1",
+    "d/choyin/n_gate"
+   ]
+  },
+  "晚月庄入口": {
+   "n": 18,
+   "dirs": "south west south southeast southup southdown southeast southeast south south east south east south west west west west",
+   "rooms": [
+    "d/snow/eroad1",
+    "d/snow/sroad1",
+    "u/cloud/dragonhill/nroad",
+    "u/cloud/dragonhill/nhillfoot",
+    "u/cloud/dragonhill/hummock",
+    "u/cloud/dragonhill/shillfoot",
+    "u/cloud/dragonhill/sroad",
+    "u/cloud/entrance",
+    "u/cloud/nwroad1",
+    "u/cloud/nwroad2",
+    "u/cloud/nwroad3",
+    "u/cloud/zaihuoy",
+    "u/cloud/nroad2",
+    "u/cloud/cross",
+    "u/cloud/wroad2",
+    "u/cloud/wroad1",
+    "u/cloud/wroad0",
+    "d/latemoon/entrance"
+   ]
+  },
+  "山烟寺": {
+   "n": 31,
+   "dirs": "south west south southeast southup southdown southeast southeast south south east south east south south south south south south south south southup west south southwest west north north north north north",
+   "rooms": [
+    "d/snow/eroad1",
+    "d/snow/sroad1",
+    "u/cloud/dragonhill/nroad",
+    "u/cloud/dragonhill/nhillfoot",
+    "u/cloud/dragonhill/hummock",
+    "u/cloud/dragonhill/shillfoot",
+    "u/cloud/dragonhill/sroad",
+    "u/cloud/entrance",
+    "u/cloud/nwroad1",
+    "u/cloud/nwroad2",
+    "u/cloud/nwroad3",
+    "u/cloud/zaihuoy",
+    "u/cloud/nroad2",
+    "u/cloud/cross",
+    "u/cloud/sroad1",
+    "u/cloud/dukou",
+    "u/cloud/sunhill/northriver",
+    "u/cloud/sunhill/midriver",
+    "u/cloud/sunhill/southriver",
+    "u/cloud/sunhill/dukou",
+    "u/cloud/sunhill/road1",
+    "u/cloud/sunhill/road2",
+    "u/cloud/sunhill/road3",
+    "u/cloud/sunhill/road4",
+    "d/sanyen/sroad1",
+    "d/sanyen/sroad2",
+    "d/sanyen/gate",
+    "d/sanyen/front_yard",
+    "d/sanyen/door",
+    "d/sanyen/road1",
+    "d/sanyen/temple"
+   ]
+  },
+  "京师天桥": {
+   "n": 28,
+   "dirs": "south west west west west southwest climb southwest south south south south south south south south south south south south south south east south south west south south",
+   "rooms": [
+    "d/snow/eroad1",
+    "d/snow/sroad1",
+    "d/snow/sroad2",
+    "d/snow/sroad3",
+    "d/snow/sroad4",
+    "d/canyon/road",
+    "d/canyon/canyon1",
+    "d/canyon/canyon2",
+    "d/canyon/canyon3",
+    "d/canyon/canyon4",
+    "d/canyon/canyon5",
+    "d/canyon/canyon6",
+    "d/canyon/canyon7",
+    "d/village/road1",
+    "d/village/road2",
+    "d/city/nroad2",
+    "d/city/nroad1",
+    "d/city/northdoor",
+    "d/city/street16",
+    "d/city/street7",
+    "d/city/jitan",
+    "d/city/shenwumen",
+    "d/city/street1",
+    "d/city/street2",
+    "d/city/street3",
+    "d/city/wumen",
+    "d/city/jiaowu",
+    "d/city/bridge"
+   ]
+  },
+  "京师北驿道": {
+   "n": 16,
+   "dirs": "south west west west west southwest climb southwest south south south south south south south south",
+   "rooms": [
+    "d/snow/eroad1",
+    "d/snow/sroad1",
+    "d/snow/sroad2",
+    "d/snow/sroad3",
+    "d/snow/sroad4",
+    "d/canyon/road",
+    "d/canyon/canyon1",
+    "d/canyon/canyon2",
+    "d/canyon/canyon3",
+    "d/canyon/canyon4",
+    "d/canyon/canyon5",
+    "d/canyon/canyon6",
+    "d/canyon/canyon7",
+    "d/village/road1",
+    "d/village/road2",
+    "d/city/nroad2"
+   ]
+  },
+  "青石村": {
+   "n": 20,
+   "dirs": "west north north north north north east east north north north north north north north north north north north north",
+   "rooms": [
+    "d/snow/square",
+    "d/snow/mstreet1",
+    "d/snow/mstreet2",
+    "d/snow/mstreet3",
+    "d/snow/mstreet4",
+    "d/snow/crossroad",
+    "d/green/path6",
+    "d/green/path5",
+    "d/green/path4",
+    "d/green/path3",
+    "d/green/path2",
+    "d/green/path1",
+    "d/green/path0",
+    "d/green/cave0",
+    "d/green/cave1",
+    "d/green/cave2",
+    "d/green/mpath0",
+    "d/green/mpath1",
+    "d/green/mpath2",
+    "d/green/entrance"
+   ]
+  },
+  "水烟阁": {
+   "n": 17,
+   "dirs": "south west west west west north west northwest west northup northup eastup northup northup westup northup north",
+   "rooms": [
+    "d/snow/eroad1",
+    "d/snow/sroad1",
+    "d/snow/sroad2",
+    "d/snow/sroad3",
+    "d/snow/sroad4",
+    "d/snow/sroad5",
+    "d/waterfog/sroad1",
+    "d/waterfog/sroad2",
+    "d/waterfog/sroad3",
+    "d/waterfog/stair1",
+    "d/waterfog/stair2",
+    "d/waterfog/stair3",
+    "d/waterfog/stair4",
+    "d/waterfog/clifftop",
+    "d/waterfog/stair5",
+    "d/waterfog/frontyard",
+    "d/waterfog/entrance"
+   ]
+  },
+  "黄石隘口": {
+   "n": 7,
+   "dirs": "south west west west west southwest climb",
+   "rooms": [
+    "d/snow/eroad1",
+    "d/snow/sroad1",
+    "d/snow/sroad2",
+    "d/snow/sroad3",
+    "d/snow/sroad4",
+    "d/canyon/road",
+    "d/canyon/canyon1"
+   ]
+  },
+  "庙街": {
+   "n": 16,
+   "dirs": "south east east east eastup northup eastup northup east north north north east north north north",
+   "rooms": [
+    "d/snow/eroad1",
+    "d/snow/eroad2",
+    "d/snow/eroad3",
+    "d/temple/sroad",
+    "d/temple/ladder5",
+    "d/temple/ladder4",
+    "d/temple/ladder3",
+    "d/temple/ladder2",
+    "d/temple/ladder1",
+    "d/temple/entrance",
+    "d/temple/square",
+    "d/temple/temple1",
+    "d/temple/corridor1",
+    "d/temple/corridor7",
+    "d/temple/corridor3",
+    "d/temple/road1"
+   ]
+  },
+  "茅山庙": {
+   "n": 12,
+   "dirs": "south east east east eastup northup eastup northup east north north north",
+   "rooms": [
+    "d/snow/eroad1",
+    "d/snow/eroad2",
+    "d/snow/eroad3",
+    "d/temple/sroad",
+    "d/temple/ladder5",
+    "d/temple/ladder4",
+    "d/temple/ladder3",
+    "d/temple/ladder2",
+    "d/temple/ladder1",
+    "d/temple/entrance",
+    "d/temple/square",
+    "d/temple/temple1"
+   ]
+  },
+  "云区镖局": {
+   "n": 17,
+   "dirs": "south west south southeast southup southdown southeast southeast south south east south east south east east south",
+   "rooms": [
+    "d/snow/eroad1",
+    "d/snow/sroad1",
+    "u/cloud/dragonhill/nroad",
+    "u/cloud/dragonhill/nhillfoot",
+    "u/cloud/dragonhill/hummock",
+    "u/cloud/dragonhill/shillfoot",
+    "u/cloud/dragonhill/sroad",
+    "u/cloud/entrance",
+    "u/cloud/nwroad1",
+    "u/cloud/nwroad2",
+    "u/cloud/nwroad3",
+    "u/cloud/zaihuoy",
+    "u/cloud/nroad2",
+    "u/cloud/cross",
+    "u/cloud/eroad1",
+    "u/cloud/eroad2",
+    "u/cloud/biaoju"
+   ]
+  },
+  "卧龙岗": {
+   "n": 16,
+   "dirs": "south east east east eastup northup eastup northup east north north north east north north north",
+   "rooms": [
+    "d/snow/eroad1",
+    "d/snow/eroad2",
+    "d/snow/eroad3",
+    "d/temple/sroad",
+    "d/temple/ladder5",
+    "d/temple/ladder4",
+    "d/temple/ladder3",
+    "d/temple/ladder2",
+    "d/temple/ladder1",
+    "d/temple/entrance",
+    "d/temple/square",
+    "d/temple/temple1",
+    "d/temple/corridor1",
+    "d/temple/corridor7",
+    "d/temple/corridor3",
+    "d/temple/road1"
+   ]
+  }
+ },
+ "cond": {
+  "d/latemoon/miroom|ACT:dancing|d/latemoon/bamboo": "dancing/get（垂花门）",
+  "d/latemoon/latemoon8|ACT:dancing|d/latemoon/miroom": "dancing（密门）",
+  "d/green/closed|ACT:push|d/green/entrance": "push",
+  "d/canyon/canyon1|ACT:climb|d/canyon/road": "climb chain",
+  "d/canyon/road|ACT:climb|d/canyon/canyon1": "climb chain（扣精气血）",
+  "d/canyon/canyon4|ACT:swear|d/canyon/blackmarket": "add_action 命令",
+  "d/canyon/bamboo/bamboo3|ACT:move|d/canyon/bamboo/train": "add_action 命令",
+  "d/death/inn1|ACT:ask|d/snow/temple": "add_action 命令",
+  "d/choyin/lionroom|ACT:smell|u/cloud/biaoju": "smell（密道）",
+  "d/choyin/hollow3|ACT:interject|d/latemoon/bamboo": "interject（对暗号）",
+  "d/choyin/taolin|ACT:read|d/choyin/entrance": "add_action 命令",
+  "d/choyin/w_street1|ACT:lift|d/choyin/lionroom": "lift 石板",
+  "d/choyin/guyehill|ACT:climb|d/choyin/craneroom": "climb",
+  "d/oldpine/epath2|ACT:add_action 命令|d/oldpine/waterfall": "add_action 命令",
+  "d/oldpine/cave5|ACT:bury|d/oldpine/waterfall": "bury(?)",
+  "d/oldpine/cliffdown|ACT:climb|d/oldpine/cliff2": "climb",
+  "d/oldpine/clearing|ACT:climb|d/oldpine/tree1": "climb tree",
+  "d/oldpine/stone|ACT:climb|d/oldpine/cave1": "climb",
+  "d/oldpine/riverbank1|ACT:climb|d/oldpine/cliff1": "climb",
+  "d/oldpine/path3|ACT:climb|d/oldpine/stone": "climb",
+  "d/oldpine/cliff1|ACT:climb|d/oldpine/cliffside": "climb",
+  "d/oldpine/cliff2|ACT:climb|d/oldpine/cliffdown": "climb",
+  "d/city/street3|ACT:climb|d/city/wall": "climb",
+  "d/city/wall|ACT:jump|d/city/shangshu/feiwu": "add_action 命令",
+  "d/village/lakeside|ACT:paddle|d/village/lake": "paddle",
+  "d/village/lake|ACT:paddle|d/village/lakeside": "paddle",
+  "d/chuenyu/west_garden|ACT:climb|d/chuenyu/west_castle": "climb",
+  "d/chuenyu/west_castle|ACT:climb|d/chuenyu/west_garden": "climb",
+  "d/chuenyu/gate_castle|ACT:climb?|d/chuenyu/high_b_mtn2": "climb?",
+  "d/chuenyu/rope_bridge|ACT:climb|d/chuenyu/base_b_m": "climb",
+  "d/chuenyu/east_garden|ACT:climb|d/chuenyu/east_castle": "climb",
+  "d/chuenyu/east_castle|ACT:climb|d/chuenyu/east_garden": "climb",
+  "d/chuenyu/center|ACT:pull|d/chuenyu/tunnel1": "pull（绳索）"
+ }
+}

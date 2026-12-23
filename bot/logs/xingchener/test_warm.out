@@ -1,0 +1,14 @@
+21:59:41 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '八百八十二文钱(Coin)', '一百二十五两银子(Silver)']
+21:59:44 change: 1 silver -> coin: ok
+21:59:47 start: in 城隍庙 | exp 198105 pot 86 kee 547/548 gin 220 force 3900/3900 food 22 water 92 | 伏蛟功 300 基本内功 300 轻功 64 剑法 91 招架 65 | begun 10 skills, loop 9.68 | lessons 7297, practices 170505, selflearn 0, stretches 77
+21:59:48 warm test: enable unarmed spicyclaw -> on box) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 庙祝(Keeper) > 档案储存完毕。 > Ok.
+22:03:54 pot: lost him near 青石小路10
+22:03:55 pot: he is back
+22:20:36 pot: 老者: 46 bouts, 34 of ours landed, 12 of his (102/h), +0 exp +2 pot in 20.0 min, followed 12, waited 1; sword 91 unarmed 45 (time)
+22:20:36 pot: a copy that has not paid yet (exp 198105): fought on
+22:20:36 warm test: 'warming' (in 土路2)
+22:20:42 pot: not in 青石峪 (是 northdown、westdown 和 southup。
+> 你想攻击谁？) - waiting at home
+22:22:45 pot: 老者: 0 bouts, 0 of ours landed, 0 of his (0/h), +0 exp +0 pot in 2.1 min, followed 0, waited 1; sword 91 unarmed 45 (lost)
+22:22:45 warm test: 'lost' (in 青石峪)
+22:23:02 saved and quit (城隍庙)

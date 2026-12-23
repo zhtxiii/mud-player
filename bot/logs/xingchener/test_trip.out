@@ -1,0 +1,14 @@
+04:28:17 gear: ['你身上带著下列这些东西(负重 7%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '八百二十二文钱(Coin)', '一百一十八两银子(Silver)']
+04:28:22 fetch_gear: get sword -> 酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 八百二十二文钱(Coin) 一百一十八两银子(Silver) > 你捡起一把竹剑。
+04:28:23 fetch_gear: 你将架子往左推...，忽然「喀」一声架子又移回原位。 | > 你将架子往左推...，忽然「喀」一声架子又移回原位。 | > 你将架子往左推...，忽然「喀」一声架子又移回原位。 | 地板忽然发出轧轧的声音，一块地面缓缓移动著，露出一个向下的阶梯。 | ▲ 地下密室2 | 这里是一间窄小的密室，你的面前只有一个破旧的小床(bed)跟一些乾草。 | 牛皮盾(Leather shield) | > 你捡起一面牛皮盾。 | > 什么？
+04:28:31 fetch_gear: both carried; carrying ['你身上带著下列这些东西(负重 14%)：', '□牛皮盾(Leather shield)', '竹剑(Bamboo sword)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '八百二十二文钱(Coin)', '一百一十八两银子(Silver)'] (in 地下密室2)
+04:28:32 milestone: the sword and the shield of the school are carried
+04:28:34 bark: 副本：取到竹剑和牛皮盾 -> {"code":200,"message":"success","timestamp":1797884913} (2026-12-22 04:28:34)
+04:28:34 go_to: no route from 地下密室2 to 安记钱庄
+04:28:35 change: no way to 安记钱庄 (in 地下密室2)
+04:28:35 go_to: no route from 地下密室2 to 城隍庙
+04:28:37 start: in 地下密室2 | exp 198466 pot 70 kee 1574/1575 gin 220 force 11110/11110 food 10 water 83 | 伏蛟功 855 基本内功 855 轻功 72 剑法 91 招架 65 | begun 10 skills, loop 74.87 | lessons 7690, practices 1707108, selflearn 0, stretches 83
+04:28:37 trip test: sword True, shield True (in 地下密室2)
+04:28:38 go_to: no route from 地下密室2 to 城隍庙
+04:28:40 saved and quit (地下密室2)
+exit=0

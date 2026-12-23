@@ -1,0 +1,87 @@
+### d/temple/book_room1 | 经楼2 | 
+    exits: up->经楼3  out->青石小径
+    long:  这里是灵心观中收藏书籍的地方, 四周的书架上堆了满满的书。
+### d/temple/book_room2 | 经楼3 | 
+    exits: down->经楼2
+    long:  上了楼来, 首先你看到一幅张天师的画像挂在对面的墙上, 画像
+### d/temple/broom1 | 经楼 | 
+    exits: up->书库  out->青石小径
+    long:  这里是灵心观中收藏书籍的地方, 四周的书架上堆了满满的书。
+### d/temple/broom2 | 书库 | 
+    exits: down->经楼
+    long:  这是一间什么也没有的空房间。
+### d/temple/corridor1 | 回廊6 | 
+    exits: west->灵心观大殿  north->回廊3
+    long:  你现在正走在一条回廊上, 西北方是一座花木扶苏的天井, 穿过
+### d/temple/corridor2 | 回廊4 | 
+    exits: north->回廊5  east->灵心观大殿
+    long:  你现在正走在一条回廊上, 东北方是一座花木扶苏的天井, 穿过
+### d/temple/corridor3 | 回廊2 | 
+    exits: north->青石小径2  south->回廊3  west->回廊7  east->厢房2
+    long:  你正站在回廊转角的地方, 回廊从这往西及南边而去。在走廊
+### d/temple/corridor4 | 回廊 | 
+    exits: north->练功房  south->回廊5  east->回廊7
+    long:  你正站在回廊转角的地方, 回廊从这往东边及南边而去。在北边
+### d/temple/corridor5 | 回廊7 | 
+    exits: west->回廊  east->回廊2  south->天井2  north->后殿2
+    long:  你现在走在围绕著天井的回廊上, 回廊往东西两侧延伸, 南边就
+### d/temple/corridor6 | 回廊5 | 
+    exits: south->回廊4  north->回廊  east->天井2
+    long:  你正走在一条回廊之上, 回廊往南北延伸, 两端分别连接著大殿
+### d/temple/corridor7 | 回廊3 | 
+    exits: north->回廊2  south->回廊6  west->天井2  east->厢房
+    long:  你正走在一条回廊之上, 回廊往南北延伸, 两端分别连接著大殿
+### d/temple/entrance | 灵心观前 | outdoors=temple
+    exits: north->灵心观广场  south->石英岩石阶2
+    long:  在你眼前是一座古色古香的山门, 上面以龙飞凤舞的笔迹书写著
+### d/temple/inneryard | 天井2 | outdoors=temple
+    exits: north->回廊7  west->回廊5  east->回廊3
+    npcs:  玄和(x1)[heroism exp=1000 ]
+    long:  你正站在灵心观的天井里, 这里种植著一些花草树木, 在西北角
+### d/temple/ladder1 | 石英岩石阶2 | outdoors=temple
+    exits: north->灵心观前  west->石英岩石阶3
+    npcs:  玄真(x1)[heroism exp=1500 ]
+    long:  长长的阶梯也终将到了尽头, 阶梯的尽头矗立著一座山门, 山门
+### d/temple/ladder2 | 石英岩石阶3 | outdoors=temple
+    exits: east->石英岩石阶2  southdown->石英岩石阶4
+    npcs:  进香客(x1)[friendly exp=600 ]
+    long:  你正走在一道长长的石英岩阶梯上, 阶梯的两侧种植著一排高耸
+### d/temple/ladder3 | 石英岩石阶4 | outdoors=temple
+    exits: northup->石英岩石阶3  westdown->石英岩石阶5
+    long:  你正走在一道长长的石英岩阶梯上, 阶梯的两侧种植著一排高耸
+### d/temple/ladder4 | 石英岩石阶5 | outdoors=temple
+    exits: eastup->石英岩石阶4  southdown->石英岩石阶
+    long:  你正走在一道长长的石英岩阶梯上, 阶梯的两侧种植著一排高耸
+### d/temple/ladder5 | 石英岩石阶 | outdoors=temple
+    exits: northup->石英岩石阶5  westdown->青石官道4
+    long:  你正站在这阶梯的起点, 纯白色宽敞的石英岩阶梯蜿蜒而上, 在青
+### d/temple/restroom1 | 厢房 | 
+    exits: west->回廊3
+    npcs:  老道士(x1)[peaceful exp=2500 ]
+    long:  这是一间供香客或其他江湖同道休息挂单的客房, 屋子里只是简
+### d/temple/restroom2 | 厢房2 | 
+    exits: west->回廊2
+    long:  这是一间供香客或其他江湖同道休息挂单的客房, 屋子里只是简
+### d/temple/road1 | 青石小径2 | 
+    exits: south->回廊2  northwest->青石小径
+    long:  一条铺著青石板的小径, 两侧高大的松树, 偶有松针缓缓飘落。
+### d/temple/road2 | 青石小径 |  | kw=enter
+    exits: southeast->青石小径2  enter->经楼2
+    long:  绕过了后殿, 出现在眼前的是一栋木造两层高的屋子。屋子四周
+### d/temple/square | 灵心观广场 | outdoors=temple
+    exits: north->灵心观大殿  south->灵心观前
+    long:  你正站在灵心观前的广场前, 一片用石英岩铺成的广场。一对雄
+### d/temple/sroad | 青石官道4 | outdoors=temple
+    exits: eastup->石英岩石阶  west->山路11
+    long:  这是一条宽敞坚实的青石大道, 大道沿著山腰往南向山下延伸, 东
+### d/temple/temple1 | 灵心观大殿 | valid_startroom=objects
+    exits: west->回廊4  south->灵心观广场  east->回廊6
+    npcs:  林忌(x1)[ exp=1000000 ]  僵尸侍者(x1)[ exp=14000 ]  僵尸护法(x1)[ exp=50000 ]
+    long:  你现在来到灵心观的大殿, 在你的眼前是一尊真武大帝的金身。
+### d/temple/temple2 | 后殿2 | 
+    exits: south->回廊7
+    long:  你正站在灵心观的后殿, 正中央供奉著茅山派开山祖师张天师的
+### d/temple/trainroom | 练功房 | 
+    exits: south->回廊
+    npcs:  清虚(x1)[peaceful exp=10000 ]  明心(x1)[heroism exp=5000 ]
+    long:  你正站在一间宽阔的大房间里, 这里是茅山派弟子打坐练功的地

@@ -1,0 +1,31 @@
+顾星尘's save: MUD-ES2/mudlib/data/user/x/xingchen.o (2026-12-13 15:19:13)
+what differs in the copy: title: '封山剑派第十四代弟子' -> '普通百姓'; startroom: '/d/snow/schoolhall' -> '/d/snow/temple'; id: 'xingchen' -> 'xingchener'; name: '顾星尘' -> '顾星尘二'; betrayer: 1 -> 0; enter_time: 1795754550 -> None; family: None -> 0; generation: 14 -> None; privs: 0 -> None
+skills: [('fonxanforce', 40), ('force', 27), ('liuh-ken', 9), ('unarmed', 42), ('dodge', 58), ('sword', 91), ('spring-blade', 13), ('fonxansword', 123), ('parry', 65)] | exp 190772 | max_force 350 | autoload "/obj/money/coin:12","/obj/money/gold:1","/obj/money/silver:61"
+record: /home/user/project/mud_player/mud-migration-20261130/evidence/於兰天武/H-副本入花紫会-20261221.txt
+Traceback (most recent call last):
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/copy_join.py", line 303, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/copy_join.py", line 284, in main
+    join(pw, out)
+    ~~~~^^^^^^^^^
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/copy_join.py", line 198, in join
+    found = search(JOIN, joined, 1500)
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/copy_join.py", line 179, in search
+    raise AssertionError('陆得财 is here but it did not come off: ' + t.strip()[-300:])
+AssertionError: 陆得财 is here but it did not come off: 老百姓大多是老老实实的农人与工匠，街上卖的也多半是一些日用品，往东边是一条小巷子，南边的街道似乎比较热闹一些，北边则是北门。
+  夜幕笼罩著大地。
+  这里明显的出口是 north 和 south。
+  六十一两银子(Silver)
+  花紫会第四代龙头「黑水伏蛟」陆得财(Beggarhead)
+  卖饼大叔(Cake vendor)
+> 你丢下一些黄金。
+> 你身上没有这样东西。
+> 你想拜陆得财为师，但是对方还没有答应。
+> 临阵磨枪？来不及啦。
+> 临阵磨枪？来不及啦。
+> 你不会这种技能。
+> 你捡起一些黄金。
+> 你上一个动作还没有完成！
+> 陆得财缓缓地移动脚步，想要找出你的破绽。
+exit 1

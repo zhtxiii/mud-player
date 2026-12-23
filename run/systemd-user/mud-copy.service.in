@@ -1,0 +1,30 @@
+# mud-copy.service - the long training of 顾星尘二 (the copy of 顾星尘, a disciple of 花紫会) as a unit
+# of the user's systemd: the supervisor bot/copy_keep.py, which runs the trainer bot/copy_run.py again
+# whenever it ends.  The bot is an ordinary telnet client of the local game (127.0.0.1:4000).
+# Installed by run/systemd-user/install-copy.sh (which writes @ROOT@ into a copy under
+# ~/.config/systemd/user/); the file here is the template.  The twin of mud-training.service, with
+# its own files under bot/logs/xingchener/.
+
+[Unit]
+Description=顾星尘二 long training (bot/copy_keep.py -> bot/copy_run.py) on the local MUD
+Requires=mud-server.service
+After=mud-server.service
+
+[Service]
+Type=exec
+WorkingDirectory=@ROOT@/bot
+ExecStart=/usr/bin/python3 -X utf8 @ROOT@/bot/copy_keep.py
+# `systemctl --user stop mud-copy` goes through the STOP file, so that the trainer closes its
+# session (walks home to 城隍庙, saves, quits) before anything is killed
+ExecStop=/bin/bash @ROOT@/run/systemd-user/stop-copy.sh 150
+StandardOutput=append:@ROOT@/bot/logs/xingchener/keep.out.log
+StandardError=append:@ROOT@/bot/logs/xingchener/keep.err.log
+# exit 3 = the STOP file was final ("won" / "hold"): not started again until somebody lifts it;
+# any other end but 0 is an error and the supervisor is started again ten seconds later
+Restart=on-failure
+RestartSec=10
+SuccessExitStatus=3
+TimeoutStopSec=180
+
+[Install]
+WantedBy=default.target

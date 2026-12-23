@@ -1,0 +1,3 @@
+03:39:41 gear: ['你身上带著下列这些东西(负重 7%)：', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '九百零二文钱(Coin)', '一百一十九两银子(Silver)']
+03:39:43 start: in 城隍庙 | exp 198105 pot 100 kee 1344/1345 gin 220 force 14598/10970 food 13 water 83 | 伏蛟功 840 基本内功 845 轻功 64 剑法 91 招架 65 | begun 10 skills, loop 72.81 | lessons 7297, practices 1644375, selflearn 0, stretches 79
+03:39:56 LOST: ConnectionError('closed')

@@ -1,0 +1,89 @@
+### d/canyon/bamboo/bamboo1 | 竹林道入口 | 
+    exits: north->竹林道2  back->梦幻迷境通道
+    long:  修长的竹子映满眼廉，穹空无边，风拂无形，芬芳的气味随著清
+### d/canyon/bamboo/bamboo2 | 竹林道2 | 
+    exits: north->竹林道  south->竹林道入口
+    long:  此处的竹林比起入口的竹子更为高大耸直，也有些小动物在这四
+### d/canyon/bamboo/bamboo3 | 竹林道 |  | kw=enter
+    exits: south->竹林道2  ACT:do_move(move)  ACT:do_enter(enter)  ACT:go_enter(go)
+    long:  北方有一个大黄石堵住去路，洋洋洒洒的蓝光从大黄石的四周漫
+### d/canyon/bamboo/train | 洞内石室 | 
+    exits: out->竹林道  ACT:search_case(search)
+    long:  飕飕的风不停地向你身上袭卷而来，石室的四周竟有四个大洞各
+### d/canyon/blackmarket | 兵器库 | 
+    exits: east->隘口中道
+    npcs:  后备兵(x1)[friendly exp=50000 ]
+    long:  在这里你可以看到墙上挂满了各式各样的武器，不难明了这里是存放
+### d/canyon/camp1 | 军营入口 | 
+    exits: west->隘口中道  north->小兵营帐  south->小兵营帐2  east->营火区
+    npcs:  小兵(x2)[peaceful exp=60000 ]
+    long:  此处为黄石隘口驻军的入口，东方为军队饮食的地方，在门口的两侧
+### d/canyon/camp2 | 营火区 | 
+    exits: north->小队长营帐  south->小队长营帐2  east->副将营帐  west->军营入口
+    long:  地上有些食物的残渣，而中央地带则有一营火，在边边则有一个水
+### d/canyon/camp3 | 小兵营帐 | 
+    exits: south->军营入口
+    npcs:  小兵(x2)[peaceful exp=40000 ]
+    long:  这是个由粗略的布料所搭成的小营帐，□面只有三二个小兵，其他的
+### d/canyon/camp4 | 小兵营帐2 | 
+    exits: north->军营入口
+    npcs:  小兵(x2)[peaceful exp=40000 ]  老兵(x1)[peaceful exp=40000 ]
+    long:  这□有一大群的小兵，不知道是在做什么，营帐中央有一张桌子，上
+### d/canyon/camp5 | 小队长营帐 | 
+    exits: south->营火区
+    npcs:  小队长(x2)[peaceful exp=80000 ]
+    long:  这□是小队长的营帐，四周仍旧和小兵营帐一样的空旷，但营帐的布
+### d/canyon/camp6 | 小队长营帐2 | 
+    exits: north->营火区
+    npcs:  大队长(x1)[peaceful exp=120000 ]  老队长(x1)[peaceful exp=80000 ]
+    long:  类似北边的营帐，空空荡荡的，看起来一点也不像是军营，一点威武
+### d/canyon/camp7 | 副将营帐 | 
+    exits: east->将军营帐  west->营火区
+    npcs:  李信(x1)[peaceful exp=400000 ]
+    long:  来到这□，看了四周的景像真会令人不敢相信，和前面的军营竟大不
+### d/canyon/camp8 | 将军营帐 | 
+    exits: west->副将营帐
+    npcs:  严廷殷(x1)[peaceful exp=900000 ]  赫造基(x1)[peaceful exp=300000 ]
+    long:  虎头挂于营顶，虎皮披于帐上，威武无比，帐中龙柱顶天，双龙吐珠
+### d/canyon/canyon1 | 黄石隘口尾 |  | kw=climb
+    exits: southwest->隘口小路  ACT:do_climb(climb)
+    long:  脚下为碎石黄土路，两侧是高耸入云的荒山，向上仰望乃似无边无际
+### d/canyon/canyon2 | 隘口小路 | 
+    exits: northeast->黄石隘口尾  south->隘口小路2
+    long:  来到这□，脚下的黄土仍是厚厚的一层，可见得来往这条道路的人必
+### d/canyon/canyon3 | 隘口小路2 | 
+    exits: north->隘口小路  south->隘口中道
+    long:  黄土、黄石还是平铺于小路上，崎岖的道路来到这□是比北方平缓多
+### d/canyon/canyon4 | 隘口中道 | 
+    exits: north->隘口小路2  south->关外小路  east->军营入口  ACT:do_swear(swear)
+    long:  来到这□，风势比其他地方大了许多，或许是因为东边为军营入口通
+### d/canyon/canyon5 | 关外小路 | 
+    exits: south->天驼关谷地  north->隘口中道
+    long:  南边即为天驼关的关口，两片诺大的铁门(door)，若非由关内打开恐
+### d/canyon/canyon6 | 天驼关谷地 | 
+    exits: south->天驼关谷地2  north->关外小路
+    long:  高耸的悬崖立在天驼关两侧，中间是并不开阔的谷地，真是易守难
+### d/canyon/canyon7 | 天驼关谷地2 | 
+    exits: south->黄土大道2  north->天驼关谷地
+    long:  天驼关两边是悬崖，中间是谷地，形状很象骆驼的双峰，由此得名。
+### d/canyon/dream/tmp | 幻影道入口 | 
+    exits: down->梦幻迷境通道
+    long:  整修中，请往回走:P
+### d/canyon/evil/tmp | 妖魔道入口 | 
+    exits: up->梦幻迷境通道
+    long:  整修中，请往回走:P
+### d/canyon/fantasy1 | 梦幻迷境通道 | 
+    exits: up->幻影道入口  down->妖魔道入口  back->梦幻迷境入口  center->竹林道入口
+    long:  来到镜内，前面呈现三面通道，各个通道皆有其不同的气氛传出
+### d/canyon/road | 碎石小路 |  | kw=climb
+    exits: northeast->青石官道  ACT:do_climb(climb)
+    long:  你正走在碎石小路上，荒凉的景色，不难想像，这□人烟稀少，很少
+### d/canyon/stone_forest1 | 黄石穿林路路口 | 
+    exits: east->隘口小路  west->黄石穿林路
+    long:  四周是一大遍的林地，草高于三四十尺，再加上雾盲盲的景象，
+### d/canyon/stone_forest2 | 黄石穿林路 | 
+    exits: west->梦幻迷境入口  east->黄石穿林路路口
+    long:  草压天顶的情况依旧，唯西侧亮光逐渐显明，看来西侧的不远处
+### d/canyon/stone_forest3 | 梦幻迷境入口 | 
+    exits: mirror->梦幻迷境通道  east->黄石穿林路
+    long:  天光点著，华光亮，大概就是这样的一个情形吧，穿过了黄石穿

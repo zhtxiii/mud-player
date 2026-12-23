@@ -26,5 +26,9 @@
  "abc": {
   "password": "<PASSWORD-lab-password>",
   "name": "刷新员"
+ },
+ "xingchener": {
+  "password": "<PASSWORD-lab-password>",
+  "name": "顾星尘二"
  }
 }

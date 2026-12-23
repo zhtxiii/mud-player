@@ -1,0 +1,6 @@
+#/obj/user.c
+dbase (["quest":(["exp_bonus":30,"quest":"跛僧人","pot_bonus":20,"quest_type":"杀","score":10,"time":300,]),"sen":100,"title":"花紫会第五代弟子","water":74,"channels":({"chat",}),"per":25,"birthday":1795742914,"default_actions":,"class":"beggar","race":"人类","env":(["wimpy":25,]),"kee":307,"startroom":"/d/snow/temple","gender":"男性","con":23,"betrayer":0,"max_gin":220,"cor":18,"potential":20528,"spi":13,"max_kee":307,"name":"顾星尘二","mud_age":902764,"int":24,"eff_gin":220,"id":"xingchener","MKS":751,"actions":,"combat_exp":195956,"cps":22,"score":0,"food":55,"tfinished":0,"learned_points":20528,"kar":10,"force":20,"bellicosity":749,"eff_sen":100,"max_force":350,"quest_factor":10,"age":24,"disable_type":" <昏迷不醒>","eff_kee":307,"str":24,"task_time":1796478422,"family":(["enter_time":1797799546,"title":"弟子","privs":0,"master_id":"beggarhead","family_name":"花紫会","master_name":"陆得财","generation":5,]),"max_sen":100,"gin":36,])
+skills (["fonxanforce":40,"serpentforce":76,"force":100,"unarmed":44,"dodge":58,"spring-blade":13,"sword":91,"fonxansword":123,"parry":65,])
+learned (["fonxanforce":0,"serpentforce":1704,"force":81,"unarmed":1514,"dodge":1934,"sword":1475,"fonxansword":0,"parry":1917,])
+skill_map (["force":"serpentforce","unarmed":"liuh-ken","sword":"fonxansword","parry":"fonxansword",])
+autoload ({"/obj/money/silver:136","/obj/money/coin:822",})

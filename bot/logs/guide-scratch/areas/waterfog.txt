@@ -1,0 +1,92 @@
+### d/waterfog/clifftop | 水烟阁半山亭 | outdoors=waterfog
+    exits: westup->白石阶梯6  southdown->白石阶梯3
+    npcs:  水烟阁司事(x1)[peaceful exp=60000 ]  天邪虎(x1)[friendly exp=1000000 ]
+    long:  这里是一个用白石砌成的亭子，亭子的东面和北面都是深不见底的
+### d/waterfog/east_2f | 东侧厅2 | 
+    exits: west->聆啸厅  down->东侧厅
+    npcs:  水烟阁红衣武士(x2)[peaceful exp=100000 ]
+    long:  这里是水烟阁东侧厅的二楼，由于侧厅是挑高建筑，因此这里只有
+### d/waterfog/easthall | 水烟阁东侧花厅 | 
+    exits: north->东侧厅  west->水烟阁正门
+    long:  这里是水烟阁正门东边的花厅，东边和南边围著一圈白石栏杆，栏
+### d/waterfog/eaststair | 东侧厅 | 
+    exits: up->东侧厅2  south->水烟阁东侧花厅  north->厨房4
+    long:  这里是水烟阁东边的侧厅，东边隔著栏杆就是深不见底的深谷，从
+### d/waterfog/entrance | 水烟阁正门 | 
+    exits: south->水烟阁前  west->水烟阁西侧花厅  east->水烟阁东侧花厅  north->水烟阁正厅
+    npcs:  水烟阁武士(x2)[peaceful exp=20000 ]
+    long:  这里是水烟阁的正门，一股沁人心脾的檀香使你精神为之一振，正
+### d/waterfog/forehall | 聆啸厅 | 
+    exits: west->西侧厅  east->东侧厅2
+    npcs:  南危水(x1)[peaceful exp=800000 ]  陈坚石(x1)[peaceful exp=360000 ]  颜违(x1)[peaceful exp=270000 ]
+    long:  这里是水烟阁二楼的聆啸厅，南面是一个大露台，按著西、西南、
+### d/waterfog/frontyard | 水烟阁前 | outdoors=waterfog
+    exits: west->山坡小径2  north->水烟阁正门  southdown->白石阶梯6
+    long:  你现在正站在一座高大的楼阁，水烟阁前，琉璃色的屋瓦和白玉般
+### d/waterfog/guildhall | 水烟阁正厅 | valid_startroom=/obj/board/fighter_b
+    exits: south->水烟阁正门
+    npcs:  於兰天武(x1)[peaceful exp=1000000 ]  萧辟尘(x1)[peaceful exp=1000000 ]  潘军禅(x1)[friendly exp=1000000 ]
+    long:  这里是水烟阁的正厅，简单的陈设中透出一股尊贵不凡的气派，一
+### d/waterfog/kitchen | 厨房4 | 
+    exits: south->东侧厅
+    long:  这里是水烟阁的厨房，东首一座大灶，灶边堆著许多瓦瓮，北边是
+### d/waterfog/servroom | 仆役卧室 | 
+    exits: west->柴房
+    long:  这里是在水烟阁从事杂役的仆佣所住的卧室，房间相当宽敞，东西
+### d/waterfog/sroad1 | 青石官道7 | outdoors=waterfog
+    exits: east->青石官道3  northwest->青石官道6
+    long:  这是一条宽敞坚实的青石板大道，从这里已经可以望见北边山腰上
+### d/waterfog/sroad2 | 青石官道6 | outdoors=waterfog
+    exits: southeast->青石官道7  west->青石官道5
+    long:  这是一条宽敞坚实的青石板大道，从这里沿著山势弯向西边与南边
+### d/waterfog/sroad3 | 青石官道5 | outdoors=waterfog
+    exits: northup->白石阶梯5  east->青石官道6
+    npcs:  水烟阁武士(x2)[peaceful exp=20000 ]
+    long:  这是一条宽敞坚实的青石大道，大道沿著山腰往东向山下延伸，一
+### d/waterfog/stair1 | 白石阶梯5 | outdoors=waterfog
+    exits: northup->白石阶梯7  southdown->青石官道5
+    long:  你现在正走在一条长长的白石阶梯上，这些建造阶梯的白石出产于
+### d/waterfog/stair2 | 白石阶梯7 | outdoors=waterfog
+    exits: southdown->白石阶梯5  eastup->白石阶梯
+    long:  你现在正走在一条长长的白石阶梯上，这些建造阶梯的白石出产于
+### d/waterfog/stair3 | 白石阶梯 | outdoors=waterfog
+    exits: northup->白石阶梯3  westdown->白石阶梯7
+    long:  你现在正走在一条长长的白石阶梯上，这些建造阶梯的白石出产于
+### d/waterfog/stair4 | 白石阶梯3 | outdoors=waterfog
+    exits: northup->水烟阁半山亭  southdown->白石阶梯
+    long:  你现在正走在一条长长的白石阶梯上，这些建造阶梯的白石出产于
+### d/waterfog/stair5 | 白石阶梯6 | outdoors=waterfog
+    exits: northup->水烟阁前  eastdown->水烟阁半山亭
+    long:  你现在正走在一条长长的白石阶梯上，阶梯随著山峰蜿蜒盘旋，宛
+### d/waterfog/storage | 柴房 | 
+    exits: south->西侧厅2  east->仆役卧室
+    npcs:  仆役(x2)[friendly exp=100 ]
+    long:  这里是一间柴房，一捆一捆劈好的柴薪都整齐地堆放在柴房北侧，
+### d/waterfog/swordtomb | 葬剑亭 | 
+    exits: east->白石阶梯8
+    long:  你现在来到一个山腰靠近山顶的亭子，亭子前立著一个两丈多高的
+### d/waterfog/west_2f | 西侧厅 | 
+    exits: down->西侧厅2  east->聆啸厅
+    npcs:  水烟阁红衣武士(x2)[peaceful exp=100000 ]
+    long:  这里是水烟阁西侧厅的二楼，由于侧厅是挑高建筑，因此这里只有
+### d/waterfog/westhall | 水烟阁西侧花厅 | 
+    exits: north->西侧厅2  east->水烟阁正门
+    long:  这里是水烟阁入口西侧的花厅，东边是水烟阁的正门，南边和西边
+### d/waterfog/weststair | 西侧厅2 | 
+    exits: up->西侧厅  north->柴房  south->水烟阁西侧花厅
+    long:  这里是水烟阁西侧的厅院，一道白石梯从这里通往二楼，往北是仆
+### d/waterfog/wpath1 | 山坡小径2 | outdoors=waterfog
+    exits: west->山坡小径  east->水烟阁前
+    long:  你现在正走在一条山坡上的小径，往南望去只见山下一条白色石阶
+### d/waterfog/wpath2 | 山坡小径 | outdoors=waterfog
+    exits: north->白石阶梯4  east->山坡小径2
+    long:  你现在正走在一条山坡小径上，东边不远处可以望见水烟阁琉璃色
+### d/waterfog/wpath3 | 白石阶梯4 | outdoors=waterfog
+    exits: north->白石阶梯2  south->山坡小径
+    long:  你正走在一道白石阶梯上，这道阶梯依著山壁而建，东边隔著一个
+### d/waterfog/wpath4 | 白石阶梯2 | outdoors=waterfog
+    exits: south->白石阶梯4  north->白石阶梯8
+    long:  你现在正走在一道依著山壁而建的白石阶梯上，随著阶梯越爬越高
+### d/waterfog/wpath5 | 白石阶梯8 | outdoors=waterfog
+    exits: south->白石阶梯2  west->葬剑亭
+    long:  你现在走在一道依著山壁而建的白石阶梯上，通过西边不远处的葬

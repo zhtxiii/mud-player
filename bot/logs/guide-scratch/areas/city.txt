@@ -1,0 +1,193 @@
+### d/city/bank | 旺金钱庄 | no_fight=no_magic
+    exits: south->京师街道8
+    npcs:  黑你没商量(x1)[friendly exp=100000 ]
+    long:  这是一间素来不讲信用的钱庄，钱庄的老板倒是读过几年书，脑筋
+### d/city/biaoju | 振远总局 | valid_startroom=1);
+        replace_program(ROOM);
+}
+    exits: south->京师东街2
+    npcs:  陈天星(x1)[peaceful exp=1000000 ]
+    long:  你来到了振远总局里。镖局虽然不大，但在京师这块土地上，已无人
+### d/city/boots | 李记鞋店 | 
+    exits: south->京师街道
+    npcs:  李掌柜(x1)[friendly exp=220000 ]
+    long:  这里是京师中最大的一家鞋店。店主姓李，历经几代，已是百
+### d/city/bridge | 天桥 | outdoors=city
+    exits: south->京师街道6  west->京师街道4  east->京师街道  north->校武场
+    npcs:  卖艺壮汉(x1)[friendly exp=30000 ]  卖饼大叔(x1)[friendly exp=30 ]  卖包子的(x1)[friendly exp=30 ]
+    long:  你来到京师的天桥。这里热闹非凡，人声鼎沸。杂耍的、卖艺
+### d/city/cloth | 四喜绸缎庄 | 
+    exits: east->京师西街3
+    npcs:  老板娘(x1)[friendly exp=300000 ]
+    long:  四喜绸缎庄是京师中的一家刚刚开业的专营衣帽的商店。店内
+### d/city/eastdoor1 | 京师东一门 |  | kw=enter
+    exits: west->京师街道2
+    npcs:  水烟阁武士(x3)[peaceful exp=20000 ]
+    long:  你来到京师的东一门。城门口十来个手持刀枪的士兵正在检查
+### d/city/eastdoor2 | 京师东二门 |  | kw=enter
+    exits: west->京师街道7
+    npcs:  水烟阁武士(x3)[peaceful exp=20000 ]
+    long:  这里是京师的东二门。城门上插着几面旗帜，标志了本门的守
+### d/city/feiyuan | 废园 | 
+    exits: south->京师西街3  ACT:do_find(find)
+    long:  你来到一所废园里。据说废园的主人原也是位极人臣的，后来却
+### d/city/house1 | 空房间2 | 
+    exits: north->京师街道
+    long:  这是一间什麽也没有的空房间。
+### d/city/jiaowu | 校武场 | outdoors=city
+    exits: south->天桥  north->午门
+    long:  这里是京师的校武场。一些御林军正在这里日夜操练，喊杀声
+### d/city/jitan | 祭坛 | 
+    exits: south->神武门  north->十字路口2  ACT:do_turn(turn)  ACT:do_press(press)
+    long:  这是一片宽阔的小广场，广场的中间是皇家的祭坛(altar)，每年
+### d/city/jiulou | 太白酒楼 | 
+    exits: east->京师西街2  up->太白酒楼二楼
+    npcs:  店小二(x1)[friendly exp=10000 ]  汤掌柜(x1)[peaceful exp=1000 ]
+    long:  你走到了一家大酒楼里。四周的装饰金壁辉煌，令人眼花缭乱，连餐
+### d/city/jiulou_2 | 太白酒楼二楼 | 
+    exits: down->太白酒楼
+    long:  你走上了太白酒楼的二楼，酒楼的雅座便设于此。大凡有来头
+### d/city/midao1 | 地下密室 | 
+    long:  这里是一间窄小的密室，你的面前只有一个破旧的小床(bed)跟一
+### d/city/northdoor | 京师北门 |  | kw=enter
+    exits: north->北驿道  south->大栅栏
+    npcs:  水烟阁武士(x3)[peaceful exp=20000 ]
+    long:  这是京师的北门，若干年前曾经遭到异族的攻打，因而显得有
+### d/city/nroad1 | 北驿道 | outdoors=city | kw=enter
+    exits: north->北驿道2  south->京师北门  ACT:do_yell(yell)
+    long:  你正走在一条青石铺地的大驿道上，四周人来人往。挑担子的
+### d/city/nroad2 | 北驿道2 | outdoors=city
+    exits: south->北驿道  north->三叉路口3
+    npcs:  chater2(x1)
+    long:  这是一条青石铺地的大驿道，地处京师的北郊。北方入京必经
+### d/city/shangshu/chufang | 厨房 | 
+    exits: west->花园小径
+    npcs:  丫鬟(x1)[peaceful exp=10 ]
+    long:  你来到了尚书府的厨房。厨房里各种烹饪用品与设备应有尽有，
+### d/city/shangshu/feiwu | 废屋 | 
+    exits: east->小路3
+    long:  这是一间已被废弃的小屋。小屋很阴暗，也很潮湿。就着微弱的光线
+### d/city/shangshu/gate | 尚书府大门 | outdoors=city
+    exits: west->京师东街  east->尚书府庭院
+    npcs:  水烟阁武士(x1)[peaceful exp=20000 ]
+    long:  你来到尚书府大门。门上悬挂着一块很大的黑色牌匾，上面用隶
+### d/city/shangshu/huayuan | 花园 | outdoors=city
+    exits: north->花园小径  east->内宅  west->小路3
+    npcs:  花匠(x1)[peaceful exp=500000 ]
+    long:  尚书府的花园里搜集了许多名贵花卉。从洛阳的牡丹到扬州的琼
+### d/city/shangshu/kefang | 客房 | 
+    exits: west->小径
+    long:  你走进了尚书府的客房。客房不大，但布置得比较整洁。靠窗的
+### d/city/shangshu/keting | 尚书府客厅 | 
+    exits: west->尚书府庭院
+    npcs:  庾子建(x1)[peaceful exp=400000 ]
+    long:  这里是尚书府的会客厅，平常主人就在此接待客人。客厅的装饰
+### d/city/shangshu/neizhai | 内宅 | 
+    exits: west->花园
+    npcs:  庾清尘(x1)[peaceful exp=70000 ]
+    long:  你轻轻地走进尚书府的内宅，男客一般是不让来此的。内宅的布
+### d/city/shangshu/road1 | 小径2 | outdoors=city
+    exits: east->小屋  south->小径
+    npcs:  ?(x1)[peaceful exp=2000 ]
+    long:  尚书府的小径走到这似乎到了尽头。小径的东边是一间小屋，平
+### d/city/shangshu/road2 | 小径 | outdoors=city
+    exits: north->小径2  east->客房  south->尚书府庭院
+    npcs:  ?(x1)[peaceful exp=2000 ]  ?(x1)[peaceful exp=2000 ]
+    long:  这里是尚书府的小径。小径继续向北延伸着，透过树丛隐隐约约
+### d/city/shangshu/road3 | 花园小径 | outdoors=city
+    exits: north->尚书府庭院  south->花园  east->厨房
+    long:  这里是尚书府的花园小径。小径的南方就是花园，阵阵花香随风
+### d/city/shangshu/road4 | 小路3 | outdoors=city
+    exits: west->废屋  east->花园
+    long:  你走在尚书府的一条僻静的小路上。这条小路连接着花园和一间
+### d/city/shangshu/xiaowu | 小屋 | 
+    exits: west->小径2
+    long:  你步入尚书府内的一间小屋。小屋内很黑，什么也看不见，但莫
+### d/city/shangshu/yuan | 尚书府庭院 | outdoors=city
+    exits: west->尚书府大门  east->尚书府客厅  south->花园小径  north->小径
+    long:  你走到了尚书府的庭院。院子很大，地面规规整整地用清一色的
+### d/city/shenwumen | 神武门 | outdoors=city
+    exits: north->祭坛  east->京师东街2  west->京师西街3
+    long:  你来到紫禁城的北门--神武门。南向的大门通向紫禁城，但这门
+### d/city/southdoor | 京师南门 |  | kw=enter
+    exits: north->京师街道6
+    npcs:  水烟阁武士(x3)[peaceful exp=20000 ]
+    long:  这是京师的南门。高大的城门正上“京师南门”几个大字格外
+### d/city/street1 | 京师东街2 | outdoors=city
+    exits: north->振远总局  south->京师东街3  west->神武门
+    long:  这里是京师东街的北段。往北走有一个大院子，院里立着根老高
+### d/city/street10 | 京师街道7 | outdoors=city
+    exits: east->京师东二门  west->京师街道
+    long:  这里是京师的大街。东边是京师的东二门，一些刚进城的行人
+### d/city/street11 | 京师街道 | outdoors=city
+    exits: west->天桥  north->李记鞋店  east->京师街道7  south->空房间2
+    long:  这里是京师的大街。西边是京师的热闹场所天桥，一些行人匆
+### d/city/street12 | 京师街道4 | outdoors=city
+    exits: east->天桥  west->京师街道5
+    long:  这里是京师的大街，青石铺道，街面很干净。东边是京师的热
+### d/city/street13 | 京师街道5 | outdoors=city
+    exits: west->京师西二门  east->京师街道4
+    npcs:  收破烂的(x1)[ exp=10 ]
+    long:  你来到京师的大街上。西边是京师的西二门，西去的人不时经
+### d/city/street14 | 京师街道9 | outdoors=city
+    exits: west->京师西一门  east->京师街道3
+    long:  这里是京师的大街上。西边是京师的西一门，护国寺的僧人西
+### d/city/street15 | 京师街道3 | outdoors=city
+    exits: west->京师街道9  east->十字路口2
+    long:  你来到京师的大街。北边是护国寺的大门，寺内香烟缭绕。
+### d/city/street16 | 大栅栏 | outdoors=city
+    exits: north->京师北门  south->十字路口2
+    long:  从这里再往北走就出了京师的北城门，在与异族交战的时期，为
+### d/city/street17 | 京师街道6 | outdoors=city
+    exits: north->天桥  south->京师南门
+    npcs:  收破烂的(x1)[ exp=10 ]
+    long:  你来到京师的大街上。南边是京师的南门，出了南门就可去南
+### d/city/street2 | 京师东街3 | outdoors=city
+    exits: north->京师东街2  south->京师东街
+    npcs:  行人(x2)[friendly exp=30000 ]
+    long:  你走在京师东街的中段。这里夹在紫禁城城墙与尚书府院墙之间
+### d/city/street3 | 京师东街 | outdoors=city | kw=climb
+    exits: east->尚书府大门  west->午门  north->京师东街3  ACT:do_climb(climb)
+    long:  这是京师东街的南段。整个东街都被掌管天下兵马印的尚书府占
+### d/city/street4 | 京师西街 | outdoors=city
+    exits: east->午门  west->相国府大门  north->京师西街2
+    npcs:  行人(x1)[friendly exp=30000 ]  商人(x1)[friendly exp=5000 ]
+    long:  你现在正走在京师的街道上。东边是进出紫禁城的午门，西边则
+### d/city/street5 | 京师西街2 | outdoors=city
+    exits: west->太白酒楼  south->京师西街  north->京师西街3
+    long:  你现在正走在京师的街道上，西边是京师最有名的“太白酒楼”，
+### d/city/street6 | 京师西街3 | outdoors=city
+    exits: east->神武门  south->京师西街2  west->四喜绸缎庄  north->废园
+    long:  你现在正走在京师的街道上。往东走便是紫禁城的后门--神武门
+### d/city/street7 | 十字路口2 | outdoors=city
+    exits: east->京师街道8  west->京师街道3  north->大栅栏  south->祭坛
+    long:  京师的中轴线和北面的主要街道护国道在这里交叉，东西向的护
+### d/city/street8 | 京师街道8 | outdoors=city
+    exits: east->京师街道2  north->旺金钱庄  west->十字路口2
+    npcs:  收破烂的(x1)[ exp=10 ]
+    long:  你现在正走在京师的大街上，往东可以隐约看到城门铜扣上的反
+### d/city/street9 | 京师街道2 | outdoors=city
+    exits: east->京师东一门  north->京师武器店  west->京师街道8
+    npcs:  收破烂的(x1)[ exp=10 ]
+    long:  你现在正走在京师的大街上。东边就是京师的东一门了，隐约
+### d/city/wall | 院墙 |  | kw=jump
+    exits: ACT:do_jump(jump)
+    long:  你爬上了尚书府的院墙，墙里面人来人往的，很是
+### d/city/weapon | 京师武器店 | 
+    exits: south->京师街道2
+    npcs:  万晓生(x1)[friendly exp=120000 ]
+    long:  这里是江湖中人人所向往的京师武器店。店铺宽敞，红砖铺地。
+### d/city/westdoor1 | 京师西一门 |  | kw=enter
+    exits: east->京师街道9
+    npcs:  水烟阁武士(x3)[peaceful exp=20000 ]
+    long:  你来到京师的西一门。城墙上贴着几张官家布告(notice)。东
+### d/city/westdoor2 | 京师西二门 |  | kw=enter
+    exits: east->京师街道5
+    npcs:  水烟阁武士(x3)[peaceful exp=20000 ]
+    long:  你来到京师的西二门，西二门虽不如京师的其他几个城门高大。
+### d/city/wumen | 午门 | outdoors=city
+    exits: east->京师东街  west->京师西街  south->校武场
+    long:  这里是京师的午门。午门进出紫禁城的要道，北面那庄严的大门
+### d/city/xiangguo/gate | 相国府大门 | outdoors=city
+    exits: east->京师西街
+    long:  你来到相国府的大门处。虽然相国在朝中也是地位显赫，但与对

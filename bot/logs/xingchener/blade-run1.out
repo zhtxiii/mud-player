@@ -1,0 +1,32 @@
+04:50:58 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '八百六十二文钱(Coin)', '九十六两银子(Silver)']
+04:51:01 change: 1 silver -> coin: ok
+04:51:03 blade: start - 刀法 44, 春风快刀 13, potential 1, exp 208892, 内力 11110/11110 (in 城隍庙)
+04:57:01 pot: 老者: 122 bouts, 122 of ours landed, 0 of his (1314/h), +98 exp +98 pot in 5.6 min, followed 0, waited 0; sword 116 unarmed 50 (pot)
+04:57:02 blade: stretch -> 'pot' after 6.0 min; potential 99, exp 208990
+04:57:10 selflearn: blade -> 45: 99 lessons for 99 potential, 精 112, 内力 11010/11110, exp 208990 (pot)
+04:57:10 blade: self-study -> 'pot'; 刀法 45, potential 0
+05:04:16 pot: 老者: 128 bouts, 128 of ours landed, 0 of his (1103/h), +97 exp +97 pot in 7.0 min, followed 0, waited 0; sword 116 unarmed 50 (pot)
+05:04:16 blade: stretch -> 'pot' after 13.2 min; potential 97, exp 209087
+05:04:25 selflearn: blade -> 47: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 209087 (pot)
+05:04:25 blade: self-study -> 'pot'; 刀法 47, potential 0
+05:13:12 pot: 老者: 128 bouts, 128 of ours landed, 0 of his (888/h), +96 exp +97 pot in 8.6 min, followed 0, waited 0; sword 116 unarmed 50 (pot)
+05:13:12 blade: stretch -> 'pot' after 22.1 min; potential 97, exp 209183
+05:13:20 selflearn: blade -> 49: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 209183 (pot)
+05:13:20 blade: self-study -> 'pot'; 刀法 49, potential 0
+05:22:08 pot: 老者: 142 bouts, 141 of ours landed, 1 of his (976/h), +98 exp +99 pot in 8.7 min, followed 0, waited 0; sword 116 unarmed 50 (pot)
+05:22:09 blade: stretch -> 'pot' after 31.1 min; potential 99, exp 209281
+05:22:16 selflearn: blade -> 50: 99 lessons for 99 potential, 精 112, 内力 11010/11110, exp 209281 (pot)
+05:22:17 blade: self-study -> 'pot'; 刀法 50, potential 0
+05:24:35 pot: 老者: 41 bouts, 40 of ours landed, 1 of his (1103/h), +31 exp +31 pot in 2.2 min, followed 0, waited 0; sword 116 unarmed 50 (time)
+05:24:35 blade: stretch -> 'time' after 33.5 min; potential 31, exp 209312
+05:24:42 selflearn: blade -> 50: 31 lessons for 31 potential, 精 64, 内力 11090/11110, exp 209312 (pot)
+05:24:43 blade: self-study -> 'pot'; 刀法 50, potential 0
+05:24:43 blade: 刀法 44 -> 50 by self-study; exp 209312, potential left 0
+05:25:04 blade: stance - 116 | 剑法 (sword)        ： fonxansword           有效等级：186 / 招架 (parry)        ： fonxansword           有效等级：178 / 剑法 (sword)        ： fonxansword           有效等级：186 / 招架 (parry)        ： fonxansword           有效等级：178
+05:25:38 blade: done (4 corpses, the blade carried: True)
+05:25:39 blade: the bandits: done (blade carried: True)
+05:25:45 practice: spring-blade -> 50: 8646 practices in 0.2 s of game time (10201 lines), 37 levels; 内力 4303/11110, 气 7/2997, exp 209312 (done)
+05:25:46 blade: practice -> 'done'; 春风快刀 50, 刀法 50
+05:25:48 blade: the end: 刀法 44 -> 50, 春风快刀 13 -> 50, blade carried True, exp 209312
+05:25:49 blade: end - 刀法 50 (was 44), 春风快刀 50 (was 13), blade carried True, exp 209312, in 城隍庙
+05:25:51 saved and quit (城隍庙)

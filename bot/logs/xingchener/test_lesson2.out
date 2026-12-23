@@ -1,0 +1,6 @@
+06:52:01 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '八百一十二文钱(Coin)', '一百四十六两银子(Silver)']
+06:52:03 change: 1 silver -> coin: ok
+06:52:06 start: in 城隍庙 | exp 191509 pot 38 kee 307/307 gin 25 force 94/350 food 37 water 69 | 伏蛟功 33 基本内功 56 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 0.36 | lessons 752, practices 63, selflearn 0, stretches 6
+06:53:10 learn: force -> 57: 38 lessons for 38 potential, 精 24, 内力 10/350, exp 191509 (pot)
+06:53:10 lesson test: 'pot' (in 福林大街)
+06:53:22 saved and quit (城隍庙)

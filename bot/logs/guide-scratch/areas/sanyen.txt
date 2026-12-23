@@ -1,0 +1,64 @@
+### d/sanyen/back_temple | 后殿 | 
+    exits: south->走廊2  east->塔林
+    npcs:  小沙弥(x1)[friendly exp=800 ]
+    long:  一间宽大的后殿, 正中有一尊药师如来的金身塑像。四周的墙上
+### d/sanyen/corridor | 走廊2 | 
+    exits: west->走廊  north->后殿  south->大雄宝殿
+    long:  你正走在一条长廊上, 两旁种植著一排月桂树。南边的布幔后是
+### d/sanyen/corridor1 | 走廊 | 
+    exits: west->香积厨  east->走廊2
+    long:  你正走在一条长廊上, 两旁分别是流云轩及后殿的外墙, 墙上画
+### d/sanyen/door | 山烟寺寺门 | outdoors=sanyen
+    exits: north->石板大道  south->山烟寺前广场
+    long:  出现在眼前的是一座宏伟壮丽的寺门, 上方覆著镶金的瓦片, 瓦
+### d/sanyen/drug_field | 药圃 | outdoors=sanyen
+    exits: south->石板小径
+    long:  一片广阔的药圃, 药香就是从这里散发出来的。这里似乎经过详
+### d/sanyen/front_yard | 山烟寺前广场 | outdoors=sanyen
+    exits: north->山烟寺寺门  south->山烟寺山门
+    npcs:  知客僧(x2)[friendly exp=2000 ]
+    long:  这里是山烟寺前的空地，平日僧人们就在这里练武强身，空地四周
+### d/sanyen/gate | 山烟寺山门 | outdoors=sanyen
+    exits: south->山路4  north->山烟寺前广场  west->隧道口
+    npcs:  知客僧(x2)[friendly exp=2000 ]
+    long:  这里是往山烟寺的山门，山烟寺在你的西面不远，由于寺中的老方丈
+### d/sanyen/heal_room | 流云轩 | 
+    exits: south->庭园
+    npcs:  药僧(x1)[heroism exp=1800 ]
+    long:  你走进这里, 一阵刺鼻药味向你扑了过来。这是一间相当宽敞的
+### d/sanyen/inner_yard | 庭园 | outdoors=sanyen
+    exits: north->流云轩  east->大雄宝殿
+    npcs:  跛僧人(x1)[friendly exp=4000 ]
+    long:  你正站在山烟寺的庭园里, 这庭园里不但花草茂盛, 而且小桥流
+### d/sanyen/kitchen | 香积厨 | 
+    exits: east->走廊
+    npcs:  烧饭僧(x1)[friendly exp=1100 ]
+    long:  一间整理相乾净的厨房, 西北边的角落里砌了两个大灶, 灶里正
+### d/sanyen/road1 | 石板大道 | outdoors=sanyen
+    exits: north->大雄宝殿  south->山烟寺寺门  east->石板小径
+    npcs:  独眼头陀(x1)[heroism exp=60000 ]
+    long:  一条铺著青石板的大道, 两旁种植一排芍药。北方就是大雄宝殿
+### d/sanyen/road2 | 石板小径 | outdoors=sanyen
+    exits: west->石板大道  north->药圃
+    npcs:  僧人(x1)[friendly exp=6000 ]
+    long:  你正走在一条青石板铺造的小径上, 两旁种植著一排芍药。阵阵
+### d/sanyen/sroad1 | 山路5 | outdoors=sanyen
+    exits: west->山路4  northeast->盘山小径2
+    long:  这是一条铺著生满青苔大石的山路，但是路面大概常有人行走，因
+### d/sanyen/sroad2 | 山路4 | outdoors=sanyen
+    exits: east->山路5  north->山烟寺山门
+    long:  这条山路到这里转了个弯，往东穿过一个山壁上凿出来的隧道，往
+### d/sanyen/temple | 大雄宝殿 | valid_startroom=exits
+    exits: south->石板大道  west->庭园  north->走廊2
+    npcs:  玄智和尚(x1)[peaceful exp=1000000 ]
+    long:  一阵耀眼的金光向你袭来, 你定神一看原来是座一丈八尺的如来
+### d/sanyen/tower | 塔林 | outdoors=sanyen
+    exits: west->后殿
+    npcs:  扫地僧(x1)[friendly exp=200 ]
+    long:  你正站在两座高塔前, 左边这一座名曰: 『明心塔』, 右方名叫
+### d/sanyen/tunnel | 隧道 | 
+    exits: west->小径4  east->隧道口
+    long:  你走进了一个凿穿山壁开成的隧道，隧道也不甚长，约七、八丈左
+### d/sanyen/tunnele | 隧道口 | 
+    exits: west->隧道  east->山烟寺山门
+    long:  你走进了一个凿穿山壁开成的隧道，东边是隧道的出口，往西不远

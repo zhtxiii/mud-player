@@ -18335,3 +18335,1236 @@
 15:18:57 duel: WON in bout 1 (exp 190772) - STOP file written
 15:19:13 snapshot R190772 训练暂停（在淳风武馆大厅）：经验 190772 exp=190772
 15:19:15 saved and quit (淳风武馆大厅)
+04:57:14 gear: ['你身上带著下列这些东西(负重 8%)：', '一百五十五两银子(Silver)', '四百五十二文钱(Coin)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)']
+04:57:16 abandon liuh-ken -> med (unarmed)            - 驾轻就熟 42/190
+
+> 你决定放弃继续学习liuh-ken。
+04:57:17 start: in 城隍庙 | exp 190772 pot 49 kee 28/307 gin 192 force 37/350 food 213 water 351 | 伏蛟功 4 基本内功 27 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 0.11 | lessons 0, practices 0, selflearn 0, stretches 0
+04:57:19 saved and quit (城隍庙)
+04:57:34 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '四百五十二文钱(Coin)', '一百五十五两银子(Silver)']
+04:57:35 start: in 城隍庙 | exp 190772 pot 49 kee 28/307 gin 192 force 37/350 food 213 water 351 | 伏蛟功 4 基本内功 27 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 0.11 | lessons 0, practices 0, selflearn 0, stretches 0
+05:01:08 learn: serpentforce -> 21: 49 lessons for 49 potential, 精 13, 内力 23/350, exp 190772 (pot)
+05:01:08 lesson test: 'pot' (in 福林大街)
+05:01:20 saved and quit (城隍庙)
+05:01:37 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百五十五两银子(Silver)', '四百五十二文钱(Coin)']
+05:01:38 start: in 城隍庙 | exp 190772 pot 0 kee 171/307 gin 23 force 49/350 food 189 water 327 | 伏蛟功 21 基本内功 27 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 0.15 | lessons 49, practices 0, selflearn 0, stretches 0
+05:01:55 pot: fled
+05:01:56 pot: 老者: 1 bouts, 0 of ours landed, 1 of his (0/h), +0 exp +0 pot in 0.3 min, followed 0, waited 0; sword 91 unarmed 42 (spent)
+05:01:56 pot test: 'spent' (in 桐柏山)
+05:02:12 saved and quit (城隍庙)
+05:03:22 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '四百五十二文钱(Coin)', '一百五十五两银子(Silver)']
+05:03:24 start: in 城隍庙 | exp 190772 pot 0 kee 191/307 gin 33 force 75/350 food 187 water 325 | 伏蛟功 21 基本内功 27 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 0.15 | lessons 49, practices 0, selflearn 0, stretches 1
+05:13:54 pot: 老者: 146 bouts, 145 of ours landed, 1 of his (1121/h), +99 exp +99 pot in 7.8 min, followed 0, waited 0; sword 91 unarmed 42 (pot)
+05:13:54 pot test: 'pot' (in 青石峪)
+05:14:10 saved and quit (城隍庙)
+05:16:39 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百五十五两银子(Silver)', '四百五十二文钱(Coin)']
+05:16:41 start: in 城隍庙 | exp 190871 pot 99 kee 307/307 gin 220 force 350/350 food 126 water 264 | 伏蛟功 21 基本内功 27 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 0.15 | lessons 49, practices 0, selflearn 0, stretches 0
+05:21:57 learn: serpentforce -> 33: 99 lessons for 99 potential, 精 18, 内力 7/350, exp 190871 (pot)
+05:32:44 pot: 老者: 131 bouts, 131 of ours landed, 0 of his (1187/h), +97 exp +98 pot in 6.6 min, followed 0, waited 0; sword 91 unarmed 42 (pot)
+05:37:08 learn: force -> 35: 98 lessons for 98 potential, 精 1, 内力 32/350, exp 190968 (pot)
+05:41:48 practice: serpentforce -> 33: 17 practices, 0 exercises; 内力 49/350, 气 73/307, exp 190968 (gin)
+05:41:58 pot: fled
+05:41:59 pot: 老者: 1 bouts, 0 of ours landed, 1 of his (0/h), +0 exp +0 pot in 0.1 min, followed 0, waited 0; sword 91 unarmed 42 (spent)
+05:50:47 practice: serpentforce -> 33: 46 practices, 0 exercises; 内力 347/350, 气 92/307, exp 190968 (time)
+05:51:03 saved and quit (城隍庙)
+05:51:46 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '三百六十二文钱(Coin)', '一百五十五两银子(Silver)']
+05:51:48 start: in 城隍庙 | exp 190968 pot 1 kee 131/307 gin 220 force 350/350 food 9 water 72 | 伏蛟功 33 基本内功 35 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 0.23 | lessons 246, practices 63, selflearn 0, stretches 0
+05:58:56 pot: 老者: 137 bouts, 136 of ours landed, 1 of his (1170/h), +97 exp +97 pot in 7.0 min, followed 0, waited 0; sword 91 unarmed 42 (pot)
+06:02:10 learn: force -> 41: 99 lessons for 98 potential, 精 3, 内力 4/350, exp 191065 (pot)
+06:10:34 pot: 老者: 145 bouts, 144 of ours landed, 1 of his (1074/h), +98 exp +98 pot in 8.0 min, followed 0, waited 0; sword 91 unarmed 42 (pot)
+06:10:53 learn: force -> 44: 57 lessons for 57 potential, 精 17, 内力 32/350, exp 191163 (time)
+06:11:07 saved and quit (城隍庙)
+06:11:19 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百五十五两银子(Silver)', '二百七十二文钱(Coin)']
+06:11:21 start: in 城隍庙 | exp 191163 pot 42 kee 307/307 gin 27 force 76/350 food 19 water 82 | 伏蛟功 33 基本内功 44 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 0.28 | lessons 402, practices 63, selflearn 0, stretches 2
+06:13:03 learn: force -> 45: 42 lessons for 42 potential, 精 3, 内力 40/350, exp 191163 (pot)
+06:13:06 barked: 副本进度 12-21 06:13
+06:22:47 pot: 老者: 144 bouts, 142 of ours landed, 2 of his (917/h), +99 exp +99 pot in 9.3 min, followed 0, waited 0; sword 91 unarmed 42 (pot)
+06:23:46 learn: force -> 48: 69 lessons for 69 potential, 精 11, 内力 50/350, exp 191262 (time)
+06:24:00 saved and quit (城隍庙)
+06:24:16 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百八十二文钱(Coin)', '一百五十五两银子(Silver)']
+06:24:17 start: in 城隍庙 | exp 191262 pot 30 kee 307/307 gin 16 force 74/350 food 4 water 67 | 伏蛟功 33 基本内功 48 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 0.31 | lessons 513, practices 63, selflearn 0, stretches 3
+06:30:04 pot: 老者: 88 bouts, 86 of ours landed, 2 of his (974/h), +68 exp +68 pot in 5.3 min, followed 0, waited 0; sword 91 unarmed 42 (pot)
+06:31:15 learn: force -> 51: 81 lessons for 81 potential, 精 8, 内力 25/350, exp 191330 (time)
+06:31:28 saved and quit (城隍庙)
+06:31:49 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百五十五两银子(Silver)', '九十二文钱(Coin)']
+06:31:51 change: 9 silver -> coin: ok
+06:31:54 start: in 城隍庙 | exp 191330 pot 17 kee 307/307 gin 13 force 50/350 food 23 water 86 | 伏蛟功 33 基本内功 51 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 0.33 | lessons 594, practices 63, selflearn 0, stretches 4
+06:31:57 saved and quit (城隍庙)
+06:32:08 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '九百九十二文钱(Coin)', '一百四十六两银子(Silver)']
+06:32:10 start: in 城隍庙 | exp 191330 pot 17 kee 307/307 gin 13 force 50/350 food 23 water 86 | 伏蛟功 33 基本内功 51 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 0.33 | lessons 594, practices 63, selflearn 0, stretches 4
+06:39:26 pot: 老者: 111 bouts, 106 of ours landed, 5 of his (937/h), +81 exp +81 pot in 6.8 min, followed 0, waited 0; sword 91 unarmed 42 (pot)
+06:41:27 learn: force -> 54: 98 lessons for 98 potential, 精 8, 内力 46/350, exp 191411 (pot)
+06:41:46 pot: 老者: 0 bouts, 0 of ours landed, 0 of his (0/h), +0 exp +0 pot in 0.1 min, followed 0, waited 0; sword 91 unarmed 42 (stop)
+06:41:46 plan: nothing left to learn
+06:41:48 bark: 副本：计划全部学完 -> {"code":200,"message":"success","timestamp":1797806508} (2026-12-21 06:41:48)
+06:42:04 saved and quit (城隍庙)
+06:43:09 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百四十六两银子(Silver)', '九百零二文钱(Coin)']
+06:43:11 start: in 城隍庙 | exp 191411 pot 0 kee 307/307 gin 83 force 87/350 food 25 water 88 | 伏蛟功 33 基本内功 54 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 0.35 | lessons 692, practices 63, selflearn 0, stretches 5
+06:51:07 pot: 老者: 132 bouts, 129 of ours landed, 3 of his (995/h), +98 exp +98 pot in 7.8 min, followed 0, waited 0; sword 91 unarmed 42 (pot)
+06:51:35 learn: force -> 56: 60 lessons for 60 potential, 精 15, 内力 38/350, exp 191509 (time)
+06:51:48 saved and quit (城隍庙)
+06:52:01 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '八百一十二文钱(Coin)', '一百四十六两银子(Silver)']
+06:52:03 change: 1 silver -> coin: ok
+06:52:06 start: in 城隍庙 | exp 191509 pot 38 kee 307/307 gin 25 force 94/350 food 37 water 69 | 伏蛟功 33 基本内功 56 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 0.36 | lessons 752, practices 63, selflearn 0, stretches 6
+06:53:10 learn: force -> 57: 38 lessons for 38 potential, 精 24, 内力 10/350, exp 191509 (pot)
+06:53:10 lesson test: 'pot' (in 福林大街)
+06:53:22 saved and quit (城隍庙)
+06:53:34 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百四十五两银子(Silver)', '九百一十二文钱(Coin)']
+06:53:36 start: in 城隍庙 | exp 191509 pot 0 kee 307/307 gin 29 force 38/350 food 29 water 61 | 伏蛟功 33 基本内功 57 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 0.37 | lessons 790, practices 63, selflearn 0, stretches 6
+07:04:06 pot: 老者: 137 bouts, 120 of ours landed, 17 of his (719/h), +86 exp +87 pot in 10.0 min, followed 0, waited 0; sword 91 unarmed 42 (time)
+07:05:28 learn: force -> 59: 87 lessons for 87 potential, 精 21, 内力 13/350, exp 191595 (pot)
+07:15:52 pot: 老者: 130 bouts, 118 of ours landed, 12 of his (707/h), +87 exp +88 pot in 10.0 min, followed 0, waited 0; sword 91 unarmed 42 (time)
+07:17:14 learn: force -> 61: 88 lessons for 88 potential, 精 5, 内力 40/350, exp 191682 (pot)
+07:27:37 pot: 老者: 146 bouts, 122 of ours landed, 24 of his (731/h), +93 exp +93 pot in 10.0 min, followed 0, waited 0; sword 91 unarmed 42 (time)
+07:29:08 learn: force -> 63: 93 lessons for 93 potential, 精 12, 内力 38/350, exp 191775 (pot)
+07:39:32 pot: 老者: 160 bouts, 108 of ours landed, 52 of his (647/h), +73 exp +72 pot in 10.0 min, followed 0, waited 0; sword 91 unarmed 42 (time)
+07:40:13 learn: force -> 65: 72 lessons for 72 potential, 精 22, 内力 26/350, exp 191848 (pot)
+07:50:36 pot: 老者: 157 bouts, 69 of ours landed, 88 of his (413/h), +104 exp +52 pot in 10.0 min, followed 0, waited 0; sword 91 unarmed 42 (time)
+07:50:45 learn: force -> 66: 52 lessons for 52 potential, 精 41, 内力 70/350, exp 191952 (pot)
+08:02:57 practice: serpentforce -> 33: 39 practices, 16 exercises; 内力 354/350, 气 100/307, exp 191952 (time)
+08:15:08 practice: serpentforce -> 34: 27 practices, 10 exercises; 内力 350/350, 气 99/307, exp 191952 (time)
+08:15:58 pot: fled
+08:15:59 pot: 老者: 20 bouts, 4 of ours landed, 16 of his (316/h), +10 exp +5 pot in 0.8 min, followed 0, waited 0; sword 91 unarmed 42 (spent)
+08:28:12 practice: serpentforce -> 34: 42 practices, 17 exercises; 内力 363/350, 气 101/307, exp 191962 (time)
+08:37:40 practice: serpentforce -> 34: 17 practices, 6 exercises; 内力 343/350, 气 60/307, exp 191962 (time)
+08:37:56 saved and quit (城隍庙)
+08:38:09 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '八百二十二文钱(Coin)', '一百四十五两银子(Silver)']
+08:38:12 change: 1 silver -> coin: ok
+08:38:15 start: in 城隍庙 | exp 191962 pot 10 kee 60/307 gin 220 force 343/350 food 7 water 0 | 伏蛟功 34 基本内功 66 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 0.44 | lessons 1182, practices 188, selflearn 0, stretches 12
+08:39:21 practice: serpentforce -> 34: 1 practices, 1 exercises; 内力 364/350, 气 183/307, exp 191962 (time)
+08:39:37 saved and quit (城隍庙)
+08:39:43 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百四十四两银子(Silver)', '八百三十二文钱(Coin)']
+08:39:45 change: 1 silver -> coin: ok
+08:39:48 start: in 城隍庙 | exp 191962 pot 10 kee 265/307 gin 220 force 364/350 food 0 water 22 | 伏蛟功 34 基本内功 66 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 0.44 | lessons 1182, practices 189, selflearn 0, stretches 12
+08:42:44 practice: serpentforce -> 35: 12 practices, 4 exercises; 内力 364/350, 气 183/307, exp 191962 (time)
+08:43:00 saved and quit (城隍庙)
+08:43:06 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '八百四十二文钱(Coin)', '一百四十三两银子(Silver)']
+08:43:08 change: 1 silver -> coin: ok
+08:43:12 start: in 城隍庙 | exp 191962 pot 10 kee 224/307 gin 220 force 364/350 food 43 water 75 | 伏蛟功 35 基本内功 66 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 0.44 | lessons 1182, practices 201, selflearn 0, stretches 12
+08:46:59 practice: serpentforce -> 35: 16 practices, 6 exercises; 内力 356/350, 气 140/307, exp 191962 (time)
+08:47:15 saved and quit (城隍庙)
+08:47:21 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百四十二两银子(Silver)', '八百五十二文钱(Coin)']
+08:47:23 change: 1 silver -> coin: ok
+08:47:26 start: in 城隍庙 | exp 191962 pot 10 kee 220/307 gin 220 force 356/350 food 18 water 70 | 伏蛟功 35 基本内功 66 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 0.44 | lessons 1182, practices 217, selflearn 0, stretches 12
+08:59:55 practice: serpentforce -> 35: 46 practices, 18 exercises; 内力 361/350, 气 183/307, exp 191962 (time)
+09:00:02 pot: the old man is made anew after 44 minutes away
+09:05:37 pot: 老者: 120 bouts, 120 of ours landed, 0 of his (1296/h), +87 exp +88 pot in 5.6 min, followed 0, waited 0; sword 91 unarmed 42 (pot)
+09:07:09 learn: force -> 68: 98 lessons for 98 potential, 精 11, 内力 3/350, exp 192049 (pot)
+09:07:36 farm: 气 100 %, 精 24 % - not fighting
+09:15:00 pot: 老者: 129 bouts, 129 of ours landed, 0 of his (1083/h), +98 exp +98 pot in 7.1 min, followed 0, waited 0; sword 91 unarmed 42 (pot)
+09:16:12 learn: force -> 70: 98 lessons for 98 potential, 精 3, 内力 29/350, exp 192147 (pot)
+09:16:19 farm: 气 100 %, 精 1 % - not fighting
+09:16:37 saved and quit (城隍庙)
+09:16:42 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '八百六十二文钱(Coin)', '一百四十一两银子(Silver)']
+09:16:44 change: 1 silver -> coin: ok
+09:16:48 start: in 城隍庙 | exp 192147 pot 1 kee 307/307 gin 18 force 134/350 food 29 water 71 | 伏蛟功 35 基本内功 70 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 0.48 | lessons 1378, practices 263, selflearn 0, stretches 14
+09:26:59 pot: 老者: 149 bouts, 146 of ours landed, 3 of his (913/h), +96 exp +97 pot in 9.6 min, followed 0, waited 0; sword 91 unarmed 42 (pot)
+09:28:40 learn: force -> 71: 98 lessons for 98 potential, 精 8, 内力 70/350, exp 192243 (pot)
+09:35:52 pot: 老者: 133 bouts, 133 of ours landed, 0 of his (1187/h), +102 exp +100 pot in 6.7 min, followed 0, waited 0; sword 91 unarmed 42 (pot)
+09:37:14 learn: force -> 73: 100 lessons for 100 potential, 精 17, 内力 58/350, exp 192345 (pot)
+09:46:29 pot: 老者: 136 bouts, 132 of ours landed, 4 of his (889/h), +96 exp +97 pot in 8.9 min, followed 0, waited 0; sword 91 unarmed 42 (pot)
+09:47:43 learn: force -> 75: 97 lessons for 97 potential, 精 3, 内力 32/350, exp 192441 (pot)
+09:56:15 pot: 老者: 121 bouts, 119 of ours landed, 2 of his (886/h), +97 exp +97 pot in 8.1 min, followed 0, waited 0; sword 91 unarmed 42 (pot)
+09:57:28 learn: force -> 76: 98 lessons for 97 potential, 精 26, 内力 18/350, exp 192538 (pot)
+10:07:11 pot: 老者: 139 bouts, 133 of ours landed, 6 of his (863/h), +96 exp +97 pot in 9.2 min, followed 0, waited 0; sword 91 unarmed 43 (pot)
+10:08:15 learn: force -> 78: 97 lessons for 97 potential, 精 9, 内力 82/350, exp 192634 (pot)
+10:18:35 pot: 老者: 132 bouts, 112 of ours landed, 20 of his (671/h), +88 exp +89 pot in 10.0 min, followed 0, waited 0; sword 91 unarmed 43 (time)
+10:18:37 retire: kill old man -> gone
+10:18:37 pot: the copy is worn: 532 an hour in 10.0 min - sent away by kill, looked for in 11 min
+10:18:37 session: ended after the kill: a fresh login clears our kill list
+10:18:53 saved and quit (城隍庙)
+10:19:02 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百四十两银子(Silver)', '八百七十二文钱(Coin)']
+10:19:04 change: 1 silver -> coin: ok
+10:19:08 start: in 城隍庙 | exp 192722 pot 89 kee 307/307 gin 220 force 350/350 food 31 water 92 | 伏蛟功 35 基本内功 78 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 0.54 | lessons 1868, practices 263, selflearn 0, stretches 20
+10:20:11 learn: force -> 79: 89 lessons for 89 potential, 精 26, 内力 6/350, exp 192722 (pot)
+10:32:17 practice: serpentforce -> 36: 53 practices, 10 exercises; 内力 380/350, 气 192/307, exp 192722 (time)
+10:32:24 pot: the old man is made anew after 14 minutes away
+10:37:58 pot: 老者: 115 bouts, 114 of ours landed, 1 of his (1232/h), +96 exp +96 pot in 5.6 min, followed 0, waited 0; sword 91 unarmed 43 (pot)
+10:38:59 learn: force -> 81: 97 lessons for 97 potential, 精 31, 内力 40/350, exp 192818 (pot)
+10:46:54 pot: 老者: 130 bouts, 128 of ours landed, 2 of his (1028/h), +97 exp +98 pot in 7.5 min, followed 0, waited 0; sword 91 unarmed 43 (pot)
+10:48:44 learn: force -> 82: 98 lessons for 98 potential, 精 8, 内力 33/350, exp 192915 (pot)
+10:57:48 pot: 老者: 131 bouts, 130 of ours landed, 1 of his (908/h), +97 exp +98 pot in 8.6 min, followed 0, waited 0; sword 91 unarmed 43 (pot)
+10:58:59 learn: force -> 83: 98 lessons for 98 potential, 精 19, 内力 15/350, exp 193012 (pot)
+11:08:13 pot: 老者: 131 bouts, 129 of ours landed, 2 of his (883/h), +98 exp +99 pot in 8.8 min, followed 0, waited 0; sword 91 unarmed 43 (pot)
+11:09:15 learn: force -> 84: 99 lessons for 99 potential, 精 27, 内力 20/350, exp 193110 (pot)
+11:18:35 pot: 老者: 141 bouts, 138 of ours landed, 3 of his (934/h), +97 exp +97 pot in 8.9 min, followed 0, waited 0; sword 91 unarmed 43 (pot)
+11:19:37 learn: force -> 86: 97 lessons for 97 potential, 精 22, 内力 41/350, exp 193207 (pot)
+11:29:36 pot: 老者: 134 bouts, 130 of ours landed, 4 of his (795/h), +97 exp +98 pot in 9.8 min, followed 0, waited 0; sword 91 unarmed 43 (pot)
+11:30:27 learn: force -> 87: 98 lessons for 98 potential, 精 4, 内力 2/350, exp 193304 (pot)
+11:39:02 pot: 老者: 137 bouts, 128 of ours landed, 9 of his (946/h), +96 exp +97 pot in 8.1 min, followed 0, waited 0; sword 91 unarmed 43 (pot)
+11:39:53 learn: force -> 88: 97 lessons for 97 potential, 精 16, 内力 6/350, exp 193400 (pot)
+11:50:22 pot: 老者: 136 bouts, 128 of ours landed, 8 of his (767/h), +89 exp +90 pot in 10.0 min, followed 0, waited 0; sword 91 unarmed 43 (time)
+11:50:24 retire: kill old man -> gone
+11:50:24 pot: the copy is worn: 538 an hour in 10.0 min - sent away by kill, looked for in 11 min
+11:50:24 session: ended after the kill: a fresh login clears our kill list
+11:50:41 saved and quit (城隍庙)
+11:50:49 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '八百八十二文钱(Coin)', '一百三十九两银子(Silver)']
+11:50:52 change: 1 silver -> coin: ok
+11:50:55 start: in 城隍庙 | exp 193489 pot 90 kee 307/307 gin 220 force 350/350 food 17 water 90 | 伏蛟功 36 基本内功 88 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 0.63 | lessons 2641, practices 316, selflearn 0, stretches 28
+11:51:48 learn: force -> 89: 90 lessons for 90 potential, 精 25, 内力 2/350, exp 193489 (pot)
+12:03:56 practice: serpentforce -> 37: 62 practices, 13 exercises; 内力 377/350, 气 148/307, exp 193489 (time)
+12:04:03 pot: the old man is made anew after 14 minutes away
+12:08:49 pot: 老者: 118 bouts, 117 of ours landed, 1 of his (1485/h), +98 exp +98 pot in 4.7 min, followed 0, waited 0; sword 91 unarmed 43 (pot)
+12:09:30 learn: force -> 90: 99 lessons for 99 potential, 精 22, 内力 10/350, exp 193587 (pot)
+12:18:35 pot: 老者: 149 bouts, 147 of ours landed, 2 of his (1023/h), +97 exp +98 pot in 8.6 min, followed 0, waited 0; sword 91 unarmed 43 (pot)
+12:19:36 learn: force -> 91: 98 lessons for 98 potential, 精 34, 内力 10/350, exp 193684 (pot)
+12:29:32 pot: 老者: 121 bouts, 120 of ours landed, 1 of his (749/h), +97 exp +97 pot in 9.6 min, followed 0, waited 0; sword 91 unarmed 43 (pot)
+12:30:24 learn: force -> 92: 97 lessons for 97 potential, 精 9, 内力 34/350, exp 193781 (pot)
+12:37:27 pot: 老者: 126 bouts, 126 of ours landed, 0 of his (1124/h), +97 exp +98 pot in 6.7 min, followed 0, waited 0; sword 91 unarmed 43 (pot)
+12:38:18 learn: force -> 93: 98 lessons for 98 potential, 精 34, 内力 14/350, exp 193878 (pot)
+12:46:58 pot: 老者: 136 bouts, 134 of ours landed, 2 of his (962/h), +97 exp +98 pot in 8.4 min, followed 0, waited 0; sword 91 unarmed 43 (pot)
+12:47:49 learn: force -> 94: 98 lessons for 98 potential, 精 25, 内力 85/350, exp 193975 (pot)
+12:55:02 pot: 老者: 121 bouts, 120 of ours landed, 1 of his (1041/h), +97 exp +97 pot in 6.9 min, followed 0, waited 0; sword 91 unarmed 43 (pot)
+12:55:54 learn: force -> 95: 97 lessons for 97 potential, 精 3, 内力 105/350, exp 194072 (pot)
+13:05:04 pot: 老者: 131 bouts, 130 of ours landed, 1 of his (867/h), +96 exp +97 pot in 9.0 min, followed 0, waited 0; sword 91 unarmed 43 (pot)
+13:05:55 learn: force -> 96: 97 lessons for 97 potential, 精 34, 内力 42/350, exp 194168 (pot)
+13:16:10 pot: 老者: 146 bouts, 134 of ours landed, 12 of his (811/h), +96 exp +97 pot in 9.9 min, followed 0, waited 0; sword 91 unarmed 43 (pot)
+13:16:52 learn: force -> 97: 97 lessons for 97 potential, 精 34, 内力 42/350, exp 194264 (pot)
+13:26:47 pot: 老者: 141 bouts, 123 of ours landed, 18 of his (769/h), +96 exp +97 pot in 9.6 min, followed 0, waited 0; sword 91 unarmed 43 (pot)
+13:27:39 learn: force -> 98: 97 lessons for 97 potential, 精 34, 内力 46/350, exp 194360 (pot)
+13:38:09 pot: 老者: 128 bouts, 107 of ours landed, 21 of his (640/h), +81 exp +82 pot in 10.0 min, followed 0, waited 0; sword 91 unarmed 43 (time)
+13:38:11 retire: kill old man -> gone
+13:38:11 pot: the copy is worn: 490 an hour in 10.0 min - sent away by kill, looked for in 11 min
+13:38:11 session: ended after the kill: a fresh login clears our kill list
+13:38:28 saved and quit (城隍庙)
+13:38:37 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百三十八两银子(Silver)', '八百九十二文钱(Coin)']
+13:38:39 change: 1 silver -> coin: ok
+13:38:42 start: in 城隍庙 | exp 194441 pot 82 kee 307/307 gin 220 force 350/350 food 9 water 96 | 伏蛟功 37 基本内功 98 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 0.73 | lessons 3609, practices 378, selflearn 0, stretches 38
+13:39:26 learn: force -> 99: 82 lessons for 82 potential, 精 10, 内力 48/350, exp 194441 (pot)
+13:51:32 practice: serpentforce -> 38: 69 practices, 12 exercises; 内力 379/350, 气 104/307, exp 194441 (time)
+13:51:53 pot: the old man is made anew after 13 minutes away
+13:57:58 pot: 老者: 130 bouts, 130 of ours landed, 0 of his (1286/h), +97 exp +97 pot in 6.1 min, followed 0, waited 0; sword 91 unarmed 43 (pot)
+13:58:08 learn: force -> 100: 71 lessons for 71 potential, 精 31, 内力 10/350, exp 194538 (done)
+13:58:09 milestone: force at 100
+13:58:11 bark: 副本：基本内功 到 100 -> {"code":200,"message":"success","timestamp":1797832691} (2026-12-21 13:58:11)
+13:58:37 learn: serpentforce -> 39: 27 lessons for 27 potential, 精 1, 内力 20/350, exp 194538 (pot)
+14:06:20 pot: 老者: 126 bouts, 126 of ours landed, 0 of his (1017/h), +96 exp +97 pot in 7.4 min, followed 0, waited 0; sword 91 unarmed 44 (pot)
+14:06:52 learn: serpentforce -> 43: 97 lessons for 97 potential, 精 3, 内力 40/350, exp 194634 (pot)
+14:16:13 pot: 老者: 135 bouts, 135 of ours landed, 0 of his (898/h), +96 exp +97 pot in 9.0 min, followed 0, waited 0; sword 91 unarmed 44 (pot)
+14:17:04 learn: serpentforce -> 47: 97 lessons for 97 potential, 精 33, 内力 40/350, exp 194730 (pot)
+14:24:08 pot: 老者: 126 bouts, 126 of ours landed, 0 of his (1096/h), +96 exp +97 pot in 6.9 min, followed 0, waited 0; sword 91 unarmed 44 (pot)
+14:24:39 learn: serpentforce -> 51: 97 lessons for 97 potential, 精 16, 内力 60/350, exp 194826 (pot)
+14:32:29 pot: 老者: 137 bouts, 133 of ours landed, 4 of his (1038/h), +98 exp +99 pot in 7.7 min, followed 0, waited 0; sword 91 unarmed 44 (pot)
+14:33:11 learn: serpentforce -> 54: 99 lessons for 99 potential, 精 12, 内力 10/350, exp 194924 (pot)
+14:41:14 pot: 老者: 124 bouts, 123 of ours landed, 1 of his (954/h), +97 exp +97 pot in 7.7 min, followed 0, waited 0; sword 91 unarmed 44 (pot)
+14:41:46 learn: serpentforce -> 57: 97 lessons for 97 potential, 精 15, 内力 30/350, exp 195021 (pot)
+14:51:56 pot: 老者: 133 bouts, 130 of ours landed, 3 of his (779/h), +89 exp +90 pot in 10.0 min, followed 0, waited 0; sword 91 unarmed 44 (time)
+14:51:58 retire: kill old man -> gone
+14:51:58 pot: the copy is worn: 538 an hour in 10.0 min - sent away by kill, looked for in 11 min
+14:51:58 session: ended after the kill: a fresh login clears our kill list
+14:52:14 saved and quit (城隍庙)
+14:52:23 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '九百零二文钱(Coin)', '一百三十七两银子(Silver)']
+14:52:25 start: in 城隍庙 | exp 195110 pot 91 kee 307/307 gin 220 force 350/350 food 2 water 75 | 伏蛟功 57 基本内功 100 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 0.88 | lessons 4276, practices 447, selflearn 0, stretches 45
+14:52:59 learn: serpentforce -> 59: 91 lessons for 91 potential, 精 7, 内力 20/350, exp 195110 (pot)
+15:05:11 practice: serpentforce -> 60: 69 practices, 11 exercises; 内力 365/350, 气 189/307, exp 195110 (time)
+15:07:00 pot: the old man is made anew after 13 minutes away
+15:13:55 pot: 老者: 132 bouts, 131 of ours landed, 1 of his (1141/h), +96 exp +96 pot in 6.9 min, followed 0, waited 0; sword 91 unarmed 44 (pot)
+15:14:25 learn: serpentforce -> 62: 97 lessons for 97 potential, 精 5, 内力 65/350, exp 195206 (pot)
+15:21:12 pot: 老者: 127 bouts, 125 of ours landed, 2 of his (1130/h), +98 exp +98 pot in 6.6 min, followed 0, waited 0; sword 91 unarmed 44 (pot)
+15:21:34 learn: serpentforce -> 64: 98 lessons for 98 potential, 精 5, 内力 50/350, exp 195304 (pot)
+15:30:15 pot: 老者: 134 bouts, 133 of ours landed, 1 of his (936/h), +96 exp +97 pot in 8.5 min, followed 0, waited 0; sword 91 unarmed 44 (pot)
+15:30:36 learn: serpentforce -> 66: 97 lessons for 97 potential, 精 23, 内力 0/350, exp 195400 (pot)
+15:39:34 pot: 老者: 130 bouts, 127 of ours landed, 3 of his (880/h), +96 exp +97 pot in 8.7 min, followed 0, waited 0; sword 91 unarmed 44 (pot)
+15:39:55 learn: serpentforce -> 68: 97 lessons for 97 potential, 精 41, 内力 0/350, exp 195496 (pot)
+15:48:32 pot: 老者: 128 bouts, 127 of ours landed, 1 of his (919/h), +98 exp +99 pot in 8.3 min, followed 0, waited 0; sword 91 unarmed 44 (pot)
+15:48:52 learn: serpentforce -> 69: 99 lessons for 99 potential, 精 19, 内力 0/350, exp 195594 (pot)
+15:58:42 pot: 老者: 141 bouts, 134 of ours landed, 7 of his (846/h), +97 exp +97 pot in 9.5 min, followed 0, waited 0; sword 91 unarmed 44 (pot)
+15:59:03 learn: serpentforce -> 71: 97 lessons for 97 potential, 精 13, 内力 20/350, exp 195691 (pot)
+16:09:32 pot: 老者: 118 bouts, 112 of ours landed, 6 of his (671/h), +73 exp +74 pot in 10.0 min, followed 0, waited 0; sword 91 unarmed 44 (time)
+16:09:35 retire: kill old man -> gone
+16:09:35 pot: the copy is worn: 442 an hour in 10.0 min - sent away by kill, looked for in 11 min
+16:09:35 session: ended after the kill: a fresh login clears our kill list
+16:09:50 saved and quit (城隍庙)
+16:10:00 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百三十七两银子(Silver)', '八百一十二文钱(Coin)']
+16:10:02 change: 1 silver -> coin: ok
+16:10:05 start: in 城隍庙 | exp 195764 pot 74 kee 307/307 gin 220 force 350/350 food 39 water 90 | 伏蛟功 71 基本内功 100 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 0.97 | lessons 4952, practices 516, selflearn 0, stretches 52
+16:10:27 learn: serpentforce -> 72: 74 lessons for 74 potential, 精 39, 内力 120/350, exp 195764 (pot)
+16:22:36 practice: serpentforce -> 73: 66 practices, 12 exercises; 内力 374/350, 气 148/307, exp 195764 (time)
+16:22:43 pot: the old man is made anew after 13 minutes away
+16:28:59 pot: 老者: 130 bouts, 130 of ours landed, 0 of his (1253/h), +96 exp +96 pot in 6.2 min, followed 0, waited 0; sword 91 unarmed 44 (pot)
+16:29:20 learn: serpentforce -> 74: 97 lessons for 97 potential, 精 32, 内力 20/350, exp 195860 (pot)
+16:38:26 pot: 老者: 150 bouts, 150 of ours landed, 0 of his (1024/h), +96 exp +97 pot in 8.8 min, followed 0, waited 0; sword 91 unarmed 44 (pot)
+16:38:46 learn: serpentforce -> 76: 97 lessons for 97 potential, 精 36, 内力 20/350, exp 195956 (pot)
+16:38:46 milestone: the loop closes: 基本内功 100, 伏蛟功 76 - a round of 20 内力 comes back as 20.3
+16:38:48 bark: 副本：正循环达成 -> {"code":200,"message":"success","timestamp":1797842328} (2026-12-21 16:38:48)
+16:46:39 pot: 老者: 140 bouts, 139 of ours landed, 1 of his (1105/h), +102 exp +100 pot in 7.5 min, followed 0, waited 0; sword 91 unarmed 44 (pot)
+16:47:00 learn: serpentforce -> 77: 100 lessons for 100 potential, 精 15, 内力 20/350, exp 196058 (pot)
+16:54:43 pot: 老者: 137 bouts, 135 of ours landed, 2 of his (1094/h), +98 exp +99 pot in 7.4 min, followed 0, waited 0; sword 91 unarmed 44 (pot)
+16:55:05 learn: serpentforce -> 79: 99 lessons for 99 potential, 精 32, 内力 20/350, exp 196156 (pot)
+17:04:09 pot: 老者: 130 bouts, 127 of ours landed, 3 of his (887/h), +96 exp +97 pot in 8.6 min, followed 0, waited 0; sword 91 unarmed 44 (pot)
+17:04:39 learn: serpentforce -> 80: 97 lessons for 97 potential, 精 17, 内力 40/350, exp 196252 (pot)
+17:14:25 pot: 老者: 129 bouts, 128 of ours landed, 1 of his (799/h), +97 exp +97 pot in 9.6 min, followed 0, waited 0; sword 91 unarmed 44 (pot)
+17:14:45 learn: serpentforce -> 82: 97 lessons for 97 potential, 精 18, 内力 40/350, exp 196349 (pot)
+17:24:36 pot: 老者: 135 bouts, 129 of ours landed, 6 of his (813/h), +96 exp +97 pot in 9.5 min, followed 0, waited 0; sword 91 unarmed 44 (pot)
+17:24:56 learn: serpentforce -> 83: 97 lessons for 97 potential, 精 35, 内力 40/350, exp 196445 (pot)
+17:35:16 pot: 老者: 145 bouts, 140 of ours landed, 5 of his (838/h), +91 exp +92 pot in 10.0 min, followed 0, waited 0; sword 91 unarmed 44 (time)
+17:35:19 retire: kill old man -> gone
+17:35:19 pot: the copy is worn: 550 an hour in 10.0 min - sent away by kill, looked for in 11 min
+17:35:19 session: ended after the kill: a fresh login clears our kill list
+17:35:35 saved and quit (城隍庙)
+17:35:44 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '八百二十二文钱(Coin)', '一百三十六两银子(Silver)']
+17:35:47 change: 1 silver -> coin: ok
+17:35:50 start: in 城隍庙 | exp 196536 pot 92 kee 307/307 gin 220 force 350/350 food 34 water 72 | 伏蛟功 83 基本内功 100 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 1.05 | lessons 5710, practices 582, selflearn 0, stretches 60
+17:36:12 learn: serpentforce -> 84: 92 lessons for 92 potential, 精 34, 内力 10/350, exp 196536 (pot)
+17:48:19 practice: serpentforce -> 84: 66 practices, 13 exercises; 内力 374/350, 气 104/307, exp 196536 (time)
+17:48:26 pot: the old man is made anew after 13 minutes away
+17:54:51 pot: 老者: 135 bouts, 135 of ours landed, 0 of his (1269/h), +97 exp +97 pot in 6.4 min, followed 0, waited 0; sword 91 unarmed 45 (pot)
+17:55:02 learn: serpentforce -> 85: 98 lessons for 98 potential, 精 39, 内力 40/350, exp 196633 (pot)
+18:03:03 pot: 老者: 125 bouts, 125 of ours landed, 0 of his (972/h), +97 exp +98 pot in 7.7 min, followed 0, waited 0; sword 91 unarmed 45 (pot)
+18:03:34 learn: serpentforce -> 87: 98 lessons for 98 potential, 精 41, 内力 40/350, exp 196730 (pot)
+18:11:04 pot: 老者: 133 bouts, 132 of ours landed, 1 of his (1078/h), +96 exp +97 pot in 7.3 min, followed 0, waited 0; sword 91 unarmed 45 (pot)
+18:11:25 learn: serpentforce -> 88: 97 lessons for 97 potential, 精 4, 内力 60/350, exp 196826 (pot)
+18:20:01 pot: 老者: 129 bouts, 128 of ours landed, 1 of his (909/h), +98 exp +98 pot in 8.4 min, followed 0, waited 0; sword 91 unarmed 45 (pot)
+18:20:04 bark: 副本进度 12-21 18:20 -> {"code":200,"message":"success","timestamp":1797848403} (2026-12-21 18:20:04)
+18:20:24 learn: serpentforce -> 89: 98 lessons for 98 potential, 精 10, 内力 110/350, exp 196924 (pot)
+18:30:17 pot: 老者: 139 bouts, 138 of ours landed, 1 of his (852/h), +96 exp +97 pot in 9.7 min, followed 0, waited 0; sword 91 unarmed 45 (pot)
+18:30:27 learn: serpentforce -> 90: 97 lessons for 97 potential, 精 8, 内力 10/350, exp 197020 (pot)
+18:40:46 pot: 老者: 143 bouts, 141 of ours landed, 2 of his (847/h), +96 exp +97 pot in 10.0 min, followed 0, waited 0; sword 91 unarmed 45 (pot)
+18:40:56 learn: serpentforce -> 91: 97 lessons for 97 potential, 精 28, 内力 60/350, exp 197116 (pot)
+18:50:13 pot: 老者: 135 bouts, 132 of ours landed, 3 of his (882/h), +96 exp +97 pot in 9.0 min, followed 0, waited 0; sword 91 unarmed 45 (pot)
+18:50:23 learn: serpentforce -> 92: 97 lessons for 97 potential, 精 25, 内力 10/350, exp 197212 (pot)
+18:59:33 pot: 老者: 128 bouts, 124 of ours landed, 4 of his (825/h), +97 exp +97 pot in 9.0 min, followed 0, waited 0; sword 91 unarmed 45 (pot)
+18:59:43 learn: serpentforce -> 93: 97 lessons for 97 potential, 精 25, 内力 10/350, exp 197309 (pot)
+19:09:53 pot: 老者: 141 bouts, 118 of ours landed, 23 of his (706/h), +90 exp +90 pot in 10.0 min, followed 0, waited 0; sword 91 unarmed 45 (time)
+19:09:55 retire: kill old man -> gone
+19:09:55 pot: the copy is worn: 538 an hour in 10.0 min - sent away by kill, looked for in 11 min
+19:09:55 session: ended after the kill: a fresh login clears our kill list
+19:10:11 saved and quit (城隍庙)
+19:10:20 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百三十五两银子(Silver)', '八百三十二文钱(Coin)']
+19:10:22 change: 1 silver -> coin: ok
+19:10:26 start: in 城隍庙 | exp 197399 pot 90 kee 307/307 gin 220 force 350/350 food 47 water 91 | 伏蛟功 93 基本内功 100 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 1.11 | lessons 6581, practices 648, selflearn 0, stretches 69
+19:10:41 learn: serpentforce -> 94: 90 lessons for 90 potential, 精 67, 内力 30/350, exp 197399 (pot)
+19:22:47 practice: serpentforce -> 94: 59 practices, 12 exercises; 内力 365/350, 气 103/307, exp 197399 (time)
+19:22:53 pot: the old man is made anew after 13 minutes away
+19:31:11 pot: 老者: 135 bouts, 134 of ours landed, 1 of his (974/h), +96 exp +97 pot in 8.3 min, followed 0, waited 0; sword 91 unarmed 45 (pot)
+19:31:21 learn: serpentforce -> 95: 97 lessons for 97 potential, 精 42, 内力 10/350, exp 197495 (pot)
+19:37:32 pot: 老者: 124 bouts, 123 of ours landed, 1 of his (1220/h), +98 exp +98 pot in 6.1 min, followed 0, waited 0; sword 91 unarmed 45 (pot)
+19:37:43 learn: serpentforce -> 96: 98 lessons for 98 potential, 精 30, 内力 10/350, exp 197593 (pot)
+19:46:18 pot: 老者: 132 bouts, 130 of ours landed, 2 of his (941/h), +98 exp +99 pot in 8.3 min, followed 0, waited 0; sword 91 unarmed 45 (pot)
+19:46:29 learn: serpentforce -> 97: 99 lessons for 99 potential, 精 41, 内力 60/350, exp 197691 (pot)
+19:53:34 pot: 老者: 116 bouts, 115 of ours landed, 1 of his (995/h), +82 exp +83 pot in 6.9 min, followed 0, waited 0; sword 91 unarmed 45 (stop)
+19:53:51 saved and quit (城隍庙)
+20:12:03 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百三十四两银子(Silver)', '八百四十二文钱(Coin)']
+20:12:05 change: 1 silver -> coin: ok
+20:12:09 start: in 城隍庙 | exp 197773 pot 83 kee 106/307 gin 220 force 350/350 food 33 water 74 | 伏蛟功 98 基本内功 100 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 1.21 | lessons 6965, practices 707, selflearn 0, stretches 73
+20:12:22 practice: serpentforce -> 100: 645 practices in 0.1 s of game time (4800 lines), 2 levels; 内力 40/350, 气 307/307, exp 197773 (done)
+20:12:22 practice test: 'done' (in 南门广场)
+20:12:37 saved and quit (城隍庙)
+20:13:01 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '九百四十二文钱(Coin)', '一百三十三两银子(Silver)']
+20:13:03 start: in 城隍庙 | exp 197773 pot 83 kee 307/307 gin 220 force 90/350 food 31 water 72 | 伏蛟功 100 基本内功 100 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 1.23 | lessons 6965, practices 1352, selflearn 0, stretches 73
+20:13:04 milestone: serpentforce at 100
+20:13:06 bark: 副本：伏蛟功 到 100 -> {"code":200,"message":"success","timestamp":1797855185} (2026-12-21 20:13:06)
+20:13:38 learn: dodge -> 60: 83 lessons for 83 potential, 精 11, 内力 30/350, exp 197773 (pot)
+20:22:11 pot: 老者: 148 bouts, 146 of ours landed, 2 of his (1042/h), +97 exp +97 pot in 8.4 min, followed 0, waited 0; sword 91 unarmed 45 (pot)
+20:22:22 learn: dodge -> 62: 97 lessons for 97 potential, 精 16, 内力 30/350, exp 197870 (pot)
+20:30:08 pot: 老者: 105 bouts, 99 of ours landed, 6 of his (781/h), +77 exp +78 pot in 7.6 min, followed 0, waited 0; sword 91 unarmed 45 (stop)
+20:30:26 saved and quit (城隍庙)
+20:30:42 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百三十三两银子(Silver)', '八百五十二文钱(Coin)']
+20:30:45 change: 1 silver -> coin: ok
+20:30:48 start: in 城隍庙 | exp 197947 pot 78 kee 307/307 gin 220 force 350/350 food 47 water 88 | 伏蛟功 100 基本内功 100 轻功 62 剑法 91 招架 65 | begun 8 skills, loop 1.23 | lessons 7145, practices 1352, selflearn 0, stretches 75
+20:31:02 learn: spicyclaw -> 24: 78 lessons for 78 potential, 精 52, 内力 90/350, exp 197947 (done)
+20:31:08 practice: spicyclaw -> 45: 2707 practices in 0.3 s of game time (12000 lines), 21 levels; 内力 208/350, 气 27/307, exp 197947 (done)
+20:31:09 claw test: 'done', 'done' (in 南门广场)
+20:31:23 saved and quit (城隍庙)
+20:32:24 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '九百五十二文钱(Coin)', '一百三十二两银子(Silver)']
+20:32:26 start: in 城隍庙 | exp 197947 pot 0 kee 54/307 gin 186 force 258/350 food 43 water 84 | 伏蛟功 100 基本内功 100 轻功 62 剑法 91 招架 65 | begun 9 skills, loop 1.23 | lessons 7223, practices 4059, selflearn 0, stretches 75
+20:32:27 milestone: spicyclaw at 45
+20:32:31 exercise: 内力 1300/1300 (was 350/350): the maximum grew 950 in 4.2 s of game time (192623 lines); 气 7/307
+20:32:31 exercise test: 'exercise 950' (in 城隍庙)
+20:32:34 saved and quit (城隍庙)
+20:33:24 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百三十二两银子(Silver)', '九百五十二文钱(Coin)']
+20:33:26 start: in 城隍庙 | exp 197947 pot 0 kee 144/307 gin 193 force 1300/1300 food 42 water 83 | 伏蛟功 100 基本内功 104 轻功 62 剑法 91 招架 65 | begun 9 skills, loop 1.27 | lessons 7223, practices 4059, selflearn 0, stretches 75
+20:33:40 practice: serpentforce -> 104: 1957 practices in 0.2 s of game time (11400 lines), 4 levels; 内力 107/1300, 气 193/307, exp 197947 (done)
+20:43:37 pot: 老者: 94 bouts, 90 of ours landed, 4 of his (551/h), +73 exp +74 pot in 9.8 min, followed 0, waited 0; sword 91 unarmed 45 (stop)
+20:43:55 saved and quit (城隍庙)
+20:44:41 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '九百五十二文钱(Coin)', '一百三十二两银子(Silver)']
+20:44:43 start: in 城隍庙 | exp 198020 pot 74 kee 367/368 gin 220 force 1300/1300 food 0 water 71 | 伏蛟功 104 基本内功 104 轻功 62 剑法 91 招架 65 | begun 9 skills, loop 1.31 | lessons 7223, practices 6016, selflearn 0, stretches 76
+20:45:44 force: 基本内功 104 -> 104 by exert: 13800 lines in 60.4 s of game time, 0 levels; 内力 1436/1350, 气 373/374 (lost)
+20:45:44 force test: 'lost' (in 城隍庙)
+20:45:47 saved and quit (城隍庙)
+20:48:28 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百三十二两银子(Silver)', '九百五十二文钱(Coin)']
+20:48:30 start: in 城隍庙 | exp 198020 pot 74 kee 373/374 gin 220 force 1436/1350 food 0 water 65 | 伏蛟功 104 基本内功 104 轻功 62 剑法 91 招架 65 | begun 9 skills, loop 1.31 | lessons 7223, practices 6016, selflearn 0, stretches 76
+20:48:31 milestone: the inner strength maximum at 1350
+20:48:33 bark: 副本：内力上限到 1350 -> {"code":200,"message":"success","timestamp":1797857313} (2026-12-21 20:48:33)
+20:49:34 force: 基本内功 104 -> 104 by exert: 600 lines in 60.2 s of game time, 0 levels; 内力 1839/1350, 气 379/380 (lost)
+20:49:34 force test: 'lost' (in 城隍庙)
+20:49:36 saved and quit (城隍庙)
+20:52:46 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '九百五十二文钱(Coin)', '一百三十二两银子(Silver)']
+20:52:48 start: in 城隍庙 | exp 198020 pot 74 kee 379/380 gin 220 force 1839/1350 food 0 water 59 | 伏蛟功 104 基本内功 104 轻功 62 剑法 91 招架 65 | begun 9 skills, loop 1.31 | lessons 7223, practices 6016, selflearn 0, stretches 76
+20:53:46 force: 基本内功 104 -> 125 by exert: 1298400 lines in 57.1 s of game time, 21 levels; 内力 2432/1572, 气 332/383 (done)
+20:53:46 force test: 'done' (in 城隍庙)
+20:53:49 saved and quit (城隍庙)
+20:54:18 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百三十二两银子(Silver)', '九百五十二文钱(Coin)']
+20:54:20 start: in 城隍庙 | exp 198020 pot 74 kee 332/383 gin 220 force 2432/1572 food 0 water 54 | 伏蛟功 104 基本内功 125 轻功 62 剑法 91 招架 65 | begun 9 skills, loop 1.65 | lessons 7223, practices 6016, selflearn 0, stretches 76
+20:54:44 practice: serpentforce -> 125: 10802 practices in 0.7 s of game time (34200 lines), 21 levels; 内力 460/1572, 气 185/386, exp 198020 (done)
+20:54:45 milestone: serpentforce practised to 125 (the cap of the experience)
+20:54:48 bark: 副本：伏蛟功练到 125 -> {"code":200,"message":"success","timestamp":1797857687} (2026-12-21 20:54:48)
+21:10:44 force: 基本内功 125 -> 176 by exert: 5833800 lines in 952.8 s of game time, 51 levels; 内力 4200/2180, 气 331/466 (done)
+21:11:04 saved and quit (城隍庙)
+21:11:45 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '八百六十二文钱(Coin)', '一百三十二两银子(Silver)']
+21:11:48 change: 1 silver -> coin: ok
+21:11:51 start: in 城隍庙 | exp 198020 pot 75 kee 331/466 gin 220 force 4200/2180 food 0 water 0 | 伏蛟功 125 基本内功 176 轻功 62 剑法 91 招架 65 | begun 9 skills, loop 2.88 | lessons 7223, practices 16818, selflearn 0, stretches 76
+21:11:55 literate: begun with one lesson of 魏无极, five silver (。 你听了魏无极的指导，似乎有些心得。 你的「literate」进步了！ >  > 你向魏无极请教有关「literate」的疑问。 你听了魏无极的指导，似乎有些心得。 你的「literate」进步了！)
+21:11:56 literate test: 'done' (in 书院)
+21:12:00 saved and quit (城隍庙)
+21:12:49 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百二十六两银子(Silver)', '九百六十二文钱(Coin)']
+21:12:51 start: in 城隍庙 | exp 198020 pot 74 kee 331/466 gin 198 force 4200/2180 food 0 water 0 | 伏蛟功 125 基本内功 176 轻功 62 剑法 91 招架 65 | begun 10 skills, loop 2.88 | lessons 7223, practices 16818, selflearn 0, stretches 76
+21:13:07 go_to: west from 竹林 led to None after 1 tries (expected 草堂): '你必须先把柴门打开！\n> 你必须先把柴门打开！\n>'
+21:13:09 go_to: west from 竹林 led to None after 1 tries (expected 草堂): '你必须先把柴门打开！\n> 你必须先把柴门打开！\n>'
+21:13:12 go_to: west from 竹林 led to None after 1 tries (expected 草堂): '你必须先把柴门打开！\n> 你必须先把柴门打开！\n>'
+21:13:15 go_to: west from 竹林 led to None after 1 tries (expected 草堂): '你必须先把柴门打开！\n> 你必须先把柴门打开！\n>'
+21:13:18 go_to: west from 竹林 led to None after 1 tries (expected 草堂): '你必须先把柴门打开！\n> 你必须先把柴门打开！\n>'
+21:13:20 go_to: west from 竹林 led to None after 1 tries (expected 草堂): '你必须先把柴门打开！\n> 你必须先把柴门打开！\n>'
+21:13:22 book test: 'lost' (in 竹林)
+21:13:38 saved and quit (城隍庙)
+21:17:07 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '九百六十二文钱(Coin)', '一百二十六两银子(Silver)']
+21:17:09 start: in 城隍庙 | exp 198020 pot 74 kee 331/466 gin 198 force 4200/2180 food 0 water 0 | 伏蛟功 125 基本内功 176 轻功 62 剑法 91 招架 65 | begun 10 skills, loop 2.88 | lessons 7223, practices 16818, selflearn 0, stretches 76
+21:24:50 force: 基本内功 176 -> 200 by exert: 4032000 lines in 450.2 s of game time, 24 levels; 内力 4738/2438, 气 492/492 (done)
+21:24:51 milestone: force at 200 by exert (target 200); 根骨 43
+21:24:51 CRASH: Traceback (most recent call last): |   File "/home/user/project/mud_player/mud-migration-20261130/bot/copy_run.py", line 1385, in main |     report(p, sk, st, r) |     ~~~~~~^^^^^^^^^^^^^^ |   File "/home/user/project/mud_player/mud-migration-20261130/bot/copy_run.py", line 354, in check_milestones |     bark('副本：基本内功 到 %d' % X.lv(sk, 'force'), '顾星尘二 基本内功 %d（运功练到，没花潜能）；伏蛟功 %d；内力 %d/%d；经验 %d' % ( |                                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~ |         X.lv(sk, 'force'), X.lv(sk, 'force'), X.lv(sk, C.ART), st['force'][0], st['force'][1], st['exp'][0])) |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ | TypeError: not all arguments converted during string formatting | 
+21:24:54 saved and quit (城隍庙)
+21:25:03 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百二十六两银子(Silver)', '八百七十二文钱(Coin)']
+21:25:05 change: 1 silver -> coin: ok
+21:25:09 start: in 城隍庙 | exp 198020 pot 74 kee 492/492 gin 220 force 4738/2438 food 17 water 0 | 伏蛟功 125 基本内功 200 轻功 62 剑法 91 招架 65 | begun 10 skills, loop 3.44 | lessons 7223, practices 16818, selflearn 0, stretches 76
+21:25:09 milestone: force at 200 by exert (target 200); 根骨 43
+21:25:09 CRASH: Traceback (most recent call last): |   File "/home/user/project/mud_player/mud-migration-20261130/bot/copy_run.py", line 1325, in main |     check_milestones(p, sk, st) |     ~~~~~~~~~~~~~~~~^^^^^^^^^^^ |   File "/home/user/project/mud_player/mud-migration-20261130/bot/copy_run.py", line 354, in check_milestones |     bark('副本：基本内功 到 %d' % X.lv(sk, 'force'), '顾星尘二 基本内功 %d（运功练到，没花潜能）；伏蛟功 %d；内力 %d/%d；经验 %d' % ( |                                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~ |         X.lv(sk, 'force'), X.lv(sk, 'force'), X.lv(sk, C.ART), st['force'][0], st['force'][1], st['exp'][0])) |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ | TypeError: not all arguments converted during string formatting | 
+21:25:12 saved and quit (城隍庙)
+21:25:32 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '九百七十二文钱(Coin)', '一百二十五两银子(Silver)']
+21:25:34 start: in 城隍庙 | exp 198020 pot 74 kee 492/492 gin 220 force 4738/2438 food 17 water 0 | 伏蛟功 125 基本内功 200 轻功 62 剑法 91 招架 65 | begun 10 skills, loop 3.44 | lessons 7223, practices 16818, selflearn 0, stretches 76
+21:25:34 milestone: force at 200 by exert (target 200); 根骨 43
+21:25:34 CRASH: Traceback (most recent call last): |   File "/home/user/project/mud_player/mud-migration-20261130/bot/copy_run.py", line 1325, in main |     check_milestones(p, sk, st) |     ~~~~~~~~~~~~~~~~^^^^^^^^^^^ |   File "/home/user/project/mud_player/mud-migration-20261130/bot/copy_run.py", line 354, in check_milestones |     bark('副本：基本内功 到 %d' % X.lv(sk, 'force'), '顾星尘二 基本内功 %d（运功练到，没花潜能）；伏蛟功 %d；内力 %d/%d；经验 %d' % ( |                                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~ |         X.lv(sk, 'force'), X.lv(sk, 'force'), X.lv(sk, C.ART), st['force'][0], st['force'][1], st['exp'][0])) |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ | TypeError: not all arguments converted during string formatting | 
+21:25:37 saved and quit (城隍庙)
+21:25:57 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百二十五两银子(Silver)', '九百七十二文钱(Coin)']
+21:25:59 start: in 城隍庙 | exp 198020 pot 74 kee 492/492 gin 220 force 4738/2438 food 16 water 0 | 伏蛟功 125 基本内功 200 轻功 62 剑法 91 招架 65 | begun 10 skills, loop 3.44 | lessons 7223, practices 16818, selflearn 0, stretches 76
+21:26:00 milestone: force at 200 by exert (target 200); 根骨 43
+21:26:00 CRASH: Traceback (most recent call last): |   File "/home/user/project/mud_player/mud-migration-20261130/bot/copy_run.py", line 1325, in main |     check_milestones(p, sk, st) |     ~~~~~~~~~~~~~~~~^^^^^^^^^^^ |   File "/home/user/project/mud_player/mud-migration-20261130/bot/copy_run.py", line 354, in check_milestones |     bark('副本：基本内功 到 %d' % X.lv(sk, 'force'), '顾星尘二 基本内功 %d（运功练到，没花潜能）；伏蛟功 %d；内力 %d/%d；经验 %d' % ( |                                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~ |         X.lv(sk, 'force'), X.lv(sk, 'force'), X.lv(sk, C.ART), st['force'][0], st['force'][1], st['exp'][0])) |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ | TypeError: not all arguments converted during string formatting | 
+21:26:02 saved and quit (城隍庙)
+21:38:18 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '九百七十二文钱(Coin)', '一百二十五两银子(Silver)']
+21:38:20 start: in 城隍庙 | exp 198020 pot 74 kee 492/492 gin 220 force 4738/2438 food 16 water 0 | 伏蛟功 125 基本内功 200 轻功 62 剑法 91 招架 65 | begun 10 skills, loop 3.44 | lessons 7223, practices 16818, selflearn 0, stretches 76
+21:38:21 milestone: serpentforce practised to 125 (基本内功 200)
+21:38:23 bark: 副本：伏蛟功练到 100 -> {"code":200,"message":"success","timestamp":1797860303} (2026-12-21 21:38:23)
+21:38:38 practice: serpentforce -> 200: 49386 practices in 1.5 s of game time (85800 lines), 75 levels; 内力 967/2438, 气 202/492, exp 198020 (done)
+21:38:38 practice test: 'done' (in 南门广场)
+21:38:53 saved and quit (城隍庙)
+21:39:16 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百二十五两银子(Silver)', '九百七十二文钱(Coin)']
+21:39:18 start: in 城隍庙 | exp 198020 pot 74 kee 202/492 gin 220 force 967/2438 food 13 water 0 | 伏蛟功 200 基本内功 200 轻功 62 剑法 91 招架 65 | begun 10 skills, loop 4.46 | lessons 7223, practices 66204, selflearn 0, stretches 76
+21:39:19 milestone: serpentforce practised to 200 (基本内功 200)
+21:39:22 bark: 副本：伏蛟功练到 200 -> {"code":200,"message":"success","timestamp":1797860361} (2026-12-21 21:39:22)
+21:49:51 force: 基本内功 200 -> 300 by exert: 32506200 lines in 611.4 s of game time, 100 levels; 内力 6798/3682, 气 385/512 (done)
+21:49:51 milestone: force at 300 by exert (target 300); 根骨 63
+21:49:54 bark: 副本：基本内功 到 300 -> {"code":200,"message":"success","timestamp":1797860994} (2026-12-21 21:49:54)
+21:50:13 practice: serpentforce -> 300: 104301 practices in 2.5 s of game time (143400 lines), 100 levels; 内力 821/3682, 气 247/513, exp 198020 (done)
+21:50:13 milestone: serpentforce practised to 300 (基本内功 300)
+21:50:15 bark: 副本：伏蛟功练到 300 -> {"code":200,"message":"success","timestamp":1797861015} (2026-12-21 21:50:15)
+21:50:18 exercise: 内力 3900/3900 (was 3900/3682): the maximum grew 218 in 0.1 s of game time (6994 lines); 气 7/513
+21:50:19 milestone: the inner strength maximum at 3900
+21:50:21 bark: 副本：内力上限到 3900 -> {"code":200,"message":"success","timestamp":1797861021} (2026-12-21 21:50:21)
+21:50:30 learn: dodge -> 64: 74 lessons for 74 potential, 精 132, 内力 3800/3900, exp 198020 (pot)
+21:50:37 pot: the old man was made anew meanwhile (67 min since the last stretch)
+21:56:16 pot: 老者: 113 bouts, 112 of ours landed, 1 of his (1193/h), +85 exp +86 pot in 5.6 min, followed 0, waited 0; sword 91 unarmed 45 (stop)
+21:56:34 saved and quit (城隍庙)
+21:59:41 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '八百八十二文钱(Coin)', '一百二十五两银子(Silver)']
+21:59:44 change: 1 silver -> coin: ok
+21:59:47 start: in 城隍庙 | exp 198105 pot 86 kee 547/548 gin 220 force 3900/3900 food 22 water 92 | 伏蛟功 300 基本内功 300 轻功 64 剑法 91 招架 65 | begun 10 skills, loop 9.68 | lessons 7297, practices 170505, selflearn 0, stretches 77
+21:59:48 warm test: enable unarmed spicyclaw -> on box) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 庙祝(Keeper) > 档案储存完毕。 > Ok.
+22:03:54 pot: lost him near 青石小路10
+22:03:55 pot: he is back
+22:20:36 pot: 老者: 46 bouts, 34 of ours landed, 12 of his (102/h), +0 exp +2 pot in 20.0 min, followed 12, waited 1; sword 91 unarmed 45 (time)
+22:20:36 pot: a copy that has not paid yet (exp 198105): fought on
+22:20:36 warm test: 'warming' (in 土路2)
+22:20:42 pot: not in 青石峪 (是 northdown、westdown 和 southup。
+> 你想攻击谁？) - waiting at home
+22:22:45 pot: 老者: 0 bouts, 0 of ours landed, 0 of his (0/h), +0 exp +0 pot in 2.1 min, followed 0, waited 1; sword 91 unarmed 45 (lost)
+22:22:45 warm test: 'lost' (in 青石峪)
+22:23:02 saved and quit (城隍庙)
+22:24:01 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百二十四两银子(Silver)', '八百九十二文钱(Coin)']
+22:24:03 change: 1 silver -> coin: ok
+22:24:06 start: in 城隍庙 | exp 198105 pot 88 kee 684/685 gin 220 force 3900/3900 food 5 water 75 | 伏蛟功 300 基本内功 300 轻功 64 剑法 91 招架 65 | begun 10 skills, loop 9.68 | lessons 7297, practices 170505, selflearn 0, stretches 79
+22:44:15 force: 基本内功 300 -> 404 by exert: 67989000 lines in 1187.8 s of game time, 104 levels; 内力 8184/5040, 气 538/744 (time)
+22:44:34 practice: serpentforce -> 404: 161015 practices in 2.8 s of game time (198000 lines), 104 levels; 内力 845/5040, 气 518/746, exp 198105 (done)
+22:44:35 milestone: serpentforce practised to 404 (基本内功 404)
+22:44:37 bark: 副本：伏蛟功练到 400 -> {"code":200,"message":"success","timestamp":1797864277} (2026-12-21 22:44:37)
+22:45:39 force: 基本内功 404 -> 408 by exert: 3208800 lines in 58.0 s of game time, 4 levels; 内力 7190/5290, 气 643/751 (done)
+22:45:55 saved and quit (城隍庙)
+22:46:14 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '九百零二文钱(Coin)', '一百二十三两银子(Silver)']
+22:46:16 start: in 城隍庙 | exp 198105 pot 90 kee 751/752 gin 220 force 7190/5290 food 51 water 41 | 伏蛟功 404 基本内功 408 轻功 64 剑法 91 招架 65 | begun 10 skills, loop 17.35 | lessons 7297, practices 331520, selflearn 0, stretches 79
+22:46:31 practice: serpentforce -> 408: 8067 practices in 0.2 s of game time (9600 lines), 4 levels; 内力 469/5290, 气 264/754, exp 198105 (done)
+23:06:34 force: 基本内功 408 -> 476 by exert: 71103600 lines in 1187.6 s of game time, 68 levels; 内力 7219/6050, 气 682/832 (time)
+23:07:11 practice: serpentforce -> 476: 138677 practices in 2.3 s of game time (162600 lines), 68 levels; 内力 616/6050, 气 510/835, exp 198105 (done)
+23:27:14 force: 基本内功 476 -> 528 by exert: 71049600 lines in 1187.4 s of game time, 52 levels; 内力 8265/6760, 气 775/866 (time)
+23:27:20 practice: serpentforce -> 528: 123900 practices in 2.0 s of game time (142200 lines), 52 levels; 内力 456/6760, 气 458/866, exp 198105 (done)
+23:27:21 milestone: serpentforce practised to 528 (基本内功 529)
+23:27:23 bark: 副本：伏蛟功练到 500 -> {"code":200,"message":"success","timestamp":1797866843} (2026-12-21 23:27:23)
+23:27:26 practice: serpentforce -> 529: 2633 practices in 0.0 s of game time (3000 lines), 1 levels; 内力 1216/6760, 气 181/866, exp 198105 (done)
+23:47:30 force: 基本内功 529 -> 572 by exert: 71112000 lines in 1187.3 s of game time, 43 levels; 内力 7290/7350, 气 850/921 (time)
+23:47:36 practice: serpentforce -> 572: 113933 practices in 1.8 s of game time (129000 lines), 43 levels; 内力 438/7350, 气 390/921, exp 198105 (done)
+00:07:39 force: 基本内功 572 -> 610 by exert: 70969800 lines in 1187.3 s of game time, 38 levels; 内力 9949/7850, 气 913/958 (time)
+00:07:45 practice: serpentforce -> 610: 108083 practices in 1.7 s of game time (121200 lines), 38 levels; 内力 1744/7850, 气 181/958, exp 198105 (done)
+00:27:49 force: 基本内功 610 -> 643 by exert: 72160200 lines in 1186.7 s of game time, 33 levels; 内力 8250/8290, 气 647/993 (time)
+00:27:55 practice: serpentforce -> 643: 100233 practices in 1.6 s of game time (111600 lines), 33 levels; 内力 797/8290, 气 456/993, exp 198105 (done)
+00:47:58 force: 基本内功 643 -> 671 by exert: 73152000 lines in 1186.3 s of game time, 28 levels; 内力 10389/8660, 气 679/1025 (time)
+00:48:04 practice: serpentforce -> 671: 89953 practices in 1.5 s of game time (99600 lines), 28 levels; 内力 1701/8660, 气 293/1025, exp 198105 (done)
+01:08:07 force: 基本内功 671 -> 697 by exert: 73299000 lines in 1186.2 s of game time, 26 levels; 内力 10869/9000, 气 705/1059 (time)
+01:08:13 practice: serpentforce -> 697: 87076 practices in 1.3 s of game time (96000 lines), 26 levels; 内力 2024/9000, 气 454/1060, exp 198105 (done)
+01:28:16 force: 基本内功 697 -> 721 by exert: 73642800 lines in 1186.1 s of game time, 24 levels; 内力 11334/9320, 气 731/1095 (time)
+01:28:22 practice: serpentforce -> 721: 83041 practices in 1.2 s of game time (91200 lines), 24 levels; 内力 886/9320, 气 495/1095, exp 198105 (done)
+01:48:25 force: 基本内功 721 -> 744 by exert: 73723800 lines in 1186.0 s of game time, 23 levels; 内力 18344/9620, 气 755/1131 (time)
+01:48:31 practice: serpentforce -> 744: 83335 practices in 1.3 s of game time (91200 lines), 23 levels; 内力 1476/9620, 气 475/1131, exp 198105 (done)
+02:08:34 force: 基本内功 744 -> 766 by exert: 73580400 lines in 1185.9 s of game time, 22 levels; 内力 19162/9910, 气 777/1167 (time)
+02:08:40 practice: serpentforce -> 766: 81381 practices in 1.2 s of game time (88800 lines), 22 levels; 内力 1323/9910, 气 713/1167, exp 198105 (done)
+02:28:43 force: 基本内功 766 -> 786 by exert: 73532400 lines in 1185.9 s of game time, 20 levels; 内力 19946/10170, 气 799/1200 (time)
+02:28:49 practice: serpentforce -> 786: 76079 practices in 1.1 s of game time (82800 lines), 20 levels; 内力 2083/10170, 气 244/1200, exp 198105 (done)
+02:48:52 force: 基本内功 786 -> 805 by exert: 73360800 lines in 1186.0 s of game time, 19 levels; 内力 20700/10420, 气 819/1236 (time)
+02:48:57 practice: serpentforce -> 805: 74596 practices in 1.1 s of game time (81000 lines), 19 levels; 内力 3213/10420, 气 418/1236, exp 198105 (done)
+03:09:01 force: 基本内功 805 -> 823 by exert: 72438600 lines in 1185.5 s of game time, 18 levels; 内力 13319/10660, 气 837/1271 (time)
+03:09:06 practice: serpentforce -> 823: 72530 practices in 1.2 s of game time (78600 lines), 18 levels; 内力 929/10660, 气 259/1271, exp 198105 (done)
+03:29:10 force: 基本内功 823 -> 840 by exert: 68047200 lines in 1183.4 s of game time, 17 levels; 内力 10840/10880, 气 855/1304 (time)
+03:29:15 practice: serpentforce -> 840: 69338 practices in 1.0 s of game time (75000 lines), 17 levels; 内力 3891/10880, 气 428/1304, exp 198105 (done)
+03:35:35 force: 基本内功 840 -> 845 by exert: 20810400 lines in 371.9 s of game time, 5 levels; 内力 15218/10970, 气 1297/1334 (done)
+03:35:51 saved and quit (城隍庙)
+03:35:58 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百二十三两银子(Silver)', '八百一十二文钱(Coin)']
+03:36:00 change: 1 silver -> coin: ok
+03:36:04 start: in 城隍庙 | exp 198105 pot 100 kee 1334/1335 gin 220 force 15218/10970 food 23 water 3 | 伏蛟功 840 基本内功 845 轻功 64 剑法 91 招架 65 | begun 10 skills, loop 72.81 | lessons 7297, practices 1644375, selflearn 0, stretches 79
+03:36:25 LOST: ConnectionError('closed')
+03:36:46 gear: ['你身上带著下列这些东西(负重 7%)：', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '八百零二文钱(Coin)', '一百二十二两银子(Silver)']
+03:36:48 change: 1 silver -> coin: ok
+03:36:51 start: in 城隍庙 | exp 198105 pot 100 kee 1338/1339 gin 220 force 14908/10970 food 19 water 29 | 伏蛟功 840 基本内功 845 轻功 64 剑法 91 招架 65 | begun 10 skills, loop 72.81 | lessons 7297, practices 1644375, selflearn 0, stretches 79
+03:37:13 LOST: ConnectionError('closed')
+03:37:33 gear: ['你身上带著下列这些东西(负重 7%)：', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百二十一两银子(Silver)', '七百九十二文钱(Coin)']
+03:37:36 change: 2 silver -> coin: ok
+03:37:39 start: in 城隍庙 | exp 198105 pot 100 kee 1341/1342 gin 220 force 14598/10970 food 16 water 56 | 伏蛟功 840 基本内功 845 轻功 64 剑法 91 招架 65 | begun 10 skills, loop 72.81 | lessons 7297, practices 1644375, selflearn 0, stretches 79
+03:38:01 practice: serpentforce -> 840: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 14598/10970, 气 1343/1344, exp 198105 (done)
+03:38:17 saved and quit (城隍庙)
+03:39:41 gear: ['你身上带著下列这些东西(负重 7%)：', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '九百零二文钱(Coin)', '一百一十九两银子(Silver)']
+03:39:43 start: in 城隍庙 | exp 198105 pot 100 kee 1344/1345 gin 220 force 14598/10970 food 13 water 83 | 伏蛟功 840 基本内功 845 轻功 64 剑法 91 招架 65 | begun 10 skills, loop 72.81 | lessons 7297, practices 1644375, selflearn 0, stretches 79
+03:39:56 LOST: ConnectionError('closed')
+03:43:12 gear: 12 water bag(s) lying in 南门广场
+03:43:25 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百一十九两银子(Silver)', '九百零二文钱(Coin)']
+03:43:27 start: in 城隍庙 | exp 198105 pot 100 kee 1347/1348 gin 220 force 14288/10970 food 10 water 80 | 伏蛟功 840 基本内功 845 轻功 64 剑法 91 招架 65 | begun 10 skills, loop 72.81 | lessons 7297, practices 1644375, selflearn 0, stretches 79
+03:43:41 practice: serpentforce -> 845: 20898 practices in 0.4 s of game time (24001 lines), 5 levels; 内力 328/10970, 气 205/1350, exp 198105 (done)
+03:43:41 practice test: 'done' (in 南门广场)
+03:43:56 saved and quit (城隍庙)
+03:44:19 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '九百零二文钱(Coin)', '一百一十九两银子(Silver)']
+03:44:21 start: in 城隍庙 | exp 198105 pot 100 kee 294/1350 gin 220 force 750/10970 food 7 water 77 | 伏蛟功 845 基本内功 845 轻功 64 剑法 91 招架 65 | begun 10 skills, loop 73.15 | lessons 7297, practices 1665273, selflearn 0, stretches 79
+03:55:12 force: 基本内功 845 -> 855 by exert: 36304200 lines in 633.8 s of game time, 10 levels; 内力 15431/11090, 气 1309/1403 (done)
+03:55:15 saved and quit (城隍庙)
+03:58:08 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百一十九两银子(Silver)', '八百一十二文钱(Coin)']
+03:58:10 change: 1 silver -> coin: ok
+03:58:14 start: in 城隍庙 | exp 198105 pot 100 kee 1403/1404 gin 220 force 15431/11090 food 0 water 15 | 伏蛟功 845 基本内功 855 轻功 64 剑法 91 招架 65 | begun 10 skills, loop 74.36 | lessons 7297, practices 1665273, selflearn 0, stretches 79
+03:58:37 practice: serpentforce -> 855: 41835 practices in 0.9 s of game time (48006 lines), 10 levels; 内力 3265/11090, 气 472/1406, exp 198105 (done)
+03:58:40 exercise: 内力 11110/11110 (was 11110/11090): the maximum grew 20 in 0.0 s of game time (247 lines); 气 7/1406
+03:58:41 milestone: the inner strength maximum at 11110
+03:58:43 bark: 副本：内力上限到 11110 -> {"code":200,"message":"success","timestamp":1797883123} (2026-12-22 03:58:43)
+03:58:51 learn: dodge -> 66: 100 lessons for 100 potential, 精 100, 内力 11010/11110, exp 198105 (pot)
+03:58:58 pot: the old man was made anew meanwhile (336 min since the last stretch)
+04:06:03 pot: 老者: 133 bouts, 132 of ours landed, 1 of his (1122/h), +99 exp +99 pot in 7.1 min, followed 0, waited 0; sword 91 unarmed 45 (pot)
+04:06:13 learn: dodge -> 68: 99 lessons for 99 potential, 精 112, 内力 11010/11110, exp 198204 (pot)
+04:14:12 pot: 老者: 118 bouts, 118 of ours landed, 0 of his (905/h), +96 exp +97 pot in 7.8 min, followed 0, waited 0; sword 91 unarmed 45 (pot)
+04:14:22 learn: dodge -> 70: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 198300 (pot)
+04:21:48 pot: 老者: 135 bouts, 132 of ours landed, 3 of his (1087/h), +97 exp +97 pot in 7.3 min, followed 0, waited 0; sword 91 unarmed 45 (pot)
+04:21:58 learn: dodge -> 72: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 198397 (pot)
+04:27:47 pot: 老者: 95 bouts, 95 of ours landed, 0 of his (1006/h), +69 exp +70 pot in 5.7 min, followed 0, waited 0; sword 91 unarmed 45 (stop)
+04:28:04 saved and quit (城隍庙)
+04:28:17 gear: ['你身上带著下列这些东西(负重 7%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '八百二十二文钱(Coin)', '一百一十八两银子(Silver)']
+04:28:22 fetch_gear: get sword -> 酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 八百二十二文钱(Coin) 一百一十八两银子(Silver) > 你捡起一把竹剑。
+04:28:23 fetch_gear: 你将架子往左推...，忽然「喀」一声架子又移回原位。 | > 你将架子往左推...，忽然「喀」一声架子又移回原位。 | > 你将架子往左推...，忽然「喀」一声架子又移回原位。 | 地板忽然发出轧轧的声音，一块地面缓缓移动著，露出一个向下的阶梯。 | ▲ 地下密室2 | 这里是一间窄小的密室，你的面前只有一个破旧的小床(bed)跟一些乾草。 | 牛皮盾(Leather shield) | > 你捡起一面牛皮盾。 | > 什么？
+04:28:31 fetch_gear: both carried; carrying ['你身上带著下列这些东西(负重 14%)：', '□牛皮盾(Leather shield)', '竹剑(Bamboo sword)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '八百二十二文钱(Coin)', '一百一十八两银子(Silver)'] (in 地下密室2)
+04:28:32 milestone: the sword and the shield of the school are carried
+04:28:34 bark: 副本：取到竹剑和牛皮盾 -> {"code":200,"message":"success","timestamp":1797884913} (2026-12-22 04:28:34)
+04:28:34 go_to: no route from 地下密室2 to 安记钱庄
+04:28:35 change: no way to 安记钱庄 (in 地下密室2)
+04:28:35 go_to: no route from 地下密室2 to 城隍庙
+04:28:37 start: in 地下密室2 | exp 198466 pot 70 kee 1574/1575 gin 220 force 11110/11110 food 10 water 83 | 伏蛟功 855 基本内功 855 轻功 72 剑法 91 招架 65 | begun 10 skills, loop 74.87 | lessons 7690, practices 1707108, selflearn 0, stretches 83
+04:28:37 trip test: sword True, shield True (in 地下密室2)
+04:28:38 go_to: no route from 地下密室2 to 城隍庙
+04:28:40 saved and quit (地下密室2)
+04:33:27 session: in 城隍庙: waiting for the floor to open
+04:34:59 recover_gear: 你将架子往左推...，忽然「喀」一声架子又移回原位。 | > 你将架子往左推...，忽然「喀」一声架子又移回原位。 | > 你将架子往左推...，忽然「喀」一声架子又移回原位。 | 地板忽然发出轧轧的声音，一块地面缓缓移动著，露出一个向下的阶梯。 | ▲ 地下密室2 | 这里是一间窄小的密室，你的面前只有一个破旧的小床(bed)跟一些乾草。 | 这里唯一的出口是 up。 | 牛皮酒袋(Wineskin) | 牛皮酒袋(Wineskin) | 竹剑(Bamboo sword) | 牛皮盾(Leather shield) | > 你捡起一面牛皮盾。 | > 你捡起一把竹剑。 | > 你捡起一个牛皮酒袋。 | > 你捡起一个牛皮酒袋。 | > 你附近没有这样东西。 | ▲ 兵器储藏室 | 这是一间堆满各式兵器、刀械的储藏室，各式武器都依照种类、长短、依次放在一起，并且擦拭得一尘不染，储藏室的出口在你的南边，面对出口的左手边有一个架子(shelf)。 | 这里明显的出口是 down 和 south。
+04:35:00 recover_gear: carrying ['你身上带著下列这些东西(负重 14%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '竹剑(Bamboo sword)', '牛皮盾(Leather shield)', '□布衣(Cloth)', '一百一十八两银子(Silver)', '八百二十二文钱(Coin)'] (in 兵器储藏室)
+04:35:05 saved and quit (城隍庙)
+04:35:27 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '八百二十二文钱(Coin)', '一百一十八两银子(Silver)']
+04:35:29 change: 1 silver -> coin: ok
+04:35:33 start: in 城隍庙 | exp 198466 pot 70 kee 1583/1584 gin 220 force 11110/11110 food 1 water 74 | 伏蛟功 855 基本内功 855 轻功 72 剑法 91 招架 65 | begun 10 skills, loop 74.87 | lessons 7690, practices 1707108, selflearn 0, stretches 83
+04:35:55 learn: dodge -> 73: 70 lessons for 70 potential, 精 28, 内力 11050/11110, exp 198466 (pot)
+04:44:10 pot: 老者: 137 bouts, 137 of ours landed, 0 of his (1013/h), +99 exp +99 pot in 8.1 min, followed 0, waited 0; sword 91 unarmed 45 (pot)
+04:44:20 learn: dodge -> 75: 99 lessons for 99 potential, 精 112, 内力 11010/11110, exp 198565 (pot)
+04:48:43 pot: 老者: 44 bouts, 43 of ours landed, 1 of his (612/h), +32 exp +33 pot in 4.2 min, followed 0, waited 0; sword 91 unarmed 45 (stop)
+04:49:00 saved and quit (城隍庙)
+04:49:10 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百一十七两银子(Silver)', '八百三十二文钱(Coin)']
+04:49:12 change: 1 silver -> coin: ok
+04:49:15 start: in 城隍庙 | exp 198597 pot 33 kee 1657/1658 gin 220 force 11110/11110 food 48 water 90 | 伏蛟功 855 基本内功 855 轻功 75 剑法 91 招架 65 | begun 10 skills, loop 74.87 | lessons 7859, practices 1707108, selflearn 0, stretches 85
+04:49:30 practice: spicyclaw -> 46: 538 practices in 0.0 s of game time (600 lines), 1 levels; 内力 8933/11110, 气 419/1659, exp 198597 (done)
+04:49:35 selflearn: parry -> 65: 33 lessons for 33 potential, 精 40, 内力 8913/11110, exp 198597 (pot)
+04:52:43 pot: 老者: 54 bouts, 53 of ours landed, 1 of his (1070/h), +42 exp +42 pot in 3.0 min, followed 0, waited 0; sword 91 unarmed 46 (stop)
+04:53:01 saved and quit (城隍庙)
+04:53:10 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '九百三十二文钱(Coin)', '一百一十六两银子(Silver)']
+04:53:13 start: in 城隍庙 | exp 198639 pot 42 kee 1676/1677 gin 220 force 11110/11110 food 29 water 71 | 伏蛟功 855 基本内功 855 轻功 75 剑法 91 招架 65 | begun 10 skills, loop 74.87 | lessons 7859, practices 1707646, selflearn 33, stretches 86
+04:53:15 saved and quit (城隍庙)
+04:53:25 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百一十六两银子(Silver)', '九百三十二文钱(Coin)']
+04:53:28 duel walk: hall reached True; 柳淳风 there: True; ['▲ 淳风武馆大厅', '这里是淳风武馆的正厅，五张太师椅一字排开面对著门口，这是武馆中四位大师傅与馆主柳淳风的座位，和一般武馆不同的是，墙上竟然挂著几幅风骨颇为不俗的书画，显示这里的主人并非大字不识的粗汉，而是文武双全的高人。', '这里明显的出口是 west 和 east。', '剑士留言板(Board) [ 没有任何留言 ]', '封山剑派第十三代掌门人「风雨双侠」柳淳风(Master swordsman)', '>', '> 你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百一十六两银子(Silver)', '九百三十二文钱(Coin)']
+04:53:31 duel: stance NOT ready - 剑法 (sword)        ： fonxansword           有效等级：168 | 招架 (parry)        ： fonxansword           有效等级：155 | 剑法 (sword)        ： fonxansword           有效等级：168 | 招架 (parry)        ： fonxansword           有效等级：155
+04:53:31 duel walk: stance False
+04:53:36 duel: quit in 城隍庙
+04:53:45 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '九百三十二文钱(Coin)', '一百一十六两银子(Silver)']
+04:53:47 start: in 城隍庙 | exp 198639 pot 42 kee 1679/1680 gin 220 force 11110/11110 food 26 water 68 | 伏蛟功 855 基本内功 855 轻功 75 剑法 91 招架 65 | begun 10 skills, loop 74.87 | lessons 7859, practices 1707646, selflearn 33, stretches 86
+04:54:08 selflearn: parry -> 65: 0 lessons for 0 potential, 精 220, 内力 11110/11110, exp 198639 (time)
+04:54:24 saved and quit (城隍庙)
+04:54:34 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百一十六两银子(Silver)', '八百四十二文钱(Coin)']
+04:54:36 change: 1 silver -> coin: ok
+04:54:46 duel: going - exp 198639 pot 42 kee 1684/1685 gin 220 force 11110/11110 food 21 water 93 | 剑法 91 封山剑法 123 招架 65 轻功 75
+04:54:52 duel: stance ready - 剑法 (sword)        ： fonxansword           有效等级：168 | 招架 (parry)        ： fonxansword           有效等级：155 | 剑法 (sword)        ： fonxansword           有效等级：168 | 招架 (parry)        ： fonxansword           有效等级：155
+04:57:28 duel: the body not whole within twenty minutes - the visit is over
+04:57:28 duel: 0 bouts, 0 won
+04:57:28 duel: 'nowin'
+04:57:33 duel: quit in 城隍庙
+04:57:48 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '八百五十二文钱(Coin)', '一百一十五两银子(Silver)']
+04:57:50 change: 1 silver -> coin: ok
+04:57:54 start: in 城隍庙 | exp 198639 pot 42 kee 1701/1702 gin 220 force 11110/11110 food 4 water 76 | 伏蛟功 855 基本内功 855 轻功 75 剑法 91 招架 65 | begun 10 skills, loop 74.87 | lessons 7859, practices 1707646, selflearn 33, stretches 86
+04:58:17 selflearn: parry -> 66: 42 lessons for 42 potential, 精 148, 内力 11070/11110, exp 198639 (pot)
+04:58:40 pot: 老者: 5 bouts, 4 of ours landed, 1 of his (922/h), +4 exp +4 pot in 0.3 min, followed 0, waited 0; sword 91 unarmed 46 (stop)
+04:58:57 saved and quit (城隍庙)
+04:59:07 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百一十四两银子(Silver)', '八百六十二文钱(Coin)']
+04:59:09 change: 1 silver -> coin: ok
+04:59:20 duel: going - exp 198643 pot 4 kee 1707/1708 gin 220 force 11110/11110 food 60 water 70 | 剑法 91 封山剑法 123 招架 66 轻功 75
+04:59:25 duel: stance ready - 剑法 (sword)        ： fonxansword           有效等级：168 | 招架 (parry)        ： fonxansword           有效等级：156 | 剑法 (sword)        ： fonxansword           有效等级：168 | 招架 (parry)        ： fonxansword           有效等级：156
+04:59:26 duel: bout 1: hit (my strikes 0, his 1, his 「封」字诀 0, stunned 0; exp 198643 before; 剑法 91, 招架 66)
+04:59:31 duel: bout 2: hit (my strikes 1, his 1, his 「封」字诀 0, stunned 0; exp 198643 before; 剑法 91, 招架 66)
+04:59:37 duel: bout 3: hit (my strikes 0, his 1, his 「封」字诀 1, stunned 1; exp 198643 before; 剑法 91, 招架 66)
+04:59:44 duel: bout 4: hit (my strikes 0, his 1, his 「封」字诀 1, stunned 1; exp 198643 before; 剑法 91, 招架 66)
+04:59:53 duel: bout 5: win (my strikes 1, his 0, his 「封」字诀 0, stunned 0; exp 198643 before; 剑法 91, 招架 66)
+05:00:01 duel: bout 6: hit (my strikes 1, his 1, his 「封」字诀 1, stunned 1; exp 198644 before; 剑法 91, 招架 66)
+05:00:05 duel: bout 7: hit (my strikes 0, his 1, his 「封」字诀 0, stunned 0; exp 198644 before; 剑法 91, 招架 66)
+05:00:09 duel: bout 8: win (my strikes 1, his 0, his 「封」字诀 0, stunned 0; exp 198644 before; 剑法 91, 招架 66)
+05:00:15 duel: bout 9: hit (my strikes 1, his 2, his 「封」字诀 1, stunned 1; exp 198644 before; 剑法 91, 招架 66)
+05:00:19 duel: bout 10: hit (my strikes 0, his 1, his 「封」字诀 0, stunned 0; exp 198644 before; 剑法 91, 招架 66)
+05:00:22 duel: 10 bouts, 2 won
+05:00:22 duel: 'win'
+05:00:27 duel: quit in 城隍庙
+05:00:35 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '八百七十二文钱(Coin)', '一百一十三两银子(Silver)']
+05:00:37 change: 1 silver -> coin: ok
+05:00:41 start: in 城隍庙 | exp 198644 pot 5 kee 1285/1286 gin 220 force 11110/11110 food 54 water 64 | 伏蛟功 855 基本内功 855 轻功 75 剑法 91 招架 66 | begun 10 skills, loop 74.87 | lessons 7859, practices 1707646, selflearn 75, stretches 87
+05:03:21 pot: 老者: 34 bouts, 33 of ours landed, 1 of his (832/h), +21 exp +21 pot in 2.4 min, followed 0, waited 0; sword 91 unarmed 46 (stop)
+05:03:38 saved and quit (城隍庙)
+05:03:47 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百一十二两银子(Silver)', '九百七十二文钱(Coin)']
+05:03:49 start: in 城隍庙 | exp 198665 pot 26 kee 1300/1301 gin 220 force 11110/11110 food 39 water 79 | 伏蛟功 855 基本内功 855 轻功 75 剑法 91 招架 66 | begun 10 skills, loop 74.87 | lessons 7859, practices 1707646, selflearn 75, stretches 88
+05:09:47 pot: 老者: 98 bouts, 92 of ours landed, 6 of his (993/h), +73 exp +73 pot in 5.6 min, followed 0, waited 0; sword 91 unarmed 46 (pot)
+05:09:57 selflearn: parry -> 67: 99 lessons for 99 potential, 精 112, 内力 11010/11110, exp 198738 (pot)
+05:20:07 pot: 老者: 148 bouts, 132 of ours landed, 16 of his (790/h), +96 exp +97 pot in 10.0 min, followed 0, waited 0; sword 91 unarmed 46 (time)
+05:20:10 retire: kill old man -> gone
+05:20:10 pot: the copy is worn: 579 an hour in 10.0 min - sent away by kill, looked for in 11 min
+05:20:10 session: ended after the kill: a fresh login clears our kill list
+05:20:26 saved and quit (城隍庙)
+05:20:38 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '八百八十二文钱(Coin)', '一百一十二两银子(Silver)']
+05:20:41 change: 1 silver -> coin: ok
+05:20:44 start: in 城隍庙 | exp 198834 pot 97 kee 1391/1392 gin 220 force 11110/11110 food 8 water 68 | 伏蛟功 855 基本内功 855 轻功 75 剑法 91 招架 67 | begun 10 skills, loop 74.87 | lessons 7859, practices 1707646, selflearn 174, stretches 90
+05:21:09 selflearn: parry -> 68: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 198834 (pot)
+05:31:30 pot: the old man is made anew after 11 minutes away
+05:37:44 pot: 老者: 140 bouts, 140 of ours landed, 0 of his (1351/h), +100 exp +100 pot in 6.2 min, followed 0, waited 0; sword 91 unarmed 46 (pot)
+05:37:54 selflearn: parry -> 69: 100 lessons for 100 potential, 精 157, 内力 11110/11110, exp 198934 (pot)
+05:45:42 pot: 老者: 130 bouts, 130 of ours landed, 0 of his (1020/h), +100 exp +100 pot in 7.7 min, followed 0, waited 0; sword 91 unarmed 46 (pot)
+05:45:51 selflearn: parry -> 69: 100 lessons for 100 potential, 精 100, 内力 11010/11110, exp 199034 (pot)
+05:53:00 pot: 老者: 135 bouts, 134 of ours landed, 1 of his (1148/h), +96 exp +97 pot in 7.0 min, followed 0, waited 0; sword 91 unarmed 46 (pot)
+05:53:10 selflearn: parry -> 70: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 199130 (pot)
+06:02:37 pot: 老者: 137 bouts, 135 of ours landed, 2 of his (870/h), +97 exp +97 pot in 9.3 min, followed 0, waited 0; sword 91 unarmed 46 (pot)
+06:02:47 selflearn: parry -> 71: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 199227 (pot)
+06:10:42 pot: 老者: 122 bouts, 121 of ours landed, 1 of his (935/h), +97 exp +98 pot in 7.8 min, followed 0, waited 0; sword 91 unarmed 46 (pot)
+06:10:52 selflearn: parry -> 72: 98 lessons for 98 potential, 精 124, 内力 11010/11110, exp 199324 (pot)
+06:18:17 pot: 老者: 135 bouts, 133 of ours landed, 2 of his (1097/h), +96 exp +97 pot in 7.3 min, followed 0, waited 0; sword 91 unarmed 46 (pot)
+06:18:27 selflearn: parry -> 73: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 199420 (pot)
+06:28:37 pot: 老者: 119 bouts, 115 of ours landed, 4 of his (688/h), +74 exp +74 pot in 10.0 min, followed 0, waited 0; sword 91 unarmed 46 (time)
+06:28:40 retire: kill old man -> gone
+06:28:40 pot: the copy is worn: 442 an hour in 10.0 min - sent away by kill, looked for in 11 min
+06:28:40 session: ended after the kill: a fresh login clears our kill list
+06:28:56 saved and quit (城隍庙)
+06:29:08 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百一十一两银子(Silver)', '八百九十二文钱(Coin)']
+06:29:10 change: 1 silver -> coin: ok
+06:29:14 start: in 城隍庙 | exp 199494 pot 74 kee 1777/1778 gin 220 force 11110/11110 food 46 water 82 | 伏蛟功 855 基本内功 855 轻功 75 剑法 91 招架 73 | begun 10 skills, loop 74.87 | lessons 7859, practices 1707646, selflearn 860, stretches 97
+06:29:29 selflearn: parry -> 74: 74 lessons for 74 potential, 精 196, 内力 11030/11110, exp 199494 (pot)
+06:29:32 bark: 副本进度 12-22 06:29 -> {"code":200,"message":"success","timestamp":1797892171} (2026-12-22 06:29:32)
+06:39:51 pot: the old man is made anew after 11 minutes away
+06:45:36 pot: 老者: 128 bouts, 127 of ours landed, 1 of his (1331/h), +99 exp +100 pot in 5.7 min, followed 0, waited 0; sword 91 unarmed 46 (pot)
+06:45:45 selflearn: parry -> 75: 100 lessons for 100 potential, 精 100, 内力 11010/11110, exp 199593 (pot)
+06:53:59 pot: 老者: 144 bouts, 144 of ours landed, 0 of his (1069/h), +99 exp +100 pot in 8.1 min, followed 0, waited 0; sword 91 unarmed 46 (pot)
+06:54:09 selflearn: parry -> 75: 100 lessons for 100 potential, 精 100, 内力 11050/11110, exp 199692 (pot)
+07:08:17 selflearn: parry -> 75: 1 lessons for 1 potential, 精 208, 内力 11110/11110, exp 199692 (pot)
+07:18:38 selflearn: parry -> 75: 1 lessons for 1 potential, 精 208, 内力 11110/11110, exp 199692 (pot)
+07:28:25 selflearn: parry -> 75: 1 lessons for 1 potential, 精 208, 内力 11110/11110, exp 199692 (pot)
+07:36:26 pot: 老者: 131 bouts, 130 of ours landed, 1 of his (990/h), +97 exp +97 pot in 7.9 min, followed 0, waited 0; sword 91 unarmed 46 (pot)
+07:36:36 selflearn: parry -> 76: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 199789 (pot)
+07:42:19 pot: 老者: 123 bouts, 123 of ours landed, 0 of his (1324/h), +96 exp +97 pot in 5.6 min, followed 0, waited 0; sword 91 unarmed 46 (pot)
+07:42:30 selflearn: parry -> 77: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 199885 (pot)
+07:50:41 pot: 老者: 132 bouts, 132 of ours landed, 0 of his (984/h), +97 exp +98 pot in 8.1 min, followed 0, waited 0; sword 91 unarmed 46 (pot)
+07:50:52 selflearn: parry -> 78: 98 lessons for 98 potential, 精 124, 内力 11010/11110, exp 199982 (pot)
+07:57:47 pot: 老者: 136 bouts, 135 of ours landed, 1 of his (1195/h), +100 exp +100 pot in 6.8 min, followed 0, waited 0; sword 91 unarmed 46 (pot)
+07:57:57 selflearn: parry -> 79: 100 lessons for 100 potential, 精 100, 内力 11090/11110, exp 200082 (pot)
+08:06:42 pot: 老者: 122 bouts, 121 of ours landed, 1 of his (845/h), +96 exp +97 pot in 8.6 min, followed 0, waited 0; sword 91 unarmed 46 (pot)
+08:06:51 selflearn: parry -> 79: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 200178 (pot)
+08:14:48 pot: 老者: 132 bouts, 130 of ours landed, 2 of his (1000/h), +96 exp +97 pot in 7.8 min, followed 0, waited 0; sword 91 unarmed 46 (pot)
+08:14:57 selflearn: parry -> 80: 97 lessons for 97 potential, 精 193, 内力 11110/11110, exp 200274 (pot)
+08:18:04 pot: 老者: 54 bouts, 53 of ours landed, 1 of his (1068/h), +43 exp +43 pot in 3.0 min, followed 0, waited 0; sword 91 unarmed 46 (stop)
+08:18:21 saved and quit (城隍庙)
+08:18:31 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '九百零二文钱(Coin)', '一百一十两银子(Silver)']
+08:18:33 start: in 城隍庙 | exp 200317 pot 44 kee 2388/2389 gin 220 force 11110/11110 food 38 water 81 | 伏蛟功 855 基本内功 855 轻功 75 剑法 91 招架 80 chaos-steps 0 | inner art mapped: serpentforce | begun 10 skills, loop 74.87 | lessons 7859, practices 1707646, selflearn 1723, stretches 7 | 陆得财's
+08:18:56 learn: dodge -> 75: 0 lessons for 0 potential, 精 220, 内力 11110/11110, exp 200317 (time; refused: 向谁求教？ / > 你的精力已经恢复到上限了。 / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁)
+08:18:56 learn dodge refused: 向谁求教？ / > 你的精力已经恢复到上限了。 / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你要向谁求教？ / > 你的精力已经恢复到上限了。 / > 你要向谁求教？ / > 你要向谁求教？ / >  / 你要向谁求教？ / >
+08:19:00 lessons: 陆得财 is not in 福林大街
+08:19:34 lessons: 陆得财 is not in 福林大街
+08:20:07 lessons: 陆得财 is not in 福林大街
+08:20:42 lessons: 陆得财 is not in 福林大街
+08:21:16 lessons: 陆得财 is not in 福林大街
+08:21:59 saved and quit (城隍庙)
+08:22:49 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百一十两银子(Silver)', '八百一十二文钱(Coin)']
+08:22:51 change: 1 silver -> coin: ok
+08:22:55 start: in 城隍庙 | exp 200317 pot 44 kee 2410/2411 gin 220 force 11110/11110 food 16 water 89 | 伏蛟功 855 基本内功 855 轻功 75 剑法 91 招架 80 chaos-steps 0 | inner art mapped: serpentforce | begun 10 skills, loop 74.87 | lessons 7859, practices 1707646, selflearn 1723, stretches 7 | 陆得财's
+08:23:14 lessons: 陆得财 is not in 福林大街
+08:30:36 pot: 老者: 75 bouts, 73 of ours landed, 2 of his (602/h), +54 exp +54 pot in 7.3 min, followed 0, waited 0; sword 91 unarmed 46 (pot)
+08:30:48 learn: dodge -> 77: 98 lessons for 98 potential, 精 124, 内力 11050/11110, exp 200371 (pot)
+08:40:58 pot: 老者: 131 bouts, 126 of ours landed, 5 of his (755/h), +94 exp +95 pot in 10.0 min, followed 0, waited 0; sword 91 unarmed 46 (time)
+08:41:01 retire: kill old man -> gone
+08:41:01 pot: the copy is worn: 568 an hour in 10.0 min - sent away by kill, looked for in 11 min
+08:41:01 session: ended after the kill: a fresh login clears our kill list
+08:41:17 saved and quit (城隍庙)
+08:41:29 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '八百二十二文钱(Coin)', '一百零九两银子(Silver)']
+08:41:31 change: 1 silver -> coin: ok
+08:41:35 start: in 城隍庙 | exp 200465 pot 95 kee 2514/2515 gin 220 force 11110/11110 food 32 water 75 | 伏蛟功 855 基本内功 855 轻功 77 剑法 91 招架 80 chaos-steps 0 | inner art mapped: serpentforce | begun 10 skills, loop 74.87 | lessons 7957, practices 1707646, selflearn 1723, stretches 9 | 陆得财's
+08:41:57 learn: dodge -> 78: 95 lessons for 95 potential, 精 217, 内力 11110/11110, exp 200465 (pot)
+08:52:31 pot: the old man is made anew after 11 minutes away
+08:57:38 pot: 老者: 115 bouts, 115 of ours landed, 0 of his (1353/h), +97 exp +97 pot in 5.1 min, followed 0, waited 0; sword 91 unarmed 46 (pot)
+08:57:49 learn: dodge -> 80: 97 lessons for 97 potential, 精 136, 内力 11050/11110, exp 200562 (pot)
+09:03:22 pot: 老者: 125 bouts, 124 of ours landed, 1 of his (1381/h), +97 exp +98 pot in 5.4 min, followed 0, waited 0; sword 91 unarmed 46 (pot)
+09:03:33 learn: dodge -> 81: 98 lessons for 98 potential, 精 124, 内力 11010/11110, exp 200659 (pot)
+09:11:15 pot: 老者: 139 bouts, 138 of ours landed, 1 of his (1097/h), +97 exp +98 pot in 7.5 min, followed 0, waited 0; sword 91 unarmed 46 (pot)
+09:11:27 learn: dodge -> 83: 98 lessons for 98 potential, 精 124, 内力 11010/11110, exp 200756 (pot)
+09:18:23 pot: 老者: 126 bouts, 125 of ours landed, 1 of his (1106/h), +97 exp +97 pot in 6.8 min, followed 0, waited 0; sword 91 unarmed 46 (pot)
+09:19:35 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2732/2733, exp 200853 (empty)
+09:21:12 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2742/2743, exp 200853 (empty)
+09:22:49 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2752/2753, exp 200853 (empty)
+09:24:27 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2760/2761, exp 200853 (empty)
+09:26:04 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2770/2771, exp 200853 (empty)
+09:27:42 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2778/2779, exp 200853 (empty)
+09:29:19 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2789/2790, exp 200853 (empty)
+09:30:57 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2798/2799, exp 200853 (empty)
+09:32:34 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2807/2808, exp 200853 (empty)
+09:34:12 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2817/2818, exp 200853 (empty)
+09:35:49 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2826/2827, exp 200853 (empty)
+09:37:26 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2836/2837, exp 200853 (empty)
+09:39:04 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2845/2846, exp 200853 (empty)
+09:40:41 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2853/2854, exp 200853 (empty)
+09:42:20 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2862/2863, exp 200853 (empty)
+09:43:56 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2871/2872, exp 200853 (empty)
+09:45:34 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2880/2881, exp 200853 (empty)
+09:47:11 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2891/2892, exp 200853 (empty)
+09:48:49 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2901/2902, exp 200853 (empty)
+09:50:26 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2911/2912, exp 200853 (empty)
+09:52:04 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2920/2921, exp 200853 (empty)
+09:53:42 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2929/2930, exp 200853 (empty)
+09:55:20 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2938/2939, exp 200853 (empty)
+09:56:56 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2947/2948, exp 200853 (empty)
+09:58:34 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2955/2956, exp 200853 (empty)
+10:00:11 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2963/2964, exp 200853 (empty)
+10:01:49 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2973/2974, exp 200853 (empty)
+10:03:27 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2984/2985, exp 200853 (empty)
+10:05:04 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2993/2994, exp 200853 (empty)
+10:06:42 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:08:19 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:09:57 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:11:34 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:13:12 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:14:49 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:16:28 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:18:04 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:19:42 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:21:19 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:22:57 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:24:34 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:26:12 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:27:50 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:29:27 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:31:05 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:32:42 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:34:20 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:35:57 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:37:35 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:39:12 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:40:50 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:42:27 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:44:05 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:45:42 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:47:19 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:48:57 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:50:35 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:52:13 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:53:49 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:55:27 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:57:05 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+10:58:42 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:00:20 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:01:58 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:03:35 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:05:13 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:06:50 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:08:28 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:10:05 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:11:42 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:13:21 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:14:58 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:16:35 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:18:12 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:19:50 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:21:28 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:23:06 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:24:43 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:26:21 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:27:58 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:29:36 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:31:13 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:32:51 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:34:28 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:36:06 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:37:44 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:39:21 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:40:59 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:42:36 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:44:14 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (empty)
+11:45:38 practice: spicyclaw -> 46: 0 practices in 0.0 s of game time (0 lines), 0 levels; 内力 11110/11110, 气 2997/2997, exp 200853 (done)
+11:45:56 saved and quit (城隍庙)
+11:46:05 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百零八两银子(Silver)', '八百三十二文钱(Coin)']
+11:46:07 change: 1 silver -> coin: ok
+11:46:11 start: in 城隍庙 | exp 200853 pot 100 kee 2997/2997 gin 220 force 11110/11110 food 0 water 67 | 伏蛟功 855 基本内功 855 轻功 83 剑法 91 招架 80 chaos-steps 0 | inner art mapped: serpentforce | begun 10 skills, loop 74.87 | lessons 8345, practices 1707646, selflearn 1723, stretches 13 | 陆得财's
+11:46:35 practice: spicyclaw -> 47: 54 practices in 0.0 s of game time (60 lines), 1 levels; 内力 10945/11110, 气 1622/2997, exp 200853 (done)
+11:46:42 lessons: 陆得财 is not in 福林大街
+11:46:47 pot: the old man was made anew meanwhile (148 min since the last stretch)
+11:46:49 pot: 老者: 0 bouts, 0 of ours landed, 0 of his (0/h), +0 exp +0 pot in 0.0 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+11:46:57 lessons: 陆得财 is not in 福林大街
+11:47:05 pot: 老者: 0 bouts, 0 of ours landed, 0 of his (0/h), +0 exp +0 pot in 0.0 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+11:47:12 lessons: 陆得财 is not in 福林大街
+11:47:20 pot: 老者: 0 bouts, 0 of ours landed, 0 of his (0/h), +0 exp +0 pot in 0.0 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+11:47:27 lessons: 陆得财 is not in 福林大街
+11:47:35 pot: 老者: 0 bouts, 0 of ours landed, 0 of his (0/h), +0 exp +0 pot in 0.0 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+11:47:42 lessons: 陆得财 is not in 福林大街
+11:47:50 pot: 老者: 0 bouts, 0 of ours landed, 0 of his (0/h), +0 exp +0 pot in 0.0 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+11:47:57 lessons: 陆得财 is not in 福林大街
+11:48:05 pot: 老者: 0 bouts, 0 of ours landed, 0 of his (0/h), +0 exp +0 pot in 0.0 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+11:48:12 lessons: 陆得财 is not in 福林大街
+11:48:20 pot: 老者: 0 bouts, 0 of ours landed, 0 of his (0/h), +0 exp +0 pot in 0.0 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+11:48:27 lessons: 陆得财 is not in 福林大街
+11:48:34 pot: 老者: 0 bouts, 0 of ours landed, 0 of his (0/h), +0 exp +0 pot in 0.0 min, followed 0, waited 0; sword 91 unarmed 47 (stop)
+11:48:51 saved and quit (城隍庙)
+11:49:00 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '八百四十二文钱(Coin)', '一百零七两银子(Silver)']
+11:49:02 change: 1 silver -> coin: ok
+11:49:05 start: in 城隍庙 | exp 200853 pot 100 kee 2997/2997 gin 220 force 11110/11110 food 46 water 82 | 伏蛟功 855 基本内功 855 轻功 83 剑法 91 招架 80 chaos-steps 0 | inner art mapped: serpentforce | begun 10 skills, loop 74.87 | lessons 8345, practices 1707700, selflearn 1723, stretches 21 | 陆得财's
+11:49:18 lessons: 陆得财 is not in 福林大街
+11:49:25 pot: 老者: 0 bouts, 0 of ours landed, 0 of his (0/h), +0 exp +0 pot in 0.0 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+11:54:22 lessons: 陆得财 is not in 福林大街
+11:55:03 pot: 老者: 0 bouts, 0 of ours landed, 0 of his (0/h), +0 exp +0 pot in 0.0 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+11:59:32 learn: dodge -> 84: 100 lessons for 100 potential, 精 157, 内力 11110/11110, exp 200853 (pot)
+12:13:19 pot: 老者: 243 bouts, 243 of ours landed, 0 of his (1069/h), +101 exp +100 pot in 13.6 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+12:13:30 learn: dodge -> 85: 100 lessons for 100 potential, 精 100, 内力 11010/11110, exp 200954 (pot)
+12:21:08 pot: 老者: 128 bouts, 127 of ours landed, 1 of his (1021/h), +99 exp +99 pot in 7.5 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+12:21:19 learn: dodge -> 87: 100 lessons for 100 potential, 精 100, 内力 11010/11110, exp 201053 (pot)
+12:29:44 pot: 老者: 134 bouts, 134 of ours landed, 0 of his (973/h), +96 exp +97 pot in 8.3 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+12:29:55 learn: dodge -> 88: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 201149 (pot)
+12:37:08 pot: 老者: 129 bouts, 127 of ours landed, 2 of his (1080/h), +96 exp +97 pot in 7.1 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+12:37:19 learn: dodge -> 89: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 201245 (pot)
+12:45:03 pot: 老者: 125 bouts, 124 of ours landed, 1 of his (983/h), +96 exp +97 pot in 7.6 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+12:45:14 learn: dodge -> 90: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 201341 (pot)
+12:53:51 pot: 老者: 138 bouts, 134 of ours landed, 4 of his (949/h), +99 exp +100 pot in 8.5 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+12:54:02 learn: dodge -> 91: 100 lessons for 100 potential, 精 100, 内力 11010/11110, exp 201440 (pot)
+13:02:05 pot: 老者: 133 bouts, 128 of ours landed, 5 of his (971/h), +97 exp +97 pot in 7.9 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+13:02:17 learn: dodge -> 92: 97 lessons for 97 potential, 精 136, 内力 11050/11110, exp 201537 (pot)
+13:12:27 pot: 老者: 134 bouts, 126 of ours landed, 8 of his (755/h), +96 exp +97 pot in 10.0 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+13:12:38 learn: dodge -> 93: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 201633 (pot)
+13:22:45 pot: 老者: 152 bouts, 133 of ours landed, 19 of his (801/h), +97 exp +98 pot in 10.0 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+13:22:57 learn: dodge -> 94: 98 lessons for 98 potential, 精 124, 内力 11010/11110, exp 201730 (pot)
+13:33:08 pot: 老者: 146 bouts, 119 of ours landed, 27 of his (713/h), +92 exp +91 pot in 10.0 min, followed 0, waited 0; sword 91 unarmed 47 (time)
+13:33:10 retire: kill old man -> gone
+13:33:10 pot: the copy is worn: 544 an hour in 10.0 min - sent away by kill, looked for in 11 min
+13:33:10 session: ended after the kill: a fresh login clears our kill list
+13:33:26 saved and quit (城隍庙)
+13:33:39 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百零六两银子(Silver)', '八百五十二文钱(Coin)']
+13:33:41 change: 1 silver -> coin: ok
+13:33:44 start: in 城隍庙 | exp 201822 pot 91 kee 2997/2997 gin 220 force 11110/11110 food 12 water 87 | 伏蛟功 855 基本内功 855 轻功 94 剑法 91 招架 80 chaos-steps 0 | inner art mapped: serpentforce | begun 10 skills, loop 74.87 | lessons 9328, practices 1707700, selflearn 1723, stretches 33 | 陆得财's
+13:34:07 learn: dodge -> 95: 91 lessons for 91 potential, 精 208, 内力 11010/11110, exp 201822 (pot)
+13:44:41 pot: the old man is made anew after 11 minutes away
+13:59:39 pot: 老者: 264 bouts, 263 of ours landed, 1 of his (1055/h), +97 exp +99 pot in 15.0 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+13:59:50 learn: dodge -> 96: 99 lessons for 99 potential, 精 169, 内力 11110/11110, exp 201919 (pot)
+14:09:50 pot: 老者: 130 bouts, 128 of ours landed, 2 of his (779/h), +98 exp +98 pot in 9.9 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+14:10:01 learn: dodge -> 97: 98 lessons for 98 potential, 精 124, 内力 11010/11110, exp 202017 (pot)
+14:17:14 pot: 老者: 126 bouts, 125 of ours landed, 1 of his (1063/h), +96 exp +97 pot in 7.1 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+14:17:25 learn: dodge -> 98: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 202113 (pot)
+14:26:12 pot: 老者: 136 bouts, 133 of ours landed, 3 of his (926/h), +97 exp +97 pot in 8.6 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+14:26:23 learn: dodge -> 99: 97 lessons for 97 potential, 精 193, 内力 11110/11110, exp 202210 (pot)
+14:35:41 pot: 老者: 138 bouts, 136 of ours landed, 2 of his (892/h), +96 exp +97 pot in 9.1 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+14:35:52 learn: dodge -> 100: 50 lessons for 50 potential, 精 220, 内力 11050/11110, exp 202306 (done)
+14:35:53 milestone: dodge at 100
+14:35:55 bark: 副本：轻功 到 100 -> {"code":200,"message":"success","timestamp":1797921354} (2026-12-22 14:35:55)
+14:36:01 learn: blade -> 20: 47 lessons for 47 potential, 精 76, 内力 11070/11110, exp 202306 (pot)
+14:46:04 pot: 老者: 131 bouts, 125 of ours landed, 6 of his (758/h), +97 exp +98 pot in 9.9 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+14:46:15 learn: blade -> 33: 98 lessons for 98 potential, 精 124, 内力 11010/11110, exp 202403 (pot)
+14:56:26 pot: 老者: 136 bouts, 123 of ours landed, 13 of his (737/h), +93 exp +93 pot in 10.0 min, followed 0, waited 0; sword 91 unarmed 47 (time)
+14:56:28 retire: kill old man -> gone
+14:56:28 pot: the copy is worn: 556 an hour in 10.0 min - sent away by kill, looked for in 11 min
+14:56:28 session: ended after the kill: a fresh login clears our kill list
+14:56:44 saved and quit (城隍庙)
+14:56:57 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '八百六十二文钱(Coin)', '一百零五两银子(Silver)']
+14:56:59 change: 1 silver -> coin: ok
+14:57:02 start: in 城隍庙 | exp 202496 pot 93 kee 2997/2997 gin 220 force 11110/11110 food 20 water 81 | 伏蛟功 855 基本内功 855 轻功 100 剑法 91 招架 80 chaos-steps 0 | inner art mapped: serpentforce | begun 11 skills, loop 74.87 | lessons 10005, practices 1707700, selflearn 1723, stretches 40 | 陆得财's
+14:57:25 learn: blade -> 39: 93 lessons for 93 potential, 精 220, 内力 11110/11110, exp 202496 (pot)
+15:07:59 pot: the old man is made anew after 11 minutes away
+15:21:05 pot: 老者: 249 bouts, 248 of ours landed, 1 of his (1137/h), +95 exp +97 pot in 13.1 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+15:21:16 learn: blade -> 44: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 202591 (done)
+15:21:17 milestone: blade at 44
+15:21:19 bark: 副本：基本刀法 到 44 -> {"code":200,"message":"success","timestamp":1797924079} (2026-12-22 15:21:19)
+15:28:47 pot: 老者: 131 bouts, 130 of ours landed, 1 of his (1065/h), +98 exp +98 pot in 7.3 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+15:28:59 learn: staff -> 26: 99 lessons for 98 potential, 精 100, 内力 11090/11110, exp 202689 (pot)
+15:37:53 pot: 老者: 127 bouts, 124 of ours landed, 3 of his (850/h), +97 exp +97 pot in 8.8 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+15:38:05 learn: staff -> 35: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 202786 (pot)
+15:46:19 pot: 老者: 140 bouts, 137 of ours landed, 3 of his (1017/h), +97 exp +98 pot in 8.1 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+15:46:30 learn: staff -> 41: 98 lessons for 98 potential, 精 124, 内力 11010/11110, exp 202883 (done)
+15:46:31 milestone: staff at 41
+15:46:33 bark: 副本：基本杖法 到 41 -> {"code":200,"message":"success","timestamp":1797925593} (2026-12-22 15:46:33)
+15:54:18 pot: 老者: 127 bouts, 125 of ours landed, 2 of his (986/h), +96 exp +97 pot in 7.6 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+15:54:29 learn: throwing -> 27: 97 lessons for 97 potential, 精 124, 内力 11010/11110, exp 202979 (pot)
+16:04:06 pot: 老者: 136 bouts, 129 of ours landed, 7 of his (817/h), +99 exp +100 pot in 9.5 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+16:04:17 learn: throwing -> 35: 100 lessons for 100 potential, 精 100, 内力 11010/11110, exp 203078 (pot)
+16:13:53 pot: 老者: 133 bouts, 124 of ours landed, 9 of his (790/h), +97 exp +97 pot in 9.4 min, followed 0, waited 0; sword 91 unarmed 47 (pot)
+16:14:02 practice: spicyclaw -> 48: 539 practices in 0.0 s of game time (600 lines), 1 levels; 内力 8990/11110, 气 422/2997, exp 203175 (done)
+16:14:13 learn: throwing -> 41: 98 lessons for 98 potential, 精 181, 内力 9317/11110, exp 203175 (pot)
+16:24:24 pot: 老者: 137 bouts, 126 of ours landed, 11 of his (755/h), +94 exp +94 pot in 10.0 min, followed 0, waited 0; sword 91 unarmed 48 (time)
+16:24:26 retire: kill old man -> gone
+16:24:26 pot: the copy is worn: 562 an hour in 10.0 min - sent away by kill, looked for in 11 min
+16:24:26 session: ended after the kill: a fresh login clears our kill list
+16:24:42 saved and quit (城隍庙)
+16:24:54 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百零四两银子(Silver)', '八百七十二文钱(Coin)']
+16:24:56 change: 1 silver -> coin: ok
+16:25:00 start: in 城隍庙 | exp 203269 pot 94 kee 2997/2997 gin 220 force 11110/11110 food 8 water 87 | 伏蛟功 855 基本内功 855 轻功 100 剑法 91 招架 80 chaos-steps 0 | inner art mapped: serpentforce | begun 13 skills, loop 74.87 | lessons 10784, practices 1708239, selflearn 1723, stretches 48 | 陆得财's
+16:25:22 learn: throwing -> 45: 94 lessons for 94 potential, 精 172, 内力 11010/11110, exp 203269 (pot)
+16:34:16 learn: throwing -> 46: 1 lessons for 1 potential, 精 208, 内力 11110/11110, exp 203269 (pot)
+16:36:03 pot: the old man is made anew after 12 minutes away
+16:50:38 pot: 老者: 268 bouts, 268 of ours landed, 0 of his (1103/h), +96 exp +97 pot in 14.6 min, followed 0, waited 0; sword 91 unarmed 48 (pot)
+16:50:49 learn: throwing -> 49: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 203365 (pot)
+16:58:03 pot: 老者: 120 bouts, 120 of ours landed, 0 of his (1017/h), +97 exp +98 pot in 7.1 min, followed 0, waited 0; sword 91 unarmed 48 (pot)
+16:58:14 learn: throwing -> 53: 98 lessons for 98 potential, 精 124, 内力 11010/11110, exp 203462 (pot)
+17:05:33 pot: 老者: 128 bouts, 126 of ours landed, 2 of his (1057/h), +97 exp +97 pot in 7.2 min, followed 0, waited 0; sword 91 unarmed 48 (pot)
+17:05:44 learn: throwing -> 56: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 203559 (pot)
+17:15:55 pot: 老者: 143 bouts, 140 of ours landed, 3 of his (838/h), +96 exp +97 pot in 10.0 min, followed 0, waited 0; sword 91 unarmed 48 (time)
+17:15:58 retire: kill old man -> gone
+17:15:58 pot: the copy is worn: 580 an hour in 10.0 min - sent away by kill, looked for in 11 min
+17:15:58 session: ended after the kill: a fresh login clears our kill list
+17:16:13 saved and quit (城隍庙)
+17:16:26 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '八百八十二文钱(Coin)', '一百零三两银子(Silver)']
+17:16:28 change: 1 silver -> coin: ok
+17:16:31 start: in 城隍庙 | exp 203655 pot 97 kee 2997/2997 gin 220 force 11110/11110 food 3 water 70 | 伏蛟功 855 基本内功 855 轻功 100 剑法 91 招架 80 chaos-steps 0 | inner art mapped: serpentforce | begun 13 skills, loop 74.87 | lessons 11171, practices 1708239, selflearn 1723, stretches 52 | 陆得财's
+17:16:55 learn: throwing -> 59: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 203655 (pot)
+17:27:28 pot: the old man is made anew after 11 minutes away
+17:41:49 pot: 老者: 271 bouts, 271 of ours landed, 0 of his (1135/h), +95 exp +97 pot in 14.3 min, followed 0, waited 0; sword 91 unarmed 48 (pot)
+17:42:00 learn: throwing -> 60: 34 lessons for 34 potential, 精 220, 内力 11070/11110, exp 203750 (done)
+17:42:01 milestone: throwing at 60
+17:42:03 bark: 副本：暗器 到 60 -> {"code":200,"message":"success","timestamp":1797932522} (2026-12-22 17:42:03)
+17:42:21 join: joined - 说道：很好，壮士多加努力，他日必定有成。 /  / 你决定背叛师门，改投入柳淳风门下！！ /  / 你跪了下来向柳淳风恭恭敬敬地磕了四个响头，叫道：「师父！」 /  / 恭喜您成为封山剑派的第十四代弟子。 / >  / > 你想要拜柳淳风为师。 / 柳淳风说道：很好，壮士多加努力，他日必定有成。 /  / 你决定背叛师门，改投入柳淳风门下！！ /  / 你跪了下来向柳淳风恭恭敬敬地磕了四个响头，叫道：「师父！」 /  / 恭喜您成为封山剑派的第十四代弟子。
+17:42:21 join: joined: 你想要拜柳淳风为师。 / 柳淳风说道：很好，壮士多加努力，他日必定有成。 /  / 你决定背叛师门，改投入柳淳风门下！！ /  / 你跪了下来向柳淳风恭恭敬敬地磕了四个响头，叫道：「师父！」 /  / 恭喜您成为封山剑派的第十四代弟子。 / >  / > 你想要拜柳淳风为师。 / 柳淳风说道：很好，壮士多加努力，他日必定有成。 /  / 你决定背叛师门，改投入柳淳风门下！！ /  / 你跪了下来向柳淳风恭恭敬敬地磕了四个响头，叫道：「师父！」 /  / 恭喜您成为封山剑派的第十四代弟子。
+17:42:26 bark: 副本：改投封山剑派 -> {"code":200,"message":"success","timestamp":1797932546} (2026-12-22 17:42:26)
+17:42:35 learn: chaos-steps -> 1: 1 lessons for 1 potential, 精 196, 内力 11110/11110, exp 203750 (done)
+17:42:39 milestone: chaos-steps at 1
+17:42:40 milestone: chaos-steps practised to 1 (轻功 100)
+17:42:42 bark: 副本：倒乱七星步 到 1 -> {"code":200,"message":"success","timestamp":1797932562} (2026-12-22 17:42:42)
+17:42:46 practice: chaos-steps -> 100: 16229 practices in 0.3 s of game time (18603 lines), 99 levels; 内力 2899/11110, 气 113/2997, exp 203750 (done)
+17:42:58 learn: fonxansword -> 123: 62 lessons for 62 potential, 精 136, 内力 9785/11110, exp 203750 (pot)
+17:52:17 pot: 老者: 135 bouts, 134 of ours landed, 1 of his (901/h), +97 exp +97 pot in 8.9 min, followed 0, waited 0; sword 91 unarmed 48 (pot)
+17:52:42 learn: fonxansword -> 124: 97 lessons for 97 potential, 精 46, 内力 10990/11110, exp 203847 (pot)
+17:59:37 pot: 老者: 125 bouts, 125 of ours landed, 0 of his (1144/h), +97 exp +98 pot in 6.6 min, followed 0, waited 0; sword 91 unarmed 48 (pot)
+18:00:01 learn: fonxansword -> 124: 98 lessons for 98 potential, 精 34, 内力 10990/11110, exp 203944 (pot)
+18:07:36 pot: 老者: 127 bouts, 126 of ours landed, 1 of his (1048/h), +98 exp +98 pot in 7.2 min, followed 0, waited 0; sword 91 unarmed 48 (pot)
+18:08:01 learn: fonxansword -> 125: 98 lessons for 98 potential, 精 34, 内力 10990/11110, exp 204042 (pot)
+18:16:30 pot: 老者: 120 bouts, 120 of ours landed, 0 of his (889/h), +96 exp +97 pot in 8.1 min, followed 0, waited 0; sword 91 unarmed 48 (pot)
+18:16:55 learn: fonxansword -> 125: 97 lessons for 97 potential, 精 46, 内力 10990/11110, exp 204138 (pot)
+18:26:22 pot: 老者: 132 bouts, 131 of ours landed, 1 of his (866/h), +98 exp +99 pot in 9.1 min, followed 0, waited 0; sword 91 unarmed 48 (pot)
+18:26:47 learn: fonxansword -> 126: 99 lessons for 99 potential, 精 22, 内力 10990/11110, exp 204236 (pot)
+18:37:11 pot: 老者: 120 bouts, 119 of ours landed, 1 of his (712/h), +87 exp +88 pot in 10.0 min, followed 0, waited 0; sword 91 unarmed 48 (time)
+18:37:14 retire: kill old man -> gone
+18:37:14 pot: the copy is worn: 526 an hour in 10.0 min - sent away by kill, looked for in 11 min
+18:37:14 session: ended after the kill: a fresh login clears our kill list
+18:37:29 saved and quit (城隍庙)
+18:37:42 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百零二两银子(Silver)', '八百九十二文钱(Coin)']
+18:37:44 change: 1 silver -> coin: ok
+18:37:48 start: in 城隍庙 | exp 204323 pot 88 kee 2997/2997 gin 220 force 0/11110 food 24 water 79 | 伏蛟功 855 基本内功 855 轻功 100 剑法 91 招架 80 chaos-steps 100 | inner art mapped: serpentforce | begun 14 skills, loop 74.87 | lessons 11854, practices 1724468, selflearn 1723, stretches 59 | 柳淳风's since 12-22 17:42
+18:38:07 learn: fonxansword -> 126: 88 lessons for 88 potential, 精 154, 内力 10172/11110, exp 204323 (pot)
+18:38:13 bark: 副本进度 12-22 18:38 -> {"code":200,"message":"success","timestamp":1797935892} (2026-12-22 18:38:13)
+18:48:54 pot: the old man is made anew after 11 minutes away
+19:02:51 pot: 老者: 257 bouts, 256 of ours landed, 1 of his (1102/h), +95 exp +97 pot in 13.9 min, followed 0, waited 0; sword 91 unarmed 48 (pot)
+19:03:15 learn: fonxansword -> 127: 14 lessons for 14 potential, 精 46, 内力 10990/11110, exp 204418 (done)
+19:03:28 learn: parry -> 81: 83 lessons for 83 potential, 精 142, 内力 10990/11110, exp 204418 (pot)
+19:12:52 pot: 老者: 139 bouts, 138 of ours landed, 1 of his (917/h), +97 exp +97 pot in 9.0 min, followed 0, waited 0; sword 91 unarmed 48 (pot)
+19:13:15 learn: parry -> 83: 97 lessons for 97 potential, 精 46, 内力 10990/11110, exp 204515 (pot)
+19:21:46 pot: 老者: 139 bouts, 138 of ours landed, 1 of his (1017/h), +96 exp +97 pot in 8.1 min, followed 0, waited 0; sword 91 unarmed 48 (pot)
+19:22:10 learn: parry -> 84: 97 lessons for 97 potential, 精 46, 内力 10990/11110, exp 204611 (pot)
+19:29:56 pot: 老者: 139 bouts, 138 of ours landed, 1 of his (1121/h), +96 exp +97 pot in 7.4 min, followed 0, waited 0; sword 91 unarmed 48 (pot)
+19:30:20 learn: parry -> 85: 97 lessons for 97 potential, 精 46, 内力 10990/11110, exp 204707 (pot)
+19:40:43 pot: 老者: 118 bouts, 116 of ours landed, 2 of his (695/h), +82 exp +82 pot in 10.0 min, followed 0, waited 0; sword 91 unarmed 48 (time)
+19:40:46 retire: kill old man -> gone
+19:40:46 pot: the copy is worn: 490 an hour in 10.0 min - sent away by kill, looked for in 11 min
+19:40:46 session: ended after the kill: a fresh login clears our kill list
+19:41:02 saved and quit (城隍庙)
+19:41:14 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '九百零二文钱(Coin)', '一百零一两银子(Silver)']
+19:41:17 start: in 城隍庙 | exp 204789 pot 82 kee 2997/2997 gin 220 force 0/11110 food 21 water 96 | 伏蛟功 855 基本内功 855 轻功 100 剑法 91 招架 85 chaos-steps 100 | inner art mapped: serpentforce | begun 14 skills, loop 74.87 | lessons 12330, practices 1724468, selflearn 1723, stretches 64 | 柳淳风's since 12-22 17:42
+19:41:35 learn: parry -> 86: 82 lessons for 82 potential, 精 157, 内力 10790/11110, exp 204789 (pot)
+19:52:19 pot: the old man is made anew after 11 minutes away
+20:05:47 pot: 老者: 265 bouts, 264 of ours landed, 1 of his (1178/h), +98 exp +99 pot in 13.4 min, followed 0, waited 0; sword 91 unarmed 48 (pot)
+20:06:13 learn: fonxansword -> 127: 99 lessons for 99 potential, 精 22, 内力 9745/11110, exp 204887 (pot)
+20:14:59 pot: 老者: 123 bouts, 122 of ours landed, 1 of his (873/h), +96 exp +97 pot in 8.4 min, followed 0, waited 0; sword 91 unarmed 48 (pot)
+20:15:24 learn: fonxansword -> 128: 63 lessons for 63 potential, 精 46, 内力 10990/11110, exp 204983 (done)
+20:20:20 pot: 老者: 96 bouts, 95 of ours landed, 1 of his (1253/h), +64 exp +65 pot in 4.6 min, followed 0, waited 0; sword 91 unarmed 48 (pot)
+20:20:43 learn: parry -> 87: 99 lessons for 99 potential, 精 22, 内力 10990/11110, exp 205047 (pot)
+20:29:57 pot: 老者: 127 bouts, 127 of ours landed, 0 of his (860/h), +96 exp +97 pot in 8.9 min, followed 0, waited 0; sword 91 unarmed 48 (pot)
+20:30:21 learn: parry -> 89: 97 lessons for 97 potential, 精 46, 内力 10990/11110, exp 205143 (pot)
+20:39:08 pot: 老者: 127 bouts, 125 of ours landed, 2 of his (891/h), +99 exp +99 pot in 8.4 min, followed 0, waited 0; sword 91 unarmed 48 (pot)
+20:39:32 learn: parry -> 90: 99 lessons for 99 potential, 精 22, 内力 10990/11110, exp 205242 (pot)
+20:49:32 pot: 老者: 141 bouts, 139 of ours landed, 2 of his (867/h), +97 exp +98 pot in 9.6 min, followed 0, waited 0; sword 91 unarmed 48 (pot)
+20:49:55 learn: parry -> 91: 98 lessons for 98 potential, 精 34, 内力 10990/11110, exp 205339 (pot)
+21:00:20 pot: 老者: 107 bouts, 106 of ours landed, 1 of his (635/h), +81 exp +82 pot in 10.0 min, followed 0, waited 0; sword 91 unarmed 48 (time)
+21:00:22 retire: kill old man -> gone
+21:00:22 pot: the copy is worn: 490 an hour in 10.0 min - sent away by kill, looked for in 11 min
+21:00:22 session: ended after the kill: a fresh login clears our kill list
+21:00:38 saved and quit (城隍庙)
+21:00:50 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百零一两银子(Silver)', '八百一十二文钱(Coin)']
+21:00:53 change: 1 silver -> coin: ok
+21:00:57 start: in 城隍庙 | exp 205420 pot 82 kee 2997/2997 gin 220 force 0/11110 food 51 water 86 | 伏蛟功 855 基本内功 855 轻功 100 剑法 91 招架 91 chaos-steps 100 | inner art mapped: serpentforce | begun 14 skills, loop 74.87 | lessons 12967, practices 1724468, selflearn 1723, stretches 71 | 柳淳风's since 12-22 17:42
+21:01:06 learn: parry -> 92: 82 lessons for 82 potential, 精 100, 内力 10025/11110, exp 205420 (pot)
+21:12:00 pot: the old man is made anew after 11 minutes away
+21:27:29 pot: 老者: 275 bouts, 274 of ours landed, 1 of his (1063/h), +99 exp +100 pot in 15.5 min, followed 0, waited 0; sword 91 unarmed 48 (pot)
+21:27:38 practice: spicyclaw -> 49: 54 practices in 0.0 s of game time (60 lines), 1 levels; 内力 10945/11110, 气 1622/2997, exp 205519 (done)
+21:28:02 learn: parry -> 93: 100 lessons for 100 potential, 精 100, 内力 11010/11110, exp 205519 (pot)
+21:36:01 pot: 老者: 130 bouts, 129 of ours landed, 1 of his (1013/h), +96 exp +97 pot in 7.6 min, followed 0, waited 0; sword 91 unarmed 49 (pot)
+21:36:26 learn: parry -> 94: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 205615 (pot)
+21:46:13 pot: 老者: 141 bouts, 140 of ours landed, 1 of his (891/h), +96 exp +97 pot in 9.4 min, followed 0, waited 0; sword 91 unarmed 49 (pot)
+21:46:37 learn: parry -> 95: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 205711 (pot)
+21:54:59 pot: 老者: 132 bouts, 131 of ours landed, 1 of his (981/h), +98 exp +98 pot in 8.0 min, followed 0, waited 0; sword 91 unarmed 49 (pot)
+21:55:23 learn: parry -> 96: 98 lessons for 98 potential, 精 124, 内力 11010/11110, exp 205809 (pot)
+22:04:09 pot: 老者: 129 bouts, 127 of ours landed, 2 of his (907/h), +97 exp +98 pot in 8.4 min, followed 0, waited 0; sword 91 unarmed 49 (pot)
+22:04:32 learn: parry -> 97: 98 lessons for 98 potential, 精 124, 内力 11010/11110, exp 205906 (pot)
+22:14:55 pot: 老者: 130 bouts, 129 of ours landed, 1 of his (772/h), +94 exp +95 pot in 10.0 min, followed 0, waited 0; sword 91 unarmed 49 (time)
+22:14:58 retire: kill old man -> gone
+22:14:58 pot: the copy is worn: 568 an hour in 10.0 min - sent away by kill, looked for in 11 min
+22:14:58 session: ended after the kill: a fresh login clears our kill list
+22:15:13 saved and quit (城隍庙)
+22:15:26 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '八百二十二文钱(Coin)', '一百两银子(Silver)']
+22:15:28 change: 1 silver -> coin: ok
+22:15:31 start: in 城隍庙 | exp 206000 pot 95 kee 2997/2997 gin 220 force 11110/11110 food 47 water 82 | 伏蛟功 855 基本内功 855 轻功 100 剑法 91 招架 97 chaos-steps 100 | inner art mapped: serpentforce | begun 14 skills, loop 74.87 | lessons 13539, practices 1724522, selflearn 1723, stretches 77 | 柳淳风's since 12-22 17:42
+22:15:40 learn: parry -> 98: 95 lessons for 95 potential, 精 160, 内力 11010/11110, exp 206000 (pot)
+22:26:21 pot: the old man is made anew after 11 minutes away
+22:39:59 pot: 老者: 253 bouts, 253 of ours landed, 0 of his (1115/h), +96 exp +97 pot in 13.6 min, followed 0, waited 0; sword 91 unarmed 49 (pot)
+22:40:24 learn: parry -> 99: 98 lessons for 98 potential, 精 124, 内力 11010/11110, exp 206096 (pot)
+22:49:48 pot: 老者: 130 bouts, 129 of ours landed, 1 of his (855/h), +97 exp +98 pot in 9.0 min, followed 0, waited 0; sword 91 unarmed 49 (pot)
+22:50:12 learn: parry -> 100: 35 lessons for 35 potential, 精 220, 内力 11070/11110, exp 206193 (time; refused: 能教你的都教了，其他的你自己练吧。 / 柳淳风不愿意教你这项技能。 / > 柳淳风神色间似乎对你不是十分信任，也许是想起你从前背叛师门的事情  / ...。 / 柳淳风说道：嗯 ....  / 师父能教你的都教了，其他的你自己练吧。 / 柳淳风不愿意教你这项技能。 / > 柳淳风神色间似乎对你不是十分信任，也许是想起你从前背叛师门的事情  / ...。 / 柳淳风说道：嗯 ....  / 师父能教)
+22:50:12 learn parry refused: 能教你的都教了，其他的你自己练吧。 / 柳淳风不愿意教你这项技能。 / > 柳淳风神色间似乎对你不是十分信任，也许是想起你从前背叛师门的事情  / ...。 / 柳淳风说道：嗯 ....  / 师父能教你的都教了，其他的你自己练吧。 / 柳淳风不愿意教你这项技能。 / > 柳淳风神色间似乎对你不是十分信任，也许是想起你从前背叛师门的事情  / ...。 / 柳淳风说道：嗯 ....  / 师父能教你的都教了，其他的你自己练吧。 / 柳淳风不愿意教你这项技能。 / > 柳淳风神色间似乎对你不是十分信任，也许是想起你从前背叛师门的事情  / ...。 / 柳淳风说道：嗯 ....  / 师父能教你
+22:50:25 learn: sword -> 91: 63 lessons for 63 potential, 精 112, 内力 11050/11110, exp 206193 (pot)
+22:58:14 pot: 老者: 130 bouts, 130 of ours landed, 0 of his (1046/h), +97 exp +97 pot in 7.5 min, followed 0, waited 0; sword 91 unarmed 49 (pot)
+22:58:37 learn: sword -> 93: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 206290 (pot)
+23:06:56 pot: 老者: 123 bouts, 122 of ours landed, 1 of his (920/h), +97 exp +98 pot in 8.0 min, followed 0, waited 0; sword 93 unarmed 49 (pot)
+23:07:20 learn: sword -> 94: 98 lessons for 98 potential, 精 181, 内力 11110/11110, exp 206387 (pot)
+23:16:07 pot: 老者: 130 bouts, 129 of ours landed, 1 of his (918/h), +96 exp +97 pot in 8.4 min, followed 0, waited 0; sword 94 unarmed 49 (pot)
+23:16:30 learn: sword -> 95: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 206483 (pot)
+23:25:24 pot: 老者: 126 bouts, 124 of ours landed, 2 of his (871/h), +98 exp +99 pot in 8.5 min, followed 0, waited 0; sword 95 unarmed 49 (pot)
+23:25:48 learn: sword -> 96: 99 lessons for 99 potential, 精 112, 内力 11010/11110, exp 206581 (pot)
+23:35:38 pot: 老者: 135 bouts, 134 of ours landed, 1 of his (850/h), +97 exp +97 pot in 9.5 min, followed 0, waited 0; sword 96 unarmed 49 (pot)
+23:36:01 learn: sword -> 97: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 206678 (pot)
+23:45:11 pot: 老者: 131 bouts, 128 of ours landed, 3 of his (872/h), +97 exp +98 pot in 8.8 min, followed 0, waited 0; sword 97 unarmed 49 (pot)
+23:45:36 learn: sword -> 98: 98 lessons for 98 potential, 精 124, 内力 11010/11110, exp 206775 (pot)
+23:55:58 pot: 老者: 124 bouts, 121 of ours landed, 3 of his (725/h), +93 exp +94 pot in 10.0 min, followed 0, waited 0; sword 98 unarmed 49 (time)
+23:56:00 retire: kill old man -> gone
+23:56:00 pot: the copy is worn: 562 an hour in 10.0 min - sent away by kill, looked for in 11 min
+23:56:00 session: ended after the kill: a fresh login clears our kill list
+23:56:16 saved and quit (城隍庙)
+23:56:28 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '九十九两银子(Silver)', '八百三十二文钱(Coin)']
+23:56:31 change: 1 silver -> coin: ok
+23:56:34 start: in 城隍庙 | exp 206868 pot 94 kee 2997/2997 gin 220 force 11110/11110 food 57 water 80 | 伏蛟功 855 基本内功 855 轻功 100 剑法 98 招架 100 chaos-steps 100 | inner art mapped: serpentforce | begun 14 skills, loop 74.87 | lessons 14416, practices 1724522, selflearn 1723, stretches 86 | 柳淳风's since 12-22 17:42
+23:56:43 learn: sword -> 98: 94 lessons for 94 potential, 精 172, 内力 11010/11110, exp 206868 (pot)
+00:07:37 pot: the old man is made anew after 11 minutes away
+00:20:21 pot: 老者: 259 bouts, 258 of ours landed, 1 of his (1217/h), +98 exp +99 pot in 12.7 min, followed 0, waited 0; sword 98 unarmed 49 (pot)
+00:20:45 learn: sword -> 99: 99 lessons for 99 potential, 精 112, 内力 11010/11110, exp 206966 (pot)
+00:28:28 pot: 老者: 126 bouts, 126 of ours landed, 0 of his (1030/h), +97 exp +98 pot in 7.3 min, followed 0, waited 0; sword 99 unarmed 49 (pot)
+00:28:51 learn: sword -> 100: 98 lessons for 98 potential, 精 124, 内力 11010/11110, exp 207063 (pot)
+00:36:29 pot: 老者: 132 bouts, 131 of ours landed, 1 of his (1083/h), +98 exp +99 pot in 7.3 min, followed 0, waited 0; sword 100 unarmed 49 (pot)
+00:36:53 learn: sword -> 101: 99 lessons for 99 potential, 精 112, 内力 11010/11110, exp 207161 (pot)
+00:46:53 pot: 老者: 133 bouts, 133 of ours landed, 0 of his (827/h), +99 exp +99 pot in 9.6 min, followed 0, waited 0; sword 101 unarmed 49 (pot)
+00:47:17 learn: sword -> 102: 99 lessons for 99 potential, 精 112, 内力 11010/11110, exp 207260 (pot)
+00:55:51 pot: 老者: 124 bouts, 123 of ours landed, 1 of his (898/h), +96 exp +97 pot in 8.2 min, followed 0, waited 0; sword 102 unarmed 49 (pot)
+00:56:16 learn: sword -> 103: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 207356 (pot)
+01:06:41 pot: 老者: 135 bouts, 133 of ours landed, 2 of his (824/h), +96 exp +97 pot in 9.7 min, followed 0, waited 0; sword 103 unarmed 49 (pot)
+01:07:05 learn: sword -> 104: 97 lessons for 97 potential, 精 193, 内力 11110/11110, exp 207452 (pot)
+01:15:41 pot: 老者: 119 bouts, 117 of ours landed, 2 of his (851/h), +96 exp +97 pot in 8.2 min, followed 0, waited 0; sword 104 unarmed 49 (pot)
+01:16:06 learn: sword -> 105: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 207548 (pot)
+01:25:30 pot: 老者: 135 bouts, 133 of ours landed, 2 of his (883/h), +96 exp +97 pot in 9.0 min, followed 0, waited 0; sword 105 unarmed 49 (pot)
+01:25:55 learn: sword -> 106: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 207644 (pot)
+01:36:17 pot: 老者: 120 bouts, 117 of ours landed, 3 of his (701/h), +92 exp +92 pot in 10.0 min, followed 0, waited 0; sword 106 unarmed 49 (time)
+01:36:20 retire: kill old man -> gone
+01:36:20 pot: the copy is worn: 550 an hour in 10.0 min - sent away by kill, looked for in 11 min
+01:36:20 session: ended after the kill: a fresh login clears our kill list
+01:36:36 saved and quit (城隍庙)
+01:36:48 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '八百四十二文钱(Coin)', '九十八两银子(Silver)']
+01:36:50 change: 1 silver -> coin: ok
+01:36:54 start: in 城隍庙 | exp 207736 pot 92 kee 2997/2997 gin 220 force 11110/11110 food 19 water 72 | 伏蛟功 855 基本内功 855 轻功 100 剑法 106 招架 100 chaos-steps 100 | inner art mapped: serpentforce | begun 14 skills, loop 74.87 | lessons 15293, practices 1724522, selflearn 1723, stretches 95 | 柳淳风's since 12-22 17:42
+01:37:11 learn: sword -> 106: 92 lessons for 92 potential, 精 196, 内力 11010/11110, exp 207736 (pot)
+01:50:02 pot: the old man is made anew after 11 minutes away
+02:06:06 pot: 老者: 339 bouts, 339 of ours landed, 0 of his (1269/h), +95 exp +96 pot in 16.0 min, followed 0, waited 0; sword 106 unarmed 49 (pot)
+02:06:31 learn: sword -> 107: 97 lessons for 97 potential, 精 136, 内力 11050/11110, exp 207831 (pot)
+02:12:55 pot: 老者: 131 bouts, 129 of ours landed, 2 of his (1279/h), +96 exp +97 pot in 6.1 min, followed 0, waited 0; sword 107 unarmed 49 (pot)
+02:13:18 learn: sword -> 108: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 207927 (pot)
+02:20:58 pot: 老者: 128 bouts, 127 of ours landed, 1 of his (1070/h), +97 exp +97 pot in 7.1 min, followed 0, waited 0; sword 108 unarmed 49 (pot)
+02:21:07 practice: spicyclaw -> 50: 539 practices in 0.0 s of game time (600 lines), 1 levels; 内力 8990/11110, 气 422/2997, exp 208024 (done)
+02:21:31 learn: sword -> 109: 97 lessons for 97 potential, 精 136, 内力 9317/11110, exp 208024 (pot)
+02:29:55 pot: 老者: 143 bouts, 142 of ours landed, 1 of his (1058/h), +99 exp +100 pot in 8.1 min, followed 0, waited 0; sword 109 unarmed 50 (pot)
+02:30:20 learn: sword -> 110: 100 lessons for 100 potential, 精 100, 内力 11010/11110, exp 208123 (pot)
+03:04:44 pot: the old man was made anew meanwhile (35 min since the last stretch)
+03:18:30 pot: 老者: 258 bouts, 258 of ours landed, 0 of his (1125/h), +94 exp +95 pot in 13.8 min, followed 0, waited 0; sword 110 unarmed 50 (pot)
+03:18:54 learn: sword -> 111: 98 lessons for 98 potential, 精 181, 内力 11110/11110, exp 208217 (pot)
+03:26:21 pot: 老者: 129 bouts, 128 of ours landed, 1 of his (1085/h), +97 exp +98 pot in 7.1 min, followed 0, waited 0; sword 111 unarmed 50 (pot)
+03:26:44 learn: sword -> 111: 98 lessons for 98 potential, 精 124, 内力 11010/11110, exp 208314 (pot)
+03:35:13 pot: 老者: 128 bouts, 127 of ours landed, 1 of his (939/h), +96 exp +97 pot in 8.1 min, followed 0, waited 0; sword 111 unarmed 50 (pot)
+03:35:38 learn: sword -> 112: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 208410 (pot)
+03:44:18 pot: 老者: 138 bouts, 137 of ours landed, 1 of his (1036/h), +97 exp +97 pot in 7.9 min, followed 0, waited 0; sword 112 unarmed 50 (pot)
+03:44:43 learn: sword -> 113: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 208507 (pot)
+03:53:40 pot: 老者: 141 bouts, 140 of ours landed, 1 of his (977/h), +98 exp +99 pot in 8.6 min, followed 0, waited 0; sword 113 unarmed 50 (pot)
+03:54:05 learn: sword -> 113: 99 lessons for 99 potential, 精 112, 内力 11010/11110, exp 208605 (pot)
+04:01:16 pot: 老者: 131 bouts, 130 of ours landed, 1 of his (1142/h), +97 exp +98 pot in 6.8 min, followed 0, waited 0; sword 113 unarmed 50 (pot)
+04:01:41 learn: sword -> 114: 98 lessons for 98 potential, 精 124, 内力 11010/11110, exp 208702 (pot)
+04:10:26 pot: 老者: 138 bouts, 134 of ours landed, 4 of his (959/h), +96 exp +97 pot in 8.4 min, followed 0, waited 0; sword 114 unarmed 50 (pot)
+04:10:50 learn: sword -> 115: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 208798 (pot)
+04:21:13 pot: 老者: 133 bouts, 131 of ours landed, 2 of his (785/h), +94 exp +94 pot in 10.0 min, followed 0, waited 0; sword 115 unarmed 50 (time)
+04:21:15 retire: kill old man -> gone
+04:21:15 pot: the copy is worn: 562 an hour in 10.0 min - sent away by kill, looked for in 11 min
+04:21:15 session: ended after the kill: a fresh login clears our kill list
+04:21:31 saved and quit (城隍庙)
+04:21:44 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '九十七两银子(Silver)', '八百五十二文钱(Coin)']
+04:21:46 change: 1 silver -> coin: ok
+04:21:49 start: in 城隍庙 | exp 208892 pot 94 kee 2997/2997 gin 220 force 11110/11110 food 41 water 79 | 伏蛟功 855 基本内功 855 轻功 100 剑法 115 招架 100 chaos-steps 100 | inner art mapped: serpentforce | begun 14 skills, loop 74.87 | lessons 16460, practices 1725061, selflearn 1723, stretches 8 | 柳淳风's since 12-22 17:42
+04:21:58 learn: sword -> 116: 94 lessons for 94 potential, 精 172, 内力 11010/11110, exp 208892 (pot)
+04:32:51 pot: the old man is made anew after 11 minutes away
+04:36:16 pot: 老者: 72 bouts, 71 of ours landed, 1 of his (1256/h), +0 exp +1 pot in 3.4 min, followed 0, waited 0; sword 116 unarmed 50 (stop)
+04:36:34 saved and quit (城隍庙)
+04:50:58 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '八百六十二文钱(Coin)', '九十六两银子(Silver)']
+04:51:01 change: 1 silver -> coin: ok
+04:51:03 blade: start - 刀法 44, 春风快刀 13, potential 1, exp 208892, 内力 11110/11110 (in 城隍庙)
+04:57:01 pot: 老者: 122 bouts, 122 of ours landed, 0 of his (1314/h), +98 exp +98 pot in 5.6 min, followed 0, waited 0; sword 116 unarmed 50 (pot)
+04:57:02 blade: stretch -> 'pot' after 6.0 min; potential 99, exp 208990
+04:57:10 selflearn: blade -> 45: 99 lessons for 99 potential, 精 112, 内力 11010/11110, exp 208990 (pot)
+04:57:10 blade: self-study -> 'pot'; 刀法 45, potential 0
+05:04:16 pot: 老者: 128 bouts, 128 of ours landed, 0 of his (1103/h), +97 exp +97 pot in 7.0 min, followed 0, waited 0; sword 116 unarmed 50 (pot)
+05:04:16 blade: stretch -> 'pot' after 13.2 min; potential 97, exp 209087
+05:04:25 selflearn: blade -> 47: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 209087 (pot)
+05:04:25 blade: self-study -> 'pot'; 刀法 47, potential 0
+05:13:12 pot: 老者: 128 bouts, 128 of ours landed, 0 of his (888/h), +96 exp +97 pot in 8.6 min, followed 0, waited 0; sword 116 unarmed 50 (pot)
+05:13:12 blade: stretch -> 'pot' after 22.1 min; potential 97, exp 209183
+05:13:20 selflearn: blade -> 49: 97 lessons for 97 potential, 精 136, 内力 11010/11110, exp 209183 (pot)
+05:13:20 blade: self-study -> 'pot'; 刀法 49, potential 0
+05:22:08 pot: 老者: 142 bouts, 141 of ours landed, 1 of his (976/h), +98 exp +99 pot in 8.7 min, followed 0, waited 0; sword 116 unarmed 50 (pot)
+05:22:09 blade: stretch -> 'pot' after 31.1 min; potential 99, exp 209281
+05:22:16 selflearn: blade -> 50: 99 lessons for 99 potential, 精 112, 内力 11010/11110, exp 209281 (pot)
+05:22:17 blade: self-study -> 'pot'; 刀法 50, potential 0
+05:24:35 pot: 老者: 41 bouts, 40 of ours landed, 1 of his (1103/h), +31 exp +31 pot in 2.2 min, followed 0, waited 0; sword 116 unarmed 50 (time)
+05:24:35 blade: stretch -> 'time' after 33.5 min; potential 31, exp 209312
+05:24:42 selflearn: blade -> 50: 31 lessons for 31 potential, 精 64, 内力 11090/11110, exp 209312 (pot)
+05:24:43 blade: self-study -> 'pot'; 刀法 50, potential 0
+05:24:43 blade: 刀法 44 -> 50 by self-study; exp 209312, potential left 0
+05:25:04 blade: stance - 116 | 剑法 (sword)        ： fonxansword           有效等级：186 / 招架 (parry)        ： fonxansword           有效等级：178 / 剑法 (sword)        ： fonxansword           有效等级：186 / 招架 (parry)        ： fonxansword           有效等级：178
+05:25:38 blade: done (4 corpses, the blade carried: True)
+05:25:39 blade: the bandits: done (blade carried: True)
+05:25:45 practice: spring-blade -> 50: 8646 practices in 0.2 s of game time (10201 lines), 37 levels; 内力 4303/11110, 气 7/2997, exp 209312 (done)
+05:25:46 blade: practice -> 'done'; 春风快刀 50, 刀法 50
+05:25:48 blade: the end: 刀法 44 -> 50, 春风快刀 13 -> 50, blade carried True, exp 209312
+05:25:49 blade: end - 刀法 50 (was 44), 春风快刀 50 (was 13), blade carried True, exp 209312, in 城隍庙
+05:25:51 saved and quit (城隍庙)
+05:26:50 gear: ['你身上带著下列这些东西(负重 18%)：', '鬼头刀(Blade)', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '九十五两银子(Silver)', '八百七十二文钱(Coin)']
+05:26:52 change: 1 silver -> coin: ok
+05:26:55 duel: going - exp 209312 pot 0 kee 2997/2997 gin 220 force 5017/11110 food 58 water 73 | 剑法 116 封山剑法 128 招架 100 轻功 100
+05:27:02 duel: stance ready - 轻功 (dodge)        ： chaos-steps           有效等级：148 | 剑法 (sword)        ： fonxansword           有效等级：186 | 招架 (parry)        ： fonxansword           有效等级：178 | 轻功 (dodge)        ： chaos-steps           有效等级：148 | 剑法 (sword)        ： fonxansword           有效等级：186 | 招架 (parry)        ： fonxansword           有效等级：178
+05:27:07 duel: bout 1: hit (my strikes 2, his 3, his 「封」字诀 1, stunned 1; exp 209312 before; 剑法 116, 招架 100, 轻功 100, chaos-steps 100)
+05:27:12 duel: bout 2: hit (my strikes 0, his 1, his 「封」字诀 0, stunned 0; exp 209312 before; 剑法 116, 招架 100, 轻功 100, chaos-steps 100)
+05:27:16 duel: bout 3: hit (my strikes 0, his 1, his 「封」字诀 0, stunned 0; exp 209312 before; 剑法 116, 招架 100, 轻功 100, chaos-steps 100)
+05:27:24 duel: bout 4: hit (my strikes 1, his 3, his 「封」字诀 1, stunned 1; exp 209312 before; 剑法 116, 招架 100, 轻功 100, chaos-steps 100)
+05:27:30 duel: bout 5: hit (my strikes 0, his 1, his 「封」字诀 1, stunned 1; exp 209314 before; 剑法 116, 招架 100, 轻功 100, chaos-steps 100)
+05:27:36 duel: bout 6: hit (my strikes 1, his 1, his 「封」字诀 1, stunned 1; exp 209315 before; 剑法 116, 招架 100, 轻功 100, chaos-steps 100)
+05:27:40 duel: bout 7: win (my strikes 1, his 0, his 「封」字诀 0, stunned 0; exp 209315 before; 剑法 116, 招架 100, 轻功 100, chaos-steps 100)
+05:27:40 duel: WON in bout 7
+05:27:40 duel: 'win'
+05:27:44 duel: quit in 城隍庙
+06:49:50 gear: 0 water bag(s) lying in 南门广场
+06:49:58 go_to: no route from 鬼门关 to 城隍庙
+06:49:59 go_to: no route from 鬼门关 to 饮风客栈
+06:49:59 gear: ['目前你身上没有任何东西。']
+06:50:00 go_to: no route from 鬼门关 to 城隍庙
+06:50:00 zero: start - exp 209318 pot 4 (in 鬼门关)
+06:50:00 go_to: no route from 鬼门关 to 兵器屋
+06:50:00 zero LOST: ConnectionError('shop not reached')
+07:00:57 revive: look -> ▲ 城隍庙 | 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 | 这里明显的出口是 west 和 south。 | 功德箱(Denotation box) | 一张桃符纸(Paper seal) | 一张桃符纸(Paper seal) | 庙祝(Keeper) | > | ▲ 城隍庙 | 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 | 这里明显的出口是 west 和 south。 | 功德箱(Denotation box) | 一张桃符纸(Paper seal) | 一张桃符纸(Paper seal) | 庙祝(Keeper)
+07:00:58 revive: alive - in 城隍庙: exp 209318 pot 5  气 1/2997 (0 %)  神 1/100 (1 %)  内力 11110/11110
+07:00:59 revive: score -> 膂力:[ 25] 胆识:[ 33] 悟性:[ 24] 灵性:[ 13] | 你的师父是柳淳风。 | 实战经验： 209318     综合评价： 0 | 饮水： 329/  340      经验： 209318 | 膂力:[ 25] 胆识:[ 33] 悟性:[ 24] 灵性:[ 13] | 你的师父是柳淳风。 | 实战经验： 209318     综合评价： 0
+07:01:00 revive: skills -> 
+07:01:01 revive: enable -> 以下是你目前使用中的特殊技能。 | 刀法 (blade)        ： spring-blade          有效等级： 75 | 内功 (force)        ： serpentforce          有效等级：1282 | 暗器 (throwing)     ： 无                    有效等级： 30 | 拳脚 (unarmed)      ： spicyclaw             有效等级： 75 | 杖法 (staff)        ： 无                    有效等级： 20 | 轻功 (dodge)        ： chaos-steps           有效等级：150 | 剑法 (sword)        ： fonxansword           有效等级：186 | 招架 (parry)        ： fonxansword           有效等级：178 | > | > | ▲ 城隍庙 | 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 | 这里明显的出口是 west 和 south。 | 功德箱(Denotation box) | 一张桃符纸(Paper seal) | 一张桃符纸(Paper seal) | 庙祝(Keeper) | > 以下是你目前使用中的特殊技能。 | 刀法 (blade)        ： spring-blade          有效等级： 7
+07:01:01 revive: waiting - in 城隍庙: exp 209318 pot 5  气 1169/2997 (39 %)  神 58/100 (58 %)  内力 11110/11110
+07:01:08 revive: waiting - in 城隍庙: exp 209318 pot 5  气 1169/2997 (39 %)  神 58/100 (58 %)  内力 11110/11110
+07:01:15 revive: waiting - in 城隍庙: exp 209318 pot 5  气 2337/2997 (77 %)  神 100/100 (100 %)  内力 11110/11110
+07:01:21 revive: waiting - in 城隍庙: exp 209318 pot 5  气 2337/2997 (77 %)  神 100/100 (100 %)  内力 11110/11110
+07:01:28 revive: waiting - in 城隍庙: exp 209318 pot 5  气 2997/2997 (100 %)  神 100/100 (100 %)  内力 11110/11110
+07:01:40 revive: arrived - in 南门广场: exp 209318 pot 5  气 2997/2997 (100 %)  神 100/100 (100 %)  内力 11110/11110
+07:01:41 revive: look -> 这里便是乔阴县城最大的一处广场，往北是贯通县城南北门的福林大道，往东则是一个绿柳环绕的湖泊「翠柳湖」，广场上只见卖艺的，卖糖葫芦的，捏面人的，各色小贩穿梭来去，广场中央有一口大井，井旁用绳索绑著几只杯子供人取水喝(drink)，南门的牌楼因为几年前改建翠柳湖的曲桥，因此移到西边的县府衙门所在的昌平街，现在广场的南面就是一座曲桥通往湖东岸的雨桥庄，西南边一条宽敞的街道沿著湖岸通往城外，广场的西边则一直延伸到昌平街。 | 一两黄金(Gold) | 九十四两银子(Silver) | 九百七十二文钱(Coin) | 从布衣撕下的布条(Cloth piece) | 卖糖葫芦的(Cucurbit chapman) | 卖包子的(Dumpling seller) | 功德箱(Denotation box) | 一张桃符纸(Paper seal) | 一张桃符纸(Paper seal) | 庙祝(Keeper) | 功德箱(Denotation box) | 一张桃符纸(Paper seal) | 一张桃符纸(Paper seal) | 庙祝(Keeper) | 精：  58/ 220 (100%) 
+07:01:42 revive:   get coin -> 你捡起一些钱。 | >  | > | ▲ 南门广场 | 这里便是乔阴县城最大的一处广场，往北是贯通县城南北门的福林大道，往东则是一个绿柳环绕
+07:01:42 revive:   get silver -> 你捡起一些银子。 | >  | > 你捡起一些银子。
+07:01:43 revive:   get gold -> 你捡起一些黄金。 | >  | > 你捡起一些黄金。
+07:01:43 revive:   get cloth -> 你捡起一条从布衣撕下的布条。 | >  | > 你捡起一条从布衣撕下的布条。
+07:01:43 revive:   get cloth -> 你附近没有这样东西。 | >  | > 你附近没有这样东西。
+07:01:44 revive:   get piece -> 你附近没有这样东西。 | >  | > 你附近没有这样东西。
+07:01:44 revive: taken back - in 南门广场: exp 209318 pot 5  气 2997/2997 (100 %)  神 100/100 (100 %)  内力 11110/11110
+07:01:55 revive: arrived - in 晚月庄大厅: exp 209318 pot 5  气 2997/2997 (100 %)  神 100/100 (100 %)  内力 11110/11110
+07:01:55 revive: look -> 沐花镜屏(Mirror) [ 没有任何留言 ] | 晚月庄主「回音仙子」蓝止萍(Master dancer) | 婢女(Girl) | 婢女(Girl) | 这里便是乔阴县城最大的一处广场，往北是贯通县城南北门的福林大道，往东则是一个绿柳环绕的湖泊「翠柳湖」，广场上只见卖艺的，卖糖葫芦的，捏面人的，各色小贩穿梭来去，广场中央有一口大井，井旁用绳索绑著几只杯子供人取水喝(drink)，南门的牌楼因为几年前改建翠柳湖的曲桥，因此移到西边的县府衙门所在的昌平街，现在广场的南面就是一座曲桥通往湖东岸的雨桥庄，西南边一条宽敞的街道沿著湖岸通往城外，广场的西边则一直延伸到昌平街。 | 卖糖葫芦的(Cucurbit chapman) | 卖包子的(Dumpling seller) | 精： 220/ 220 (100%)  灵力：   0/   0 (+0) | 气：2997/2997 (100%)  内力：11110/11110 (+1) | 神： 100/ 100 (100%)  法力：   0/   0 (+0) | 这里便是乔阴县城最大的一处广场，往北是贯通县城南北门的福林大道，往东则是一个
+07:01:56 revive:   get sword -> 你附近没有这样东西。 | >  | > | ▲ 晚月庄大厅 | 走进大厅，抬头迎面看见的是一面紫红绣金挂幔，一面屏风将宽敞的大厅隔成两半，东
+07:01:56 revive:   get blade -> 你附近没有这样东西。 | >  | > 你附近没有这样东西。
+07:01:57 revive:   get shield -> 你附近没有这样东西。 | >  | > 你附近没有这样东西。
+07:01:57 revive:   get wineskin -> 你附近没有这样东西。 | >  | > 你附近没有这样东西。
+07:01:58 revive:   get wineskin -> 你附近没有这样东西。 | >  | > 你附近没有这样东西。
+07:01:58 revive:   get dumpling -> 你附近没有这样东西。 | >  | > 你附近没有这样东西。
+07:01:58 revive:   get dumpling -> 你附近没有这样东西。 | >  | > 你附近没有这样东西。
+07:01:59 revive:   get yam -> 你附近没有这样东西。 | >  | > 你附近没有这样东西。
+07:01:59 revive:   get dart -> 你附近没有这样东西。 | >  | > 你附近没有这样东西。
+07:02:00 revive:   get dust -> 你附近没有这样东西。 | >  | > 你附近没有这样东西。
+07:02:00 revive:   get cloth -> 你附近没有这样东西。 | >  | > 你附近没有这样东西。
+07:02:00 revive:   get cloth -> 你附近没有这样东西。 | >  | > 你附近没有这样东西。
+07:02:01 revive: taken back - in 晚月庄大厅: exp 209318 pot 5  气 2997/2997 (100 %)  神 100/100 (100 %)  内力 11110/11110
+07:02:02 revive: inventory -> 你身上带著下列这些东西(负重 3%)： | 从布衣撕下的布条(Cloth piece) | 一两黄金(Gold) | 九十四两银子(Silver) | 九百七十二文钱(Coin) | > | > | ▲ 晚月庄大厅 | 走进大厅，抬头迎面看见的是一面紫红绣金挂幔，一面屏风将宽敞的大厅隔成两半，东西两面各设著七张紫檀雕案，案上一色白玉羊脂花瓶，瓶中插著粉红的处子牡丹，紫檀雕案中间又都挂著七尺来长的画轴，各式鸟兽虫鱼，翎毛丹青，栩栩如生，宛如要从画纸上飞出，嬉戏于大厅之中，这大厅中的富贵气派之中透著一股秀气，但是却也无一般富豪人家或酒店的庸脂俗粉之气。    屏风两旁的白石嵌云柱上工整地刻著一幅对联写道：    「座上珠玑照日月，却掩珠帘，难为芳心;      堂前飘香焕云霞，不知岁月，但晓清音。」 | 这里明显的出口是 west、east 和 north。 | 沐花镜屏(Mirror) [ 没有任何留言 ] | 晚月庄主「回音仙子」蓝止萍(Master dancer) | 婢女(Girl) | 婢女(Girl) | > ▼ 【 剑  士 】封山剑派第十四代弟子 顾星尘二(Xingchener) | 精： 220/ 220 (100%)  灵力：   0/   0 (+0) | 气：2997/2997 (100%)  内力：11110/11110 (+1) | 神： 100/ 100 
+07:02:03 revive: hp -> ▼ 【 剑  士 】封山剑派第十四代弟子 顾星尘二(Xingchener) | 精： 220/ 220 (100%)  灵力：   0/   0 (+0) | 气：2997/2997 (100%)  内力：11110/11110 (+1) | 神： 100/ 100 (100%)  法力：   0/   0 (+0) | 食物： 279/  340      潜能： 5 | 饮水： 324/  340      经验： 209318 | > | > | ▲ 晚月庄大厅 | 走进大厅，抬头迎面看见的是一面紫红绣金挂幔，一面屏风将宽敞的大厅隔成两半，东西两面各设著七张紫檀雕案，案上一色白玉羊脂花瓶
+07:02:14 saved and quit (城隍庙)
+07:02:14 revive: start room of the save: /d/snow/temple
+07:07:24 rekit: login in 城隍庙: exp 209318 pot 5  气 2997/2997 (100 %)  神 100/100 (100 %)  内力 (11110, 11110, 1)
+07:07:24 rekit: carrying ['你身上带著下列这些东西(负重 6%)：', '□布衣(Cloth)', '九百七十二文钱(Coin)', '九十四两银子(Silver)', '一两黄金(Gold)']
+07:07:30 rekit: list -> 牛皮盾(leather shield)：   340文钱 | 牛皮盾(leather shield)：   340文钱
+07:07:31 rekit: buy leather shield -> 面牛皮盾。 | >  | > | ▲ 兵器屋 | 你现在正站在兵器屋里    靠近门口的地方有一块乌木雕成的招牌(sign)。 | 这里唯一的出口是 west。 | 兵器屋 兵器贩子(Weaponor) | > 你向兵器贩子买下一面牛皮盾。
+07:07:32 rekit: wear shield -> 你装备牛皮盾。 | >  | > 你装备牛皮盾。
+07:07:32 rekit: no 竹剑 today (fetch_gear false); carrying ['你身上带著下列这些东西(负重 11%)：', '□牛皮盾(Leather shield)', '□布衣(Cloth)', '九百三十二文钱(Coin)', '九十一两银子(Silver)', '一两黄金(Gold)']
+07:07:36 blade: no 卧龙岗强盗 in 卧龙岗 before the deadline
+07:07:37 rekit LOST: Danger('an NPC attacked to kill')
+07:08:48 rekit: login in 卧龙岗: exp 209318 pot 5  气 2997/2997 (100 %)  神 100/100 (100 %)  内力 (11110, 11110, 1)
+07:08:49 rekit: carrying ['你身上带著下列这些东西(负重 11%)：', '□牛皮盾(Leather shield)', '□布衣(Cloth)', '九百三十二文钱(Coin)', '九十一两银子(Silver)', '一两黄金(Gold)']
+07:08:55 rekit: get sword -> 你捡起一把竹剑。 >  > 你捡起一把竹剑。
+07:08:55 rekit: the 竹剑 carried (in 兵器储藏室)
+07:11:20 rekit: login in 卧龙岗: exp 209318 pot 5  气 2997/2997 (100 %)  神 100/100 (100 %)  内力 (11110, 11110, 1)
+07:11:21 rekit: carrying ['你身上带著下列这些东西(负重 12%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '□布衣(Cloth)', '九百三十二文钱(Coin)', '九十一两银子(Silver)', '一两黄金(Gold)']
+07:11:24 rekit: corpses 10 - the blade carried: True
+07:11:25 rekit CRASH: Traceback (most recent call last): |   File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/copy_rekit.py", line 225, in main |     log('rekit: bandits -> %s; carrying %s' % (bandits(p, time.time() + 900), carried(p))) |                                                ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^ |   File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/copy_rekit.py", line 175, in bandits |     tx_sched.S['stance'] = None |     ^^^^^^^^ | NameError: name 'tx_sched' is not defined | 
+07:11:30 saved and quit (城隍庙)
+07:12:50 rekit: login in 城隍庙: exp 209318 pot 5  气 2997/2997 (100 %)  神 100/100 (100 %)  内力 (11110, 11110, 1)
+07:12:52 rekit: carrying ['你身上带著下列这些东西(负重 6%)：', '□布衣(Cloth)', '一两黄金(Gold)', '九十一两银子(Silver)', '九百三十二文钱(Coin)']
+07:12:58 rekit: list -> 牛皮盾(leather shield)：   340文钱 | 牛皮盾(Leather shield) | 牛皮盾(Leather shield) | 牛皮盾(leather shield)：   340文钱
+07:12:58 rekit: buy leather shield -> 面牛皮盾。 | >  | > | ▲ 兵器屋 | 你现在正站在兵器屋里    靠近门口的地方有一块乌木雕成的招牌(sign)。 | 这里唯一的出口是 west。 | 兵器屋 兵器贩子(Weaponor) | > 你向兵器贩子买下一面牛皮盾。
+07:12:59 rekit: wear shield -> 你装备牛皮盾。 | >  | > 你装备牛皮盾。
+07:13:07 rekit: the 竹剑 not found (in 兵器储藏室)
+07:13:09 rekit: not fit for the bandits now: 气 (2997, 2997, 100, 100) 内力 (11110, 11110, 1); carrying ['你身上带著下列这些东西(负重 11%)：', '□牛皮盾(Leather shield)', '□布衣(Cloth)', '一两黄金(Gold)', '八十八两银子(Silver)', '八百九十二文钱(Coin)']
+07:13:30 gear: 0 water bag(s) lying in 南门广场
+07:13:44 gear: ['你身上带著下列这些东西(负重 23%)：', '牛皮酒袋(Wineskin)', '鬼头刀(Blade)', '竹剑(Bamboo sword)', '牛皮盾(Leather shield)', '□牛皮盾(Leather shield)', '□布衣(Cloth)', '一两黄金(Gold)', '八十八两银子(Silver)', '八百七十二文钱(Coin)']
+07:13:46 change: 1 silver -> coin: ok
+07:14:03 rekit: buy dumpling -> 1 carried
+07:14:04 rekit: buy dumpling -> 2 carried
+07:14:05 rekit: buy dumpling -> 3 carried
+07:14:05 rekit: buy dumpling -> 4 carried
+07:14:06 rekit: carrying at the end: ['你身上带著下列这些东西(负重 24%)：', '包子(Dumpling)', '包子(Dumpling)', '包子(Dumpling)', '包子(Dumpling)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '鬼头刀(Blade)', '竹剑(Bamboo sword)', '牛皮盾(Leather shield)', '□牛皮盾(Leather shield)', '□布衣(Cloth)', '一两黄金(Gold)', '八十七两银子(Silver)', '八百九十二文钱(Coin)']
+07:14:06 rekit: end - exp 209318 pot 5  气 2997/2997  神 100/100  内力 11110/11110
+07:14:20 saved and quit (城隍庙)

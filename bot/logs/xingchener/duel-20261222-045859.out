@@ -1,0 +1,17 @@
+04:59:07 gear: ['你身上带著下列这些东西(负重 14%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '一百一十四两银子(Silver)', '八百六十二文钱(Coin)']
+04:59:09 change: 1 silver -> coin: ok
+04:59:20 duel: going - exp 198643 pot 4 kee 1707/1708 gin 220 force 11110/11110 food 60 water 70 | 剑法 91 封山剑法 123 招架 66 轻功 75
+04:59:25 duel: stance ready - 剑法 (sword)        ： fonxansword           有效等级：168 | 招架 (parry)        ： fonxansword           有效等级：156 | 剑法 (sword)        ： fonxansword           有效等级：168 | 招架 (parry)        ： fonxansword           有效等级：156
+04:59:26 duel: bout 1: hit (my strikes 0, his 1, his 「封」字诀 0, stunned 0; exp 198643 before; 剑法 91, 招架 66)
+04:59:31 duel: bout 2: hit (my strikes 1, his 1, his 「封」字诀 0, stunned 0; exp 198643 before; 剑法 91, 招架 66)
+04:59:37 duel: bout 3: hit (my strikes 0, his 1, his 「封」字诀 1, stunned 1; exp 198643 before; 剑法 91, 招架 66)
+04:59:44 duel: bout 4: hit (my strikes 0, his 1, his 「封」字诀 1, stunned 1; exp 198643 before; 剑法 91, 招架 66)
+04:59:53 duel: bout 5: win (my strikes 1, his 0, his 「封」字诀 0, stunned 0; exp 198643 before; 剑法 91, 招架 66)
+05:00:01 duel: bout 6: hit (my strikes 1, his 1, his 「封」字诀 1, stunned 1; exp 198644 before; 剑法 91, 招架 66)
+05:00:05 duel: bout 7: hit (my strikes 0, his 1, his 「封」字诀 0, stunned 0; exp 198644 before; 剑法 91, 招架 66)
+05:00:09 duel: bout 8: win (my strikes 1, his 0, his 「封」字诀 0, stunned 0; exp 198644 before; 剑法 91, 招架 66)
+05:00:15 duel: bout 9: hit (my strikes 1, his 2, his 「封」字诀 1, stunned 1; exp 198644 before; 剑法 91, 招架 66)
+05:00:19 duel: bout 10: hit (my strikes 0, his 1, his 「封」字诀 0, stunned 0; exp 198644 before; 剑法 91, 招架 66)
+05:00:22 duel: 10 bouts, 2 won
+05:00:22 duel: 'win'
+05:00:27 duel: quit in 城隍庙

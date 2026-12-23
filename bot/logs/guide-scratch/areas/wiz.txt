@@ -1,0 +1,12 @@
+### d/wiz/courthouse | 法院 | no_fight=no_magic
+    npcs:  审判官(x1)[ exp=9000000 ]
+    long:  这里是东方故事的巫师审问机器人的法院，你一定是被人检举或是
+### d/wiz/entrance | 巫师会客室 | no_fight=no_magic
+    exits: west->巫师交谊厅  southeast->饮风客栈
+    npcs:  故事(x1)[friendly exp=200000 ]
+### d/wiz/hall1 | 巫师交谊厅 | 
+    exits: north->工作进度简报室  east->巫师会客室
+    long:  这里是巫师聊天讨论的地方，如果巫师们要开会的话，也多半会选在这
+### d/wiz/jobroom | 工作进度简报室 | 
+    exits: south->巫师交谊厅
+    long:  这里是巫师们报告自己工作进度的简报室，同时也是大巫师抓公差

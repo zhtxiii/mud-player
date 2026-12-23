@@ -2,6 +2,11 @@
 
 Usage (PowerShell or CMD, any directory; or just double-click play.cmd):
     python -X utf8 C:\\Users\\project\\mud\\bot\\play.py
+    python3 -X utf8 bot/play.py <id> [--> 命令 ...]   # another character by its id: the copy 顾星尘二
+                                           # (xingchener), or one of the duel lab's; its password is read
+                                           # from bot/logs/duel-lab/accounts.json, or asked for.  Commands
+                                           # after `--` are sent once the login is done (the gear of the
+                                           # floor: get wineskin get wineskin get shield get sword get blade)
 
 After the login you are in the game: type ordinary player commands (hp, skills, look,
 north, fight ..., save, quit ...).  An empty line is sent as ENTER, which is what the
@@ -13,6 +18,7 @@ character is saved and is not left standing in the world.  Every session is reco
 in bot\\logs\\manual-*.raw.log.
 """
 import getpass
+import json
 import os
 import sys
 import threading
@@ -46,9 +52,28 @@ HELP = """已登录。在这里直接输入游戏指令，例如：
 DONE = threading.Event()       # set once we have typed `quit` ourselves
 
 
+def account():
+    """(id, password) of the character to be played: this program's own (bot.py's CID) unless an id is
+    given as the first argument - then that character's, from logs/duel-lab/accounts.json (the duel
+    lab's throw-away characters and the copy 顾星尘二, xingchener), or asked for when it is not there."""
+    if len(sys.argv) > 1 and sys.argv[1] and not sys.argv[1].startswith('-'):
+        cid = sys.argv[1]
+        path = os.path.join(LOG_DIR, 'duel-lab', 'accounts.json')
+        try:
+            with open(path, encoding='utf-8') as fh:
+                return cid, json.load(fh)[cid]['password']
+        except (OSError, KeyError, ValueError):
+            print('%s 的密码没有存在 %s 里。' % (cid, path))
+            pw = getpass.getpass('密码：')
+            return cid, pw
+    return CID, PW
+
+
 def login():
     """Log in like any player; ask for the password if the stored one no longer works."""
-    cid, pw = CID, PW
+    cid, pw = account()
+    if not pw:
+        return None
     for _ in range(4):
         try:
             logfile = os.path.join(LOG_DIR, time.strftime('manual-%Y%m%d-%H%M%S.raw.log'))
@@ -103,10 +128,14 @@ def leave(c):
 
 
 def main():
+    init = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else []
     c = login()
     if c is None:
         return 1
     print(HELP)
+    for cmd in init:                    # what the wrapper script asks for: the things of the floor, taken back
+        time.sleep(0.4)
+        c.send(cmd)
     threading.Thread(target=reader, args=(c,), daemon=True).start()
     try:
         while not c.closed:

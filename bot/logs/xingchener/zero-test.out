@@ -1,0 +1,8 @@
+06:49:50 gear: 0 water bag(s) lying in 南门广场
+06:49:58 go_to: no route from 鬼门关 to 城隍庙
+06:49:59 go_to: no route from 鬼门关 to 饮风客栈
+06:49:59 gear: ['目前你身上没有任何东西。']
+06:50:00 go_to: no route from 鬼门关 to 城隍庙
+06:50:00 zero: start - exp 209318 pot 4 (in 鬼门关)
+06:50:00 go_to: no route from 鬼门关 to 兵器屋
+06:50:00 zero LOST: ConnectionError('shop not reached')

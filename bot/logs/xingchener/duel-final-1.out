@@ -1,0 +1,14 @@
+05:26:50 gear: ['你身上带著下列这些东西(负重 18%)：', '鬼头刀(Blade)', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '九十五两银子(Silver)', '八百七十二文钱(Coin)']
+05:26:52 change: 1 silver -> coin: ok
+05:26:55 duel: going - exp 209312 pot 0 kee 2997/2997 gin 220 force 5017/11110 food 58 water 73 | 剑法 116 封山剑法 128 招架 100 轻功 100
+05:27:02 duel: stance ready - 轻功 (dodge)        ： chaos-steps           有效等级：148 | 剑法 (sword)        ： fonxansword           有效等级：186 | 招架 (parry)        ： fonxansword           有效等级：178 | 轻功 (dodge)        ： chaos-steps           有效等级：148 | 剑法 (sword)        ： fonxansword           有效等级：186 | 招架 (parry)        ： fonxansword           有效等级：178
+05:27:07 duel: bout 1: hit (my strikes 2, his 3, his 「封」字诀 1, stunned 1; exp 209312 before; 剑法 116, 招架 100, 轻功 100, chaos-steps 100)
+05:27:12 duel: bout 2: hit (my strikes 0, his 1, his 「封」字诀 0, stunned 0; exp 209312 before; 剑法 116, 招架 100, 轻功 100, chaos-steps 100)
+05:27:16 duel: bout 3: hit (my strikes 0, his 1, his 「封」字诀 0, stunned 0; exp 209312 before; 剑法 116, 招架 100, 轻功 100, chaos-steps 100)
+05:27:24 duel: bout 4: hit (my strikes 1, his 3, his 「封」字诀 1, stunned 1; exp 209312 before; 剑法 116, 招架 100, 轻功 100, chaos-steps 100)
+05:27:30 duel: bout 5: hit (my strikes 0, his 1, his 「封」字诀 1, stunned 1; exp 209314 before; 剑法 116, 招架 100, 轻功 100, chaos-steps 100)
+05:27:36 duel: bout 6: hit (my strikes 1, his 1, his 「封」字诀 1, stunned 1; exp 209315 before; 剑法 116, 招架 100, 轻功 100, chaos-steps 100)
+05:27:40 duel: bout 7: win (my strikes 1, his 0, his 「封」字诀 0, stunned 0; exp 209315 before; 剑法 116, 招架 100, 轻功 100, chaos-steps 100)
+05:27:40 duel: WON in bout 7
+05:27:40 duel: 'win'
+05:27:44 duel: quit in 城隍庙

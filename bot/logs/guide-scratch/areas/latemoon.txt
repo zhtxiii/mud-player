@@ -1,0 +1,256 @@
+### d/latemoon/bamboo | 竹林3 | outdoors=latemoon
+    exits: north->竹林5  south->竹林2  east->竹林4  west->竹林6
+    long:  这是一座茂密的竹林。当你进入后彷佛迷失了方向！
+### d/latemoon/bamboo1 | 竹林5 | outdoors=latemoon
+    exits: south->竹林3  east->竹林4
+    long:  这是一座茂密的竹林。当你进入后彷佛迷失了方向！
+### d/latemoon/bamboo2 | 竹林6 | outdoors=latemoon
+    exits: east->竹林3  north->竹林2
+    long:  这是一座茂密的竹林。当你进入后彷佛迷失了方向！
+### d/latemoon/bamboo3 | 竹林2 | outdoors=latemoon
+    exits: north->竹林3  west->竹林6
+    long:  这是一座茂密的竹林。当你进入后彷佛迷失了方向！
+### d/latemoon/bamboo4 | 竹林4 | outdoors=latemoon
+    exits: west->竹林3  north->竹林5  south->竹林2
+    npcs:  bamboo(x1)
+    long:  这是一座茂密的竹林。当你进入后彷佛迷失了方向！
+### d/latemoon/entrance | 碎石小径 | outdoors=cloud
+    exits: west->晚月庄大门  east->绮云镇街道
+    npcs:  彩衣少女(x2)[heroism exp=1000 ]
+    long:  这是条用鹅卵石铺成的小路，往西可以看到一座用淡青色围墙围住
+### d/latemoon/front_yard | 晚月庄前庭 | outdoors=latemoon
+    exits: east->晚月庄大门  west->晚月庄大厅  south->前院
+    long:  一走入这个庭园，扑鼻而来的便是一股若有似无，但是又沁人心
+### d/latemoon/gate | 晚月庄大门 | outdoors=latemoon
+    exits: east->碎石小径  west->晚月庄前庭
+    long:  你来到了这个小径的尽头，一个有著朱红漆大门大宅
+### d/latemoon/latebook | 后院书房 | 
+    exits: east->后院走道
+    npcs:  昭仪(x1)[ exp=4000 ]
+    long:  这是一间小小的书房，窗明几净，朴素典雅，一张古意盎然的红木书桌，
+### d/latemoon/latemoon1 | 晚月庄大厅 | valid_startroom=/obj/board/dancer_b
+    exits: east->晚月庄前庭  north->傍厅  west->大厅后院
+    npcs:  仆役(x2)[friendly exp=100 ]  蓝止萍(x1)[peaceful exp=1000000 ]
+    long:  走进大厅，抬头迎面看见的是一面紫红绣金挂幔，一面屏风将宽敞的
+### d/latemoon/latemoon2 | 内厅2 | 
+    exits: west->内厅穿堂  ACT:do_take(take)  ACT:do_search(search)
+    npcs:  昭蓉(x1)[ exp=200000 ]
+    long:  走入内厅，你看到袭地铺满红毯。四面相对十二张雕漆椅上，都
+### d/latemoon/latemoon3 | 傍厅 | 
+    exits: south->晚月庄大厅
+    npcs:  蓝雨梅(x1)[ exp=60000 ]
+    long:  这里是晚月庄接待宾客的傍厅，厅中摆了一张桌几，上面摆著
+### d/latemoon/latemoon4 | 内厅穿堂 | 
+    exits: north->大厅后院  south->仪门  east->内厅2
+    long:  你从后廊往西出了内厅进入穿堂。往北是内院，一条宽过道，西  
+### d/latemoon/latemoon5 | 后院走道2 | 
+    exits: west->禁闭房  south->大厅后院
+    long:  你走在一条长廊上，两旁都是庭台堂庑，廊上弥漫著一股
+### d/latemoon/latemoon6 | 禁闭房 | 
+    exits: east->后院走道2
+    npcs:  芳绫(x1)[ exp=2000 ]
+    long:  这里四面都是单调的墙壁(wall)。通常庄内弟子犯错就是
+### d/latemoon/latemoon7 | 后院走道 | 
+    exits: south->密室  east->大厅后院  west->后院书房
+    long:  你走在一条长廊上，两旁都是庭台堂庑，廊上弥漫著一股
+### d/latemoon/latemoon8 | 密室 | 
+    exits: north->后院走道  ACT:do_dancing(dancing)  ACT:do_search(search)
+    long:  这是一间密室。地上铺著可以合地打坐的大理石床。四周挂了一
+### d/latemoon/latemoonc | 大厅后院 | 
+    exits: north->后院走道2  west->后院走道  east->晚月庄大厅  south->内厅穿堂
+    long:  这是晚月庄后的小小庭院，面积似乎不大，但花木扶疏，举目四望，
+### d/latemoon/miroom | 密室 | 
+    exits: north->内厅3  ACT:do_dancing(dancing)  ACT:do_get(get)
+    npcs:  ?(x1)[ exp= ]
+    long:  这是一间密室。地上铺著可以合地打坐的大理石床。四周挂了一
+### d/latemoon/miroom2 | 内厅3 | 
+    exits: south->密室
+    npcs:  蓝筱薇(x1)[ exp=200000 ]
+    long:  你进了内厅，迎面挂著葱绿洒花软帘，掀帘进去，抬头一看，
+### d/latemoon/park/bridge1 | 沁芳桥 | 
+    exits: north->翠嶂  south->沁芳亭
+    long:  你走至大桥前，见水如晶帘一般奔入，扶著藤栏过去，只见水
+### d/latemoon/park/bridge2 | 翠嫣桥 | 
+    exits: north->沁芳亭  southeast->甬路2  west->□香榭
+    long:  这是一座最精美的桥，全长十二米，宽度恰可走两人。石拱
+### d/latemoon/park/bridge3 | 朱栏板桥 | 
+    exits: south->暖香榭  northwest->长廊曲洞
+    long:  走在桥上，可以远观山坡帏脉，两边飞楼插空，雕饰□栏，隐
+### d/latemoon/park/flower2 | 月洞门 | 
+    exits: north->前院  south->翠嶂
+    long:  走进月洞门，只见迎面一带翠嶂，挡在南面。只见白石岭□，  
+### d/latemoon/park/moon1 | 长廊曲洞 | 
+    exits: west->翠嶂  southeast->朱栏板桥
+    long:  你走入一长廊曲洞，里头略略的有几点山石，种著芭蕉，你可以
+### d/latemoon/park/moon2 | 湘园小径 | 
+    exits: south->桂花园  east->翠嶂
+    long:  湘园的桂花小径是以不同颜色的细石砌成各种图案。路面的
+### d/latemoon/park/moon3 | 甬路 | 
+    exits: southeast->□香榭  north->桂花园  west->紫翎小轩
+    long:  桂花园的石子甬道是以不同颜色的细石砌成各种图案。路面
+### d/latemoon/park/moon4 | 暖香榭 | 
+    exits: southwest->甬路2  north->朱栏板桥
+    npcs:  金丝雀(x2)[peaceful exp=1000 ]  美珊(x1)[ exp=5000 ]
+    long:  暖香榭位于水池东岸，秋水山房之西，依岩为屋，结构曲折，
+### d/latemoon/park/moon5 | 桂花园 | 
+    exits: south->甬路  north->湘园小径
+    npcs:  采花少女(x4)[friendly exp=20000 ]
+    long:  这是一片桂花园，园内种植桂花树十万多株，枝干苍劲，枝叶  
+### d/latemoon/park/moonc | 翠嶂 | 
+    exits: north->月洞门  south->沁芳桥  west->湘园小径  east->长廊曲洞  ACT:do_pick(pick)
+    long:  穿过一层竹篱、花嶂编的月洞门，在你眼前出现的是那由粉墙环
+### d/latemoon/park/moondoor | 晚月庄后门 | 
+    exits: north->甬路2  south->山路12
+    long:  这是晚月庄的后门，在美丽的湘园南侧，这有一个木制的小门。
+### d/latemoon/park/moroom | 紫翎小轩 | 
+    exits: east->甬路
+    npcs:  上官钰翎(x1)[peaceful exp=80000 ]  小金鼠(x1)[friendly exp=1000 ]
+    long:  你一进了小轩内，只觉异香扑鼻，那些奇草仙藤，越冷越苍翠，
+### d/latemoon/park/paroad1 | 甬路2 | 
+    exits: northwest->翠嫣桥  northeast->暖香榭  south->晚月庄后门
+    long:  你走在石子墁的花园甬路上，只见两边翠竹夹路，土地下苍苔
+### d/latemoon/park/paroad2 | □香榭 | 
+    exits: east->翠嫣桥  northwest->甬路
+    npcs:  小白兔(x2)[peaceful exp=1000 ]
+    long:  转过翠嫣桥，隐隐露出一带黄泥筑就矮墙，墙头用稻茎掩护，
+### d/latemoon/park/pavilion1 | 沁芳亭 | 
+    exits: north->沁芳桥  south->翠嫣桥
+    npcs:  袭人(x1)[ exp=2000 ]
+    long:  亭子座落在园内小水池上，亭柱周围以弧形座凳式栏板，内外
+### d/latemoon/park/yard1 | 前院 | outdoors=latemoon
+    exits: north->晚月庄前庭  south->月洞门
+    long:  你走到前院，你看到几块山石，东面一处假山小池。其上植有藤  
+### d/latemoon/room/bathroom | 小花池 | 
+    exits: west->沐浴更衣室  ACT:do_takebath(take)
+    npcs:  凤凰(x1)[friendly exp=50000000 ]  金仪彤(x1)[ exp=70000 ]
+    long:  这是一个小花池，清澈的池水含著淡淡的幽香。池周围有许多奇花    
+### d/latemoon/room/bathroom1 | 沐浴更衣室 | no_fight=objects
+    exits: west->内厅穿堂2  east->小花池
+    npcs:  阮欣郁(x1)[friendly exp=5000000 ]
+    long:  这是一间更衣室，你看到许多柜子，衣架上挂了许多的衣服饰
+### d/latemoon/room/corridor7 | 内厅4 | 
+    exits: south->内厅穿堂2  east->东厢房走道2  west->西厢房走道2
+    npcs:  虞琼衣(x1)[ exp=40000 ]
+    long:  你进了内厅，迎面挂著葱绿洒花软帘，掀帘进去，抬头一看，
+### d/latemoon/room/eastroom | 东厢房 | 
+    exits: west->东厢房走道2
+    npcs:  仆役(x1)[friendly exp=100 ]  瑷伦(x1)[peaceful exp=3000000 ]
+    long:  你进入东厢房来，临窗的地上铺著猩红毛毯，正面设著大红金钱
+### d/latemoon/room/eat1 | 大饭厅 | 
+    exits: east->膳房2  west->仪门
+    npcs:  food2(x1)  food3(x2)
+    long:  你走进一间装饰华丽的大饭厅，有一种说不出的气派，一张杉木  
+### d/latemoon/room/eat2 | 膳房2 | 
+    exits: east->厨房5  west->大饭厅
+    npcs:  wine(x1)  food(x1)
+    long:  这是一间膳房，中央摆了二张大圆桌。周围三十二张雕饰木藤椅。
+### d/latemoon/room/eroad1 | 东厢房走道2 | 
+    exits: east->东厢房  west->内厅4  north->东厢房走道
+    long:  通过后厅走道，接著你走进东厢房走道。除了长长的走道中，
+### d/latemoon/room/eroad2 | 东厢房走道 | 
+    exits: north->后厅走道  south->东厢房走道2
+    long:  通过后厅走道，接著你走进东厢房走道。除了长长的走道中，
+### d/latemoon/room/flower1 | 内厅穿堂2 | 
+    exits: north->内厅4  east->沐浴更衣室  south->内厅3
+    npcs:  龙韶吟(x1)[ exp=20000 ]
+    long:  通过『 垂花门 』便是往后院。垂花门为男女之门限，古来女
+### d/latemoon/room/guest1 | 客房6 | 
+    exits: north->夹道2
+    npcs:  进香客(x1)[friendly exp=600 ]
+    long:  这是一间客房，两边摆了一对小茶几。上面的彩绘瓶中插了一束
+### d/latemoon/room/guest2 | 上等厢房 | 
+    exits: north->夹道3
+    npcs:  梦玉楼(x1)[peaceful exp=70000 ]
+    long:  这是一间上等厢房，光线适中。近窗边有一张桌子，旁有书橱!
+### d/latemoon/room/kitchen | 厨房5 | 
+    exits: west->膳房2
+    npcs:  火摺(x1)[ exp= ]  曲馥琪(x1)[ exp=99000 ]
+    long:  你走进厨房，看到有好多的烹饪用品与设备，小蒸笼、大锅、平  
+### d/latemoon/room/lcenter | 后厅 | 
+    exits: east->后厅走道  north->仪门  west->后厅走道2  south->内书房
+    npcs:  圆春(x1)[ exp=5000 ]  苗郁淑(x1)[ exp=15000 ]
+    long:  你进了后厅，这是后院上房五间中，最大的一间厅房。四面墙            
+### d/latemoon/room/lroad1 | 后厅走道 | 
+    exits: south->东厢房走道  west->后厅
+    long:  你走在后厅内院的夹道上，庄内像这样的走廊很多，你若没有地
+### d/latemoon/room/lroad3 | 后厅走道2 | 
+    exits: east->后厅  west->内书房2  south->西厢房走道  northup->二楼走廊2
+    long:  你走在后厅内院的夹道上，庄内像这样的走廊很多，你若没有地
+### d/latemoon/room/lstudio | 内书房 | 
+    exits: north->后厅
+    npcs:  无名老妇(x1)[peaceful exp=500000 ]  杀手(x1)[ exp=12000 ]
+    long:  这是一间安静的书房, 光线适中, 近窗边有一张桌子, 旁有书橱
+### d/latemoon/room/room4 | 内书房2 | 
+    exits: east->后厅走道2
+    npcs:  婢女(x1)[ exp=1000 ]  惜春(x1)[ exp=5000 ]
+    long:  这是一间安静的书房, 光线适中。近窗边有一张桌子，旁有书橱! 
+### d/latemoon/room/two1 | 夹道2 | 
+    exits: south->客房6  east->仪门  west->夹道3
+    long:  你走在后厅内院的夹道上，庄内像这样的走廊很多，你若没有地
+### d/latemoon/room/two2 | 夹道3 | 
+    exits: south->上等厢房  east->夹道2
+    long:  你走在后厅内院的夹道上，庄内像这样的走廊很多，你若没有地
+### d/latemoon/room/twoc | 仪门 | 
+    exits: north->内厅穿堂  south->后厅  east->大饭厅  west->夹道2
+    long:  你走在后厅内院的仪门，是晚月庄后厅内院长廊走道的相接路
+### d/latemoon/room/westroom | 西厢房 | 
+    exits: east->西厢房走道2
+    npcs:  仆役(x1)[friendly exp=100 ]  安妮儿(x1)[peaceful exp=5000000 ]
+    long:  你进入西厢房来，地下面西放著四张椅子，都搭著银红撒花椅被
+### d/latemoon/room/wroad1 | 西厢房走道 | 
+    exits: north->后厅走道2  south->西厢房走道2
+    long:  通过后厅走道，接著你走进西厢房走道。长长的走道中，纯金
+### d/latemoon/room/wroad2 | 西厢房走道2 | 
+    exits: north->西厢房走道  east->内厅4  west->西厢房  southup->二楼走廊
+    long:  你走在西厢房走道上。长长的走道中，纯金成的长灯架上挂了一排
+### d/latemoon/sroad1 | 山路12 | outdoors=latemoon
+    exits: north->晚月庄后门  southeast->蜿蜒小径2
+    long:  你走在一条蜿蜒的小径, 小径的两旁是半个人高的杂草, 你可以感受
+### d/latemoon/sroad2 | 蜿蜒小径2 | outdoors=latemoon
+    exits: northwest->山路12  east->小径3
+    long:  你走在这条蜿蜒的小径上, 本来向北走的小径被一道峭壁挡住了,
+### d/latemoon/sroad3 | 小径3 | outdoors=latemoon
+    exits: west->蜿蜒小径2  east->蜿蜒小径
+    long:  条蜿蜒的小径通往东南方, 在你的东面是一道峭壁, 而在你的
+### d/latemoon/sroad4 | 蜿蜒小径 | outdoors=lateroom
+    exits: west->小径3  south->小径4
+    npcs:  蝴蝶(x1)[peaceful exp=100 ]
+    long:  这条蜿蜒的小径通往西南方, 西边是一片茂密的竹林, 小
+### d/latemoon/sroad5 | 小径4 | outdoors=latemoon
+    exits: north->蜿蜒小径  east->隧道
+    npcs:  蝴蝶(x1)[peaceful exp=100 ]
+    long:  这条蜿蜒的小径通往东南方, 在你的东面是一处陡坡, 而在你的
+### d/latemoon/upstar/upcenter | 佛堂门前 | 
+    exits: west->佛堂  north->二楼走廊2  south->二楼走廊
+    long:  这里是庄院二楼的佛堂门前，你可以闻到一股浓郁的檀香气息。
+### d/latemoon/upstar/uplook | 观景台 | outdoors=latemoon | kw=jump
+    exits: west->前堂楼  jump->前院
+    npcs:  金丝雀(x2)[peaceful exp=1000 ]
+    long:  这是晚月庄的前堂楼观景台，站在台前你可以看到整个庄院的  
+### d/latemoon/upstar/uproom | 佛堂 | 
+    exits: east->佛堂门前
+    npcs:  人灵「区冥」(x1)[friendly exp=50000000 ]
+    long:  这是专供庄内祭祀的佛堂，是一座精构楼阁，屋顶覆以琉璃瓦，四
+### d/latemoon/upstar/uproom2 | 翠湘阁 | 
+    exits: south->二楼走廊3
+    npcs:  莫欣芳(x1)[ exp=200000 ]
+    long:  这是晚月庄的舞曲步法研究室, 名曰「翠湘」。墙上刻画著各种
+### d/latemoon/upstar/uproom3 | 缀芳阁 | 
+    exits: north->二楼走廊4  ACT:do_ponder(ponder)
+    npcs:  邢千慧(x1)[ exp=250000 ]  cake(x1)
+    long:  这是晚月庄让弟子们静修的地方, 名曰「缀芳」。简单的布置加上
+### d/latemoon/upstar/upstar1 | 二楼走廊2 | 
+    exits: east->二楼走廊3  south->佛堂门前  northdown->后厅走道2
+    long:  你走在后厅二楼的走廊上，庄内像这样的走廊很多，你若没有地
+### d/latemoon/upstar/upstar2 | 二楼走廊 | 
+    exits: east->二楼走廊4  north->佛堂门前  southdown->西厢房走道2
+    long:  你走在后厅二楼的走廊上，庄内像这样的走廊很多，你若没有地
+### d/latemoon/upstar/upstar3 | 二楼走廊4 | 
+    exits: west->二楼走廊  north->前堂楼  south->缀芳阁
+    long:  你走在后厅二楼的走廊上，庄内像这样的走廊很多，你若没有地
+### d/latemoon/upstar/upstar4 | 二楼走廊3 | 
+    exits: west->二楼走廊2  south->前堂楼  north->翠湘阁
+    long:  你走在后厅二楼的走廊上，庄内像这样的走廊很多，你若没有地
+### d/latemoon/upstar/upstarc | 前堂楼 | 
+    exits: east->观景台  north->二楼走廊3  south->二楼走廊4
+    long:  这里是庄院二楼的前堂楼，有著传统的古式建筑风格。由上好的        

@@ -1,0 +1,5 @@
+07:11:20 rekit: login in 卧龙岗: exp 209318 pot 5  气 2997/2997 (100 %)  神 100/100 (100 %)  内力 (11110, 11110, 1)
+07:11:21 rekit: carrying ['你身上带著下列这些东西(负重 12%)：', '竹剑(Bamboo sword)', '□牛皮盾(Leather shield)', '□布衣(Cloth)', '九百三十二文钱(Coin)', '九十一两银子(Silver)', '一两黄金(Gold)']
+07:11:24 rekit: corpses 10 - the blade carried: True
+07:11:25 rekit CRASH: Traceback (most recent call last): |   File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/copy_rekit.py", line 225, in main |     log('rekit: bandits -> %s; carrying %s' % (bandits(p, time.time() + 900), carried(p))) |                                                ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^ |   File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/copy_rekit.py", line 175, in bandits |     tx_sched.S['stance'] = None |     ^^^^^^^^ | NameError: name 'tx_sched' is not defined | 
+07:11:30 saved and quit (城隍庙)

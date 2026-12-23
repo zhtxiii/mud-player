@@ -1,0 +1,30 @@
+顾星尘's save: MUD-ES2/mudlib/data/user/x/xingchen.o (2026-12-13 15:19:13)
+what differs in the copy: title: '封山剑派第十四代弟子' -> '普通百姓'; startroom: '/d/snow/schoolhall' -> '/d/snow/temple'; id: 'xingchen' -> 'xingchener'; name: '顾星尘' -> '顾星尘二'; betrayer: 1 -> 0; enter_time: 1795754550 -> None; family: None -> 0; generation: 14 -> None; privs: 0 -> None
+skills: [('fonxanforce', 40), ('force', 27), ('liuh-ken', 9), ('unarmed', 42), ('dodge', 58), ('sword', 91), ('spring-blade', 13), ('fonxansword', 123), ('parry', 65)] | exp 190772 | max_force 350 | autoload "/obj/money/coin:12","/obj/money/gold:1","/obj/money/silver:61"
+record: /home/user/project/mud_player/mud-migration-20261130/evidence/於兰天武/H-副本入花紫会-20261221.txt
+Traceback (most recent call last):
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/copy_join.py", line 437, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/copy_join.py", line 418, in main
+    join(pw, out)
+    ~~~~^^^^^^^^^
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/copy_join.py", line 317, in join
+    found = search(['get silver', 'apprentice ' + C.TEACHER], joined, 1500, leave=True)
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/copy_join.py", line 232, in search
+    raise AssertionError('陆得财 did not take a disciple: ' + t.strip()[-300:])
+AssertionError: 陆得财 did not take a disciple: ad)
+  六十一两银子(Silver)
+  卖饼大叔(Cake vendor)
+> 你捡起一些银子。
+> 你想要拜陆得财为师。
+陆得财正盯著你看，不知道打些什麽主意。
+陆得财说道：我们花紫会只收化子，壮士您还是回去享福吧。
+
+> 
+▲ 福林大街3
+  你现在正走在一条宽敞的街道上，这里是乔阴县联通南北城门的福林大街，街道从这里向南北延伸，往北远远地可以望见北门的石牌楼，南边不远处则是乔阴县城著名的地标「树王坟」，你的东边有一家三层楼的酒馆，西边则是远近驰名的老姚布庄，街上不时有贩夫走卒穿梭而过，十分热闹。
+  太阳正高挂在西方的天空中。
+  这里明显的出口是 north 和 south。
+>
+exit 1

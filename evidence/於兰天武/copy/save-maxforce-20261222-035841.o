@@ -1,0 +1,7 @@
+#/obj/user.c
+conditions (["drunk":4,])
+dbase (["quest":(["exp_bonus":30,"quest":"跛僧人","pot_bonus":20,"quest_type":"杀","score":10,"time":300,]),"sen":100,"title":"花紫会第五代弟子","water":73,"channels":({"chat",}),"per":25,"birthday":1795742914,"default_actions":,"class":"beggar","race":"人类","env":(["wimpy":25,]),"kee":7,"startroom":"/d/snow/temple","gender":"男性","con":173,"betrayer":0,"max_gin":220,"cor":18,"potential":22706,"spi":13,"max_kee":2992,"name":"顾星尘二","mud_age":939989,"int":24,"eff_gin":220,"id":"xingchener","MKS":751,"actions":,"combat_exp":198105,"cps":22,"score":0,"food":59,"tfinished":0,"learned_points":22606,"kar":10,"force":11110,"bellicosity":749,"eff_sen":100,"max_force":11110,"marks":(["魏无极":1,]),"quest_factor":10,"age":24,"disable_type":" <昏迷不醒>","eff_kee":1406,"str":24,"task_time":1796478422,"family":(["enter_time":1797799546,"title":"弟子","privs":0,"master_id":"beggarhead","family_name":"花紫会","master_name":"陆得财","generation":5,]),"max_sen":100,"gin":220,])
+skills (["fonxanforce":40,"serpentforce":855,"force":855,"literate":1,"spicyclaw":45,"unarmed":45,"dodge":64,"spring-blade":13,"sword":91,"fonxansword":123,"parry":65,])
+learned (["fonxanforce":0,"serpentforce":11696,"force":211302,"literate":0,"spicyclaw":1090,"unarmed":1635,"dodge":2491,"sword":1475,"fonxansword":0,"parry":1917,])
+skill_map (["force":"serpentforce","sword":"fonxansword","parry":"fonxansword",])
+autoload ({"/obj/money/silver:118","/obj/money/coin:822",})

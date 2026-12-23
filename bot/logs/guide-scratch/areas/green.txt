@@ -1,0 +1,132 @@
+### d/green/cave0 | 洞口 | 
+    exits: south->小路的尽头  north->黑暗山洞2
+    npcs:  小孩(x2)[friendly exp= ]
+    long:  这里是山洞的入口, 往南看去是一条小小的碎石路, 两旁长满
+### d/green/cave1 | 黑暗山洞2 | 
+    exits: south->洞口  north->黑暗山洞
+    long:  山洞很矮，几乎站不直身子，脚下偶尔踩到石头或是些莫名其妙的东西，
+### d/green/cave2 | 黑暗山洞 | 
+    exits: south->黑暗山洞2  north->山路
+    long:  山洞很矮，几乎站不直身子，脚下偶尔踩到石头或是些莫名其妙的东西，
+### d/green/cavehall | 石室大厅 | valid_startroom=1);
+	setup();
+	replace_program(ROOM);
+}
+    exits: south->石室2
+    npcs:  绝尘子(x1)[ exp=2000000 ]
+    long:  这就是传说中的绝尘子的修行之所，北面是一座佛像，佛像顶部
+### d/green/closed | 绝地 | outdoors=green | kw=push
+    exits: ACT:do_push(push)
+    long:  这是一块绝地,四周没有任何出口,你不禁急得要哭了出来,忽然,你发现
+### d/green/eight0 | 迷阵7 | outdoors=green
+    exits: south->山路尽头  north->绝地  west->迷阵7  east->迷阵
+    long:  从这里向四周望去，只见一片无垠的绿野，然而地面上似乎
+### d/green/eight1 | 迷阵 | outdoors=green
+    exits: south->迷阵  north->迷阵3  west->绝地  east->迷阵7
+    long:  从这里向四周望去，只见群山环绕，不知所处，地面上似乎
+### d/green/eight2 | 迷阵3 | outdoors=green
+    exits: south->迷阵3  north->迷阵  west->迷阵5  east->绝地
+    long:  从这里向四周望去，只见四面环水，只有脚下一点陆地，水面上
+### d/green/eight3 | 迷阵5 | outdoors=green
+    exits: south->迷阵5  north->绝地  west->迷阵3  east->迷阵8
+    long:  从这里向四周望去，只见寒风阵阵，奇寒澈骨，如入北极风洞，四周
+### d/green/eight4 | 迷阵8 | outdoors=green
+    exits: south->绝地  north->迷阵2  west->迷阵8  east->迷阵5
+    long:  从这里向四周望去，只见铅云低沉，忽然一道闪电，跟着一阵巨雷，
+### d/green/eight5 | 迷阵2 | outdoors=green
+    exits: south->迷阵2  north->迷阵8  west->迷阵4  east->绝地
+    long:  从这里向四周望去，只见火光冲天，炽热难当，身旁似乎罩着一层
+### d/green/eight6 | 迷阵4 | outdoors=green
+    exits: south->迷阵2  north->迷阵6  west->绝地  east->迷阵4
+    long:  从这里向四周望去，只见身处一个大湖泊之中，脚下只有四尺见方的
+### d/green/eight7 | 迷阵6 | outdoors=green
+    exits: south->石室  north->迷阵6  west->迷阵4  east->绝地
+    long:  从这里向四周望去，只见长天一碧，沃野千里，正自心旷神怡，
+### d/green/entrance | 山路尽头 | 
+    exits: north->石室2  east->迷阵7  south->山路2
+    long:  你走到了山路的尽头，发现三面都是石壁，东面石壁上有一个洞口，洞内隐隐
+### d/green/field0 | 小广场 | 
+    exits: west->小巷子  south->村长的家  north->民宅3  east->采石场的空地
+    long:  这是一个小小的广场，地上铺著切割整齐的大石块。广场周围有几间
+### d/green/field1 | 采石场的空地 | outdoors=green
+    exits: west->小广场  south->工作站  north->民宅
+    npcs:  工匠的小孩(x1)[ exp=10 ]
+    long:  这是一片黄土空地，四周堆著一些切割整齐的大石块和碎石。往东看
+### d/green/house0 | 民宅2 | 
+    exits: east->三叉路口2
+    npcs:  妇人(x1)[ exp= ]  妇人(x1)[ exp=50 ]
+    long:  这是一间简陋的民宅，阴暗窄小的屋内散著一地的柴火和各式工具。
+### d/green/house1 | 工匠的家 | 
+    exits: south->小巷子
+    npcs:  工匠(x1)[ exp=100 ]
+    long:  这是一间普通的民宅，矮小的屋内整齐地堆著一排排的石板，墙上则
+### d/green/house2 | 民宅3 | 
+    exits: south->小广场
+    npcs:  老公公(x1)[friendly exp=70 ]  老婆婆(x1)[friendly exp=55 ]
+    long:  这是一间简陋的民宅, 屋顶隐约还可以看到一些破洞. 墙角堆
+### d/green/house3 | 民宅 | 
+    exits: south->采石场的空地
+    long:  这是一间民宅, 屋内除了一张石床外其他一无所有. 昏暗的屋
+### d/green/house4 | 村长的家 | 
+    exits: north->小广场
+    npcs:  村长(x1)[friendly exp=500 ]
+    long:  这是一间看起来有点不一样的民宅，屋子的中央有一个石制的炉子，
+### d/green/mpath0 | 山路 | 
+    exits: south->黑暗山洞  north->山路3
+    long:  这是一段荒芜的山路，显然很少有人走过，东面是陡峭的
+### d/green/mpath1 | 山路3 | 
+    exits: south->山路  north->山路2
+    long:  这是一段荒芜的山路，显然很少有人走过，东面是陡峭的
+### d/green/mpath2 | 山路2 | 
+    exits: south->山路3  north->山路尽头
+    long:  这是一段荒芜的山路，显然很少有人走过，东面是陡峭的
+### d/green/outdoor | 石室2 |  | kw=enter
+    exits: enter->石室大厅  south->山路尽头
+    long:  这是一间石室，室内透着一种说不清的神秘力量，西边有两张石椅
+### d/green/path0 | 小路的尽头 | outdoors=green
+    exits: north->洞口  south->小路
+    long:  小路到了这里以后往北变得很不明显, 往南还可以依稀看到村子的
+### d/green/path1 | 小路 | outdoors=green
+    exits: north->小路的尽头  south->三叉路口
+    long:  一条看来相当荒凉的小路, 两旁杂草丛生, 好像很久都没有人来过
+### d/green/path2 | 三叉路口 | outdoors=green
+    exits: south->三叉路口2  north->小路  west->土地庙
+    npcs:  小孩(x2)[ exp= ]
+    long:  小路到了这里往北就算是出了村子. 西边有一间小小的土地庙, 东
+### d/green/path3 | 三叉路口2 | outdoors=green
+    exits: north->三叉路口  south->小路2  west->民宅2  east->小巷子
+    long:  你来到一条三叉路口, 往东看去是另一条更小更窄的黄土路, 主要
+### d/green/path4 | 小路2 | outdoors=green
+    exits: south->石板路  north->三叉路口2  east->沈记商行
+    long:  你走在一条不算宽的碎石路上, 往北是一个交叉路口. 东边有一栋
+### d/green/path5 | 石板路 | outdoors=green
+    exits: west->石板路2  north->小路2  east->工作站2
+    long:  这是一条平整的石板路, 上面隐约可以看见两道很深的车轮, 看来
+### d/green/path6 | 石板路2 | outdoors=green
+    exits: west->山坳  east->石板路
+    long:  这是一条平整的石板路, 上面隐约可以看见两道很深的车轮, 看来
+### d/green/path8 | 小巷子 | outdoors=green
+    exits: west->三叉路口2  north->工匠的家  east->小广场
+    npcs:  小孩(x2)[friendly exp= ]
+    long:  这是一条小小的巷子，地上铺著碎石和黄土。南北各有一栋建筑，不
+### d/green/shop0 | 沈记商行 | 
+    exits: west->小路2
+    npcs:  沈万年(x1)[friendly exp=30 ]  妇人(x1)[ exp= ]
+    long:  这里是青石村唯一的商店 -- 沈记商行, 在这里村民可以购买
+### d/green/station0 | 工作站2 | outdoors=snow
+    exits: northeast->工作站  west->石板路  ACT:do_fillwater(fillwater)
+    npcs:  采石工(x3)[ exp= ]
+    long:  这里是采石场在村口的工作站，一栋小小的木屋立在东边，旁边是一
+### d/green/station1 | 工作站 | outdoors=green
+    exits: north->采石场的空地  southwest->工作站2
+    npcs:  采石工(x2)[ exp= ]
+    long:  这里是采石场的工作站，几间矮小的房舍延著山壁建造。靠南的山边
+### d/green/stoneroom | 石室 | 
+    exits: west->石室大厅  south->溪水边
+    long:  这是一间石室，西边有一个大厅，大厅中有光线透出来，因此可以看清
+### d/green/temple0 | 土地庙 | 
+    exits: east->三叉路口
+    long:  这是一间小小的土地庙, 庙内相当的暗, 一股湿气混上焚烧冥
+### d/green/water | 溪水边 | 
+    exits: west->石室2  north->石室  ACT:do_search(search)
+    long:  你来到了一条小溪的旁边，溪水很清澈，缓缓地向南流去，西面

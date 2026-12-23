@@ -1,0 +1,130 @@
+### d/snow/bank | 安记钱庄 | 
+    exits: east->雪亭镇街道2
+    npcs:  安惜迩(x1)[friendly exp=200000 ]
+    long:  这是一间素来以公平信用著称的钱庄，钱庄的老板还是个曾经中过
+### d/snow/crossroad | 山坳 | outdoors=snow
+    exits: north->山路8  east->石板路2  south->雪亭镇街道3
+    long:  这里是一处山坳，往南就是雪亭镇，一条蜿蜒的小径往东通往另一
+### d/snow/e_room | 客房5 | 
+    exits: west->饮风客栈二楼
+    long:  这是一间打扫得相当乾净的客房，虽然所有的家俱看起来都相当朴
+### d/snow/eroad1 | 黄土小径3 | outdoors=snow
+    exits: east->黄土小径2  north->城隍庙  west->雪亭镇街道6
+    long:  这是一条普通的黄土小径，弯弯曲曲往东一路盘旋上山，北边有
+### d/snow/eroad2 | 黄土小径2 | outdoors=snow
+    exits: east->山路11  west->黄土小径3
+    npcs:  野狗(x2)[ exp= ]
+    long:  这是一条普通的黄土小径，小径往西南通往一处山间的平地，从这
+### d/snow/eroad3 | 山路11 | outdoors=snow
+    exits: south->林间小路3  east->青石官道4  west->黄土小径2
+    long:  这是一条说宽不宽，说窄倒也不窄的山路，路面用几块生满青苔的
+### d/snow/guestroom | 客房3 | 
+    exits: north->天井
+    long:  这里是一间布置得相当雅致的厢房，从窗子可以看到北边的天井跟
+### d/snow/herbshop | 桑邻药铺 | 
+    exits: east->雪亭镇街道5
+    npcs:  杨掌柜(x1)[friendly exp=1300 ]  樵夫(x1)[ exp=140 ]
+    long:  这里是一间规模不小的药铺，奇怪的是，在这里你闻不到一丝药铺
+### d/snow/herbshop1 | 药铺密室 | 
+    long:  这是一间光线阴暗的密室，从地上厚厚的灰尘看得出来这里很少有
+### d/snow/hockshop | 丰登当铺 | 
+    exits: west->雪亭镇街道5  east->储藏室2
+    long:  这是一家中等规模的当铺，老旧的柜台上放著一张木牌(sign)，屋
+### d/snow/hockshop2 | 储藏室2 | 
+    exits: west->丰登当铺
+    long:  这里是丰登当铺的储藏室，有时候当铺里的大朝奉会把铺里存不下
+### d/snow/inn | 饮风客栈 | valid_startroom=item_desc
+    exits: east->广场  up->饮风客栈二楼  northwest->巫师会客室
+    npcs:  旅客(x2)[friendly exp=600 ]  店小二(x1)[friendly exp=10000 ]  coin(x99)
+    long:  你现在正站在雪亭镇南边的一家小客栈里，这家客栈虽小，却是方圆
+### d/snow/inn_2f | 饮风客栈二楼 | 
+    exits: west->客房4  north->客房2  down->饮风客栈  east->客房5
+    npcs:  老鼠(x6)[ exp= ]
+    long:  你现在来到了饮风客栈的二楼，这家客栈有个很奇怪的规矩，就是只留宿
+### d/snow/innerhall | 武馆内院 | 
+    exits: west->天井
+    long:  这里是淳风武馆的内院，平常武馆弟子没有馆主的允许是不敢到这
+### d/snow/inneryard | 天井 | outdoors=snow
+    exits: south->客房3  north->书房  west->淳风武馆大厅  east->武馆内院
+    long:  这里是淳风武馆中的天井，往西走可以回到正厅，往北边是书房，
+### d/snow/mstreet1 | 雪亭镇街道2 | outdoors=snow
+    exits: west->安记钱庄  south->广场  north->雪亭镇街道  east->淳风武馆大门
+    long:  你现在正走在雪亭镇的街道上，东边不远处有一间高大的院子，门
+### d/snow/mstreet2 | 雪亭镇街道 | outdoors=snow
+    exits: north->雪亭镇街道5  south->雪亭镇街道2  west->打铁铺子  east->d/snow/workplace
+    npcs:  醉汉(x1)[heroism exp=100 ]  收破烂的(x1)[ exp=10 ]
+    long:  你现在正走在雪亭镇的大街，往南直走不远处是镇上的广场，在你
+### d/snow/mstreet3 | 雪亭镇街道5 | outdoors=snow
+    exits: south->雪亭镇街道  north->雪亭镇街道3  east->丰登当铺  west->桑邻药铺
+    long:  这里是雪亭镇的大街，东边有一栋陈旧的建筑，看起来像是什么店
+### d/snow/mstreet4 | 雪亭镇街道3 | 
+    exits: north->山坳  south->雪亭镇街道5  west->雪亭驿
+    long:  这里是雪亭镇的大街，一条小巷子通往东边，西边则是一间驿站，
+### d/snow/n_room | 客房2 | 
+    exits: south->饮风客栈二楼
+    long:  这是一间打扫得相当乾净的客房，虽然所有的家俱看起来都相当朴
+### d/snow/nyard | 书房 | 
+    exits: south->天井
+    npcs:  昭仪(x1)[ exp=4000 ]
+    long:  这里是一间整理得相当乾净的书房，红木桌椅上铺著蓝绸巾，显得
+### d/snow/postoffice | 雪亭驿 | 
+    exits: east->雪亭镇街道3
+    npcs:  杜宽(x1)[friendly exp=800 ]
+    long:  这里是负责雪亭镇官府文书跟军令往来的雪亭驿，但是因为出了雪
+### d/snow/school | 书院 | 
+    exits: north->雪亭镇街道4
+    npcs:  魏无极(x1)[peaceful exp= ]
+    long:  这里是一间宽敞的书院，虽然房子看起来很老旧了，但是打扫得很
+### d/snow/school1 | 淳风武馆大门 | outdoors=snow
+    exits: west->雪亭镇街道2  east->淳风武馆教练场
+    npcs:  水烟阁武士(x1)[peaceful exp=20000 ]
+    long:  你现在正站在一间大宅院的入口，两只巨大的石狮镇守在大门的两
+### d/snow/school2 | 淳风武馆教练场 | outdoors=snow
+    exits: north->兵器储藏室  west->淳风武馆大门  east->淳风武馆大厅
+    npcs:  武馆弟子(x6)[ exp=100 ]  李火狮(x1)[heroism exp=3000 ]
+    long:  你现在正站在一个宽敞的教练场中，地上铺著黄色的细砂，许多人
+### d/snow/schoolhall | 淳风武馆大厅 | valid_startroom=obj/board/swordsman_b
+    exits: west->淳风武馆教练场  east->天井
+    npcs:  柳淳风(x1)[ exp=1000000 ]
+    long:  这里是淳风武馆的正厅，五张太师椅一字排开面对著门口，这是武
+### d/snow/secret_storage | 地下密室2 | 
+    npcs:  牛皮盾(x1)[ exp= ]
+    long:  这里是一间窄小的密室，你的面前只有一个破旧的小床(bed)跟一
+### d/snow/smithy | 打铁铺子 | 
+    exits: east->雪亭镇街道
+    npcs:  王铁匠(x1)[ exp=400 ]
+    long:  这里是一间打铁铺子，从火炉中冒出的火光将墙壁映得通红，屋子
+### d/snow/square | 广场 | outdoors=snow
+    exits: north->雪亭镇街道2  west->饮风客栈  south->雪亭镇街道6  east->城隍庙
+    npcs:  旅客(x3)[friendly exp=600 ]
+    long:  这里是雪亭镇镇前广场的空地，地上整齐地铺著大石板。广场中央有
+### d/snow/sroad1 | 雪亭镇街道6 | outdoors=snow
+    exits: west->雪亭镇街道4  north->广场  south->黄土路2  east->黄土小径3
+    long:  这里是雪亭镇的街道，往北是一个热闹的广场，南边是条小路通往
+### d/snow/sroad2 | 雪亭镇街道4 | outdoors=snow
+    exits: west->青石官道2  south->书院  east->雪亭镇街道6
+    npcs:  农夫(x2)[friendly exp=20 ]
+    long:  这里是雪亭镇的街道，你的北边有一家客栈，从这里就可以听到客
+### d/snow/sroad3 | 青石官道2 | outdoors=snow
+    exits: west->青石官道  east->雪亭镇街道4
+    long:  这是一条宽敞坚实的青石板铺成的大道，路上车马的痕迹已经在路
+### d/snow/sroad4 | 青石官道 | outdoors=snow
+    exits: north->青石官道3  east->青石官道2  southwest->碎石小路
+    npcs:  疯狗(x1)[aggressive exp=100 ]
+    long:  这是一条宽敞坚实的青石板大道，大道两旁种著整齐的花木，从这
+### d/snow/sroad5 | 青石官道3 | outdoors=snow
+    exits: west->青石官道7  south->青石官道
+    long:  这是一条宽敞坚实的青石板大道，大道两旁种著整齐的花木，从这
+### d/snow/temple | 城隍庙 | no_fight=1
+    exits: south->黄土小径3  west->广场
+    npcs:  paper_seal(x2)  庙祝(x1)[friendly exp=1 ]  功德箱(x1)[ exp= ]
+    long:  这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城
+### d/snow/w_room | 客房4 | 
+    exits: east->饮风客栈二楼
+    long:  这是一间打扫得相当乾净的客房，虽然所有的家俱看起来都相当朴
+### d/snow/weapon_storage | 兵器储藏室 |  | kw=push
+    exits: south->淳风武馆教练场  ACT:do_push(push)
+    npcs:  玉竹剑(x1)[ exp= ]
+    long:  这是一间堆满各式兵器、刀械的储藏室，各式武器都依照种类、长
+### d/snow/workplace | ? | 
+    exits: ACT:do_work(work)

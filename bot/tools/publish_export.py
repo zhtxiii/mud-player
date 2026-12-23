@@ -35,7 +35,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 BOT = os.path.dirname(HERE)
 ROOT = os.path.dirname(BOT)
 SKIP_TOP = {'_downloads', 'MUD-ES2', 'MUD-ES2-push', '.git'}
-SKIP_REPORT_BUILD = re.compile(r'^(fonts|pages|skel|fonttest|digest-|report-cover\.pdf$|report-body\.pdf$)')
+# what the two reports' build directories hold only as intermediates (made again by their build scripts)
+REPORT_BUILD_SKIP = {
+    'report-20261213': re.compile(r'^(fonts|pages|skel|fonttest|digest-|report-cover\.pdf$|report-body\.pdf$)'),
+    'report-20261222-copy': re.compile(r'^(fonts|pages|view|summary-cover\.pdf$|summary-body\.pdf$)'),
+}
 TOOLS_SELF = ('publish_export.py', 'publish_scan.py', 'publish_remote_check.py')     # in bot/tools: their text names the hash's shape
 
 
@@ -60,7 +64,8 @@ def ignore(directory, names):
             out.append(n)
         elif n == '__pycache__' or n.endswith(('.pyc', '.pid')):
             out.append(n)
-        elif rel == os.path.join('report-20261213', 'build') and SKIP_REPORT_BUILD.match(n):
+        elif len(parts := rel.split(os.sep)) == 2 and parts[1] == 'build' and parts[0] in REPORT_BUILD_SKIP \
+                and REPORT_BUILD_SKIP[parts[0]].match(n):
             out.append(n)
         elif os.path.isdir(p) and not os.listdir(p) and n.endswith('.lock'):
             out.append(n)                        # a lock directory a watcher has left
@@ -193,40 +198,53 @@ def verify(dest):
     return sum(found.values()) + hashed + errors, files
 
 
-README = '''# 东方故事Ⅱ（ES2 mudlib）：不作弊打败於兰天武的全过程
+README = '''# 东方故事Ⅱ（ES2 mudlib）：不作弊打败於兰天武的全过程、副本的培养，和一份玩家攻略
 
 一个只发普通游戏指令的 telnet 机器人，带着角色**顾星尘**在《东方故事Ⅱ》里从零练了 **16 天 5 小时 51 分**
 （2026-11-27 09:28 建号 → 2026-12-13 15:18:50），不改存档、不动源码，在水烟阁正厅的**第一场比试**里打败了
 传功使「大天邪」**於兰天武**。打赢时经验 190,772，封山剑法 123，全程死亡 0 次。
 
-这个仓库是整件事的全貌：游戏、机器人、每一份证据，以及一份 35 页的报告。
+之后（2026-12-21 至 12-23）用顾星尘的存档复制出第二个角色**顾星尘二**——存档只动过游戏自己允许的那一处
+（清除一次叛师标记）——先入花紫会学能练的内功，再改投封山剑派，在第 7 场正式比试里打败了掌门**柳淳风**。
+全程没有作弊；12-23 早晨死过一次，经过写进了记录。
 
-**报告：[`report-20261213/顾星尘攻略全记录-20261213.pdf`](report-20261213/顾星尘攻略全记录-20261213.pdf)**
-——任务、探索、打法的形成、困难与意外、反思、十三张游戏截图、模型能力的说明。
+再后（2026-12-23）把游戏的规则一条条从源码里读出来，写成一份**玩家攻略**，用来代替游戏里残缺、过时的帮助。
+
+这个仓库是整件事的全貌：游戏、机器人、每一份证据、两份报告和一份攻略。
+
+- **报告一（35 页）：[`report-20261213/顾星尘攻略全记录-20261213.pdf`](report-20261213/顾星尘攻略全记录-20261213.pdf)**
+  ——顾星尘：任务、探索、打法的形成、困难与意外、反思、十三张游戏截图、模型能力的说明。
+- **报告二（15 页）：[`report-20261222-copy/顾星尘二-培养与比试总结-20261223.pdf`](report-20261222-copy/顾星尘二-培养与比试总结-20261223.pdf)**
+  ——顾星尘二：培养路线、正循环的实测、七场比试、一次死亡、代价与反思（另有同名的 `.md`）。
+- **玩家攻略：[`玩家攻略/README.md`](玩家攻略/README.md)**
+  ——新手上路、指令大全、人物与数值、技能、战斗、门派、世界与路线、物品、任务、生存须知，以及对游戏自带帮助的逐条勘误。
 
 ## 目录
 
 | 路径 | 是什么 |
 | --- | --- |
-| `MUD-ES2/` | 游戏：FluffOS 驱动的配置、ES2 mudlib（1,816 个 LPC 文件）、网页客户端。是 [zhtxiii/MUD-ES2](https://github.com/zhtxiii/MUD-ES2) 在提交 `9271cfd` 的全部 2,769 个文件，也就是训练期间服务器实际运行的那一份（仓库里的 `fluffos_src` 只是另一个仓库的子模块引用，不在其中）；游戏的提交历史在那个仓库里 |
-| `bot/` | 机器人：调度器 `tx_run.py`、比武代码 `tx_duel.py`、补丁与演练 `tools/`、每个补丁之前的备份 `backups/` |
-| `bot/logs/` | 运行记录：每一班会话的原始日志（逐字节，含颜色码）、`long.out`、逐项活动 `run_events.log`、比武实验室六个替身角色的记录 |
-| `evidence/` | 证据：从 `INDEX.md` 进；`於兰天武/E-迁移Linux与调度器重写-20261205.txt` 是 12-05 起的工作日志（写报告时 3,126 行，更正都在原地用【】标出）；`duel/` 是打赢那一场的逐字记录与存档副本 |
-| `report-20261213/` | 报告的 PDF、生成它的脚本、十三张截图及其来源清单 |
-| `run/` | 启动与停止脚本、systemd 用户单元 |
-| `README-迁移说明.md` | 12-05 迁移到 Linux 的详细说明（环境、调度器、问题清单） |
+| `MUD-ES2/` | 游戏：FluffOS 驱动的配置、ES2 mudlib（1,816 个 LPC 文件）、网页客户端。是 [zhtxiii/MUD-ES2](https://github.com/zhtxiii/MUD-ES2) 在提交 `9271cfd` 的全部 2,769 个文件，也就是两次培养期间服务器实际运行的那一份（运行目录与它只差一份运行期日志；仓库里的 `fluffos_src` 只是另一个仓库的子模块引用，不在其中）；游戏的提交历史在那个仓库里 |
+| `bot/` | 机器人：顾星尘的调度器 `tx_run.py`、比武代码 `tx_duel.py`；顾星尘二的训练 `copy_run.py`、守护 `copy_keep.py`、比试 `copy_duel.py`；`tools/` 下是补丁、演练、比试模型 `bout_sim.py`、经验模型 `exp_routes.py`、发布工具等一百多个脚本；`backups/` 是每个补丁之前的备份 |
+| `bot/logs/` | 运行记录：`xingchen/`（顾星尘）和 `xingchener/`（顾星尘二）里每一班会话的原始日志（逐字节，含颜色码）、`long.out`、逐项活动 `run_events.log`；`duel-lab/` 是比武实验室六个替身角色的记录；`guide-scratch/` 是写攻略时的事实表和生成表格的脚本 |
+| `evidence/` | 证据：从 `INDEX.md` 进。`於兰天武/E-迁移Linux与调度器重写-20261205.txt` 是 12-05 起的工作日志（现在 {lines} 行，更正都在原地用【】标出）；`duel/` 是打赢於兰天武那一场的逐字记录与存档副本；`copy-duel/`、`K-副本训练阶段.txt`、`L-副本比试柳淳风.txt` 是顾星尘二的训练与七场比试 |
+| `report-20261213/` | 报告一的 PDF、生成它的脚本、十三张截图及其来源清单 |
+| `report-20261222-copy/` | 报告二的 PDF、Markdown 和生成它的脚本 |
+| `玩家攻略/` | 玩家攻略：README 导读和 13 章 |
+| `run/` | 启动与停止脚本、systemd 用户单元（游戏、顾星尘的训练、顾星尘二的训练） |
+| `README-迁移说明.md` | 12-05 迁移到 Linux 的详细说明（环境、调度器、问题清单）；第八节是顾星尘二的培养 |
 
 ## 怎么读
 
-1. 先看报告（35 页）。每一句话都能在 `evidence/` 和 `bot/logs/` 里找到出处，报告附录 B 列了入口。
-2. 原始会话日志在仓库里是 xz 压缩的（485 个文件，压前 464 MB）。要看时还原，解开后与当时写下的逐字节相同：
+1. 先看两份报告。每一句话都能在 `evidence/` 和 `bot/logs/` 里找到出处，报告的附录列了入口。
+2. 想玩这个游戏，看 `玩家攻略/README.md`，从《新手上路》开始。
+3. 原始会话日志在仓库里是 xz 压缩的（{n} 个文件，压前 {before} MB）。要看时还原，解开后与当时写下的逐字节相同：
 
    ```bash
    bash bot/tools/unpack_logs.sh
-   python3 -X utf8 bot/tools/rawview.py bot/logs/xingchen/session-20261213-083830.raw.log show 296595 296623   # 打赢的那一场
+   python3 -X utf8 bot/tools/rawview.py bot/logs/xingchen/session-20261213-083830.raw.log show 296595 296623   # 打赢於兰天武的那一场
    ```
 
-3. 游戏的规则是从源码里读出来的，`evidence/於兰天武/` 下的各份记录都写着文件、函数、行号。
+4. 游戏的规则是从源码里读出来的：`evidence/於兰天武/` 下的各份记录都写着文件、函数、行号，攻略各章的开头也列了依据。
 
 ## 怎么跑
 
@@ -235,31 +253,42 @@ README = '''# 东方故事Ⅱ（ES2 mudlib）：不作弊打败於兰天武的�
   systemd 用户单元在 `run/systemd-user/`。
 - **机器人**：密码不随仓库发布。复制 `bot/secrets.example.json` 为 `bot/secrets.json` 并填上密码；Bark 推送的
   设备密钥放在 `bot/tools/bark.key`（或环境变量 `BARK_KEY`）。之后 `python3 -X utf8 bot/tx_run.py [分钟]`。
-- **重新生成报告**：`~/.venvs/zcode-pdf/bin/python -X utf8 -W ignore report-20261213/build/build_report.py`
-  （需要 ReportLab、pypdf、PyMuPDF、fontTools 和系统里的 Noto Sans CJK；字体由 `bot/tools/cjk_ttf.py` 现转）。
+  比武实验室的替身和顾星尘二的密码在 `bot/logs/duel-lab/accounts.json`，公开副本里是占位符 `<PASSWORD-lab-password>`，要自己填。
+- **重新生成报告**（需要 ReportLab、pypdf、PyMuPDF、fontTools 和系统里的 Noto Sans CJK；字体由 `bot/tools/cjk_ttf.py` 现转）：
+  `python3 -X utf8 -W ignore report-20261213/build/build_report.py` 和
+  `python3 -X utf8 -W ignore report-20261222-copy/build/build_summary.py`。
   报告脚本里的项目根目录是写死的本机路径（`report_lib.py` 的 `ROOT`），换机器要改。
+- **重新生成攻略里的任务表和路线**：见 `玩家攻略/README.md` 的末尾，脚本在 `bot/logs/guide-scratch/`。
 
 ## 这份公开副本和原始目录的差别
 
 只做了四件事，原始文件一个都没有改：
 
-1. 去掉密钥：Bark 设备密钥、两个游戏账号的密码、比武实验室替身的密码、建号时填的电子邮箱，以及证据里两份登录存档副本的密码哈希。代码改为从未发布的
-   `bot/secrets.json`、`bot/tools/bark.key` 读取；文档里换成占位符。生成这份副本的脚本是 `bot/tools/publish_export.py`，
-   它最后会整棵树再查一遍，确认一个密钥都不剩。
-2. 不带 `_downloads/`（1.2 GB 的第三方下载）和报告的中间产物（转换出来的字体、页图、试排文件）。
+1. 去掉密钥：Bark 设备密钥、顾星尘和云无心的游戏密码、比武实验室替身与顾星尘二的密码、建号时填的电子邮箱，
+   以及证据里登录存档副本的密码哈希。代码改为从未发布的 `bot/secrets.json`、`bot/tools/bark.key` 读取；
+   `accounts.json` 和文档里换成占位符。生成这份副本的脚本是 `bot/tools/publish_export.py`，
+   它最后会整棵树再查一遍（压缩的日志解开查），确认一个密钥都不剩。
+2. 不带 `_downloads/`（1.2 GB 的第三方下载）和两份报告的中间产物（转换出来的字体、页图、试排文件）。
 3. 原始会话日志逐个 xz 压缩。
 4. `MUD-ES2/` 取的是已推送的那一版（`9271cfd`），运行期日志 `mudlib/log/` 与存档 `mudlib/data/` 不在其中。
 
 ## 谁做的
 
-练功的规则、机器人和这份报告由智能体 ZCode 完成；2026-12-05 16:48 之后的记录写明所用模型是 GLM-5.4，
-更早的记录（11-25 到 11-30）没有写明。几处拿不准算不算作弊的地方由仓库主人裁定，原话收在报告第一章。
+练功的规则、机器人、报告和攻略由智能体 ZCode 完成；2026-12-05 16:48 之后的记录写明所用模型是 GLM-5.4，
+更早的记录（11-25 到 11-30）没有写明。几处拿不准算不算作弊的地方由仓库主人裁定，原话收在报告一第一章。
 '''
 
 
-def write_repo_files(dest):
+def write_repo_files(dest, logs=None):
+    """README.md and .gitignore of the copy; `logs` = (how many raw logs, bytes before, bytes after xz)"""
+    text = README
+    if logs:
+        rec = os.path.join(dest, 'evidence', '於兰天武', 'E-迁移Linux与调度器重写-20261205.txt')
+        lines = open(rec, encoding='utf-8').read().count('\n') if os.path.exists(rec) else 0
+        text = text.replace('{lines}', format(lines, ',')).replace('{n}', format(logs[0], ',')).replace(
+            '{before}', '%.0f' % (logs[1] / 1048576))
     with open(os.path.join(dest, 'README.md'), 'w', encoding='utf-8') as f:
-        f.write(README)
+        f.write(text)
     with open(os.path.join(dest, '.gitignore'), 'w', encoding='utf-8') as f:
         f.write('''# secrets (the *.example files are published)
 bot/secrets.json
@@ -277,6 +306,11 @@ report-20261213/build/fonts/
 report-20261213/build/pages/
 report-20261213/build/report-cover.pdf
 report-20261213/build/report-body.pdf
+report-20261222-copy/build/fonts/
+report-20261222-copy/build/pages/
+report-20261222-copy/build/view/
+report-20261222-copy/build/summary-cover.pdf
+report-20261222-copy/build/summary-body.pdf
 ''')
 
 
@@ -319,8 +353,8 @@ def build(dest, commit):
         else:
             shutil.copy2(src, os.path.join(dest, name))
     changed = scrub(dest, sec)
-    write_repo_files(dest)
     n, before, after = compress(dest)
+    write_repo_files(dest, (n, before, after))
     return changed, n, before, after
 
 

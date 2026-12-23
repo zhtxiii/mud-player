@@ -1,0 +1,51 @@
+### d/goathill/canyon1 | 峡谷 | 
+    exits: northdown->峡谷2  south->山路9
+    long:  你现在正走在一条狭长的峡谷之中，东西两边都是高不可攀的峭壁
+### d/goathill/canyon2 | 峡谷2 | 
+    exits: northeast->峡谷3  southup->峡谷
+    long:  你现在正走在一条狭长的深谷之中，东西两面都是高不可攀的峭壁
+### d/goathill/canyon3 | 峡谷3 | 
+    exits: east->岩洞  southwest->峡谷2
+    long:  你现在正走在一条峡谷的谷底，这里的峭壁斜度之大让你胆颤心惊
+### d/goathill/cavern1 | 岩洞 | 
+    exits: southeast->岩洞3  northeast->岩洞2  west->峡谷3
+    npcs:  岩蛭(x2)[ exp=1000 ]
+    long:  这个岩洞的内部似乎远比你想像得大，岩壁上有一条条的深沟彷佛
+### d/goathill/cavern2 | 岩洞2 | 
+    exits: east->岩穴  southwest->岩洞
+    npcs:  肥岩蛭(x1)[ exp=3000 ]  岩蛭(x3)[ exp=1000 ]
+    long:  你现在正在一个黑漆漆的岩洞中摸索前进，西南边隐隐有些光亮，
+### d/goathill/cavern3 | 岩穴 | 
+    exits: west->岩洞2
+    npcs:  大岩蛭(x2)[ exp=4000 ]  巨岩蛭(x2)[ exp=10000 ]
+    long:  这里一片黑漆漆，你必须全靠摸索才能不至于撞到岩壁，你听到东
+### d/goathill/cavern4 | 岩洞3 | 
+    exits: northwest->岩洞
+    npcs:  岩蛭(x2)[ exp=1000 ]  大岩蛭(x1)[ exp=4000 ]
+    long:  这里是一处阴暗的岩洞，等你走近这个岩洞才发现原来是死路，东
+### d/goathill/mroad1 | 山路8 | outdoors=goathill
+    exits: north->山路10  south->山坳
+    long:  你现在正走在一条崎岖的山路上，凹凹凸凸的山石刺得你的脚底隐
+### d/goathill/mroad2 | 山路10 | outdoors=goathill
+    exits: northeast->山路6  south->山路8
+    long:  你现在正走在一条崎岖的山路上，路面到处生满了及膝的杂草丛，
+### d/goathill/mroad3 | 山路6 | outdoors=goathill
+    exits: northup->山路转角  east->小土地庙  southwest->山路10
+    long:  你现在正走在一条崎岖的山路上，东边的路旁一个山壁的裂缝里有
+### d/goathill/mroad4 | 山路转角 | outdoors=goathill
+    exits: east->山路7  southdown->山路6
+    npcs:  土匪爪牙(x3)[aggressive exp=6000 ]  土匪首领(x1)[aggressive exp=14000 ]
+    long:  你现在正走在一条崎岖山路的转角处，山路望东通往野羊山上，从
+### d/goathill/mroad5 | 山路7 | outdoors=goathill
+    exits: northeast->山路9  east->岩石坡  west->山路转角
+    long:  这里是一段狭窄的山路，往东不远处的岩壁边上有一座石屋，路旁
+### d/goathill/mroad6 | 山路9 | outdoors=goathill
+    exits: north->峡谷  southwest->山路7  south->岩石坡
+    long:  你现在正走在一条崎岖的山路上，往北是一个峡谷，通过「飞火崖
+### d/goathill/slope1 | 岩石坡 | outdoors=goathill
+    exits: north->山路9  west->山路7
+    long:  这里是一处岩石斜坡，斜坡上到处布满乱石及杂草，东边的岩壁边
+### d/goathill/temple1 | 小土地庙 | 
+    exits: west->山路6
+    npcs:  黄霸(x1)[friendly exp=150000 ]
+    long:  你现在正站在一间小土地庙中，这座庙的南北两面都是利用了山壁

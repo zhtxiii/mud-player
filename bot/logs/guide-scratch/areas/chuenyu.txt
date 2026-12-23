@@ -1,0 +1,130 @@
+### d/chuenyu/base_b_m | 黑松山脚 | outdoors=chuenyu
+    exits: south->山脚乡田  up->黑松山腰
+    long:  一座高而险的山峰耸立在你面前。北面是一条上山的羊肠小路，盘旋曲折。
+### d/chuenyu/bedroom | 卧室 | 
+    exits: north->阳台  south->膳房  westdown->黑松阁西厅  eastdown->黑松阁东厅
+    long:  这是淳于堡主起居的地方。东面的楼梯向下通向黑松阁东厅，
+### d/chuenyu/center | 黑松阁正厅 |  | kw=pull
+    exits: west->黑松阁西厅  ACT:roping(pull)
+    long:  黑松阁正厅完全是用檀香木打造的。一阵阵的檀香飘过来，
+### d/chuenyu/croad1 | 黄土大道 | outdoors=chuenyu
+    exits: south->黄土大道2  north->路口
+    long:  你正走在一条黄土大道上。路上尘土飞扬，路旁稀疏几棵矮树。
+### d/chuenyu/croad2 | 路口 | outdoors=chuenyu
+    exits: northeast->山脚乡田  south->黄土大道
+    long:  这里是个交叉路口，过往行人很多。路边有一个茶馆，是供行
+### d/chuenyu/dungeon | 刑房3 | 
+    exits: west->地牢  north->地牢2
+    npcs:  淳于怀太(x1)[killer exp=10000 ]  xiaojuan2(x1)
+    long:  你处在一个阴湿的地牢里。地牢的角落里堆着一些干草，干草上沾满了
+### d/chuenyu/dustyroad3 | 青石小路 | outdoors=chuenyu
+    exits: southwest->路口  northeast->刘家小房  north->山脚乡田
+    long:  这是一条通向一所民宅的青石小路。小屋就在你的东北方向。一个
+### d/chuenyu/east_blackge | 黑松阁东厅 | 
+    exits: east->东花园  south->南花园  westup->卧室
+    npcs:  女佣人(x1)[friendly exp=700 ]
+    long:  这是黑松堡主淳于怀太迎宾的东厅。整个大厅布置的雍荣典雅。
+### d/chuenyu/east_castle | 黑松城堡的东侧 | outdoors=chuenyu | kw=climb
+    exits: west->黑松淳于  ACT:climbing(climb)
+    long:  你站在黑松山顶，黑松城堡的东侧。高耸的城墙上长满了青色的
+### d/chuenyu/east_garden | 东花园 | outdoors=chuenyu | kw=climb
+    exits: west->黑松阁东厅  ACT:climbing(climb)
+    npcs:  巨型犬(x3)[killer exp=20000 ]
+    long:  你站在黑松城堡的东花园里。花园里长满了各式各样奇花异草。
+### d/chuenyu/foot_b_mtn | 黑松山腰 | outdoors=chuenyu
+    exits: down->黑松山脚  up->花岗石街
+    long:  你正在艰难的走在唯一通往山顶的小路上。路边堆着很多面目
+### d/chuenyu/gate_castle | 黑松淳于 | outdoors=chuenyu
+    exits: east->黑松城堡的东侧  west->黑松城堡的西侧  north->夹道  down->花岗石街2
+    long:  你站立在一座宏伟的城堡之前，城门(door)之上挂着一块金匾。金匾上
+### d/chuenyu/high_b_mtn | 花岗石街 | outdoors=chuenyu
+    exits: up->黑松淳于  east->铁索桥
+    long:  这是通往城堡的石街，整条石街全是用巨大的花岗岩砌成的。
+### d/chuenyu/high_b_mtn2 | 花岗石街2 | outdoors=chuenyu
+    exits: down->黑松山脚  up->黑松淳于  west->铁索桥
+    long:  这是通往城堡的石街，整条石街全是用巨大的花岗岩砌成的。
+### d/chuenyu/home | 刘家小房 | 
+    exits: south->厨房2  north->花园2  west->翠绿的小草坪  southwest->青石小路
+    npcs:  刘老农(x1)[peaceful exp=10000 ]
+    long:  这是一所很破旧的木屋。每当山风吹来，都会发出“吱吱呀呀”
+### d/chuenyu/kitchen | 膳房 | 
+    exits: north->卧室
+    npcs:  烤山猪肉(x3)[ exp= ]  人皮酒袋(x3)[ exp= ]  厨子(x1)[heroism exp=2500 ]
+    long:  这是淳于堡主的用膳房。整个房间飘荡着上等竹叶青的酒香和
+### d/chuenyu/littlegarden | 花园2 | outdoors=chuenyu
+    exits: south->刘家小房
+    npcs:  采花妞(x5)[friendly exp=700 ]
+    long:  这是刘老汉的小花园。花园里有很多美丽的花朵。刘老汉
+### d/chuenyu/north_garden | 北花园 | outdoors=chuenyu
+    exits: south->黑松阁西厅
+    npcs:  小园工(x2)[friendly exp=500 ]
+    long:  你站在黑松城堡的东花园里。花园里长满了各式各样奇花异草。
+### d/chuenyu/rope_bridge | 铁索桥 | outdoors=chuenyu | kw=climb
+    exits: west->花岗石街  east->花岗石街2  ACT:do_climb(climb)
+    npcs:  紫衣家丁(x2)[heroism exp=2000 ]
+    long:  山顶强劲的风吹得铁索桥左右晃动，脚下的万丈深渊使你头晕目旋。
+### d/chuenyu/smallstorage | 厨房2 | 
+    exits: north->刘家小房
+    npcs:  老鼠(x6)[ exp= ]
+    long:  这是一个简陋的小厨房。四壁已被油烟薰的分不出原来的颜色。
+### d/chuenyu/smallyard | 翠绿的小草坪 | outdoors=chuenyu
+    exits: east->刘家小房  south->青石小路
+    npcs:  蛐蛐(x2)[ exp= ]  蚂蚁(x2)[ exp= ]  蝴蝶(x2)[ exp= ]
+    long:  小草坪修剪的很整齐。上面还留着小童玩耍过的痕迹。各种
+### d/chuenyu/south_garden | 南花园 | 
+    exits: north->黑松阁东厅
+    npcs:  小园工(x2)[friendly exp=500 ]
+    long:  你站在黑松城堡的南花园里。花园里长满了各式各样奇花异草。
+### d/chuenyu/storage | 储藏室 | 
+    exits: north->黑松阁西厅
+    npcs:  长剑(x5)[ exp= ]
+    long:  一个小小的储藏室。四壁上布满了灰尘。
+### d/chuenyu/sunnyroad | 山脚乡田 | outdoors=chuenyu no_fight=no_clean_up
+    exits: north->黑松山脚  southwest->路口
+    npcs:  卖花姑娘(x1)[friendly exp=700 ]
+    long:  你的两侧是茂盛的稻田，还有一条清澈见底的小溪。许多乡民在田里
+### d/chuenyu/tortureroom | 刑房 | 
+    exits: south->地牢5  east->地牢2
+    npcs:  大老鼠(x2)[ exp= ]  老兵(x2)[peaceful exp=40000 ]
+    long:  整间刑房已被乾曷的血迹然成暗红色。散发着扑鼻的腥臭。墙上挂满了
+### d/chuenyu/tortureroom2 | 刑房2 | 
+    exits: south->地牢5  east->地牢2
+    npcs:  大老鼠(x2)[ exp= ]  老兵(x2)[peaceful exp=40000 ]
+    long:  整间刑房已被乾曷的血迹然成暗红色。散发着扑鼻的腥臭。墙上挂满了
+### d/chuenyu/trap_castle | 夹道 | outdoors=chuenyu
+    exits: south->黑松淳于
+    long:  你现在处于一个窄窄的夹道里，通向北面的路被一块巨石(rock)堵死。
+### d/chuenyu/tunnel1 | 地牢4 | 
+    exits: south->地牢3  north->地牢6
+    npcs:  大老鼠(x1)[ exp= ]
+    long:  这里黑黑暗暗，几乎伸手不见五指。唯一的光亮来自墙上忽明忽暗的
+### d/chuenyu/tunnel2 | 地牢6 | 
+    exits: east->地牢5  north->地牢  south->地牢4
+    long:  这里黑黑暗暗，几乎伸手不见五指。唯一的光亮来自墙上忽明忽暗的
+### d/chuenyu/tunnel3 | 地牢 | 
+    exits: east->刑房3  north->地牢3  south->地牢6
+    long:  这里黑黑暗暗，几乎伸手不见五指。唯一的光亮来自墙上忽明忽暗的
+### d/chuenyu/tunnel4 | 地牢2 |  | kw=push
+    exits: north->地牢3  east->刑房  west->刑房2  south->刑房3  ACT:do_push(push)
+    long:  这里黑黑暗暗，几乎伸手不见五指。唯一的光亮来自墙上忽明忽暗的
+### d/chuenyu/tunnel5 | 地牢3 | 
+    exits: north->地牢4  west->地牢5  east->刑房
+    long:  这里黑黑暗暗，几乎伸手不见五指。唯一的光亮来自墙上忽明忽暗的
+### d/chuenyu/tunnel6 | 地牢5 | 
+    exits: north->刑房2  east->地牢3
+    long:  这里黑黑暗暗，几乎伸手不见五指。唯一的光亮来自墙上忽明忽暗的
+### d/chuenyu/west_blackge | 黑松阁西厅 | 
+    exits: eastup->卧室  east->黑松阁正厅  west->西花园  south->储藏室  north->北花园
+    npcs:  水烟阁武士(x2)[peaceful exp=20000 ]
+    long:  这是黑松堡主淳于怀太迎宾的西厅。整个大厅布置的雍荣典雅。
+### d/chuenyu/west_castle | 黑松城堡的西侧 | outdoors=chuenyu | kw=climb
+    exits: east->黑松淳于  ACT:climbing(climb)
+    long:  你站在黑松山顶，黑松城堡的西侧。高耸的城墙上长满了青色的
+### d/chuenyu/west_garden | 西花园 | outdoors=chuenyu | kw=climb
+    exits: east->黑松阁西厅  ACT:climbing(climb)
+    npcs:  花匠(x1)[peaceful exp=500000 ]  蜜蜂(x2)[ exp=200 ]
+    long:  你站在黑松城堡的西花园里。花园里长满了各式各样奇花异草。
+### d/chuenyu/yiantai | 阳台 | outdoors=chuenyu
+    exits: south->卧室
+    npcs:  信鸽(x2)[ exp= ]
+    long:  这是一个小小的阳台。从这里你可以一直望到山脚。强劲

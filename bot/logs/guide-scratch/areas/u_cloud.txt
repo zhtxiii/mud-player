@@ -1,0 +1,175 @@
+### u/cloud/biaoju | 镖局 | valid_startroom=招牌写著：镖。\n
+    exits: north->绮云镇街道4
+    npcs:  陈剑秋(x1)[ exp=1000000 ]  趟子手(x1)[ exp=10000 ]
+    long:  你现在正站在镖局里。靠近门口的地方有一块乌木雕成的招牌(sign)。
+### u/cloud/bookstore | 书局 | 
+    exits: north->绮云镇街道3
+    long:  你现在正站在书局里
+### u/cloud/butchery | 镇北肉铺 | 
+    exits: east->北市场
+    npcs:  郑屠夫(x1)[heroism exp=2500 ]  苍蝇(x6)[ exp= ]
+    long:  你现在正站在镇北肉铺里，肉架上挂满了血淋淋的生肉，一股腥
+### u/cloud/cross | 十字路口 | outdoors=cloud
+    exits: west->绮云镇街道5  north->南市场  south->绮云镇街道7  east->绮云镇街道6
+    long:  绮云镇的两条青石路在这里交叉，路旁栽着棵古槐，有两个汉子合
+### u/cloud/dragonhill/hummock | 卧龙岗 | outdoors=dragonhill
+    exits: northdown->卧龙岗北坡  southdown->卧龙岗南坡
+    npcs:  卧龙岗强盗(x2)[heroism exp=10000 ]
+    long:  这是位于雪亭和绮云两镇间的一道山梁。据说山上时常有强盗拦路
+### u/cloud/dragonhill/nhillfoot | 卧龙岗北坡 | outdoors=dragonhill
+    exits: northwest->黄土路2  southup->卧龙岗
+    long:  从这往西北有条路通往雪亭镇，向南爬就是卧龙岗。
+### u/cloud/dragonhill/nroad | 黄土路2 | outdoors=dragonhill
+    exits: north->雪亭镇街道6  southeast->卧龙岗北坡
+    long:  这里是雪亭镇通往绮云镇的必经之路。北面就是雪亭镇，南面通往
+### u/cloud/dragonhill/shillfoot | 卧龙岗南坡 | outdoors=dragonhill
+    exits: northup->卧龙岗  southeast->黄土路
+    long:  这是卧龙岗的东南坡。东南的路通向绮云镇，往北就要过岗了。
+### u/cloud/dragonhill/sroad | 黄土路 | outdoors=dragonhill
+    exits: northwest->卧龙岗南坡  southeast->绮云镇
+    long:  这里是雪亭镇通往绮云镇的必经之路。南面就是绮云镇，北面通往
+### u/cloud/drugstore | 药店 | no_fight=1
+    exits: south->东市场
+    npcs:  伙计(x1)[heroism exp=100 ]
+    long:  你现在正站在药店里
+### u/cloud/duchang | 赌场2 | 
+    exits: north->绮云镇街道6  up->赌场
+    npcs:  宝官(x1)[friendly exp=500 ]
+    long:  你现在正站在赌场里。靠近门口的地方有一块乌木雕成的招牌(sign)。
+### u/cloud/duchang2 | 赌场 | 
+    exits: down->赌场2  ACT:do_bet(bet)
+    long:  这里是赌场的二楼，很多人在围着几张桌子高声叫嚷，煞是热闹。
+### u/cloud/dukou | 江北渡口 | outdoors=cloud
+    exits: north->绮云镇街道7  south->泓水北侧
+    npcs:  船夫(x1)[heroism exp=1500 ]
+    long:  这是个虽说不大却过客甚多的渡口。往北去是通往绮云镇里的青石
+### u/cloud/entrance | 绮云镇 | 
+    exits: northwest->黄土路  south->北市场
+    long:  这里是绮云镇的入口。绮云镇是坐落在泓水北岸的一个大镇, 以其商业
+### u/cloud/eroad1 | 绮云镇街道6 | outdoors=cloud
+    exits: west->十字路口  north->怡红院  south->赌场2  east->绮云镇街道4
+    long:  这里是十字路口的东侧，两边房子里都颇为吵闹。北面似乎是家春
+### u/cloud/eroad2 | 绮云镇街道4 | outdoors=cloud
+    exits: west->绮云镇街道6  north->张家花园  south->镖局  northeast->绮云镇街道2
+    long:  这里是绮云镇东，通往茶场的路。南边是一家有名的大镖局 -- 振
+### u/cloud/eroad3 | 绮云镇街道2 | outdoors=cloud
+    exits: north->张百万家2  southwest->绮云镇街道4  southeast->茶场
+    long:  这里是绮云镇东头，北面是张家，东南方就是茶场。
+### u/cloud/eroad4 | 茶场 | outdoors=cloud
+    exits: northwest->绮云镇街道2
+    npcs:  茶工(x6)[friendly exp=500 ]
+    long:  这里是绮云镇的茶场，绮云盛产茶叶，因此这里有不少茶工在忙着
+### u/cloud/god1 | 场院 | 
+    exits: east->棺材铺  west->场院前厅
+    long:  这里好象是大户人家子弟玩乐的场院, 原来建有秋千架的草地，
+### u/cloud/god2 | 场院前厅 | 
+    exits: east->场院
+    npcs:  朱鸿雪(x1)[peaceful exp=1000000 ]
+    long:  这里是这座场院的前厅，简单的陈设中透出一股尊贵不凡的气派。
+### u/cloud/jiyuan | 怡红院 | 
+    exits: south->绮云镇街道6  up->怡红院二楼
+    npcs:  鸨母(x1)[friendly exp=10 ]
+    long:  你现在正站在怡红院里
+### u/cloud/jiyuan2 | 怡红院二楼 | 
+    exits: down->怡红院
+    npcs:  李师师(x1)[friendly exp=10 ]
+    long:  这是怡红院的姑娘们陪客人们饮酒品茗，吟诗作赋的地方，甚是幽
+### u/cloud/m_house | 张百万家 | 
+    exits: south->张百万家2
+    npcs:  张百万(x1)[friendly exp=10000 ]  青衣家丁(x2)[heroism exp=2000 ]
+    long:  这里是张百万的府宅，常人可进不来
+### u/cloud/marry_room | 红娘庄 | 
+    exits: south->绮云镇街道
+    npcs:  媒婆(x1)[friendly exp=10000 ]
+    long:  你现在正站在红娘庄里，这里是专门替人缔结婚约和解除婚约的地方，
+### u/cloud/monky | 斋院 | 
+    exits: north->绮云镇街道5
+    npcs:  化缘和尚(x1)[friendly exp=10000 ]  乞丐(x2)[ exp=100 ]  dumpling(x3)
+    long:  你现在正站在斋院里
+### u/cloud/nroad1 | 东市场 | outdoors=cloud
+    exits: west->中市场  north->药店  south->南市场  east->兵器屋
+    long:  这里是绮云镇的东市场，北面是药店，东面是兵器店。
+### u/cloud/nroad2 | 南市场 | outdoors=cloud
+    exits: west->杂货铺  north->东市场  south->十字路口
+    long:  这里是绮云镇的南市场，西面是杂货铺，向东可看到 怡红院 的二楼。
+### u/cloud/nwroad1 | 北市场 | outdoors=cloud
+    exits: west->镇北肉铺  north->绮云镇  south->西市场  east->香茗坊
+    long:  这里是绮云镇的北市场，再向北就是镇口了。
+### u/cloud/nwroad2 | 西市场 | outdoors=cloud
+    exits: west->棺材铺  north->北市场  south->布庄  east->中市场
+    long:  这里是绮云镇的西市场，西边是家棺材铺，南面是家布庄。
+### u/cloud/nwroad3 | 中市场 | outdoors=cloud
+    exits: west->西市场  north->香茗坊  south->杂货铺  east->东市场
+    npcs:  garrison(x2)
+    long:  这里是绮云镇的中市场，北面是茶楼，南面是杂货铺。
+### u/cloud/park | 张家花园 | 
+    exits: south->绮云镇街道4
+    npcs:  飞贼(x1)[heroism exp=3000 ]
+    long:  你现在正站在张家花园里
+### u/cloud/rich | 张百万家2 | 
+    exits: north->张百万家  south->绮云镇街道2
+    npcs:  保镖(x5)[heroism exp=10000 ]
+    long:  你现在正站在张百万家里
+### u/cloud/sroad1 | 绮云镇街道7 | outdoors=cloud
+    exits: north->十字路口  south->江北渡口
+    long:  这里是绮云镇南，通往过江的渡口。
+### u/cloud/sunhill/dukou | 江南渡口 | outdoors=cloud
+    exits: north->泓水南侧  south->山脚小路
+    long:  这里是泓水南岸，再往南不远就是日照山了。
+### u/cloud/sunhill/midriver | 江心 | outdoors=cloud
+    exits: north->泓水北侧  south->泓水南侧
+    long:  这里虽说是泓水最窄的地方，可泓水在这里转了个弯，所以常有暗
+### u/cloud/sunhill/northriver | 泓水北侧 | outdoors=cloud
+    exits: north->江北渡口  south->江心
+    long:  这里已靠近北岸，江水齐胸深，偶尔一个湍流卷过来，仿佛要将人
+### u/cloud/sunhill/road1 | 山脚小路 | outdoors=cloud
+    exits: north->江南渡口  southup->盘山小径  east->乔阴县城北门
+    long:  这是条崎岖的黄土小径，北面通向渡口，往南小路蜿蜒而上，通往
+### u/cloud/sunhill/road2 | 盘山小径 | outdoors=cloud
+    exits: northdown->山脚小路  west->盘山小径3
+    long:  这是条崎岖的黄土小径。
+### u/cloud/sunhill/road3 | 盘山小径3 | outdoors=cloud
+    exits: east->盘山小径  south->盘山小径2
+    long:  这是条崎岖的黄土小径。
+### u/cloud/sunhill/road4 | 盘山小径2 | outdoors=cloud
+    exits: north->盘山小径3  southwest->山路5
+    long:  这是条崎岖的黄土小径。
+### u/cloud/sunhill/southriver | 泓水南侧 | outdoors=cloud
+    exits: north->江心  south->江南渡口
+    long:  这里靠近南岸，江水甚是寒冷。从这儿已能望到山烟寺的一角。
+### u/cloud/tailory | 布庄 | 
+    exits: north->西市场
+    npcs:  裁缝(x1)[friendly exp=500 ]
+    long:  你现在正站在布庄里。靠近门口的墙壁上挂着招牌(sign)。
+### u/cloud/tea_corridor | 香茗坊茶窖 | 
+    exits: south->香茗坊
+    long:  茶窖里有几个大竹箩，里面装满了茶叶。
+### u/cloud/tearoom | 香茗坊 | valid_startroom=/u/cloud/board/common_b
+    exits: south->中市场  west->北市场  north->香茗坊茶窖  up->香茗坊二楼
+    npcs:  茶博士(x1)[friendly exp=5 ]
+    long:  你来到绮云镇西边的一家茶坊里, 它的历史已不下百年, 绮云镇本 
+### u/cloud/tearoom2 | 香茗坊二楼 | 
+    exits: down->香茗坊
+    npcs:  弈者(x1)[friendly exp=500 ]
+    long:  这是茶楼的二层，附近的文人墨客常喜欢在此品茗作赋。
+### u/cloud/weapony | 兵器屋 | 
+    exits: west->东市场
+    npcs:  兵器贩子(x1)[friendly exp=20000 ]
+    long:  你现在正站在兵器屋里
+### u/cloud/woodboxy | 棺材铺 | 
+    exits: east->西市场  west->场院
+    npcs:  林三爷(x1)[heroism exp=2000 ]  伙计(x8)[heroism exp=1000 ]
+    long:  你现在正站在棺材铺里
+### u/cloud/wroad0 | 绮云镇街道 | outdoors=cloud
+    exits: west->碎石小径  east->绮云镇街道3  north->红娘庄
+    long:  东边青板石铺的路与向西的碎石小径在这里汇合。西面仿佛是座庄
+### u/cloud/wroad1 | 绮云镇街道3 | outdoors=cloud
+    exits: south->书局  west->绮云镇街道  east->绮云镇街道5
+    long:  东边青板石铺的路与向西的碎石小径在这里汇合。西面仿佛是座庄
+### u/cloud/wroad2 | 绮云镇街道5 | outdoors=cloud
+    exits: west->绮云镇街道3  south->斋院  east->十字路口
+    long:  这里是绮云镇西，东边就是十字路口。南面的院子里甚是喧闹，象
+### u/cloud/zaihuoy | 杂货铺 | 
+    exits: north->中市场  east->南市场
+    npcs:  杂货贩(x1)[friendly exp=1000 ]
+    long:  你现在正站在杂货铺里

@@ -1,0 +1,1085 @@
+==================== WEAPONS 152
+d/canyon/npc/obj/blade.c
+  name=军刀 ids=['blade'] type=blade skill=[] flag=[]
+  value=['450'] weight=[] material=['"iron"'] props={} init=['blade']
+d/canyon/npc/obj/broken_sword.c
+  name=None ids=[] type=sword skill=[] flag=[]
+  value=['4000'] weight=[] material=['"异类金属"'] props={} init=['sword']
+d/canyon/npc/obj/chicken_leg.c
+  name=烤鸡腿 ids=['fried chicken leg', 'chicken', 'leg'] type=hammer skill=[] flag=[]
+  value=['30'] weight=[] material=['"bone"'] props={} init=['hammer']
+d/canyon/npc/obj/fan_sword.c
+  name=铁扇剑 ids=['fan sword', 'fan', 'sword'] type=sword skill=[] flag=[]
+  value=['600'] weight=[] material=['"iron"'] props={} init=['sword']
+d/canyon/npc/obj/sword.c
+  name=长剑 ids=['sword'] type=sword skill=[] flag=[]
+  value=['420'] weight=[] material=['"iron"'] props={} init=['sword']
+d/choyin/npc/obj/blade.c
+  name=乌檀木刀 ids=['ebony blade', 'blade'] type=blade skill=[] flag=[]
+  value=['600'] weight=[] material=['"wood"'] props={} init=['blade']
+d/choyin/npc/obj/silver_clasp.c
+  name=银簪 ids=['clasp'] type=dagger skill=[] flag=[]
+  value=['800'] weight=[] material=['"silver"'] props={'armor_prop/armor': ['1'], 'armor_prop/personality': ['2']} init=['dagger']
+d/choyin/obj/blade.c
+  name=乌檀木刀 ids=['ebony blade', 'blade'] type=blade skill=[] flag=[]
+  value=['600'] weight=[] material=['"wood"'] props={} init=['blade']
+d/choyin/obj/silver_clasp.c
+  name=银簪 ids=['clasp'] type=dagger skill=[] flag=[]
+  value=['800'] weight=[] material=['"silver"'] props={'armor_prop/armor': ['1'], 'armor_prop/personality': ['2']} init=['dagger']
+d/chuenyu/npc/obj/6hammer.c
+  name=六角锤 ids=['sixhammer'] type=hammer skill=[] flag=[]
+  value=['400'] weight=[] material=['"iron"'] props={} init=['hammer']
+d/chuenyu/npc/obj/7hammer.c
+  name=七星锤 ids=['sevenhammer'] type=hammer skill=[] flag=[]
+  value=['600'] weight=[] material=['"steel"'] props={} init=['hammer']
+d/chuenyu/npc/obj/8hammer.c
+  name=八楞玄铁锤 ids=['eighthammer'] type=hammer skill=[] flag=[]
+  value=['800'] weight=[] material=['"blacksteel"'] props={} init=['hammer']
+d/chuenyu/npc/obj/bknife.c
+  name=碧玉刀 ids=['knife'] type=dagger skill=[] flag=[]
+  value=['20000'] weight=[] material=['"crimsonsteel"'] props={} init=['dagger']
+d/chuenyu/npc/obj/chwhip.c
+  name=蛇鳞皮鞭 ids=['snakewhip'] type=whip skill=[] flag=[]
+  value=['500'] weight=[] material=['"skin"'] props={} init=['whip']
+d/chuenyu/npc/obj/feather.c
+  name=鸡毛 ids=['feather'] type=throwing skill=[] flag=[]
+  value=[] weight=[] material=[] props={} init=['throwing']
+d/chuenyu/npc/obj/flower.c
+  name=紫花瓣儿 ids=['purple flower', 'flower'] type=throwing skill=[] flag=[]
+  value=[] weight=[] material=[] props={} init=['throwing']
+d/chuenyu/npc/obj/hengbing.c
+  name=None ids=[] type=sword skill=[] flag=[]
+  value=['50000'] weight=[] material=['"crimsonsteel"'] props={} init=['sword']
+d/chuenyu/npc/obj/pigmeat.c
+  name=烤山猪肉 ids=['pork'] type=hammer skill=[] flag=[]
+  value=['60'] weight=[] material=['"rib"'] props={} init=['hammer']
+d/chuenyu/npc/obj/scissors.c
+  name=园工剪 ids=['scissors'] type=sword skill=[] flag=[]
+  value=['100'] weight=[] material=['"iron"'] props={} init=['sword']
+d/chuenyu/obj/6hammer.c
+  name=六角锤 ids=['sixhammer'] type=hammer skill=[] flag=[]
+  value=['400'] weight=[] material=['"iron"'] props={} init=['hammer']
+d/chuenyu/obj/7hammer.c
+  name=七星锤 ids=['sevenhammer'] type=hammer skill=[] flag=[]
+  value=['600'] weight=[] material=['"steel"'] props={} init=['hammer']
+d/chuenyu/obj/8hammer.c
+  name=八楞玄铁锤 ids=['eighthammer'] type=hammer skill=[] flag=[]
+  value=['800'] weight=[] material=['"blacksteel"'] props={} init=['hammer']
+d/chuenyu/obj/bknife.c
+  name=碧玉刀 ids=['knife'] type=dagger skill=[] flag=[]
+  value=['20000'] weight=[] material=['"crimsonsteel"'] props={} init=['dagger']
+d/chuenyu/obj/chwhip.c
+  name=蛇鳞皮鞭 ids=['snakewhip'] type=whip skill=[] flag=[]
+  value=['500'] weight=[] material=['"skin"'] props={} init=['whip']
+d/chuenyu/obj/feather.c
+  name=鸡毛 ids=['feather'] type=throwing skill=[] flag=[]
+  value=[] weight=[] material=[] props={} init=['throwing']
+d/chuenyu/obj/flower.c
+  name=紫花瓣儿 ids=['purple flower', 'flower'] type=throwing skill=[] flag=[]
+  value=[] weight=[] material=[] props={} init=['throwing']
+d/chuenyu/obj/hengbing.c
+  name=None ids=[] type=sword skill=[] flag=[]
+  value=['500000'] weight=[] material=['"crimsonsteel"'] props={} init=['sword']
+d/chuenyu/obj/pigmeat.c
+  name=烤山猪肉 ids=['pork'] type=hammer skill=[] flag=[]
+  value=['60'] weight=[] material=['"rib"'] props={} init=['hammer']
+d/chuenyu/obj/scissors.c
+  name=园工剪 ids=['scissors'] type=sword skill=[] flag=[]
+  value=['100'] weight=[] material=['"iron"'] props={} init=['sword']
+d/city/npc/obj/blade.c
+  name=单刀 ids=['blade'] type=blade skill=[] flag=[]
+  value=['500'] weight=[] material=['"iron"'] props={} init=['blade']
+d/city/npc/obj/demon_staff.c
+  name=None ids=[] type=staff skill=[] flag=[]
+  value=['20000'] weight=[] material=['"crimson gold"'] props={} init=['staff']
+d/city/npc/obj/duoqing_blade.c
+  name=None ids=[] type=blade skill=[] flag=[]
+  value=['20000'] weight=[] material=['"steel"'] props={} init=['blade']
+d/city/npc/obj/hu-blade.c
+  name=胡刀 ids=['hu-blade'] type=blade skill=[] flag=[]
+  value=['2000'] weight=[] material=['"steel"'] props={} init=['blade']
+d/city/npc/obj/rain_whip.c
+  name=None ids=[] type=whip skill=[] flag=[]
+  value=['20000'] weight=[] material=['"leather"'] props={} init=['whip']
+d/city/npc/obj/wuqing_sword.c
+  name=None ids=[] type=sword skill=[] flag=[]
+  value=['24000'] weight=[] material=['"异类金属"'] props={} init=['sword']
+d/city/shangshu/npc/obj/blade.c
+  name=单刀 ids=['blade'] type=blade skill=[] flag=[]
+  value=['500'] weight=[] material=['"iron"'] props={} init=['blade']
+d/city/shangshu/npc/obj/sword.c
+  name=长剑 ids=['sword'] type=sword skill=[] flag=[]
+  value=['400'] weight=[] material=['"steel"'] props={} init=['sword']
+d/death/npc/obj/fork.c
+  name=七股钢叉 ids=['steel fork'] type=fork skill=[] flag=[]
+  value=['5100'] weight=[] material=['"steel"'] props={} init=['fork']
+d/death/obj/fork.c
+  name=七股钢叉 ids=['steel fork'] type=fork skill=[] flag=[]
+  value=['5100'] weight=[] material=['"steel"'] props={} init=['fork']
+d/goathill/npc/obj/hand_axe.c
+  name=短斧 ids=['hand axe', 'axe'] type=axe skill=[] flag=[]
+  value=['500'] weight=[] material=['"steel"'] props={'weapon_prop/attack': ['3'], 'weapon_prop/defense': ['-2']} init=['axe']
+d/goathill/npc/obj/sledge_hammer.c
+  name=大金槌 ids=['sledge hammer', 'hammer'] type=hammer skill=[] flag=[]
+  value=['1600'] weight=[] material=['"steel"'] props={'weapon_prop/attack': ['-4'], 'weapon_prop/defense': ['5']} init=['hammer']
+d/goathill/npc/obj/steel_blade.c
+  name=钢刀 ids=['steel blade', 'blade'] type=blade skill=[] flag=[]
+  value=['700'] weight=[] material=['"steel"'] props={'weapon_prop/karma': ['-4']} init=['blade']
+d/goathill/obj/hand_axe.c
+  name=短斧 ids=['hand axe', 'axe'] type=axe skill=[] flag=[]
+  value=['500'] weight=[] material=['"steel"'] props={'weapon_prop/attack': ['3'], 'weapon_prop/defense': ['-2']} init=['axe']
+d/goathill/obj/sledge_hammer.c
+  name=大金槌 ids=['sledge hammer', 'hammer'] type=hammer skill=[] flag=[]
+  value=['1600'] weight=[] material=['"steel"'] props={'weapon_prop/attack': ['-4'], 'weapon_prop/defense': ['5']} init=['hammer']
+d/goathill/obj/steel_blade.c
+  name=钢刀 ids=['steel blade', 'blade'] type=blade skill=[] flag=[]
+  value=['700'] weight=[] material=['"steel"'] props={'weapon_prop/karma': ['-4']} init=['blade']
+d/green/npc/obj/knife.c
+  name=菜刀 ids=['kitchen knife', 'knife'] type=blade skill=[] flag=[]
+  value=[] weight=[] material=['"iron"'] props={} init=['blade']
+d/green/obj/hammer.c
+  name=铁锤 ids=['hammer'] type=hammer skill=[] flag=[]
+  value=[] weight=[] material=['"iron"'] props={} init=['hammer']
+d/green/obj/windsword.c
+  name=None ids=[] type=sword skill=[] flag=[]
+  value=['1000000'] weight=[] material=['"crimsonsteel"'] props={'weapon_prop/attack': ['5'], 'weapon_prop/courage': ['10']} init=['sword']
+d/latemoon/npc/obj/bamboo_sword.c
+  name=玉竹剑 ids=['bamboo sword', 'sword', 'yu-sword'] type=sword skill=[] flag=[]
+  value=['100'] weight=[] material=['"bamboo"'] props={} init=['sword']
+d/latemoon/npc/obj/needle.c
+  name=None ids=[] type=throwing skill=[] flag=[]
+  value=[] weight=[] material=['"iron"'] props={} init=['throwing']
+d/latemoon/npc/obj/sword.c
+  name=紫玉宝剑 ids=['yu sword', 'sword'] type=sword skill=[] flag=[]
+  value=['100'] weight=[] material=['"bamboo"'] props={} init=['sword']
+d/latemoon/npc/obj/whip.c
+  name=长鞭 ids=['whip'] type=whip skill=[] flag=[]
+  value=['500'] weight=[] material=['"leather"'] props={} init=['whip']
+d/latemoon/npc/obj/yu_blade.c
+  name=柳玉刀 ids=['blade', 'yu-blade'] type=blade skill=[] flag=[]
+  value=['500'] weight=[] material=['"iron"'] props={} init=['blade']
+d/latemoon/obj/bamboo_sword.c
+  name=玉竹剑 ids=['bamboo sword', 'sword', 'yu-sword'] type=sword skill=[] flag=[]
+  value=['100'] weight=[] material=['"bamboo"'] props={} init=['sword']
+d/latemoon/obj/needle.c
+  name=None ids=[] type=throwing skill=[] flag=[]
+  value=[] weight=[] material=['"iron"'] props={} init=['throwing']
+d/latemoon/obj/sword.c
+  name=紫玉宝剑 ids=['yu sword', 'sword'] type=sword skill=[] flag=[]
+  value=['100'] weight=[] material=['"bamboo"'] props={} init=['sword']
+d/latemoon/obj/whip.c
+  name=长鞭 ids=['whip'] type=whip skill=[] flag=[]
+  value=['500'] weight=[] material=['"leather"'] props={} init=['whip']
+d/latemoon/obj/yu_blade.c
+  name=柳玉刀 ids=['blade', 'yu-blade'] type=blade skill=[] flag=[]
+  value=['500'] weight=[] material=['"iron"'] props={} init=['blade']
+d/latemoon/park/npc/obj/guihua.c
+  name=红桂花 ids=['osmanthus flower', 'flower'] type=throwing skill=[] flag=[]
+  value=[] weight=[] material=[] props={} init=['throwing']
+d/latemoon/room/npc/obj/longsword.c
+  name=长剑 ids=['sword'] type=sword skill=[] flag=[]
+  value=['400'] weight=[] material=['"steel"'] props={} init=['sword']
+d/latemoon/room/npc/obj/needle.c
+  name=花针 ids=['needle'] type=throwing skill=[] flag=[]
+  value=[] weight=[] material=['"iron"'] props={} init=['throwing']
+d/oldpine/npc/obj/blade.c
+  name=单刀 ids=['blade'] type=blade skill=[] flag=[]
+  value=['500'] weight=[] material=['"iron"'] props={} init=['blade']
+d/oldpine/npc/obj/glaive.c
+  name=鬼头刀 ids=['glaive'] type=blade skill=[] flag=[]
+  value=['1500'] weight=[] material=['"steel"'] props={} init=['blade']
+d/oldpine/npc/obj/long_sword.c
+  name=长剑 ids=['long sword', 'sword'] type=sword skill=[] flag=[]
+  value=['700'] weight=[] material=['"iron"'] props={} init=['sword']
+d/oldpine/npc/obj/short_sword.c
+  name=短剑 ids=['short sword', 'sword'] type=sword skill=[] flag=[]
+  value=['300'] weight=[] material=['"iron"'] props={} init=['sword']
+d/oldpine/npc/obj/throwing_knife.c
+  name=飞刀 ids=['throwing knife', 'knife'] type=throwing skill=[] flag=[]
+  value=[] weight=[] material=['"iron"'] props={} init=['throwing']
+d/oldpine/obj/blade.c
+  name=单刀 ids=['blade'] type=blade skill=[] flag=[]
+  value=['500'] weight=[] material=['"iron"'] props={} init=['blade']
+d/oldpine/obj/glaive.c
+  name=鬼头刀 ids=['glaive'] type=blade skill=[] flag=[]
+  value=['1500'] weight=[] material=['"steel"'] props={} init=['blade']
+d/oldpine/obj/long_sword.c
+  name=长剑 ids=['long sword', 'sword'] type=sword skill=[] flag=[]
+  value=['700'] weight=[] material=['"iron"'] props={} init=['sword']
+d/oldpine/obj/short_sword.c
+  name=短剑 ids=['short sword', 'sword'] type=sword skill=[] flag=[]
+  value=['300'] weight=[] material=['"iron"'] props={} init=['sword']
+d/oldpine/obj/throwing_knife.c
+  name=飞刀 ids=['throwing knife', 'knife'] type=throwing skill=[] flag=[]
+  value=[] weight=[] material=['"iron"'] props={} init=['throwing']
+d/sanyen/npc/obj/blade.c
+  name=戒刀 ids=['blade'] type=blade skill=[] flag=[]
+  value=['300'] weight=[] material=['"iron"'] props={} init=['blade']
+d/sanyen/npc/obj/brass_staff.c
+  name=黄铜禅杖 ids=['brass staff', 'staff'] type=staff skill=[] flag=[]
+  value=['1200'] weight=[] material=['"brass"'] props={} init=['staff']
+d/sanyen/npc/obj/broom.c
+  name=竹扫把 ids=['bamboo broom', 'broom'] type=staff skill=[] flag=[]
+  value=['50'] weight=[] material=['"bamboo"'] props={} init=['staff']
+d/sanyen/npc/obj/carver.c
+  name=菜刀 ids=['carver'] type=blade skill=[] flag=[]
+  value=['300'] weight=[] material=['"iron"'] props={} init=['blade']
+d/sanyen/obj/blade.c
+  name=戒刀 ids=['blade'] type=blade skill=[] flag=[]
+  value=['300'] weight=[] material=['"iron"'] props={} init=['blade']
+d/sanyen/obj/brass_staff.c
+  name=黄铜禅杖 ids=['brass staff', 'staff'] type=staff skill=[] flag=[]
+  value=['1200'] weight=[] material=['"brass"'] props={} init=['staff']
+d/sanyen/obj/broom.c
+  name=竹扫把 ids=['bamboo broom', 'broom'] type=staff skill=[] flag=[]
+  value=['50'] weight=[] material=['"bamboo"'] props={} init=['staff']
+d/sanyen/obj/carver.c
+  name=菜刀 ids=['carver'] type=blade skill=[] flag=[]
+  value=['300'] weight=[] material=['"iron"'] props={} init=['blade']
+d/snow/npc/obj/bamboo_sword.c
+  name=竹剑 ids=['bamboo sword', 'sword'] type=sword skill=[] flag=[]
+  value=['100'] weight=[] material=['"bamboo"'] props={} init=['sword']
+d/snow/npc/obj/blade.c
+  name=单刀 ids=['blade'] type=blade skill=[] flag=[]
+  value=['500'] weight=[] material=['"iron"'] props={} init=['blade']
+d/snow/npc/obj/hammer.c
+  name=铁锤 ids=['hammer'] type=hammer skill=[] flag=[]
+  value=['3'] weight=[] material=['"iron"'] props={} init=['hammer']
+d/snow/npc/obj/lumber_axe.c
+  name=铁斧 ids=['lumber axe', 'axe'] type=axe skill=[] flag=[]
+  value=['11'] weight=[] material=[] props={} init=['axe']
+d/snow/npc/obj/thin_sword.c
+  name=细剑 ids=['thin sword', 'sword'] type=sword skill=[] flag=[]
+  value=['700'] weight=[] material=['"steel"'] props={'weapon_prop/courage': ['-4']} init=['sword']
+d/snow/npc/obj/throwing_knife.c
+  name=飞刀 ids=['throwing knife', 'knife'] type=throwing skill=[] flag=[]
+  value=[] weight=[] material=['"iron"'] props={} init=['throwing']
+d/snow/npc/obj/whitethorn.c
+  name=苍绒剑 ids=['whitethorn sword', 'whitethorn', 'sword'] type=sword skill=[] flag=[]
+  value=['2400'] weight=[] material=['"greysteel"'] props={} init=['sword']
+d/snow/obj/bamboo_sword.c
+  name=竹剑 ids=['bamboo sword', 'sword'] type=sword skill=[] flag=[]
+  value=['100'] weight=[] material=['"bamboo"'] props={} init=['sword']
+d/snow/obj/blade.c
+  name=单刀 ids=['blade'] type=blade skill=[] flag=[]
+  value=['500'] weight=[] material=['"iron"'] props={} init=['blade']
+d/snow/obj/hammer.c
+  name=铁锤 ids=['hammer'] type=hammer skill=[] flag=[]
+  value=['3'] weight=[] material=['"iron"'] props={} init=['hammer']
+d/snow/obj/lumber_axe.c
+  name=铁斧 ids=['lumber axe', 'axe'] type=axe skill=[] flag=[]
+  value=['11'] weight=[] material=[] props={} init=['axe']
+d/snow/obj/thin_sword.c
+  name=细剑 ids=['thin sword', 'sword'] type=sword skill=[] flag=[]
+  value=['700'] weight=[] material=['"steel"'] props={'weapon_prop/courage': ['-4']} init=['sword']
+d/snow/obj/whitethorn.c
+  name=苍绒剑 ids=['whitethorn sword', 'whitethorn', 'sword'] type=sword skill=[] flag=[]
+  value=['2400'] weight=[] material=['"greysteel"'] props={} init=['sword']
+d/temple/npc/obj/broom.c
+  name=竹扫把 ids=['bamboo broom', 'broom'] type=staff skill=[] flag=[]
+  value=['50'] weight=[] material=['"bamboo"'] props={} init=['staff']
+d/temple/npc/obj/whip.c
+  name=拂尘 ids=['whip'] type=whip skill=[] flag=[]
+  value=['100'] weight=[] material=[] props={} init=['whip']
+d/temple/obj/broom.c
+  name=竹扫把 ids=['bamboo broom', 'broom'] type=staff skill=[] flag=[]
+  value=['50'] weight=[] material=['"bamboo"'] props={} init=['staff']
+d/temple/obj/whip.c
+  name=拂尘 ids=['whip'] type=whip skill=[] flag=[]
+  value=['100'] weight=[] material=[] props={} init=['whip']
+d/village/npc/obj/flower.c
+  name=紫花瓣儿 ids=['purple flower', 'flower'] type=throwing skill=[] flag=[]
+  value=[] weight=[] material=[] props={} init=['throwing']
+d/village/npc/obj/hengbing.c
+  name=None ids=[] type=sword skill=[] flag=[]
+  value=['50000'] weight=[] material=['"crimsonsteel"'] props={} init=['sword']
+d/village/npc/obj/knife.c
+  name=菜刀 ids=['kitchen knife', 'knife'] type=blade skill=[] flag=[]
+  value=[] weight=[] material=['"iron"'] props={} init=['blade']
+d/waterfog/npc/obj/iron_staff.c
+  name=黑铁杖 ids=['iron staff', 'staff'] type=staff skill=[] flag=[]
+  value=['2800'] weight=[] material=['"iron"'] props={} init=['staff']
+d/waterfog/npc/obj/sorrowfire.c
+  name=焦殇剑 ids=['sword of sorrowfire', 'sword', 'sorrowfire'] type=sword skill=[] flag=[]
+  value=['7800'] weight=[] material=['"iron"'] props={} init=['sword']
+d/waterfog/obj/iron_staff.c
+  name=黑铁杖 ids=['iron staff', 'staff'] type=staff skill=[] flag=[]
+  value=['2800'] weight=[] material=['"iron"'] props={} init=['staff']
+d/waterfog/obj/sorrowfire.c
+  name=焦殇剑 ids=['sword of sorrowfire', 'sword', 'sorrowfire'] type=sword skill=[] flag=[]
+  value=['7800'] weight=[] material=['"iron"'] props={} init=['sword']
+daemon/class/beggar/wineskin.c
+  name=None ids=[] type=sword skill=[] flag=[]
+  value=['4000000'] weight=[] material=['"crimsonsteel"'] props={} init=['sword']
+daemon/class/bonze/buddha_staff.c
+  name=None ids=[] type=staff skill=[] flag=[]
+  value=['6200'] weight=[] material=['"brass"'] props={} init=['staff']
+daemon/class/dancer/echowhip.c
+  name=None ids=[] type=whip skill=[] flag=[]
+  value=['10000'] weight=[] material=['"leather"'] props={} init=['whip']
+daemon/class/fighter/houndbane.c
+  name=None ids=[] type=blade skill=[] flag=[]
+  value=['42000'] weight=[] material=['"crimsonsteel"'] props={'weapon_prop/courage': ['10']} init=['blade']
+daemon/class/fighter/soulimpaler.c
+  name=None ids=[] type=sword skill=[] flag=[]
+  value=['4000000'] weight=[] material=['"crimsonsteel"'] props={} init=['sword']
+daemon/class/juechen/jingang_staff.c
+  name=None ids=[] type=staff skill=[] flag=[]
+  value=['80000'] weight=[] material=['"brass"'] props={'weapon_prop/spells': ['10'], 'weapon_prop/dodge': ['-5']} init=['staff']
+daemon/class/scholar/windspring.c
+  name=None ids=[] type=sword skill=[] flag=[]
+  value=['35000'] weight=[] material=['"sapphire"'] props={'weapon_prop/courage': ['15'], 'weapon_prop/intelligence': ['15'], 'weapon_prop/personality': ['15']} init=['sword']
+daemon/class/swordsman/blackthorn.c
+  name=玄苏剑 ids=['blackthorn sword', 'blackthorn', 'sword'] type=sword skill=[] flag=[]
+  value=['2400'] weight=[] material=['"blacksteel"'] props={} init=['sword']
+daemon/class/taoist/sword.c
+  name=None ids=[] type=sword skill=[] flag=[]
+  value=['18000'] weight=[] material=['"steel"'] props={'weapon_prop/spirituality': ['30']} init=['sword']
+obj/example/chicken_leg.c
+  name=烤鸡腿 ids=['chicken leg', 'chicken', 'leg'] type=hammer skill=[] flag=[]
+  value=['30'] weight=[] material=['"bone"'] props={} init=['hammer']
+obj/example/dagger.c
+  name=匕首 ids=['dagger'] type=dagger skill=[] flag=[]
+  value=['50'] weight=[] material=['"steel"'] props={} init=['dagger']
+obj/example/dart.c
+  name=飞镖 ids=['dart'] type=throwing skill=[] flag=[]
+  value=[] weight=[] material=[] props={} init=['throwing']
+obj/example/sword.c
+  name=长剑 ids=['sword'] type=sword skill=[] flag=[]
+  value=['400'] weight=[] material=['"steel"'] props={} init=['sword']
+obj/longsword.c
+  name=长剑 ids=['sword'] type=sword skill=[] flag=[]
+  value=['400'] weight=[] material=['"steel"'] props={} init=['sword']
+obj/npc/obj/demon_staff.c
+  name=None ids=[] type=staff skill=[] flag=[]
+  value=[] weight=[] material=['"crimson gold"'] props={} init=['staff']
+obj/npc/obj/golden_sword.c
+  name=金锋剑 ids=['golden sword', 'sword'] type=sword skill=[] flag=[]
+  value=['3400'] weight=[] material=['"gold"'] props={} init=['sword']
+obj/npc/obj/steel_fork.c
+  name=五股钢叉 ids=['steel fork', 'fork'] type=fork skill=[] flag=[]
+  value=['3400'] weight=[] material=['"steel"'] props={} init=['fork']
+obj/weapon/blade.c
+  name=单刀 ids=['blade'] type=blade skill=[] flag=[]
+  value=['500'] weight=[] material=['"iron"'] props={} init=['blade']
+obj/weapon/dagger.c
+  name=匕首 ids=['dagger'] type=dagger skill=[] flag=[]
+  value=['50'] weight=[] material=['"steel"'] props={} init=['dagger']
+obj/weapon/dart.c
+  name=飞镖 ids=['dart'] type=throwing skill=[] flag=[]
+  value=[] weight=[] material=[] props={} init=['throwing']
+obj/weapon/hammer.c
+  name=铁锤 ids=['hammer'] type=hammer skill=[] flag=[]
+  value=['3'] weight=[] material=['"iron"'] props={} init=['hammer']
+obj/weapon/longsword.c
+  name=长剑 ids=['sword'] type=sword skill=[] flag=[]
+  value=['400'] weight=[] material=['"steel"'] props={} init=['sword']
+obj/weapon/sixhammer.c
+  name=八角锤 ids=['sixhammer'] type=hammer skill=[] flag=[]
+  value=['400'] weight=[] material=['"iron"'] props={} init=['hammer']
+obj/weapon/sword.c
+  name=长剑 ids=['sword'] type=sword skill=[] flag=[]
+  value=['400'] weight=[] material=['"steel"'] props={} init=['sword']
+obj/weapon/thin_sword.c
+  name=细剑 ids=['thin sword', 'sword'] type=sword skill=[] flag=[]
+  value=['700'] weight=[] material=['"steel"'] props={'weapon_prop/courage': ['-4']} init=['sword']
+obj/weapon/whip.c
+  name=皮鞭 ids=['whip'] type=whip skill=[] flag=[]
+  value=['500'] weight=[] material=['"skin"'] props={} init=['whip']
+std/equip.c
+  name=None ids=[] type=? skill=[] flag=[]
+  value=[] weight=[] material=[] props={} init=[]
+std/weapon/axe.c
+  name=None ids=[] type=axe skill=['"axe"'] flag=['(int']
+  value=[] weight=[] material=[] props={'weapon_prop/damage': ['damage']} init=['axe']
+std/weapon/blade.c
+  name=None ids=[] type=blade skill=['"blade"'] flag=['(int']
+  value=[] weight=[] material=[] props={'weapon_prop/damage': ['damage']} init=['blade']
+std/weapon/dagger.c
+  name=None ids=[] type=dagger skill=['"dagger"'] flag=[]
+  value=[] weight=[] material=[] props={'weapon_prop/damage': ['damage']} init=['dagger']
+std/weapon/fork.c
+  name=None ids=[] type=fork skill=['"fork"'] flag=['(int']
+  value=[] weight=[] material=[] props={'weapon_prop/damage': ['damage']} init=['fork']
+std/weapon/hammer.c
+  name=None ids=[] type=hammer skill=['"hammer"'] flag=['flag']
+  value=[] weight=[] material=[] props={'weapon_prop/damage': ['damage']} init=['hammer']
+std/weapon/staff.c
+  name=None ids=[] type=staff skill=['"staff"'] flag=['(int']
+  value=[] weight=[] material=[] props={'weapon_prop/damage': ['damage']} init=['staff']
+std/weapon/sword.c
+  name=None ids=[] type=sword skill=['"sword"'] flag=['(int']
+  value=[] weight=[] material=[] props={'weapon_prop/damage': ['damage']} init=['sword']
+std/weapon/throwing.c
+  name=None ids=[] type=throwing skill=['"throwing"'] flag=['flag']
+  value=[] weight=[] material=[] props={'weapon_prop/damage': ['damage']} init=['throwing']
+std/weapon/whip.c
+  name=None ids=[] type=whip skill=['"whip"'] flag=['flag']
+  value=[] weight=[] material=[] props={'weapon_prop/damage': ['damage']} init=['whip']
+u/cloud/obj/etc/rope.c
+  name=麻绳 ids=['rope'] type=whip skill=[] flag=[]
+  value=['10'] weight=[] material=['"cloth"'] props={} init=['whip']
+u/cloud/obj/meat/hind.c
+  name=牛腿 ids=['hind'] type=hammer skill=[] flag=[]
+  value=['150'] weight=[] material=['"rib"'] props={} init=['hammer']
+u/cloud/obj/meat/tail.c
+  name=牛尾 ids=['tail'] type=whip skill=[] flag=[]
+  value=['50'] weight=[] material=['"skin"'] props={} init=['whip']
+u/cloud/obj/npc/b_header/moon_blade.c
+  name=霜月刀 ids=['moon blade', 'blade'] type=blade skill=[] flag=[]
+  value=['1800'] weight=[] material=['"steel"'] props={} init=['blade']
+u/cloud/obj/npc/butcher/knife.c
+  name=解牛刀 ids=['knife'] type=dagger skill=[] flag=[]
+  value=['200'] weight=[] material=['"steel"'] props={} init=['dagger']
+u/cloud/obj/npc/chess_player/chess.c
+  name=棋子 ids=['chess'] type=throwing skill=[] flag=[]
+  value=[] weight=[] material=[] props={} init=['throwing']
+u/cloud/obj/npc/flower_girl/guihua.c
+  name=红桂花 ids=['osmanthus flower', 'flower'] type=throwing skill=[] flag=[]
+  value=[] weight=[] material=[] props={} init=['throwing']
+u/cloud/obj/npc/gangster/blade.c
+  name=鬼头刀 ids=['blade'] type=blade skill=[] flag=[]
+  value=['700'] weight=[] material=['"iron"'] props={} init=['blade']
+u/cloud/obj/npc/lm_guard/whip.c
+  name=拂柳鞭 ids=['whip'] type=whip skill=[] flag=[]
+  value=['3000'] weight=[] material=['"leather"'] props={} init=['whip']
+u/cloud/obj/npc/monk/stick.c
+  name=僧棍 ids=['monk stick', 'stick'] type=staff skill=[] flag=[]
+  value=['100'] weight=[] material=['"wood"'] props={} init=['staff']
+u/cloud/obj/npc/tailor/ruler.c
+  name=量衣尺 ids=['ruler'] type=dagger skill=[] flag=[]
+  value=['30'] weight=[] material=['"wood"'] props={} init=['dagger']
+u/cloud/obj/npc/tailor/scissors.c
+  name=裁衣剪 ids=['scissors'] type=sword skill=[] flag=[]
+  value=['100'] weight=[] material=['"iron"'] props={} init=['sword']
+u/cloud/obj/npc/worker/tea_leaf.c
+  name=茶叶 ids=['tea_leaf', 'tea'] type=throwing skill=[] flag=[]
+  value=[] weight=[] material=[] props={} init=['throwing']
+==================== ARMORS 175
+d/canyon/npc/obj/armor.c
+  name=青铜战盔 ids=['armor'] type=? skill=[] flag=[]
+  value=['2000'] weight=[] material=['"copper"'] props={'armor_prop/armor': ['35'], 'armor_prop/dodge': ['-10']} init=[]
+d/canyon/npc/obj/cloud_armor.c
+  name=None ids=[] type=? skill=[] flag=[]
+  value=['12000'] weight=[] material=['"cloud"'] props={'armor_prop/armor': ['40']} init=[]
+d/canyon/npc/obj/hat.c
+  name=None ids=[] type=head skill=[] flag=[]
+  value=['7000'] weight=[] material=['"cloud"'] props={'armor_prop/spells': ['5'], 'armor_prop/intelligence': ['3']} init=[]
+d/canyon/npc/obj/hat2.c
+  name=青铜道冠 ids=['copper hat', 'hat'] type=? skill=[] flag=[]
+  value=['500'] weight=[] material=['"copper"'] props={'armor_prop/armor': ['1'], 'armor_prop/magic': ['1']} init=[]
+d/choyin/npc/obj/amulet.c
+  name=平安符 ids=['amulet'] type=? skill=[] flag=[]
+  value=['60'] weight=[] material=['"paper"'] props={'armor_prop/karma': ['1'], 'armor_prop/composure': ['1'], 'armor_prop/defense': ['-5']} init=[]
+d/choyin/npc/obj/cloth.c
+  name=布衣 ids=['cloth'] type=? skill=[] flag=[]
+  value=[] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1']} init=[]
+d/choyin/npc/obj/hat.c
+  name=玉带冠 ids=['hat'] type=? skill=[] flag=[]
+  value=['400'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['2'], 'armor_prop/personality': ['3']} init=[]
+d/choyin/npc/obj/lady_dress.c
+  name=轻罗绸衫 ids=['lady dress', 'dress'] type=? skill=[] flag=[]
+  value=['700'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/personality': ['5']} init=[]
+d/choyin/npc/obj/underwear.c
+  name=女子亵衣 ids=['underwear'] type=? skill=[] flag=[]
+  value=['300'] weight=[] material=['"cloth"'] props={'armor_prop/personality': ['5']} init=[]
+d/choyin/obj/amulet.c
+  name=平安符 ids=['amulet'] type=? skill=[] flag=[]
+  value=['60'] weight=[] material=['"paper"'] props={'armor_prop/karma': ['1'], 'armor_prop/composure': ['1'], 'armor_prop/defense': ['-5']} init=[]
+d/choyin/obj/cloth.c
+  name=布衣 ids=['cloth'] type=? skill=[] flag=[]
+  value=[] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1']} init=[]
+d/choyin/obj/hat.c
+  name=玉带冠 ids=['hat'] type=? skill=[] flag=[]
+  value=['400'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['2'], 'armor_prop/personality': ['3']} init=[]
+d/choyin/obj/lady_dress.c
+  name=轻罗绸衫 ids=['lady dress', 'dress'] type=? skill=[] flag=[]
+  value=['700'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/personality': ['5']} init=[]
+d/choyin/obj/underwear.c
+  name=女子亵衣 ids=['underwear'] type=? skill=[] flag=[]
+  value=['300'] weight=[] material=['"cloth"'] props={'armor_prop/personality': ['5']} init=[]
+d/chuenyu/npc/obj/black_flower.c
+  name=None ids=[] type=? skill=[] flag=[]
+  value=['6'] weight=[] material=['"plant"'] props={'armor_prop/armor': ['0'], 'armor_prop/personality': ['3']} init=[]
+d/chuenyu/npc/obj/blue_flower.c
+  name=None ids=[] type=? skill=[] flag=[]
+  value=['6'] weight=[] material=['"plant"'] props={'armor_prop/armor': ['0'], 'armor_prop/personality': ['3']} init=[]
+d/chuenyu/npc/obj/pink_clo.c
+  name=粉红布衫 ids=['pink cloth', 'cloth'] type=? skill=[] flag=[]
+  value=['600'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/personality': ['3']} init=[]
+d/chuenyu/npc/obj/purple_flower.c
+  name=None ids=[] type=? skill=[] flag=[]
+  value=['6'] weight=[] material=['"plant"'] props={'armor_prop/armor': ['0'], 'armor_prop/personality': ['3']} init=[]
+d/chuenyu/npc/obj/red_flower.c
+  name=None ids=[] type=? skill=[] flag=[]
+  value=['6'] weight=[] material=['"plant"'] props={'armor_prop/armor': ['0'], 'armor_prop/personality': ['3']} init=[]
+d/chuenyu/npc/obj/torn_pink_cloth.c
+  name=破烂的粉红布衫 ids=['pink cloth', 'cloth'] type=? skill=[] flag=[]
+  value=['200'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/personality': ['-3']} init=[]
+d/chuenyu/npc/obj/white_flower.c
+  name=白茶花 ids=['white flower', 'flower'] type=? skill=[] flag=[]
+  value=['6'] weight=[] material=['"plant"'] props={'armor_prop/armor': ['0'], 'armor_prop/personality': ['3']} init=[]
+d/chuenyu/npc/obj/yellow_flower.c
+  name=None ids=[] type=? skill=[] flag=[]
+  value=['6'] weight=[] material=['"plant"'] props={'armor_prop/armor': ['0'], 'armor_prop/personality': ['3']} init=[]
+d/chuenyu/obj/black_fl.c
+  name=黑牡丹 ids=['black flower', 'flower'] type=? skill=[] flag=[]
+  value=['6'] weight=[] material=['"plant"'] props={'armor_prop/armor': ['0'], 'armor_prop/personality': ['3']} init=[]
+d/chuenyu/obj/blue_flo.c
+  name=蓝天鹅 ids=['blue flower', 'flower'] type=? skill=[] flag=[]
+  value=['6'] weight=[] material=['"plant"'] props={'armor_prop/armor': ['0'], 'armor_prop/personality': ['3']} init=[]
+d/chuenyu/obj/pink_clo.c
+  name=粉红布衫 ids=['pink cloth', 'cloth'] type=? skill=[] flag=[]
+  value=['600'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/personality': ['3']} init=[]
+d/chuenyu/obj/purple_f.c
+  name=紫罗兰 ids=['purple flower', 'flower'] type=? skill=[] flag=[]
+  value=['6'] weight=[] material=['"plant"'] props={'armor_prop/armor': ['0'], 'armor_prop/personality': ['3']} init=[]
+d/chuenyu/obj/red_flow.c
+  name=红枚瑰 ids=['red flower', 'flower'] type=? skill=[] flag=[]
+  value=['6'] weight=[] material=['"plant"'] props={'armor_prop/armor': ['0'], 'armor_prop/personality': ['3']} init=[]
+d/chuenyu/obj/torn_pink_cloth.c
+  name=破烂的粉红布衫 ids=['pink cloth', 'cloth'] type=? skill=[] flag=[]
+  value=['200'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/personality': ['-3']} init=[]
+d/chuenyu/obj/white_fl.c
+  name=白茶花 ids=['white flower', 'flower'] type=? skill=[] flag=[]
+  value=['6'] weight=[] material=['"plant"'] props={'armor_prop/armor': ['0'], 'armor_prop/personality': ['3']} init=[]
+d/chuenyu/obj/yellow_f.c
+  name=黄玫瑰 ids=['yellow flower', 'flower'] type=? skill=[] flag=[]
+  value=['6'] weight=[] material=['"plant"'] props={'armor_prop/armor': ['0'], 'armor_prop/personality': ['3']} init=[]
+d/city/npc/obj/armor1.c
+  name=None ids=[] type=? skill=[] flag=[]
+  value=['10000'] weight=[] material=['"copper"'] props={'armor_prop/armor': ['30'], 'armor_prop/dodge': ['-8']} init=[]
+d/city/npc/obj/color_cloth.c
+  name=艳红绸衫 ids=['color cloth', 'cloth'] type=? skill=[] flag=[]
+  value=['1500'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/personality': ['5']} init=[]
+d/city/npc/obj/deer_boot.c
+  name=鹿皮小靴 ids=['deer boots', 'boots'] type=? skill=[] flag=[]
+  value=['2000'] weight=[] material=[] props={'armor_prop/armor': ['2'], 'armor_prop/dodge': ['1']} init=[]
+d/city/npc/obj/flower_boot.c
+  name=绣花鞋 ids=['flower boots', 'boots'] type=? skill=[] flag=[]
+  value=['2500'] weight=[] material=[] props={'armor_prop/armor': ['3']} init=[]
+d/city/npc/obj/green_cloth.c
+  name=淡青长袍 ids=['green cloth', 'cloth'] type=? skill=[] flag=[]
+  value=['26000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/personality': ['5']} init=[]
+d/city/npc/obj/lady_dress.c
+  name=轻罗绸衫 ids=['lady dress', 'dress'] type=? skill=[] flag=[]
+  value=['20000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/personality': ['6']} init=[]
+d/city/npc/obj/xiang_boot.c
+  name=象皮战靴 ids=['elephant boots', 'boots'] type=? skill=[] flag=[]
+  value=['12000'] weight=[] material=[] props={'armor_prop/armor': ['15'], 'armor_prop/dodge': ['5']} init=[]
+d/city/shangshu/npc/obj/pink_cloth.c
+  name=粉红绸衫 ids=['pink cloth', 'cloth'] type=? skill=[] flag=[]
+  value=['600'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/personality': ['3']} init=[]
+d/city/shangshu/npc/obj/white_cloth.c
+  name=月白色长裙 ids=['white cloth', 'cloth'] type=? skill=[] flag=[]
+  value=['600'] weight=[] material=['"cloth"'] props={'armor_prop/personality': ['4']} init=[]
+d/death/npc/obj/hell_armor.c
+  name=冥府战甲 ids=['hell armor', 'armor'] type=? skill=[] flag=[]
+  value=['19000'] weight=[] material=['"steel"'] props={'armor_prop/armor': ['50'], 'armor_prop/dodge': ['-15'], 'armor_prop/armor_vs_force': ['50'], 'armor_prop/defense': ['10']} init=[]
+d/death/obj/hell_armor.c
+  name=冥府战甲 ids=['hell armor', 'armor'] type=? skill=[] flag=[]
+  value=['19000'] weight=[] material=['"steel"'] props={'armor_prop/armor': ['50'], 'armor_prop/dodge': ['-15'], 'armor_prop/armor_vs_force': ['50'], 'armor_prop/defense': ['10']} init=[]
+d/goathill/npc/obj/boots.c
+  name=熊皮短靴 ids=['bearskin boots', 'boots'] type=? skill=[] flag=[]
+  value=['400'] weight=[] material=['"fur"'] props={'armor_prop/armor': ['7'], 'armor_prop/defense': ['1']} init=[]
+d/goathill/npc/obj/breast_mirror.c
+  name=护心镜 ids=['breast mirror', 'mirror'] type=? skill=[] flag=[]
+  value=['800'] weight=[] material=['"steel"'] props={'armor_prop/armor': ['25'], 'armor_prop/armor_vs_force': ['20'], 'armor_prop/courage': ['4'], 'armor_prop/attack': ['-1']} init=[]
+d/goathill/obj/boots.c
+  name=熊皮短靴 ids=['bearskin boots', 'boots'] type=? skill=[] flag=[]
+  value=['400'] weight=[] material=['"fur"'] props={'armor_prop/armor': ['7'], 'armor_prop/defense': ['1']} init=[]
+d/goathill/obj/breast_mirror.c
+  name=护心镜 ids=['breast mirror', 'mirror'] type=? skill=[] flag=[]
+  value=['800'] weight=[] material=['"steel"'] props={'armor_prop/armor': ['25'], 'armor_prop/armor_vs_force': ['20'], 'armor_prop/courage': ['4'], 'armor_prop/attack': ['-1']} init=[]
+d/latemoon/npc/obj/belt.c
+  name=腰带 ids=['belt'] type=? skill=[] flag=[]
+  value=['700'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['4'], 'armor_prop/dodge': ['1']} init=[]
+d/latemoon/npc/obj/blue_dress.c
+  name=None ids=[] type=? skill=[] flag=[]
+  value=['40000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['10'], 'armor_prop/dodge': ['10']} init=[]
+d/latemoon/npc/obj/bracelet.c
+  name=None ids=[] type=? skill=[] flag=[]
+  value=['5000'] weight=[] material=[] props={'armor_prop/armor': ['2'], 'armor_prop/dodge': ['2'], 'armor_prop/spells': ['2']} init=[]
+d/latemoon/npc/obj/clasp.c
+  name=银翅金簪 ids=['clasp'] type=? skill=[] flag=[]
+  value=['1500'] weight=[] material=['"gold"'] props={'armor_prop/armor': ['1']} init=[]
+d/latemoon/npc/obj/deer_boot.c
+  name=鹿皮小靴 ids=['deer boots', 'boots'] type=? skill=[] flag=[]
+  value=['2000'] weight=[] material=[] props={'armor_prop/armor': ['2'], 'armor_prop/dodge': ['1']} init=[]
+d/latemoon/npc/obj/dress.c
+  name=None ids=[] type=? skill=[] flag=[]
+  value=['40000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['3'], 'armor_prop/dodge': ['10']} init=[]
+d/latemoon/npc/obj/flower_boot.c
+  name=绣花鞋 ids=['flower boots', 'boots'] type=? skill=[] flag=[]
+  value=['2500'] weight=[] material=[] props={'armor_prop/armor': ['3']} init=[]
+d/latemoon/npc/obj/necklace.c
+  name=None ids=[] type=? skill=[] flag=[]
+  value=['10000'] weight=[] material=['"pearl"'] props={'armor_prop/armor': ['5'], 'armor_prop/spells': ['5']} init=[]
+d/latemoon/npc/obj/redbelt.c
+  name=None ids=[] type=? skill=[] flag=[]
+  value=['2000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['4']} init=[]
+d/latemoon/npc/obj/skirt.c
+  name=布裙 ids=['skirt'] type=? skill=[] flag=[]
+  value=[] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1']} init=[]
+d/latemoon/npc/obj/skirt2.c
+  name=None ids=[] type=? skill=[] flag=[]
+  value=['1400'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['4']} init=[]
+d/latemoon/npc/obj/skirt3.c
+  name=None ids=[] type=? skill=[] flag=[]
+  value=['2100'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['4']} init=[]
+d/latemoon/npc/obj/skirt4.c
+  name=青纱裙 ids=['skirt'] type=? skill=[] flag=[]
+  value=['700'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['2']} init=[]
+d/latemoon/npc/obj/skirt5.c
+  name=绵裙 ids=['skirt'] type=? skill=[] flag=[]
+  value=['700'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['2']} init=[]
+d/latemoon/npc/obj/skirt6.c
+  name=白布裙 ids=['skirt'] type=? skill=[] flag=[]
+  value=['400'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1']} init=[]
+d/latemoon/obj/belt.c
+  name=腰带 ids=['belt'] type=? skill=[] flag=[]
+  value=['700'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['4'], 'armor_prop/dodge': ['1']} init=[]
+d/latemoon/obj/blue_dress.c
+  name=None ids=[] type=? skill=[] flag=[]
+  value=['40000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['10'], 'armor_prop/dodge': ['10']} init=[]
+d/latemoon/obj/bracelet.c
+  name=None ids=[] type=? skill=[] flag=[]
+  value=['5000'] weight=[] material=[] props={'armor_prop/armor': ['2'], 'armor_prop/dodge': ['2'], 'armor_prop/spells': ['2']} init=[]
+d/latemoon/obj/clasp.c
+  name=银翅金簪 ids=['clasp'] type=? skill=[] flag=[]
+  value=['1500'] weight=[] material=['"gold"'] props={'armor_prop/armor': ['1']} init=[]
+d/latemoon/obj/deer_boot.c
+  name=鹿皮小靴 ids=['deer boots', 'boots'] type=? skill=[] flag=[]
+  value=['2000'] weight=[] material=[] props={'armor_prop/armor': ['2'], 'armor_prop/dodge': ['1']} init=[]
+d/latemoon/obj/dress.c
+  name=None ids=[] type=? skill=[] flag=[]
+  value=['40000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['3'], 'armor_prop/dodge': ['10']} init=[]
+d/latemoon/obj/flower_boot.c
+  name=绣花鞋 ids=['flower boots', 'boots'] type=? skill=[] flag=[]
+  value=['2500'] weight=[] material=[] props={'armor_prop/armor': ['3']} init=[]
+d/latemoon/obj/necklace.c
+  name=None ids=[] type=? skill=[] flag=[]
+  value=['10000'] weight=[] material=['"pearl"'] props={'armor_prop/armor': ['5'], 'armor_prop/spells': ['5']} init=[]
+d/latemoon/obj/redbelt.c
+  name=None ids=[] type=? skill=[] flag=[]
+  value=['2000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['4']} init=[]
+d/latemoon/obj/skirt.c
+  name=布裙 ids=['skirt'] type=? skill=[] flag=[]
+  value=[] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1']} init=[]
+d/latemoon/obj/skirt2.c
+  name=None ids=[] type=? skill=[] flag=[]
+  value=['1400'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['4']} init=[]
+d/latemoon/obj/skirt3.c
+  name=None ids=[] type=? skill=[] flag=[]
+  value=['2100'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['4']} init=[]
+d/latemoon/obj/skirt4.c
+  name=青纱裙 ids=['skirt'] type=? skill=[] flag=[]
+  value=['700'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['2']} init=[]
+d/latemoon/obj/skirt5.c
+  name=绵裙 ids=['skirt'] type=? skill=[] flag=[]
+  value=['700'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['2']} init=[]
+d/latemoon/obj/skirt6.c
+  name=白布裙 ids=['skirt'] type=? skill=[] flag=[]
+  value=['400'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1']} init=[]
+d/latemoon/park/npc/obj/amulet.c
+  name=护身符 ids=['amulet'] type=? skill=[] flag=[]
+  value=['100'] weight=[] material=['"paper"'] props={'armor_prop/armor': ['2'], 'armor_prop/spells': ['1']} init=[]
+d/latemoon/park/npc/obj/clasp.c
+  name=银翅金簪 ids=['clasp'] type=? skill=[] flag=[]
+  value=['1500'] weight=[] material=['"gold"'] props={'armor_prop/armor': ['1']} init=[]
+d/latemoon/park/npc/obj/ring.c
+  name=冰玉戒指 ids=['ice ring', 'ring'] type=? skill=[] flag=[]
+  value=['3000'] weight=[] material=['"gold"'] props={'armor_prop/unarmed': ['2'], 'armor_prop/armor': ['1'], 'armor_prop/spells': ['2']} init=[]
+d/latemoon/room/npc/obj/brooch.c
+  name=钻石胸针 ids=['brooch diamond', 'brooch'] type=? skill=[] flag=[]
+  value=['1500'] weight=[] material=['"gold"'] props={'armor_prop/armor': ['2']} init=[]
+d/latemoon/room/npc/obj/earring.c
+  name=耳环 ids=['earring'] type=? skill=[] flag=[]
+  value=['1500'] weight=[] material=['"gold"'] props={'armor_prop/armor': ['1']} init=[]
+d/latemoon/room/npc/obj/gold_token.c
+  name=黄金令牌 ids=['gold ream', 'ream'] type=? skill=[] flag=[]
+  value=['3000'] weight=[] material=['"gold"'] props={'armor_prop/unarmed': ['1'], 'armor_prop/dodge': ['1']} init=[]
+d/npc/obj/kame_suit.c
+  name=龟仙派武道服 ids=['kame suit', 'suit'] type=cloth skill=[] flag=[]
+  value=[] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['2'], 'armor_prop/attack': ['2']} init=[]
+d/oldpine/npc/obj/black_cloth.c
+  name=夜行衣 ids=['black cloth', 'cloth'] type=? skill=[] flag=[]
+  value=['800'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/dodge': ['1'], 'armor_prop/personality': ['-1']} init=[]
+d/oldpine/npc/obj/black_suit.c
+  name=夜行衣 ids=['black suit', 'suit'] type=? skill=[] flag=[]
+  value=['1100'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1']} init=[]
+d/oldpine/npc/obj/fur_coat.c
+  name=狼皮披风 ids=['wolfskin cloak', 'cloak'] type=? skill=[] flag=[]
+  value=['1200'] weight=[] material=['"fur"'] props={'armor_prop/armor': ['8'], 'armor_prop/attack': ['1']} init=[]
+d/oldpine/npc/obj/leather.c
+  name=皮衣 ids=['leather'] type=? skill=[] flag=[]
+  value=['200'] weight=[] material=['"leather"'] props={'armor_prop/armor': ['5']} init=[]
+d/oldpine/npc/obj/mask.c
+  name=蒙面头罩 ids=['mask'] type=mask skill=[] flag=[]
+  value=['600'] weight=[] material=['"cloth"'] props={} init=[]
+d/oldpine/npc/obj/robe.c
+  name=太阴八卦袍 ids=['robe'] type=? skill=[] flag=[]
+  value=['10000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['2'], 'armor_prop/spells': ['3']} init=[]
+d/oldpine/obj/black_suit.c
+  name=夜行衣 ids=['black suit', 'suit'] type=? skill=[] flag=[]
+  value=['1100'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1']} init=[]
+d/oldpine/obj/fur_coat.c
+  name=狼皮披风 ids=['wolfskin cloak', 'cloak'] type=? skill=[] flag=[]
+  value=['1200'] weight=[] material=['"fur"'] props={'armor_prop/armor': ['8'], 'armor_prop/attack': ['1']} init=[]
+d/oldpine/obj/leather.c
+  name=皮衣 ids=['leather'] type=? skill=[] flag=[]
+  value=['200'] weight=[] material=['"leather"'] props={'armor_prop/armor': ['5']} init=[]
+d/oldpine/obj/robe.c
+  name=太阴八卦袍 ids=['robe'] type=? skill=[] flag=[]
+  value=['10000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['2'], 'armor_prop/spells': ['3']} init=[]
+d/sanyen/npc/obj/cloth.c
+  name=青布僧衣 ids=['cloth'] type=? skill=[] flag=[]
+  value=[] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/dodge': ['1']} init=[]
+d/sanyen/npc/obj/eye_patch.c
+  name=黑眼罩 ids=['eye patch', 'patch'] type=? skill=[] flag=[]
+  value=['30'] weight=[] material=['"cloth"'] props={'armor_prop/attack': ['3'], 'armor_prop/defense': ['-3']} init=[]
+d/sanyen/npc/obj/monk_cloth.c
+  name=灰布僧衣 ids=['cloth'] type=? skill=[] flag=[]
+  value=[] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['2']} init=[]
+d/sanyen/npc/obj/shoe.c
+  name=僧鞋 ids=['shoes'] type=? skill=[] flag=[]
+  value=[] weight=[] material=['"cloth"'] props={'armor_prop/move': ['1']} init=[]
+d/sanyen/obj/cloth.c
+  name=青布僧衣 ids=['cloth'] type=? skill=[] flag=[]
+  value=[] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/dodge': ['1']} init=[]
+d/sanyen/obj/eye_patch.c
+  name=黑眼罩 ids=['eye patch', 'patch'] type=? skill=[] flag=[]
+  value=['30'] weight=[] material=['"cloth"'] props={'armor_prop/attack': ['3'], 'armor_prop/defense': ['-3']} init=[]
+d/sanyen/obj/monk_cloth.c
+  name=灰布僧衣 ids=['cloth'] type=? skill=[] flag=[]
+  value=[] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['2']} init=[]
+d/sanyen/obj/shoe.c
+  name=僧鞋 ids=['shoes'] type=? skill=[] flag=[]
+  value=[] weight=[] material=['"cloth"'] props={'armor_prop/move': ['1']} init=[]
+d/snow/npc/obj/color_cloth.c
+  name=艳红绸衫 ids=['cloth cloth', 'cloth'] type=? skill=[] flag=[]
+  value=['500'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/personality': ['1']} init=[]
+d/snow/npc/obj/linen.c
+  name=粗布衣 ids=['linen'] type=? skill=[] flag=[]
+  value=['40'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['2']} init=[]
+d/snow/npc/obj/pink_cloth.c
+  name=粉红绸衫 ids=['pink cloth', 'cloth'] type=? skill=[] flag=[]
+  value=['600'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/personality': ['3']} init=[]
+d/snow/npc/obj/raincoat.c
+  name=蓑衣 ids=['raincoat'] type=? skill=[] flag=[]
+  value=['30'] weight=[] material=['"plant"'] props={'armor_prop/armor': ['2'], 'armor_prop/personality': ['-1']} init=[]
+d/snow/npc/obj/sandals.c
+  name=草鞋 ids=['sandals'] type=? skill=[] flag=[]
+  value=['10'] weight=[] material=['"wood"'] props={'armor_prop/dodge': ['0']} init=[]
+d/snow/npc/obj/shield.c
+  name=牛皮盾 ids=['leather shield', 'shield'] type=? skill=[] flag=[]
+  value=['340'] weight=[] material=['"leather"'] props={'armor_prop/armor': ['5'], 'armor_prop/defense': ['3']} init=[]
+d/snow/npc/obj/shoe.c
+  name=绣花小鞋 ids=['shoes'] type=? skill=[] flag=[]
+  value=['300'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1']} init=[]
+d/snow/obj/color_cloth.c
+  name=艳红绸衫 ids=['cloth cloth', 'cloth'] type=? skill=[] flag=[]
+  value=['500'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/personality': ['1']} init=[]
+d/snow/obj/linen.c
+  name=粗布衣 ids=['linen'] type=? skill=[] flag=[]
+  value=['40'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['2']} init=[]
+d/snow/obj/pink_cloth.c
+  name=粉红绸衫 ids=['pink cloth', 'cloth'] type=? skill=[] flag=[]
+  value=['600'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/personality': ['3']} init=[]
+d/snow/obj/raincoat.c
+  name=蓑衣 ids=['raincoat'] type=? skill=[] flag=[]
+  value=['30'] weight=[] material=['"plant"'] props={'armor_prop/armor': ['2'], 'armor_prop/personality': ['-1']} init=[]
+d/snow/obj/sandals.c
+  name=草鞋 ids=['sandals'] type=? skill=[] flag=[]
+  value=['10'] weight=[] material=['"wood"'] props={'armor_prop/dodge': ['0']} init=[]
+d/snow/obj/shield.c
+  name=牛皮盾 ids=['leather shield', 'shield'] type=? skill=[] flag=[]
+  value=['340'] weight=[] material=['"leather"'] props={'armor_prop/armor': ['5'], 'armor_prop/defense': ['3']} init=[]
+d/snow/obj/shoe.c
+  name=绣花小鞋 ids=['shoes'] type=? skill=[] flag=[]
+  value=['300'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1']} init=[]
+d/temple/npc/obj/boots.c
+  name=黑布鞋 ids=['black boots', 'boots'] type=? skill=[] flag=[]
+  value=['100'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/move': ['1']} init=[]
+d/temple/npc/obj/hat.c
+  name=青铜道冠 ids=['copper hat', 'hat'] type=? skill=[] flag=[]
+  value=['500'] weight=[] material=['"copper"'] props={'armor_prop/armor': ['1'], 'armor_prop/magic': ['1']} init=[]
+d/temple/npc/obj/jade_hat.c
+  name=碧玉冠 ids=['jade hat', 'hat'] type=head skill=[] flag=[]
+  value=['2000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/spells': ['3']} init=[]
+d/temple/npc/obj/old_robe.c
+  name=旧道袍 ids=['old robe', 'robe'] type=? skill=[] flag=[]
+  value=[] weight=[] material=[] props={'armor_prop/armor': ['1'], 'armor_prop/dodge': ['-1']} init=[]
+d/temple/npc/obj/robe.c
+  name=青布道袍 ids=['robe', 'cloth'] type=? skill=[] flag=[]
+  value=['100'] weight=[] material=[] props={'armor_prop/spells': ['1']} init=[]
+d/temple/npc/obj/robe1.c
+  name=八卦道袍 ids=['robe'] type=cloth skill=[] flag=[]
+  value=['8000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/spells': ['5']} init=[]
+d/temple/obj/boots.c
+  name=黑布鞋 ids=['black boots', 'boots'] type=? skill=[] flag=[]
+  value=['100'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/move': ['1']} init=[]
+d/temple/obj/hat.c
+  name=青铜道冠 ids=['copper hat', 'hat'] type=? skill=[] flag=[]
+  value=['500'] weight=[] material=['"copper"'] props={'armor_prop/armor': ['1'], 'armor_prop/magic': ['1']} init=[]
+d/temple/obj/old_robe.c
+  name=旧道袍 ids=['old robe', 'robe'] type=? skill=[] flag=[]
+  value=[] weight=[] material=[] props={'armor_prop/armor': ['1'], 'armor_prop/dodge': ['-1']} init=[]
+d/temple/obj/robe.c
+  name=青布道袍 ids=['robe', 'cloth'] type=? skill=[] flag=[]
+  value=['100'] weight=[] material=[] props={'armor_prop/spells': ['1']} init=[]
+d/waterfog/npc/obj/guard_suit.c
+  name=水烟阁武士氅 ids=['guard suit', 'suit'] type=? skill=[] flag=[]
+  value=['1400'] weight=[] material=[] props={'armor_prop/armor': ['10']} init=[]
+d/waterfog/npc/obj/leather_boot.c
+  name=牛皮靴 ids=['leather boots', 'boots'] type=? skill=[] flag=[]
+  value=['300'] weight=[] material=['"leather"'] props={'armor_prop/dodge': ['1'], 'armor_prop/armor': ['4']} init=[]
+d/waterfog/npc/obj/red_hat.c
+  name=鲜红金乌冠 ids=['crimson hat', 'hat'] type=? skill=[] flag=[]
+  value=['800'] weight=[] material=[] props={'armor_prop/attack': ['2'], 'armor_prop/defense': ['-2'], 'armor_prop/armor': ['4']} init=[]
+d/waterfog/npc/obj/red_suit.c
+  name=鲜红锦衣 ids=['crimson suit', 'suit'] type=? skill=[] flag=[]
+  value=['2000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['5'], 'armor_prop/attack': ['5'], 'armor_prop/defense': ['-5']} init=[]
+d/waterfog/npc/obj/watcher_hat.c
+  name=水烟阁司事帽 ids=['watcher hat', 'hat'] type=? skill=[] flag=[]
+  value=['200'] weight=[] material=[] props={'armor_prop/attack': ['-2'], 'armor_prop/armor': ['3']} init=[]
+d/waterfog/npc/obj/watcher_suit.c
+  name=水烟阁司事褂 ids=['watcher suit', 'suit'] type=? skill=[] flag=[]
+  value=['2000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['4']} init=[]
+d/waterfog/obj/guard_suit.c
+  name=水烟阁武士氅 ids=['guard suit', 'suit'] type=? skill=[] flag=[]
+  value=['1400'] weight=[] material=[] props={'armor_prop/armor': ['10']} init=[]
+d/waterfog/obj/leather_boot.c
+  name=牛皮靴 ids=['leather boots', 'boots'] type=? skill=[] flag=[]
+  value=['300'] weight=[] material=['"leather"'] props={'armor_prop/dodge': ['1'], 'armor_prop/armor': ['4']} init=[]
+d/waterfog/obj/red_hat.c
+  name=鲜红金乌冠 ids=['crimson hat', 'hat'] type=? skill=[] flag=[]
+  value=['800'] weight=[] material=[] props={'armor_prop/attack': ['2'], 'armor_prop/defense': ['-2'], 'armor_prop/armor': ['4']} init=[]
+d/waterfog/obj/red_suit.c
+  name=鲜红锦衣 ids=['crimson suit', 'suit'] type=? skill=[] flag=[]
+  value=['2000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['5'], 'armor_prop/attack': ['5'], 'armor_prop/defense': ['-5']} init=[]
+d/waterfog/obj/watcher_hat.c
+  name=水烟阁司事帽 ids=['watcher hat', 'hat'] type=? skill=[] flag=[]
+  value=['200'] weight=[] material=[] props={'armor_prop/attack': ['-2'], 'armor_prop/armor': ['3']} init=[]
+d/waterfog/obj/watcher_suit.c
+  name=水烟阁司事褂 ids=['watcher suit', 'suit'] type=? skill=[] flag=[]
+  value=['2000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['4']} init=[]
+daemon/class/dancer/bloody_dress.c
+  name=None ids=[] type=cloth skill=[] flag=[]
+  value=['40000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['3'], 'armor_prop/dodge': ['10']} init=[]
+daemon/class/dancer/gold_belt.c
+  name=None ids=[] type=waist skill=[] flag=[]
+  value=['27000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['4'], 'armor_prop/dodge': ['-1']} init=[]
+daemon/class/dancer/snake_sandal.c
+  name=None ids=[] type=feet skill=[] flag=[]
+  value=['8000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['2'], 'armor_prop/dodge': ['2']} init=[]
+daemon/class/fighter/icy_boot.c
+  name=None ids=[] type=? skill=[] flag=[]
+  value=['8000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/dodge': ['5']} init=[]
+daemon/class/fighter/icy_cloth.c
+  name=None ids=[] type=? skill=[] flag=[]
+  value=['40000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['10'], 'armor_prop/dodge': ['5']} init=[]
+daemon/class/fighter/icy_girth.c
+  name=None ids=[] type=? skill=[] flag=[]
+  value=['7000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/dodge': ['5']} init=[]
+daemon/class/fighter/icy_ribbon.c
+  name=None ids=[] type=? skill=[] flag=[]
+  value=['4000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/dodge': ['5']} init=[]
+daemon/class/juechen/hat.c
+  name=None ids=[] type=head skill=[] flag=[]
+  value=['12000'] weight=[] material=['"cloud"'] props={'armor_prop/spells': ['5'], 'armor_prop/intelligence': ['3']} init=[]
+daemon/class/ninja/green_dress.c
+  name=None ids=[] type=cloth skill=[] flag=[]
+  value=['40000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['3'], 'armor_prop/dodge': ['10']} init=[]
+daemon/class/ninja/seven_belt.c
+  name=None ids=[] type=waist skill=[] flag=[]
+  value=['27000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['50'], 'armor_prop/dodge': ['20']} init=[]
+daemon/class/swordsman/silk_cloth.c
+  name=丝绸马褂 ids=['silk cloth', 'cloth'] type=cloth skill=[] flag=[]
+  value=['2500'] weight=[] material=[] props={'armor_prop/dodge': ['6'], 'armor_prop/armor': ['1']} init=[]
+daemon/class/taoist/hat.c
+  name=三清神冠 ids=['trimystic hat', 'hat'] type=head skill=[] flag=[]
+  value=['7000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/spells': ['6']} init=[]
+daemon/class/taoist/robe.c
+  name=天师道袍 ids=['taolord robe', 'robe'] type=cloth skill=[] flag=[]
+  value=['10000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['2'], 'armor_prop/spells': ['10']} init=[]
+daemon/class/taoist/shoe.c
+  name=七星翻云靴 ids=['cloudy shoes', 'shoes'] type=feet skill=[] flag=[]
+  value=['6000'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['2'], 'armor_prop/dodge': ['4']} init=[]
+obj/bandage.c
+  name=布条 ids=['cloth piece', 'cloth', 'piece'] type=bandage skill=[] flag=[]
+  value=[] weight=[] material=['"cloth"'] props={'armor_prop/attack': ['-10'], 'armor_prop/defense': ['-10'], 'armor_prop/unarmed': ['-10']} init=[]
+obj/cloth.c
+  name=布衣 ids=['cloth'] type=? skill=[] flag=[]
+  value=[] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1']} init=[]
+obj/flower.c
+  name=玫瑰花 ids=['flower', 'rose'] type=? skill=[] flag=[]
+  value=['15'] weight=[] material=['"grass"'] props={'armor_prop/armor': ['1'], 'armor_prop/personality': ['3']} init=[]
+obj/npc/obj/battle_armor.c
+  name=可程式战斗装甲 ids=['battle armor <P>', 'armor'] type=? skill=[] flag=[]
+  value=['9000'] weight=[] material=['"gold"'] props={'armor_prop/armor': ['50'], 'armor_prop/dodge': ['-20']} init=[]
+obj/npc/obj/golden_armor.c
+  name=天兵战甲 ids=['golden armor', 'armor'] type=? skill=[] flag=[]
+  value=['9000'] weight=[] material=['"gold"'] props={'armor_prop/armor': ['50'], 'armor_prop/dodge': ['-20']} init=[]
+obj/npc/obj/steel_armor.c
+  name=重钢战甲 ids=['steel armor', 'armor'] type=? skill=[] flag=[]
+  value=['9000'] weight=[] material=['"steel"'] props={'armor_prop/armor': ['70'], 'armor_prop/dodge': ['-30']} init=[]
+obj/prize/black_vest.c
+  name=黑丝背心 ids=['black vest', 'vest'] type=? skill=[] flag=[]
+  value=['14000'] weight=[] material=['"blacksilk"'] props={'armor_prop/armor': ['30'], 'armor_prop/armor_vs_force': ['70'], 'armor_prop/attack': ['-5']} init=[]
+obj/weapon/shield.c
+  name=牛皮盾 ids=['leather shield', 'shield'] type=? skill=[] flag=[]
+  value=['340'] weight=[] material=['"leather"'] props={'armor_prop/armor': ['5'], 'armor_prop/defense': ['3']} init=[]
+std/armor/armor.c
+  name=None ids=[] type=armor skill=[] flag=[]
+  value=[] weight=[] material=[] props={} init=[]
+std/armor/boots.c
+  name=None ids=[] type=boots skill=[] flag=[]
+  value=[] weight=[] material=[] props={} init=[]
+std/armor/cloth.c
+  name=从" + name() + "撕下的布条 ids=['cloth piece', 'piece', 'cloth'] type=cloth skill=[] flag=[]
+  value=[] weight=[] material=[] props={} init=[]
+std/armor/finger.c
+  name=None ids=[] type=finger skill=[] flag=[]
+  value=[] weight=[] material=[] props={} init=[]
+std/armor/hands.c
+  name=None ids=[] type=hands skill=[] flag=[]
+  value=[] weight=[] material=[] props={} init=[]
+std/armor/head.c
+  name=None ids=[] type=head skill=[] flag=[]
+  value=[] weight=[] material=[] props={} init=[]
+std/armor/neck.c
+  name=None ids=[] type=neck skill=[] flag=[]
+  value=[] weight=[] material=[] props={} init=[]
+std/armor/shield.c
+  name=None ids=[] type=shield skill=[] flag=[]
+  value=[] weight=[] material=[] props={} init=[]
+std/armor/surcoat.c
+  name=None ids=[] type=surcoat skill=[] flag=[]
+  value=[] weight=[] material=[] props={} init=[]
+std/armor/waist.c
+  name=None ids=[] type=waist skill=[] flag=[]
+  value=[] weight=[] material=[] props={} init=[]
+std/armor/wrists.c
+  name=None ids=[] type=wrists skill=[] flag=[]
+  value=[] weight=[] material=[] props={} init=[]
+u/cloud/obj/cloth/black_cloth.c
+  name=夜行衣 ids=['black cloth', 'cloth'] type=? skill=[] flag=[]
+  value=['800'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/dodge': ['1'], 'armor_prop/personality': ['-1']} init=[]
+u/cloud/obj/cloth/cloth.c
+  name=布衣 ids=['cloth'] type=? skill=[] flag=[]
+  value=['10'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1']} init=[]
+u/cloud/obj/npc/butcher/skin_belt.c
+  name=牛皮束带 ids=['skin belt', 'belt'] type=waist skill=[] flag=[]
+  value=['5000'] weight=[] material=['"skin"'] props={'armor_prop/armor': ['2'], 'armor_prop/dodge': ['-2']} init=[]
+u/cloud/obj/npc/girl/pink_cloth.c
+  name=粉红绸衫 ids=['pink cloth', 'cloth'] type=? skill=[] flag=[]
+  value=['600'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/personality': ['3']} init=[]
+u/cloud/obj/npc/lm_guard/color_cloth.c
+  name=舞蝶彩衫 ids=['color cloth', 'cloth'] type=? skill=[] flag=[]
+  value=['800'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['1'], 'armor_prop/personality': ['2']} init=[]
+u/cloud/obj/npc/monk/jiasha.c
+  name=青布袈裟 ids=['monk cloth', 'cloth'] type=? skill=[] flag=[]
+  value=['100'] weight=[] material=['"cloth"'] props={'armor_prop/armor': ['2']} init=[]
+==================== FOOD 43
+d/canyon/npc/obj/chicken_leg.c name=烤鸡腿 ids=['fried chicken leg', 'chicken', 'leg'] value=['30']
+d/choyin/npc/obj/cake.c name=大饼 ids=['big cake', 'cake'] value=['25']
+d/choyin/npc/obj/cucurbit.c name=糖葫芦 ids=['sugar cucurbit', 'cucurbit', 'sugar'] value=['40']
+d/choyin/npc/obj/red_guay.c name=红龟 ids=['red guay', 'guay'] value=['25']
+d/choyin/npc/obj/tomatoo.c name=山药蛋 ids=['tomatoo'] value=['25']
+d/choyin/obj/cake.c name=大饼 ids=['big cake', 'cake'] value=['25']
+d/choyin/obj/cucurbit.c name=糖葫芦 ids=['sugar cucurbit', 'cucurbit', 'sugar'] value=['40']
+d/choyin/obj/red_guay.c name=红龟□ ids=['red guay', 'guay'] value=['25']
+d/chuenyu/npc/obj/pigmeat.c name=烤山猪肉 ids=['pork'] value=['60']
+d/chuenyu/obj/pigmeat.c name=烤山猪肉 ids=['pork'] value=['60']
+d/city/npc/obj/cake.c name=雪花糕 ids=['cake'] value=['300']
+d/city/npc/obj/fish.c name=西湖醋鱼 ids=['fish'] value=['500']
+d/goathill/npc/obj/dead_leech.c name=死岩蛭 ids=['dead leech', 'leech'] value=['0']
+d/goathill/obj/dead_leech.c name=死岩蛭 ids=['dead leech', 'leech'] value=['0']
+d/latemoon/npc/obj/cake.c name=雪花糕 ids=['cake'] value=['50']
+d/latemoon/npc/obj/food.c name=脆皮烤鸭 ids=['duck', 'food'] value=['50']
+d/latemoon/npc/obj/food2.c name=宫保鸡丁 ids=['chicken', 'food'] value=['50']
+d/latemoon/npc/obj/food3.c name=水饺 ids=['boiled dumplings', 'food'] value=['50']
+d/latemoon/obj/cake.c name=雪花糕 ids=['cake'] value=['50']
+d/latemoon/obj/food.c name=脆皮烤鸭 ids=['duck', 'food'] value=['50']
+d/latemoon/obj/food2.c name=宫保鸡丁 ids=['chicken', 'food'] value=['50']
+d/latemoon/obj/food3.c name=水饺 ids=['boiled dumplings', 'food'] value=['50']
+d/sanyen/npc/obj/maintal.c name=馒头 ids=['maintal'] value=['15']
+d/sanyen/obj/maintal.c name=馒头 ids=['maintal'] value=['15']
+d/snow/npc/obj/agaric.c name=灵芝 ids=['magical agaric', 'agaric'] value=['4000']
+d/snow/npc/obj/ebony_lotus.c name=乌雪莲 ids=['ebony lotus', 'lotus'] value=['30000']
+d/snow/npc/obj/ginseng.c name=人参 ids=['ginseng'] value=['3000']
+d/snow/npc/obj/ice_lotus.c name=雪莲 ids=['ice lotus', 'lotus'] value=['4500']
+d/snow/obj/agaric.c name=灵芝 ids=['magical agaric', 'agaric'] value=['4000']
+d/snow/obj/ebony_lotus.c name=乌雪莲 ids=['ebony lotus', 'lotus'] value=['30000']
+d/snow/obj/ginseng.c name=人参 ids=['ginseng'] value=['3000']
+d/snow/obj/ice_lotus.c name=雪莲 ids=['ice lotus', 'lotus'] value=['4500']
+d/village/obj/melon.c name=西瓜 ids=['water melon', 'melon'] value=['60']
+feature/food.c name=None ids=[] value=['0']
+feature/foodbak.c name=None ids=[] value=['0']
+feature/foodold.c name=None ids=[] value=['0']
+obj/example/chicken_leg.c name=烤鸡腿 ids=['chicken leg', 'chicken', 'leg'] value=['30']
+obj/example/dumpling.c name=包子 ids=['dumpling'] value=['15']
+obj/sugar.c name=杏仁糖 ids=['sugar'] value=['50']
+u/cloud/obj/meat/beef.c name=熟牛肉 ids=['beef'] value=['100']
+u/cloud/obj/meat/dog_m.c name=狗肉 ids=['dog meat'] value=['60']
+u/cloud/obj/meat/hind.c name=牛腿 ids=['hind'] value=['150']
+u/cloud/obj/meat/zasui.c name=熟杂碎 ids=['fragment'] value=['50']
+==================== LIQUID 16
+d/canyon/npc/obj/wineskin.c name=牛皮酒袋 ids=['wineskin', 'skin'] value=['20']
+d/chuenyu/npc/obj/qiwine.c name=人皮酒袋 ids=['wineskin', 'skin'] value=['50']
+d/chuenyu/obj/qiwine.c name=人皮酒袋 ids=['wineskin', 'skin'] value=['50']
+d/city/npc/obj/wine.c name=状元红 ids=['wine'] value=['350']
+d/green/npc/obj/ricewine.c name=陶壶 ids=['pottery'] value=['0']
+d/green/station0.c name=None ids=[] value=[]
+d/latemoon/npc/obj/teacup.c name=玉瓷茶杯 ids=['tea cup', 'cup'] value=['20']
+d/latemoon/npc/obj/wine.c name=女儿红 ids=['wine'] value=['20']
+d/latemoon/obj/teacup.c name=玉瓷茶杯 ids=['tea cup', 'cup'] value=['20']
+d/latemoon/obj/wine.c name=女儿红 ids=['wine'] value=['20']
+d/snow/npc/drunk.c name=醉汉 ids=['drunk', 'man', 'drunk man'] value=[]
+feature/liquid.c name=None ids=[] value=[]
+obj/example/wineskin.c name=牛皮酒袋 ids=['wineskin', 'skin'] value=['20']
+obj/toy/calabash.c name=青葫芦 ids=['green calabash', 'calabash'] value=['80']
+obj/toy/poison_dust.c name=极乐逍遥散 ids=['poison dust', 'dust'] value=[]
+std/medicine/powder.c name=None ids=[] value=[]
+==================== BOOK-like 40
+d/canyon/bamboo/obj/parry_book.c name=悟疾风劲竹书 ids=['book']
+d/canyon/npc/obj/old_sword.c name=None ids=[]
+d/canyon/npc/obj/parry_book.c name=悟疾风劲竹书 ids=['book']
+d/choyin/npc/obj/book.c name=None ids=[]
+d/choyin/npc/obj/book1.c name=None ids=[]
+d/choyin/npc/obj/book2.c name=None ids=[]
+d/choyin/npc/obj/cloth_piece.c name=从寿衣撕下的布条 ids=['shroud piece', 'piece', 'shroud']
+d/choyin/npc/obj/magic_book.c name=「白杨经」 ids=['book']
+d/choyin/obj/book.c name=None ids=[]
+d/choyin/obj/cloth_piece.c name=从寿衣撕下的布条 ids=['shroud piece', 'piece', 'shroud']
+d/choyin/obj/magic_book.c name=「白杨经」 ids=['book']
+d/chuenyu/npc/obj/parrybook.c name=过招要旨 ids=['parrybook']
+d/chuenyu/obj/parryboo.c name=过招要旨 ids=['parrybook']
+d/green/obj/jade.c name=玉佩 ids=['jade']
+d/latemoon/npc/obj/book.c name=None ids=[]
+d/latemoon/npc/obj/dance_book.c name=None ids=[]
+d/latemoon/npc/obj/hankie.c name=None ids=[]
+d/latemoon/obj/book.c name=None ids=[]
+d/latemoon/obj/dance_book.c name=None ids=[]
+d/latemoon/obj/hankie.c name=None ids=[]
+d/latemoon/room/npc/obj/whip_book.c name=寒雪鞭法 ids=['whipbook']
+d/oldpine/npc/obj/book.c name=域摩经 ids=['book']
+d/oldpine/npc/obj/parrybook.c name=过招要旨 ids=['parrybook', 'pbook']
+d/oldpine/obj/book.c name=域摩经 ids=['book']
+d/snow/npc/obj/blade_book.c name=残破刀谱 ids=['book']
+d/snow/npc/obj/old_book.c name=旧书 ids=['book']
+d/snow/obj/blade_book.c name=残破刀谱 ids=['book']
+d/snow/obj/old_book.c name=旧书 ids=['book']
+d/temple/npc/obj/magic_book.c name=魔法入门 ids=['magicbook']
+d/temple/npc/obj/spells_book.c name=符咒简介 ids=['spellsbook']
+d/temple/obj/magic_book.c name=魔法入门 ids=['magicbook']
+d/temple/obj/spells_book.c name=符咒简介 ids=['spellsbook']
+d/village/npc/obj/parrybook.c name=过招要旨 ids=['parrybook']
+obj/example/book.c name=柳家拳法要旨 ids=['book']
+obj/old_book.c name=旧书 ids=['book']
+u/cloud/obj/book/magic_book.c name=魔法入门 ids=['magicbook']
+u/cloud/obj/book/old_book.c name=旧书 ids=['book']
+u/cloud/obj/book/spells_book.c name=符咒简介 ids=['spellsbook']
+u/cloud/obj/literate_book.c name=说文解字 ids=['literate book']
+u/cloud/obj/sword_book.c name=残破剑谱 ids=['book']

@@ -1,0 +1,286 @@
+file|name|ids|wtype|dmg|flags|weight|value|material|props
+REFS: refs
+d/canyon/npc/obj/blade.c|军刀|blade|blade|14||5500|450|iron|
+REFS: __DIR__"obj/blade" <= d/canyon/npc/door_guard.c,d/canyon/npc/leader2.c,d/canyon/npc/seller.c
+d/canyon/npc/obj/broken_sword.c|HIWψ破 残 奇 剑ψ|broken sword,sword|sword|65||4500|4000|异类金属|
+REFS: __DIR__"obj/broken_sword" <= d/canyon/npc/general.c
+d/canyon/npc/obj/chicken_leg.c|烤鸡腿|fried chicken leg,chicken,leg|hammer|1||350|30|bone|
+REFS: 
+d/canyon/npc/obj/fan_sword.c|铁扇剑|fan sword,fan,sword|sword|20||3000|600|iron|
+REFS: __DIR__"obj/fan_sword" <= d/canyon/npc/adviser.c
+d/canyon/npc/obj/sword.c|长剑|sword|sword|13||5500|420|iron|
+REFS: __DIR__"obj/sword" <= d/canyon/npc/captain.c,d/canyon/npc/leader1.c
+d/choyin/npc/obj/blade.c|乌檀木刀|ebony blade,blade|blade|37||7000|600|wood|
+REFS: __DIR__"obj/blade" <= d/choyin/npc/magistra.c,d/choyin/npc/shadow.c,d/choyin/npc/yamen_po.c
+d/choyin/npc/obj/silver_clasp.c|银簪|clasp|dagger|6||100|800|silver|armor:1 personality:2
+REFS: __DIR__"obj/silver_clasp" <= d/choyin/npc/girl.c,d/choyin/npc/lady.c
+d/choyin/obj/blade.c|乌檀木刀|ebony blade,blade|blade|37||7000|600|wood|
+REFS: 
+d/choyin/obj/silver_clasp.c|银簪|clasp|dagger|6||100|800|silver|armor:1 personality:2
+REFS: 
+d/chuenyu/npc/obj/6hammer.c|六角锤|sixhammer|hammer|10||6000|400|iron|
+REFS: __DIR__"obj/6hammer" <= d/chuenyu/npc/jiading.c
+d/chuenyu/npc/obj/7hammer.c|七星锤|sevenhammer|hammer|15||7000|600|steel|
+REFS: __DIR__"obj/7hammer" <= d/chuenyu/npc/jiading2.c
+d/chuenyu/npc/obj/8hammer.c|八楞玄铁锤|eighthammer|hammer|20||8000|800|blacksteel|
+REFS: __DIR__"obj/8hammer" <= d/chuenyu/npc/jiading3.c
+d/chuenyu/npc/obj/bknife.c|碧玉刀|knife|dagger|40||6500|20000|crimsonsteel|
+REFS: __DIR__"obj/bknife" <= d/chuenyu/npc/cook.c
+d/chuenyu/npc/obj/chwhip.c|蛇鳞皮鞭|snakewhip|whip|15||5000|500|skin|
+REFS: __DIR__"obj/chwhip" <= d/chuenyu/npc/chuenyu.c
+d/chuenyu/npc/obj/feather.c|鸡毛|feather|throwing|1|||1||
+REFS: __DIR__"obj/feather" <= d/chuenyu/npc/cleangirl.c
+d/chuenyu/npc/obj/flower.c|紫花瓣儿|purple flower,flower|throwing|2|||1||
+REFS: __DIR__"obj/flower" <= d/chuenyu/npc/flower_seller.c,d/chuenyu/npc/flowergirl.c
+d/chuenyu/npc/obj/hengbing.c|HIW 銮鱼衡冰|sword|sword|70||7000|50000|crimsonsteel|
+REFS: __DIR__"obj/hengbing" <= d/chuenyu/npc/oldliu.c
+d/chuenyu/npc/obj/pigmeat.c|烤山猪肉|pork|hammer|4||600|60|rib|
+REFS: __DIR__"obj/pigmeat" <= d/chuenyu/npc/cook.c
+d/chuenyu/npc/obj/scissors.c|园工剪|scissors|sword|15||4000|100|iron|
+REFS: __DIR__"obj/scissors" <= d/chuenyu/npc/gardener.c,d/chuenyu/npc/smallgardener.c
+d/chuenyu/obj/6hammer.c|六角锤|sixhammer|hammer|10||6000|400|iron|
+REFS: 
+d/chuenyu/obj/7hammer.c|七星锤|sevenhammer|hammer|15||7000|600|steel|
+REFS: 
+d/chuenyu/obj/8hammer.c|八楞玄铁锤|eighthammer|hammer|20||8000|800|blacksteel|
+REFS: 
+d/chuenyu/obj/bknife.c|碧玉刀|knife|dagger|40||6500|20000|crimsonsteel|
+REFS: 
+d/chuenyu/obj/chwhip.c|蛇鳞皮鞭|snakewhip|whip|15||5000|500|skin|
+REFS: 
+d/chuenyu/obj/feather.c|鸡毛|feather|throwing|1|||1||
+REFS: 
+d/chuenyu/obj/flower.c|紫花瓣儿|purple flower,flower|throwing|2|||1||
+REFS: 
+d/chuenyu/obj/hengbing.c|HIW 銮鱼衡冰|sword|sword|70||7000|500000|crimsonsteel|
+REFS: 
+d/chuenyu/obj/pigmeat.c|烤山猪肉|pork|hammer|4||600|60|rib|
+REFS: __DIR__"obj/pigmeat" <= d/chuenyu/kitchen.c
+d/chuenyu/obj/scissors.c|园工剪|scissors|sword|15||4000|100|iron|
+REFS: 
+d/city/npc/obj/blade.c|单刀|blade|blade|25||4000|500|iron|
+REFS: 
+d/city/npc/obj/demon_staff.c|RED 天魔杵|demon staff,staff|staff|50||25000|20000||
+REFS: __DIR__"obj/demon_staff" <= d/city/npc/weaponor.c
+d/city/npc/obj/duoqing_blade.c|RED 多情刀|duoqing blade,blade|blade|35||12000|20000|steel|
+REFS: __DIR__"obj/duoqing_blade" <= d/city/npc/chen.c,d/city/npc/weaponor.c
+d/city/npc/obj/hu-blade.c|胡刀|hu-blade|blade|30||6500|2000|steel|
+REFS: __DIR__"obj/hu-blade" <= d/city/npc/trader3.c
+d/city/npc/obj/rain_whip.c|HIM 烟雨鞭|rain whip,whip|whip|28||17000|20000|leather|
+REFS: __DIR__"obj/rain_whip" <= d/city/npc/weaponor.c
+d/city/npc/obj/wuqing_sword.c|HIW无情剑|cool sword,sword|sword|45||4500|24000|异类金属|
+REFS: __DIR__"obj/wuqing_sword" <= d/city/npc/clother.c,d/city/npc/shoer.c,d/city/npc/weaponor.c
+d/city/shangshu/npc/obj/blade.c|单刀|blade|blade|25||4000|500|iron|
+REFS: __DIR__"obj/blade" <= d/city/shangshu/npc/huyuan.c,d/city/shangshu/npc/huyuan1.c,d/city/shangshu/npc/shangshu.c
+d/city/shangshu/npc/obj/sword.c|长剑|sword|sword|25||7000|400|steel|
+REFS: __DIR__"obj/sword" <= d/city/shangshu/npc/gardener.c,d/city/shangshu/npc/qing_chen.c
+d/death/npc/obj/fork.c|七股钢叉|steel fork|fork|62||30000|5100|steel|
+REFS: __DIR__"obj/fork" <= d/death/npc/hell_guard.c
+d/death/obj/fork.c|七股钢叉|steel fork|fork|62||30000|5100|steel|
+REFS: 
+d/goathill/npc/obj/hand_axe.c|短斧|hand axe,axe|axe|22|SECONDARY|5000|500|steel|attack:3 defense:-2
+REFS: __DIR__"obj/hand_axe" <= d/goathill/npc/bandit_leader.c
+d/goathill/npc/obj/sledge_hammer.c|大金槌|sledge hammer,hammer|hammer|45|SECONDARY|40000|1600|steel|attack:-4 defense:5
+REFS: __DIR__"obj/sledge_hammer" <= d/goathill/npc/bandit_hwang.c
+d/goathill/npc/obj/steel_blade.c|钢刀|steel blade,blade|blade|30||9000|700|steel|karma:-4
+REFS: __DIR__"obj/steel_blade" <= d/goathill/npc/bandit.c
+d/goathill/obj/hand_axe.c|短斧|hand axe,axe|axe|22|SECONDARY|5000|500|steel|attack:3 defense:-2
+REFS: 
+d/goathill/obj/sledge_hammer.c|大金槌|sledge hammer,hammer|hammer|45|SECONDARY|40000|1600|steel|attack:-4 defense:5
+REFS: 
+d/goathill/obj/steel_blade.c|钢刀|steel blade,blade|blade|30||9000|700|steel|karma:-4
+REFS: 
+d/green/npc/obj/knife.c|菜刀|kitchen knife,knife|blade|7||2000||iron|
+REFS: __DIR__"obj/knife" <= d/green/npc/woman1.c
+d/green/obj/hammer.c|铁锤|hammer|hammer|10||8000||iron|
+REFS: /d/green/obj/hammer <= d/green/npc/worker1.c,d/green/npc/worker2.c
+d/green/obj/windsword.c|HIW 追风剑|windsword,sword|sword|70||7000|1000000|crimsonsteel|attack:5 courage:10
+REFS: /d/green/obj/windsword <= d/green/water.c
+d/latemoon/npc/obj/bamboo_sword.c|玉竹剑|bamboo sword,sword,yu-sword|sword|7||1000|100|bamboo|
+REFS: 
+d/latemoon/npc/obj/needle.c|HIC 绣花针|needle|throwing|30|||100|iron|
+REFS: __DIR__"obj/needle" <= d/latemoon/npc/shaode.c,d/latemoon/npc/yumay.c
+d/latemoon/npc/obj/sword.c|紫玉宝剑|yu sword,sword|sword|27||1000|100|bamboo|
+REFS: 
+d/latemoon/npc/obj/whip.c|长鞭|whip|whip|10||1000|500|leather|
+REFS: __DIR__"obj/whip" <= d/latemoon/npc/funlin.c
+d/latemoon/npc/obj/yu_blade.c|柳玉刀|blade,yu-blade|blade|27||2000|500|iron|
+REFS: __DIR__"obj/yu_blade" <= d/latemoon/npc/girl.c
+d/latemoon/obj/bamboo_sword.c|玉竹剑|bamboo sword,sword,yu-sword|sword|7||1000|100|bamboo|
+REFS: /d/latemoon/obj/bamboo_sword <= d/latemoon/npc/shaowei.c,d/latemoon/npc/zauron.c
+d/latemoon/obj/needle.c|HIC 绣花针|needle|throwing|30|||100|iron|
+REFS: 
+d/latemoon/obj/sword.c|紫玉宝剑|yu sword,sword|sword|27||1000|100|bamboo|
+REFS: /d/latemoon/obj/sword <= d/latemoon/room/npc/annihi.c,u/cloud/npc/god.c,u/cloud/npc/goddd.c
+d/latemoon/obj/whip.c|长鞭|whip|whip|10||1000|500|leather|
+REFS: /d/latemoon/obj/whip <= d/latemoon/npc/servant2.c
+d/latemoon/obj/yu_blade.c|柳玉刀|blade,yu-blade|blade|27||2000|500|iron|
+REFS: 
+d/latemoon/park/npc/obj/guihua.c|红桂花|osmanthus flower,flower|throwing|1|||1||
+REFS: /d/latemoon/park/npc/obj/guihua <= d/latemoon/park/npc/flwgirl.c
+d/latemoon/room/npc/obj/longsword.c|长剑|sword|sword|25||7000|400|steel|
+REFS: __DIR__"obj/longsword" <= d/latemoon/room/npc/tguest.c
+d/latemoon/room/npc/obj/needle.c|花针|needle|throwing|10|||100|iron|
+REFS: __DIR__"obj/needle" <= d/latemoon/room/npc/servant.c
+d/oldpine/npc/obj/blade.c|单刀|blade|blade|25||4000|500|iron|
+REFS: __DIR__"obj/blade" <= d/oldpine/npc/bandit_chief.c,d/oldpine/npc/bandit_leader.c
+d/oldpine/npc/obj/glaive.c|鬼头刀|glaive|blade|45||20000|1500|steel|
+REFS: __DIR__"obj/glaive" <= d/oldpine/npc/bandit_commander.c
+d/oldpine/npc/obj/long_sword.c|长剑|long sword,sword|sword|25||7000|700|iron|
+REFS: __DIR__"obj/long_sword" <= d/oldpine/npc/tall_bandit.c
+d/oldpine/npc/obj/short_sword.c|短剑|short sword,sword|sword|15|SECONDARY|3000|300|iron|
+REFS: __DIR__"obj/short_sword" <= d/oldpine/npc/bandit.c,d/oldpine/npc/bandit_guard.c,d/oldpine/npc/fat_bandit.c
+d/oldpine/npc/obj/throwing_knife.c|飞刀|throwing knife,knife|throwing|20|||80|iron|
+REFS: __DIR__"obj/throwing_knife" <= d/oldpine/npc/spy.c
+d/oldpine/obj/blade.c|单刀|blade|blade|25||4000|500|iron|
+REFS: 
+d/oldpine/obj/glaive.c|鬼头刀|glaive|blade|45||20000|1500|steel|
+REFS: 
+d/oldpine/obj/long_sword.c|长剑|long sword,sword|sword|25||7000|700|iron|
+REFS: 
+d/oldpine/obj/short_sword.c|短剑|short sword,sword|sword|15|SECONDARY|3000|300|iron|
+REFS: 
+d/oldpine/obj/throwing_knife.c|飞刀|throwing knife,knife|throwing|20|||80|iron|
+REFS: 
+d/sanyen/npc/obj/blade.c|戒刀|blade|blade|18||4000|300|iron|
+REFS: __DIR__"obj/blade" <= d/sanyen/npc/monk.c
+d/sanyen/npc/obj/brass_staff.c|黄铜禅杖|brass staff,staff|staff|34||20000|1200|brass|
+REFS: 
+d/sanyen/npc/obj/broom.c|竹扫把|bamboo broom,broom|staff|3||1000|50|bamboo|
+REFS: __DIR__"obj/broom" <= d/sanyen/npc/work_bonze.c
+d/sanyen/npc/obj/carver.c|菜刀|carver|blade|10||2000|300|iron|
+REFS: __DIR__"obj/carver" <= d/sanyen/npc/cook_bonze.c
+d/sanyen/obj/blade.c|戒刀|blade|blade|18||4000|300|iron|
+REFS: 
+d/sanyen/obj/brass_staff.c|黄铜禅杖|brass staff,staff|staff|34||20000|1200|brass|
+REFS: 
+d/sanyen/obj/broom.c|竹扫把|bamboo broom,broom|staff|3||1000|50|bamboo|
+REFS: 
+d/sanyen/obj/carver.c|菜刀|carver|blade|10||2000|300|iron|
+REFS: 
+d/snow/npc/obj/bamboo_sword.c|竹剑|bamboo sword,sword|sword|10||1000|100|bamboo|
+REFS: 
+d/snow/npc/obj/blade.c|单刀|blade|blade|25||4000|500|iron|
+REFS: __DIR__"obj/blade <= d/snow/npc/guard.c; __DIR__"obj/blade" <= d/snow/npc/guard.c
+d/snow/npc/obj/hammer.c|铁锤|hammer|hammer|15||8000|3|iron|
+REFS: __DIR__"obj/hammer" <= d/snow/npc/smith.c
+d/snow/npc/obj/lumber_axe.c|铁斧|lumber axe,axe|axe|11|TWO_HANDED|22000|11||
+REFS: __DIR__"obj/lumber_axe" <= d/snow/npc/woodcutter.c
+d/snow/npc/obj/thin_sword.c|细剑|thin sword,sword|sword|16||1400|700|steel|courage:-4
+REFS: /d/snow/npc/obj/thin_sword <= d/latemoon/room/npc/killer.c; __DIR__"obj/thin_sword" <= d/snow/npc/girl.c
+d/snow/npc/obj/throwing_knife.c|飞刀|throwing knife,knife|throwing|20|||80|iron|
+REFS: __DIR__"obj/throwing_knife" <= d/snow/npc/trav_blade.c
+d/snow/npc/obj/whitethorn.c|苍绒剑|whitethorn sword,whitethorn,sword|sword|63||15000|2400|greysteel|
+REFS: 
+d/snow/obj/bamboo_sword.c|竹剑|bamboo sword,sword|sword|10||1000|100|bamboo|
+REFS: 
+d/snow/obj/blade.c|单刀|blade|blade|25||4000|500|iron|
+REFS: 
+d/snow/obj/hammer.c|铁锤|hammer|hammer|15||8000|3|iron|
+REFS: 
+d/snow/obj/lumber_axe.c|铁斧|lumber axe,axe|axe|11|TWO_HANDED|22000|11||
+REFS: 
+d/snow/obj/thin_sword.c|细剑|thin sword,sword|sword|16||1400|700|steel|courage:-4
+REFS: 
+d/snow/obj/whitethorn.c|苍绒剑|whitethorn sword,whitethorn,sword|sword|63||15000|2400|greysteel|
+REFS: 
+d/temple/npc/obj/broom.c|竹扫把|bamboo broom,broom|staff|3||1000|50|bamboo|
+REFS: __DIR__"obj/broom" <= d/temple/npc/little_taoist1.c
+d/temple/npc/obj/whip.c|拂尘|whip|whip|10||1000|100||
+REFS: __DIR__"obj/whip" <= d/temple/npc/old_taoist.c
+d/temple/obj/broom.c|竹扫把|bamboo broom,broom|staff|3||1000|50|bamboo|
+REFS: 
+d/temple/obj/whip.c|拂尘|whip|whip|10||1000|100||
+REFS: 
+d/village/npc/obj/flower.c|紫花瓣儿|purple flower,flower|throwing|2|||1||
+REFS: __DIR__"obj/flower" <= d/village/npc/flowergirl.c
+d/village/npc/obj/hengbing.c|HIW 銮鱼衡冰|sword|sword|70||7000|50000|crimsonsteel|
+REFS: __DIR__"obj/hengbing" <= d/village/npc/oldliu.c
+d/village/npc/obj/knife.c|菜刀|kitchen knife,knife|blade|7||2000||iron|
+REFS: __DIR__"obj/knife" <= d/village/npc/woman1.c
+d/waterfog/npc/obj/iron_staff.c|黑铁杖|iron staff,staff|staff|54||70000|2800|iron|
+REFS: 
+d/waterfog/npc/obj/sorrowfire.c|焦殇剑|sword of sorrowfire,sword,sorrowfire|sword|74||15000|7800|iron|
+REFS: __DIR__"obj/sorrowfire" <= d/waterfog/npc/elder5.c
+d/waterfog/obj/iron_staff.c|黑铁杖|iron staff,staff|staff|54||70000|2800|iron|
+REFS: /d/waterfog/obj/iron_staff <= d/waterfog/npc/elder6.c
+d/waterfog/obj/sorrowfire.c|焦殇剑|sword of sorrowfire,sword,sorrowfire|sword|74||15000|7800|iron|
+REFS: 
+daemon/class/beggar/wineskin.c|HIW 邪剑穿灵|soulimpaler,sword|sword|80||7000|4000000|crimsonsteel|
+REFS: 
+daemon/class/bonze/buddha_staff.c|HIY 菩提禅杖|buddha staff,staff|staff|93||80000|6200|brass|
+REFS: __DIR__"buddha_staff" <= daemon/class/bonze/master.c
+daemon/class/dancer/echowhip.c|HIM 魔鞭翩珑|echo whip,whip|whip|53||17000|10000|leather|
+REFS: __DIR__"echowhip" <= daemon/class/dancer/master.c
+daemon/class/fighter/houndbane.c|GRN 妖刀狗屠|houndbane blade,houndbane,blade|blade|96||17000|42000|crimsonsteel|courage:10
+REFS: __DIR__"houndbane" <= daemon/class/fighter/champion.c
+daemon/class/fighter/soulimpaler.c|HIW 邪剑穿灵|soulimpaler,sword|sword|80||7000|4000000|crimsonsteel|
+REFS: __DIR__"soulimpaler" <= daemon/class/fighter/executioner.c
+daemon/class/juechen/jingang_staff.c|HIY 金刚杖|jingang staff,staff|staff|78||13000|80000|brass|spells:10 dodge:-5
+REFS: __DIR__"jingang_staff" <= daemon/class/juechen/master.c
+daemon/class/scholar/windspring.c|CYN 风泉之剑|sword of windspring,sword|sword|75||14000|35000|sapphire|courage:15 intelligence:15 personality:15
+REFS: __DIR__"windspring" <= daemon/class/scholar/master.c,daemon/class/scholar/sword_soul.c
+daemon/class/swordsman/blackthorn.c|玄苏剑|blackthorn sword,blackthorn,sword|sword|58||15000|2400|blacksteel|
+REFS: __DIR__"blackthorn" <= daemon/class/swordsman/master.c
+daemon/class/taoist/sword.c|HIR 咒剑王□|sword|sword|44||7000|18000|steel|spirituality:30
+REFS: __DIR__"sword" <= daemon/class/taoist/taolord.c
+obj/example/chicken_leg.c|烤鸡腿|chicken leg,chicken,leg|hammer|1||350|30|bone|
+REFS: /obj/example/chicken_leg <= d/snow/npc/waiter.c,u/cloud/npc/tea_waiter.c
+obj/example/dagger.c|匕首|dagger|dagger|4||1000|50|steel|
+REFS: /obj/example/dagger <= d/green/npc/oldman.c,d/latemoon/npc/sell.c,d/latemoon/npc/sell1.c,d/snow/npc/waiter.c,u/cloud/npc/judge.c,u/cloud/npc/tea_waiter.c
+obj/example/dart.c|飞镖|dart|throwing|20|||5||
+REFS: /obj/example/dart <= u/cloud/npc/gangster.c,u/cloud/npc/seller.c
+obj/example/sword.c|长剑|sword|sword|25||7000|400|steel|
+REFS: /obj/example/sword <= d/latemoon/room/npc/guest.c
+obj/longsword.c|长剑|sword|sword|25||7000|400|steel|
+REFS: /obj/longsword <= d/canyon/npc/vice_general.c,d/choyin/npc/cityguard.c,d/choyin/npc/guard.c,d/choyin/npc/sergeant.c,d/choyin/npc/youngman.c,d/chuenyu/npc/guard.c,d/chuenyu/npc/guard2.c,d/chuenyu/storage.c,d/city/npc/guard.c,d/city/npc/guardbak.c,d/city/npc/microsof.c,d/jail/cityguard.c,d/snow/npc/annihir.c,d/snow/npc/mercenary.c,d/wiz/npc/chpn.c,daemon/class/fighter/master.c,daemon/class/scholar/windspring.c,obj/npc/garrison.c
+obj/npc/obj/demon_staff.c|RED * 霰 血 天 魔 杵 *|demon staff,staff|staff|100||400000|||
+REFS: __DIR__"obj/demon_staff" <= obj/npc/demogorgon.c
+obj/npc/obj/golden_sword.c|金锋剑|golden sword,sword|sword|40||20000|3400|gold|
+REFS: __DIR__"obj/golden_sword" <= obj/npc/heaven_soldier.c
+obj/npc/obj/steel_fork.c|五股钢叉|steel fork,fork|fork|50||30000|3400|steel|
+REFS: __DIR__"obj/steel_fork" <= obj/npc/hell_guard.c
+obj/weapon/blade.c|单刀|blade|blade|25||4000|500|iron|
+REFS: /obj/weapon/blade <= u/cloud/npc/bfighter.c,u/cloud/npc/jiading.c,u/cloud/npc/weaponor.c
+obj/weapon/dagger.c|匕首|dagger|dagger|4||1000|50|steel|
+REFS: /obj/weapon/dagger <= d/city/npc/weaponor.c,u/cloud/npc/weaponor.c
+obj/weapon/dart.c|飞镖|dart|throwing|20|||5||
+REFS: /obj/weapon/dart <= u/cloud/npc/weaponor.c
+obj/weapon/hammer.c|铁锤|hammer|hammer|15||8000|3|iron|
+REFS: 
+obj/weapon/longsword.c|长剑|sword|sword|25||7000|400|steel|
+REFS: /obj/weapon/longsword <= d/canyon/npc/obj/broken_sword.c,d/city/npc/obj/wuqing_sword.c,d/city/npc/weaponor.c,d/temple/npc/tfighter.c,d/temple/npc/trainer.c,d/village/npc/meloner.c,u/cloud/npc/weaponor.c
+obj/weapon/sixhammer.c|八角锤|sixhammer|hammer|25||12000|400|iron|
+REFS: /obj/weapon/sixhammer <= d/city/npc/weaponor.c,u/cloud/npc/weaponor.c
+obj/weapon/sword.c|长剑|sword|sword|25||7000|400|steel|
+REFS: 
+obj/weapon/thin_sword.c|细剑|thin sword,sword|sword|16||1400|700|steel|courage:-4
+REFS: /obj/weapon/thin_sword <= d/city/npc/weaponor.c,u/cloud/npc/weaponor.c
+obj/weapon/whip.c|皮鞭|whip|whip|1||500|500|skin|
+REFS: /obj/weapon/whip <= d/latemoon/room/npc/elon.c,u/cloud/npc/weaponor.c
+u/cloud/obj/etc/rope.c|麻绳|rope|whip|1||500|10|cloth|
+REFS: /u/cloud/obj/etc/rope <= u/cloud/npc/seller.c,u/cloud/obj/npc/flower_girl/guihua.c
+u/cloud/obj/meat/hind.c|牛腿|hind|hammer|5||800|150|rib|
+REFS: /u/cloud/obj/meat/hind <= u/cloud/npc/butcher.c,u/cloud/npc/teacher.c
+u/cloud/obj/meat/tail.c|牛尾|tail|whip|2||200|50|skin|
+REFS: /u/cloud/obj/meat/tail <= u/cloud/npc/butcher.c,u/cloud/npc/teacher.c
+u/cloud/obj/npc/b_header/moon_blade.c|霜月刀|moon blade,blade|blade|40||10000|1800|steel|
+REFS: /u/cloud/obj/npc/b_header/moon_blade <= u/cloud/npc/b_header.c
+u/cloud/obj/npc/butcher/knife.c|解牛刀|knife|dagger|10||1500|200|steel|
+REFS: /u/cloud/obj/npc/butcher/knife <= u/cloud/npc/butcher.c,u/cloud/npc/teacher.c
+u/cloud/obj/npc/chess_player/chess.c|棋子|chess|throwing|2|||1||
+REFS: /u/cloud/obj/npc/chess_player/chess <= u/cloud/npc/chess_player.c
+u/cloud/obj/npc/flower_girl/guihua.c|红桂花|osmanthus flower,flower|throwing|1|||1||
+REFS: 
+u/cloud/obj/npc/gangster/blade.c|鬼头刀|blade|blade|25||5000|700|iron|
+REFS: /u/cloud/obj/npc/gangster/blade <= u/cloud/npc/gangster.c
+u/cloud/obj/npc/lm_guard/whip.c|拂柳鞭|whip|whip|23||7000|3000|leather|
+REFS: /u/cloud/obj/npc/lm_guard/whip <= d/latemoon/room/npc/old.c,u/cloud/npc/lm_guard.c
+u/cloud/obj/npc/monk/stick.c|僧棍|monk stick,stick|staff|13||3000|100|wood|
+REFS: /u/cloud/obj/npc/monk/stick <= u/cloud/npc/monk_guard.c,u/cloud/npc/monk_waiter.c
+u/cloud/obj/npc/tailor/ruler.c|量衣尺|ruler|dagger|2||300|30|wood|
+REFS: /u/cloud/obj/npc/tailor/ruler <= u/cloud/npc/tailor.c
+u/cloud/obj/npc/tailor/scissors.c|裁衣剪|scissors|sword|15||1000|100|iron|
+REFS: /u/cloud/obj/npc/tailor/scissors <= u/cloud/npc/tailor.c
+u/cloud/obj/npc/worker/tea_leaf.c|茶叶|tea_leaf,tea|throwing|1|||1||
+REFS: /u/cloud/obj/npc/worker/tea_leaf <= u/cloud/npc/worker.c

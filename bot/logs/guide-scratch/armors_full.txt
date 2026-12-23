@@ -1,0 +1,300 @@
+file|name|ids|atype|weight|value|material|props
+REFS: refs
+d/canyon/npc/obj/armor.c|青铜战盔|armor|armor|42000|2000|copper|armor:35 dodge:-10
+REFS: __DIR__"armor" <= d/canyon/npc/obj/cloud_armor.c; __DIR__"obj/armor" <= d/canyon/npc/captain.c,d/canyon/npc/vice_general.c
+d/canyon/npc/obj/cloud_armor.c|RED火 云战 甲NOR|cloud armor,armor|armor|12000|12000|cloud|armor:40
+REFS: __DIR__"obj/cloud_armor" <= d/canyon/npc/general.c
+d/canyon/npc/obj/hat2.c|青铜道冠|copper hat,hat|head|1500|500|copper|armor:1 magic:1
+REFS: 
+d/choyin/npc/obj/amulet.c|平安符|amulet|neck|200|60|paper|karma:1 composure:1 defense:-5
+REFS: /d/choyin/npc/obj/amulet <= d/choyin/npc/crone.c; __DIR__"obj/amulet" <= d/choyin/npc/yamen_po.c
+d/choyin/npc/obj/cloth.c|布衣|cloth|cloth|3000||cloth|armor:1
+REFS: __DIR__"obj/cloth <= d/choyin/npc/ghost.c; __DIR__"obj/cloth" <= d/choyin/npc/oldman.c,d/choyin/npc/yamen_po.c
+d/choyin/npc/obj/hat.c|玉带冠|hat|head|1000|400|cloth|armor:2 personality:3
+REFS: __DIR__"obj/hat" <= d/choyin/npc/youngman.c
+d/choyin/npc/obj/lady_dress.c|轻罗绸衫|lady dress,dress|cloth|1200|700|cloth|armor:1 personality:5
+REFS: __DIR__"obj/lady_dress" <= d/choyin/npc/girl.c,d/choyin/npc/lady.c
+d/choyin/npc/obj/silver_clasp.c|银簪|clasp|head|100|800|silver|armor:1 personality:2
+REFS: __DIR__"obj/silver_clasp" <= d/choyin/npc/girl.c,d/choyin/npc/lady.c
+d/choyin/npc/obj/underwear.c|女子亵衣|underwear|cloth|800|300|cloth|personality:5
+REFS: 
+d/choyin/obj/amulet.c|平安符|amulet|neck|200|60|paper|karma:1 composure:1 defense:-5
+REFS: 
+d/choyin/obj/cloth.c|布衣|cloth|cloth|3000||cloth|armor:1
+REFS: 
+d/choyin/obj/hat.c|玉带冠|hat|head|1000|400|cloth|armor:2 personality:3
+REFS: 
+d/choyin/obj/lady_dress.c|轻罗绸衫|lady dress,dress|cloth|1200|700|cloth|armor:1 personality:5
+REFS: 
+d/choyin/obj/silver_clasp.c|银簪|clasp|head|100|800|silver|armor:1 personality:2
+REFS: 
+d/choyin/obj/underwear.c|女子亵衣|underwear|cloth|800|300|cloth|personality:5
+REFS: 
+d/chuenyu/npc/obj/black_flower.c|WHT黑牡丹NOR|black flower,flower|head|10|6|plant|armor:0 personality:3
+REFS: __DIR__"obj/black_flower" <= d/chuenyu/npc/flower_seller.c
+d/chuenyu/npc/obj/blue_flower.c|BLU蓝天鹅NOR|blue flower,flower|head|10|6|plant|armor:0 personality:3
+REFS: __DIR__"obj/blue_flower" <= d/chuenyu/npc/flower_seller.c
+d/chuenyu/npc/obj/pink_clo.c|粉红布衫|pink cloth,cloth|cloth|1000|600|cloth|armor:1 personality:3
+REFS: 
+d/chuenyu/npc/obj/purple_flower.c|MAG紫罗兰NOR|purple flower,flower|head|10|6|plant|armor:0 personality:3
+REFS: __DIR__"obj/purple_flower" <= d/chuenyu/npc/flower_seller.c
+d/chuenyu/npc/obj/red_flower.c|RED红枚瑰NOR|red flower,flower|head|10|6|plant|armor:0 personality:3
+REFS: __DIR__"obj/red_flower" <= d/chuenyu/npc/flower_seller.c
+d/chuenyu/npc/obj/torn_pink_cloth.c|破烂的粉红布衫|pink cloth,cloth|cloth|1000|200|cloth|armor:1 personality:-3
+REFS: __DIR__"obj/torn_pink_cloth" <= d/chuenyu/npc/xiaojuan.c
+d/chuenyu/npc/obj/white_flower.c|白茶花|white flower,flower|head|10|6|plant|armor:0 personality:3
+REFS: __DIR__"obj/white_flower" <= d/chuenyu/npc/flower_seller.c
+d/chuenyu/npc/obj/yellow_flower.c|YEL黄玫瑰NOR|yellow flower,flower|head|10|6|plant|armor:0 personality:3
+REFS: __DIR__"obj/yellow_flower" <= d/chuenyu/npc/flower_seller.c
+d/chuenyu/obj/black_fl.c|黑牡丹|black flower,flower|head|10|6|plant|armor:0 personality:3
+REFS: 
+d/chuenyu/obj/blue_flo.c|蓝天鹅|blue flower,flower|head|10|6|plant|armor:0 personality:3
+REFS: 
+d/chuenyu/obj/pink_clo.c|粉红布衫|pink cloth,cloth|cloth|1000|600|cloth|armor:1 personality:3
+REFS: 
+d/chuenyu/obj/purple_f.c|紫罗兰|purple flower,flower|head|10|6|plant|armor:0 personality:3
+REFS: 
+d/chuenyu/obj/red_flow.c|红枚瑰|red flower,flower|head|10|6|plant|armor:0 personality:3
+REFS: 
+d/chuenyu/obj/torn_pink_cloth.c|破烂的粉红布衫|pink cloth,cloth|cloth|1000|200|cloth|armor:1 personality:-3
+REFS: __DIR__"obj/torn_pink_cloth" <= d/chuenyu/xiaojuan2.c
+d/chuenyu/obj/white_fl.c|白茶花|white flower,flower|head|10|6|plant|armor:0 personality:3
+REFS: 
+d/chuenyu/obj/yellow_f.c|黄玫瑰|yellow flower,flower|head|10|6|plant|armor:0 personality:3
+REFS: 
+d/city/npc/obj/armor1.c|HIY 紫铜战盔|armor|armor|42000|10000|copper|armor:30 dodge:-8
+REFS: __DIR__"obj/armor1" <= d/city/npc/weaponor.c
+d/city/npc/obj/color_cloth.c|艳红绸衫|color cloth,cloth|cloth|1000|1500|cloth|armor:1 personality:5
+REFS: __DIR__"obj/color_cloth" <= d/city/npc/clother.c
+d/city/npc/obj/deer_boot.c|鹿皮小靴|deer boots,boots|boots|700|2000||armor:2 dodge:1
+REFS: __DIR__"obj/deer_boot" <= d/city/npc/shoer.c
+d/city/npc/obj/flower_boot.c|绣花鞋|flower boots,boots|boots|600|2500||armor:3
+REFS: __DIR__"obj/flower_boot" <= d/city/npc/shoer.c
+d/city/npc/obj/green_cloth.c|淡青长袍|green cloth,cloth|cloth|1000|26000|cloth|armor:1 personality:5
+REFS: __DIR__"obj/green_cloth" <= d/city/npc/clother.c
+d/city/npc/obj/lady_dress.c|轻罗绸衫|lady dress,dress|cloth|1200|20000|cloth|armor:1 personality:6
+REFS: __DIR__"obj/lady_dress" <= d/city/npc/clother.c
+d/city/npc/obj/xiang_boot.c|象皮战靴|elephant boots,boots|boots|1000|12000||armor:15 dodge:5
+REFS: __DIR__"obj/xiang_boot" <= d/city/npc/shoer.c
+d/city/shangshu/npc/obj/pink_cloth.c|粉红绸衫|pink cloth,cloth|cloth|1000|600|cloth|armor:1 personality:3
+REFS: __DIR__"obj/pink_cloth" <= d/city/shangshu/npc/maid.c
+d/city/shangshu/npc/obj/white_cloth.c|月白色长裙|white cloth,cloth|cloth|1000|600|cloth|personality:4
+REFS: __DIR__"obj/white_cloth" <= d/city/shangshu/npc/qing_chen.c
+d/death/npc/obj/hell_armor.c|冥府战甲|hell armor,armor|armor|70000|19000|steel|armor:50 dodge:-15 armor_vs_force:50 defense:10
+REFS: __DIR__"obj/hell_armor" <= d/death/npc/hell_guard.c
+d/death/obj/hell_armor.c|冥府战甲|hell armor,armor|armor|70000|19000|steel|armor:50 dodge:-15 armor_vs_force:50 defense:10
+REFS: 
+d/goathill/npc/obj/boots.c|熊皮短靴|bearskin boots,boots|boots|1000|400|fur|armor:7 defense:1
+REFS: __DIR__"obj/boots" <= d/goathill/npc/bandit_hwang.c
+d/goathill/npc/obj/breast_mirror.c|护心镜|breast mirror,mirror|armor|6000|800|steel|armor:25 armor_vs_force:20 courage:4 attack:-1
+REFS: 
+d/goathill/obj/boots.c|熊皮短靴|bearskin boots,boots|boots|1000|400|fur|armor:7 defense:1
+REFS: 
+d/goathill/obj/breast_mirror.c|护心镜|breast mirror,mirror|armor|6000|800|steel|armor:25 armor_vs_force:20 courage:4 attack:-1
+REFS: 
+d/latemoon/npc/obj/belt.c|腰带|belt|waist|1000|700|cloth|armor:4 dodge:1
+REFS: __DIR__"obj/belt" <= d/latemoon/npc/shiren.c
+d/latemoon/npc/obj/blue_dress.c|HIC 宝蓝缎衫|blue dress,dress|cloth|700|40000|cloth|armor:10 dodge:10
+REFS: 
+d/latemoon/npc/obj/bracelet.c|HIC 玛瑙手镯|bracelet onyx,bracelet|wrists|50|5000||armor:2 dodge:2 spells:2
+REFS: 
+d/latemoon/npc/obj/clasp.c|银翅金簪|clasp|head|100|1500|gold|armor:1
+REFS: 
+d/latemoon/npc/obj/deer_boot.c|鹿皮小靴|deer boots,boots|boots|700|2000||armor:2 dodge:1
+REFS: __DIR__"obj/deer_boot" <= d/latemoon/npc/funlin.c,d/latemoon/npc/shaode.c,d/latemoon/npc/shiren.c,d/latemoon/npc/yumay.c
+d/latemoon/npc/obj/dress.c|HIM 紫霜血蝉衣|bloody dress,dress|cloth|700|40000|cloth|armor:3 dodge:10
+REFS: 
+d/latemoon/npc/obj/flower_boot.c|绣花鞋|flower boots,boots|boots|600|2500||armor:3
+REFS: __DIR__"obj/flower_boot" <= d/latemoon/npc/girl.c
+d/latemoon/npc/obj/necklace.c|HIM 珍珠项链|necklace|neck|700|10000|pearl|armor:5 spells:5
+REFS: 
+d/latemoon/npc/obj/redbelt.c|HIG 碧玉+ 红裎带|Red belt,belt|waist|500|2000|cloth|armor:4
+REFS: 
+d/latemoon/npc/obj/skirt.c|布裙|skirt|waist|1000||cloth|armor:1
+REFS: __DIR__"obj/skirt <= d/latemoon/npc/funlin.c,d/latemoon/npc/shaode.c,d/latemoon/npc/shiren.c,d/latemoon/npc/yumay.c
+d/latemoon/npc/obj/skirt2.c|CYN 青绫绸裙|skirt|waist|1000|1400|cloth|armor:4
+REFS: 
+d/latemoon/npc/obj/skirt3.c|HIG 绿罗裙|skirt|waist|1000|2100|cloth|armor:4
+REFS: __DIR__"obj/skirt3" <= d/latemoon/npc/shaode.c,d/latemoon/npc/yumay.c
+d/latemoon/npc/obj/skirt4.c|青纱裙|skirt|waist|1000|700|cloth|armor:2
+REFS: __DIR__"obj/skirt4" <= d/latemoon/npc/shiren.c
+d/latemoon/npc/obj/skirt5.c|绵裙|skirt|waist|1000|700|cloth|armor:2
+REFS: __DIR__"obj/skirt5" <= d/latemoon/npc/funlin.c
+d/latemoon/npc/obj/skirt6.c|白布裙|skirt|waist|1000|400|cloth|armor:1
+REFS: 
+d/latemoon/obj/belt.c|腰带|belt|waist|1000|700|cloth|armor:4 dodge:1
+REFS: /d/latemoon/obj/belt <= d/latemoon/room/npc/fochin.c,d/latemoon/upstar/npc/shinfun.c
+d/latemoon/obj/blue_dress.c|HIC 宝蓝缎衫|blue dress,dress|cloth|700|40000|cloth|armor:10 dodge:10
+REFS: /d/latemoon/obj/blue_dress <= d/latemoon/room/npc/elon.c,d/latemoon/room/npc/old.c
+d/latemoon/obj/bracelet.c|HIC 玛瑙手镯|bracelet onyx,bracelet|wrists|50|5000||armor:2 dodge:2 spells:2
+REFS: /d/latemoon/obj/bracelet <= d/latemoon/latemoon2.c
+d/latemoon/obj/clasp.c|银翅金簪|clasp|head|100|1500|gold|armor:1
+REFS: /d/latemoon/obj/clasp <= d/latemoon/npc/shaowei.c,d/latemoon/npc/zauron.c,d/latemoon/room/npc/fochin.c,d/latemoon/upstar/npc/huei.c,d/latemoon/upstar/npc/shinfun.c
+d/latemoon/obj/deer_boot.c|鹿皮小靴|deer boots,boots|boots|700|2000||armor:2 dodge:1
+REFS: /d/latemoon/obj/deer_boot <= d/latemoon/npc/shaowei.c,d/latemoon/npc/zauron.c,d/latemoon/room/npc/annihi.c,d/latemoon/room/npc/elon.c,d/latemoon/room/npc/eton.c,d/latemoon/room/npc/fochin.c,d/latemoon/room/npc/old.c,d/latemoon/upstar/npc/huei.c,d/latemoon/upstar/npc/shinfun.c,u/cloud/npc/god.c,u/cloud/npc/goddd.c
+d/latemoon/obj/dress.c|HIM 紫霜血蝉衣|bloody dress,dress|cloth|700|40000|cloth|armor:3 dodge:10
+REFS: 
+d/latemoon/obj/flower_boot.c|绣花鞋|flower boots,boots|boots|600|2500||armor:3
+REFS: /d/latemoon/obj/flower_boot <= d/latemoon/park/npc/maysan.c,d/latemoon/room/npc/spring1.c
+d/latemoon/obj/necklace.c|HIM 珍珠项链|necklace|neck|700|10000|pearl|armor:5 spells:5
+REFS: /d/latemoon/obj/necklace <= d/latemoon/room/npc/eton.c
+d/latemoon/obj/redbelt.c|HIG 碧玉+ 红裎带|Red belt,belt|waist|500|2000|cloth|armor:4
+REFS: /d/latemoon/obj/redbelt <= d/latemoon/room/npc/annihi.c,d/latemoon/upstar/npc/huei.c
+d/latemoon/obj/skirt.c|布裙|skirt|waist|1000||cloth|armor:1
+REFS: /d/latemoon/obj/skirt <= d/latemoon/npc/servant.c,d/latemoon/npc/servant2.c,d/latemoon/room/npc/servant.c; __DIR__"obj/skirt" <= d/latemoon/latemoon2.c
+d/latemoon/obj/skirt2.c|CYN 青绫绸裙|skirt|waist|1000|1400|cloth|armor:4
+REFS: /d/latemoon/obj/skirt2 <= d/latemoon/npc/shaowei.c,d/latemoon/npc/zauron.c
+d/latemoon/obj/skirt3.c|HIG 绿罗裙|skirt|waist|1000|2100|cloth|armor:4
+REFS: /d/latemoon/obj/skirt3 <= d/latemoon/room/npc/yuchoun.c
+d/latemoon/obj/skirt4.c|青纱裙|skirt|waist|1000|700|cloth|armor:2
+REFS: /d/latemoon/obj/skirt4 <= d/latemoon/park/npc/shiren.c
+d/latemoon/obj/skirt5.c|绵裙|skirt|waist|1000|700|cloth|armor:2
+REFS: /d/latemoon/obj/skirt5 <= d/latemoon/room/npc/spring2.c
+d/latemoon/obj/skirt6.c|白布裙|skirt|waist|1000|400|cloth|armor:1
+REFS: 
+d/latemoon/park/npc/obj/amulet.c|护身符|amulet|neck|60|100|paper|armor:2 spells:1
+REFS: __DIR__"obj/amulet" <= d/latemoon/park/npc/shiren.c
+d/latemoon/park/npc/obj/clasp.c|银翅金簪|clasp|head|100|1500|gold|armor:1
+REFS: 
+d/latemoon/park/npc/obj/ring.c|冰玉戒指|ice ring,ring|finger|60|3000|gold|unarmed:2 armor:1 spells:2
+REFS: __DIR__"obj/ring" <= d/latemoon/park/npc/girl_yu.c
+d/latemoon/room/npc/obj/brooch.c|钻石胸针|brooch diamond,brooch|neck|200|1500|gold|armor:2
+REFS: __DIR__"obj/brooch" <= d/latemoon/room/npc/yushou.c
+d/latemoon/room/npc/obj/earring.c|耳环|earring|head|100|1500|gold|armor:1
+REFS: __DIR__"obj/earring" <= d/latemoon/room/npc/yushou.c
+d/latemoon/room/npc/obj/gold_token.c|黄金令牌|gold ream,ream|neck|300|3000|gold|unarmed:1 dodge:1
+REFS: 
+d/oldpine/npc/obj/black_cloth.c|夜行衣|black cloth,cloth|cloth|1000|800|cloth|armor:1 dodge:1 personality:-1
+REFS: __DIR__"obj/black_cloth" <= d/oldpine/npc/spy.c
+d/oldpine/npc/obj/black_suit.c|夜行衣|black suit,suit|cloth|3000|1100|cloth|armor:1
+REFS: 
+d/oldpine/npc/obj/fur_coat.c|狼皮披风|wolfskin cloak,cloak|surcoat|9000|1200|fur|armor:8 attack:1
+REFS: __DIR__"obj/fur_coat" <= d/oldpine/npc/bandit_commander.c
+d/oldpine/npc/obj/leather.c|皮衣|leather|cloth|6000|200|leather|armor:5
+REFS: __DIR__"obj/leather" <= d/oldpine/npc/bandit_chief.c,d/oldpine/npc/bandit_commander.c,d/oldpine/npc/bandit_leader.c,d/oldpine/npc/fat_bandit.c
+d/oldpine/npc/obj/robe.c|太阴八卦袍|robe|cloth|3000|10000|cloth|armor:2 spells:3
+REFS: __DIR__"obj/robe <= d/oldpine/npc/maniac.c
+d/oldpine/obj/black_suit.c|夜行衣|black suit,suit|cloth|3000|1100|cloth|armor:1
+REFS: 
+d/oldpine/obj/fur_coat.c|狼皮披风|wolfskin cloak,cloak|surcoat|9000|1200|fur|armor:8 attack:1
+REFS: 
+d/oldpine/obj/leather.c|皮衣|leather|cloth|6000|200|leather|armor:5
+REFS: 
+d/oldpine/obj/robe.c|太阴八卦袍|robe|cloth|3000|10000|cloth|armor:2 spells:3
+REFS: 
+d/sanyen/npc/obj/cloth.c|青布僧衣|cloth|cloth|3000||cloth|armor:1 dodge:1
+REFS: __DIR__"obj/cloth" <= d/sanyen/npc/bonze.c,d/sanyen/npc/cook_bonze.c,d/sanyen/npc/cripple.c,d/sanyen/npc/drug_bonze.c,d/sanyen/npc/little_bonze.c
+d/sanyen/npc/obj/eye_patch.c|黑眼罩|eye patch,patch|head|300|30|cloth|attack:3 defense:-3
+REFS: __DIR__"obj/eye_patch" <= d/sanyen/npc/monk.c
+d/sanyen/npc/obj/monk_cloth.c|灰布僧衣|cloth|cloth|3000||cloth|armor:2
+REFS: __DIR__"obj/monk_cloth" <= d/sanyen/npc/monk.c,d/sanyen/npc/work_bonze.c
+d/sanyen/npc/obj/shoe.c|僧鞋|shoes|boots|800||cloth|move:1
+REFS: __DIR__"obj/shoe" <= d/sanyen/npc/bonze.c,d/sanyen/npc/cook_bonze.c,d/sanyen/npc/cripple.c,d/sanyen/npc/drug_bonze.c,d/sanyen/npc/little_bonze.c,d/sanyen/npc/monk.c,d/sanyen/npc/work_bonze.c
+d/sanyen/obj/cloth.c|青布僧衣|cloth|cloth|3000||cloth|armor:1 dodge:1
+REFS: 
+d/sanyen/obj/eye_patch.c|黑眼罩|eye patch,patch|head|300|30|cloth|attack:3 defense:-3
+REFS: 
+d/sanyen/obj/monk_cloth.c|灰布僧衣|cloth|cloth|3000||cloth|armor:2
+REFS: 
+d/sanyen/obj/shoe.c|僧鞋|shoes|boots|800||cloth|move:1
+REFS: 
+d/snow/npc/obj/color_cloth.c|艳红绸衫|cloth cloth,cloth|cloth|1000|500|cloth|armor:1 personality:1
+REFS: __DIR__"obj/color_cloth" <= d/snow/npc/proposer.c
+d/snow/npc/obj/linen.c|粗布衣|linen|cloth|5000|40|cloth|armor:2
+REFS: __DIR__"obj/linen" <= d/snow/npc/trainee.c
+d/snow/npc/obj/pink_cloth.c|粉红绸衫|pink cloth,cloth|cloth|1000|600|cloth|armor:1 personality:3
+REFS: /d/snow/npc/obj/pink_cloth <= d/latemoon/room/npc/killer.c; __DIR__"obj/pink_cloth" <= d/snow/npc/girl.c
+d/snow/npc/obj/raincoat.c|蓑衣|raincoat|surcoat|7000|30|plant|armor:2 personality:-1
+REFS: __DIR__"obj/raincoat" <= d/snow/npc/farmer.c,d/snow/npc/old_farmer.c
+d/snow/npc/obj/sandals.c|草鞋|sandals|boots|900|10|wood|dodge:0
+REFS: __DIR__"obj/sandals" <= d/snow/npc/farmer.c,d/snow/npc/old_farmer.c
+d/snow/npc/obj/shield.c|牛皮盾|leather shield,shield|shield|7000|340|leather|armor:5 defense:3
+REFS: 
+d/snow/npc/obj/shoe.c|绣花小鞋|shoes|boots|900|300|cloth|armor:1
+REFS: __DIR__"obj/shoe" <= d/snow/npc/girl.c
+d/snow/obj/color_cloth.c|艳红绸衫|cloth cloth,cloth|cloth|1000|500|cloth|armor:1 personality:1
+REFS: 
+d/snow/obj/linen.c|粗布衣|linen|cloth|5000|40|cloth|armor:2
+REFS: 
+d/snow/obj/pink_cloth.c|粉红绸衫|pink cloth,cloth|cloth|1000|600|cloth|armor:1 personality:3
+REFS: 
+d/snow/obj/raincoat.c|蓑衣|raincoat|surcoat|7000|30|plant|armor:2 personality:-1
+REFS: 
+d/snow/obj/sandals.c|草鞋|sandals|boots|900|10|wood|dodge:0
+REFS: 
+d/snow/obj/shield.c|牛皮盾|leather shield,shield|shield|7000|340|leather|armor:5 defense:3
+REFS: __DIR__"obj/shield" <= d/snow/secret_storage.c
+d/snow/obj/shoe.c|绣花小鞋|shoes|boots|900|300|cloth|armor:1
+REFS: 
+d/temple/npc/obj/boots.c|黑布鞋|black boots,boots|boots|400|100|cloth|armor:1 move:1
+REFS: __DIR__"obj/boots" <= d/temple/npc/little_taoist1.c,d/temple/npc/little_taoist2.c,d/temple/npc/taoist.c,d/temple/npc/taoist2.c
+d/temple/npc/obj/hat.c|青铜道冠|copper hat,hat|head|1500|500|copper|armor:1 magic:1
+REFS: __DIR__"obj/hat" <= d/temple/npc/taoist.c,d/temple/npc/taoist2.c
+d/temple/npc/obj/old_robe.c|旧道袍|old robe,robe|cloth|900|||armor:1 dodge:-1
+REFS: __DIR__"obj/old_robe" <= d/temple/npc/old_taoist.c
+d/temple/npc/obj/robe.c|青布道袍|robe,cloth|cloth|900|100||spells:1
+REFS: __DIR__"obj/robe <= d/temple/npc/guard_taoist1.c,d/temple/npc/guard_taoist2.c,d/temple/npc/guard_taoist3.c,d/temple/npc/taoist_guard1.c,d/temple/npc/taoist_guard2.c,d/temple/npc/taoist_guard3.c; __DIR__"obj/robe" <= d/temple/npc/little_taoist1.c,d/temple/npc/little_taoist2.c,d/temple/npc/taoist.c,d/temple/npc/taoist2.c
+d/temple/obj/boots.c|黑布鞋|black boots,boots|boots|400|100|cloth|armor:1 move:1
+REFS: 
+d/temple/obj/hat.c|青铜道冠|copper hat,hat|head|1500|500|copper|armor:1 magic:1
+REFS: 
+d/temple/obj/old_robe.c|旧道袍|old robe,robe|cloth|900|||armor:1 dodge:-1
+REFS: 
+d/temple/obj/robe.c|青布道袍|robe,cloth|cloth|900|100||spells:1
+REFS: 
+d/waterfog/npc/obj/guard_suit.c|水烟阁武士氅|guard suit,suit|armor|7000|1400||armor:10
+REFS: __DIR__"obj/guard_suit" <= d/waterfog/npc/elite_guard.c,d/waterfog/npc/guard.c
+d/waterfog/npc/obj/leather_boot.c|牛皮靴|leather boots,boots|boots|4000|300|leather|dodge:1 armor:4
+REFS: __DIR__"obj/leather_boot" <= d/waterfog/npc/elite_guard.c,d/waterfog/npc/guard.c
+d/waterfog/npc/obj/red_hat.c|鲜红金乌冠|crimson hat,hat|head|1000|800||attack:2 defense:-2 armor:4
+REFS: __DIR__"obj/red_hat" <= d/waterfog/npc/elite_guard.c
+d/waterfog/npc/obj/red_suit.c|鲜红锦衣|crimson suit,suit|cloth|6500|2000|cloth|armor:5 attack:5 defense:-5
+REFS: __DIR__"obj/red_suit" <= d/waterfog/npc/elite_guard.c
+d/waterfog/npc/obj/watcher_hat.c|水烟阁司事帽|watcher hat,hat|head|1000|200||attack:-2 armor:3
+REFS: 
+d/waterfog/npc/obj/watcher_suit.c|水烟阁司事褂|watcher suit,suit|cloth|7000|2000|cloth|armor:4
+REFS: 
+d/waterfog/obj/guard_suit.c|水烟阁武士氅|guard suit,suit|armor|7000|1400||armor:10
+REFS: 
+d/waterfog/obj/leather_boot.c|牛皮靴|leather boots,boots|boots|4000|300|leather|dodge:1 armor:4
+REFS: /d/waterfog/obj/leather_boot <= d/waterfog/npc/watcher.c
+d/waterfog/obj/red_hat.c|鲜红金乌冠|crimson hat,hat|head|1000|800||attack:2 defense:-2 armor:4
+REFS: 
+d/waterfog/obj/red_suit.c|鲜红锦衣|crimson suit,suit|cloth|6500|2000|cloth|armor:5 attack:5 defense:-5
+REFS: 
+d/waterfog/obj/watcher_hat.c|水烟阁司事帽|watcher hat,hat|head|1000|200||attack:-2 armor:3
+REFS: /d/waterfog/obj/watcher_hat <= d/waterfog/npc/watcher.c
+d/waterfog/obj/watcher_suit.c|水烟阁司事褂|watcher suit,suit|cloth|7000|2000|cloth|armor:4
+REFS: /d/waterfog/obj/watcher_suit <= d/waterfog/npc/watcher.c
+daemon/class/fighter/icy_boot.c|HIC 吹雪残云靴|icy boots,boots|boots|1000|8000|cloth|armor:1 dodge:5
+REFS: __DIR__"icy_boot" <= daemon/class/fighter/master.c
+daemon/class/fighter/icy_cloth.c|HIC 吹雪残云衣|icy cloth,cloth|cloth|1000|40000|cloth|armor:10 dodge:5
+REFS: __DIR__"icy_cloth" <= daemon/class/fighter/master.c
+daemon/class/fighter/icy_girth.c|HIC 吹雪残云带|icy girth,girth|waist|600|7000|cloth|armor:1 dodge:5
+REFS: __DIR__"icy_girth" <= daemon/class/fighter/master.c
+daemon/class/fighter/icy_ribbon.c|HIC 吹雪残云巾|icy ribbon,ribbon|head|200|4000|cloth|armor:1 dodge:5
+REFS: __DIR__"icy_ribbon" <= daemon/class/fighter/master.c
+obj/cloth.c|布衣|cloth|cloth|3000||cloth|armor:1
+REFS: /obj/cloth <= adm/daemons/logind.c,d/choyin/npc/boss.c,d/choyin/npc/cityguard.c,d/choyin/npc/guard.c,d/choyin/npc/magistra.c,d/choyin/npc/maid.c,d/choyin/npc/scholar.c,d/choyin/npc/sergeant.c,d/choyin/npc/servant.c,d/choyin/npc/visitor.c,d/choyin/npc/youngman.c,d/chuenyu/npc/cleangirl.c,d/chuenyu/npc/cook.c,d/chuenyu/npc/flower_seller.c,d/chuenyu/npc/flowergirl.c,d/chuenyu/npc/gardener.c,d/chuenyu/npc/guard.c,d/chuenyu/npc/guard2.c,d/chuenyu/npc/jiading.c,d/chuenyu/npc/jiading2.c,d/chuenyu/npc/jiading3.c,d/chuenyu/npc/oldliu.c,d/chuenyu/npc/smallgardener.c,d/city/npc/boss.c,d/city/npc/clother.c,d/city/npc/guard.c,d/city/npc/guardbak.c,d/city/npc/microsof.c,d/city/npc/shoer.c,d/city/npc/trader.c,d/city/npc/trader2.c,d/city/npc/trader3.c,d/city/npc/weaponor.c,d/city/shangshu/npc/guard.c,d/goathill/npc/bandit_hwang.c,d/green/npc/kid1.c,d/green/npc/kid2.c,d/green/npc/kid3.c,d/green/npc/kid4.c,d/green/npc/kid5.c,d/green/npc/oldman.c,d/green/npc/oldman2.c,d/green/npc/oldwoman.c,d/green/npc/s.c,d/green/npc/shen.c,d/green/npc/shen1.c,d/green/npc/woman1.c,d/green/npc/woman2.c,d/green/npc/worker1.c,d/green/npc/worker2.c,d/jail/cityguard.c,d/snow/npc/annihir.c,d/snow/npc/drunk.c,d/snow/npc/guard.c,d/snow/npc/mercenary.c,d/snow/npc/trav_blade.c,d/snow/npc/traveller.c,d/snow/npc/woodcutter.c,d/snow/npc/worker.c,d/village/flowergirl.c,d/village/npc/fisher.c,d/village/npc/flowergirl.c,d/village/npc/meloner.c,d/village/npc/oldliu.c,d/village/npc/trader1.c,d/village/npc/woman1.c,d/waterfog/npc/elder5.c,d/wiz/npc/chpn.c,daemon/class/scholar/master.c,obj/npc/garrison.c,u/cloud/npc/boater.c,u/cloud/npc/box_boss.c,u/cloud/npc/box_waiter.c,u/cloud/npc/butcher.c,u/cloud/npc/chess_player.c,u/cloud/npc/doctor.c,u/cloud/npc/gangster.c,u/cloud/npc/judge.c,u/cloud/npc/room_gua.c,u/cloud/npc/seller.c,u/cloud/npc/tailor.c,u/cloud/npc/teacher.c,u/cloud/npc/weaponor.c,u/cloud/npc/worker.c
+obj/flower.c|玫瑰花|flower,rose|head|50|15|grass|armor:1 personality:3
+REFS: 
+obj/npc/obj/battle_armor.c|可程式战斗装甲|battle armor <P>,armor|armor|50000|9000|gold|armor:50 dodge:-20
+REFS: 
+obj/npc/obj/golden_armor.c|天兵战甲|golden armor,armor|armor|50000|9000|gold|armor:50 dodge:-20
+REFS: __DIR__"obj/golden_armor" <= obj/npc/heaven_soldier.c
+obj/npc/obj/steel_armor.c|重钢战甲|steel armor,armor|armor|70000|9000|steel|armor:70 dodge:-30
+REFS: __DIR__"obj/steel_armor" <= obj/npc/hell_guard.c
+obj/prize/black_vest.c|黑丝背心|black vest,vest|cloth|6000|14000|blacksilk|armor:30 armor_vs_force:70 attack:-5
+REFS: 
+obj/weapon/shield.c|牛皮盾|leather shield,shield|shield|7000|340|leather|armor:5 defense:3
+REFS: /obj/weapon/shield <= d/city/npc/weaponor.c,u/cloud/npc/weaponor.c
+u/cloud/obj/cloth/black_cloth.c|夜行衣|black cloth,cloth|cloth|1000|800|cloth|armor:1 dodge:1 personality:-1
+REFS: /u/cloud/obj/cloth/black_cloth <= u/cloud/npc/thief.c
+u/cloud/obj/cloth/cloth.c|布衣|cloth|cloth|3000|10|cloth|armor:1
+REFS: /u/cloud/obj/cloth/cloth <= u/cloud/npc/tailor.c
+u/cloud/obj/npc/girl/pink_cloth.c|粉红绸衫|pink cloth,cloth|cloth|1000|600|cloth|armor:1 personality:3
+REFS: /u/cloud/obj/npc/girl/pink_cloth <= d/latemoon/park/npc/flwgirl.c,u/cloud/npc/girl.c
+u/cloud/obj/npc/lm_guard/color_cloth.c|舞蝶彩衫|color cloth,cloth|cloth|1000|800|cloth|armor:1 personality:2
+REFS: /u/cloud/obj/npc/lm_guard/color_cloth <= u/cloud/npc/lm_guard.c,u/cloud/npc/mother.c
+u/cloud/obj/npc/monk/jiasha.c|青布袈裟|monk cloth,cloth|cloth|2000|100|cloth|armor:2
+REFS: /u/cloud/obj/npc/monk/jiasha <= u/cloud/npc/monk.c,u/cloud/npc/monk_guard.c,u/cloud/npc/monk_waiter.c

@@ -1,0 +1,24 @@
+cmds/usr/score.c:60: 			display_attr(my["str"], ob->query_str()),
+cmds/usr/score.c:61: 			display_attr(my["cor"], ob->query_cor()),
+cmds/usr/score.c:62: 			display_attr(my["int"], ob->query_int()),
+cmds/usr/score.c:63: 			display_attr(my["spi"], ob->query_spi()),
+cmds/usr/score.c:64: 			display_attr(my["cps"], ob->query_cps()),
+cmds/usr/score.c:65: 			display_attr(my["per"], ob->query_per()),
+cmds/usr/score.c:66: 			display_attr(my["con"], ob->query_con()),
+cmds/usr/score.c:67: 			display_attr(my["kar"], ob->query_kar()));
+cmds/std/biwu.c:78:         mycor = me->query_cor();
+cmds/std/biwu.c:79:         obcor = ob->query_cor();
+adm/daemons/combatd.c:316:                         damage_bonus = me->query_str();
+d/latemoon/room/npc/old.c:63: 	 iNeiLiTrans = iNeiLiTrans*(int)me->query_kar()/30;
+u/cloud/npc/god.c:123:                 if (random(50+me->query_kar())>65)
+u/cloud/npc/b_header.c:64:         if( ((int)ob->query_cor() < 25) ) {
+feature/attack.c:59: 	mycor = me->query_cor();
+feature/attack.c:60: 	obcor = ob->query_cor();
+daemon/class/taoist/sword.c:41:                         damage = me->query_spi();
+daemon/class/taoist/sword.c:49:                 return random(me->query_spi());
+daemon/class/bonze/essencemagic/void_sense.c:15: 	if( random(me->query_skill("magic")) > (int)me->query_int() ) {
+daemon/class/bonze/essencemagic/void_sense.c:22: 			me->add("potential", random( (int)me->query_spi() / 5 ) + 1);
+daemon/class/swordsman/master.c:73:         if( ((int)ob->query_cor() < 20)
+daemon/class/swordsman/master.c:74:         ||      ((int)ob->query_cps() < 20)) {
+daemon/skill/ts-fist.c:87: 	if( random(damage_bonus/2) > victim->query_str() ) {
+daemon/skill/spicyclaw.c:80: 	if( random(damage_bonus/2) > victim->query_str() ) {

@@ -1,0 +1,86 @@
+### d/village/farmhouse1 | 农舍 | 
+    exits: north->农舍后院  south->青石小路5
+    long:  这间农舍内的摆设非常朴素，但十分井井有条。阳光顺着窗缝撒在屋
+### d/village/field | 稻田 | 
+    exits: east->青石小路8
+    long:  这是一片绿油油的稻田，稻子的长势非常喜人，因为北面就是玉螺湖，
+### d/village/fmhousback | 农舍后院 | 
+    exits: south->农舍
+    npcs:  农妇(x1)[ exp= ]
+    long:  在后院的左侧有个猪圈，几只小白猪在里面胡吃海塞，右面是一排鸡
+### d/village/home | 刘家小房2 | 
+    exits: northwest->厨房3  south->花园3
+    npcs:  刘老农(x1)[peaceful exp=10000 ]
+    long:  这是一所很破旧的木屋。每当山风吹来，都会发出“吱吱呀呀”
+### d/village/lake | 玉螺湖 | 
+    exits: east->玉螺湖畔  ACT:do_paddle(paddle)  ACT:do_dive(dive)
+    long:  这里是玉螺湖的湖心，湖面上丝丝雾气蒸起，周围静得出奇，心跳声
+### d/village/lakebottom1 | 水下岩洞2 | 
+    exits: westup->水下岩洞
+    long:  这个岩洞中全都是冰，冰的色泽纯正洁白，很象是北极的玄冰，却不
+### d/village/lakebottom2 | 水下岩洞 | 
+    exits: westup->忘情谷外  eastdown->水下岩洞2
+    npcs:  白鳞冰龙(x6)[aggressive exp=1000000 ]
+    long:  水下岩洞到了这里，突然变得非常宽阔，巨大的穹顶成半透明，能模
+### d/village/lakeside | 玉螺湖畔 | 
+    exits: west->玉螺湖  east->青石小路6  ACT:do_paddle(paddle)
+    npcs:  渔夫(x3)[friendly exp=20000 ]
+    long:  玉螺湖以产的螺蛳洁白如玉而得名，并且湖中盛产味道鲜美的鲈鱼。
+### d/village/littlegarden | 花园3 | outdoors=village
+    exits: south->青石小路4  north->刘家小房2
+    npcs:  采花妞(x5)[friendly exp=700 ]
+    long:  这是刘老汉的小花园。花园里有很多美丽的花朵。刘老汉
+### d/village/lordhouse1 | 财主家前院 | 
+    exits: south->财主家南房  west->青石小路8  east->财主家东房
+    long:  地主田老财的家似乎并不与老财的名字相适应，灰色的低矮院墙围着
+### d/village/lordhouse2 | 财主家东房 | 
+    exits: west->财主家前院
+    long:  东房内的北面摆放着很大的八仙桌，桌子的后面是供奉关公的神龛，
+### d/village/lordhouse3 | 财主家南房 |  | kw=push
+    exits: north->财主家前院  ACT:do_takeout(take_out)  ACT:do_push(push)
+    long:  南房布置得象个书房，在屋子的中间有一张大书桌，靠西侧的墙上立
+### d/village/melonfarm | 瓜地 | 
+    exits: south->瓜棚  northup->青石小路5  ACT:do_pick(pick)
+    long:  这是一片很大的西瓜地，沙质的土壤，种出来的瓜肯定是又甜又砂瓤，
+### d/village/melonguard | 瓜棚 | 
+    exits: north->瓜地  northwest->青石小路6
+    npcs:  瓜农(x3)[friendly exp=8000 ]
+    long:  这是一间茅草铺顶，竹竿作架的棚子，平时瓜农就在这里看着瓜地，
+### d/village/road1 | 黄土大道2 | 
+    exits: south->三叉路口3  north->天驼关谷地2
+    long:  这条黄土大道很宽阔，足够供八架马车并驾齐驱，与异族交战时，大量
+### d/village/road2 | 三叉路口3 | 
+    exits: south->北驿道2  north->黄土大道2  west->青石小路7
+    npcs:  商人(x2)[friendly exp=80000 ]
+    long:  这里已经离天驼关很远了，顺着黄土大道向南走，绿色渐渐多了起
+### d/village/road3 | 青石小路7 | 
+    exits: west->青石小路5  east->三叉路口3
+    long:  这是一条通向一个村庄的青石小路。路口立着一个小牌子(tablet)，
+### d/village/road4 | 青石小路5 | 
+    exits: north->农舍  west->青石小路4  southdown->瓜地  east->青石小路7
+    long:  青石小路两旁没有树木，几根杂草随风摇摆，路上的石头被行人踩磨得
+### d/village/road5 | 青石小路4 | 
+    exits: west->青石小路2  north->花园3  southdown->青石小路6  east->青石小路5
+    long:  青石小路在这里分成两条，一条继续向西延伸，另一条伸向南面，北
+### d/village/road6 | 青石小路2 | 
+    exits: east->青石小路4  ACT:do_pushaside(pushaside)
+    long:  青石小路在这里到了尽头，被茂密的茅草(grass)挡住了去路。一阵
+### d/village/road7 | 青石小路6 | 
+    exits: southeast->瓜棚  south->青石小路3  west->玉螺湖畔  northup->青石小路4
+    long:  小路的两边种了一排垂柳，西边玉螺湖上的阵阵雾气透过柳枝飘散过
+### d/village/road8 | 青石小路3 | 
+    exits: south->青石小路8  north->青石小路6
+    long:  小路的西侧是玉螺湖，东南是地主田老财的宅院，西南是一片稻田。
+### d/village/road9 | 青石小路8 | 
+    exits: north->青石小路3  west->稻田  east->财主家前院
+    long:  两只小燕子落到柳枝上，叽叽喳喳叫个不停，它们的家可能在附近。
+### d/village/smallstorage | 厨房3 | 
+    exits: southeast->刘家小房2
+    npcs:  老鼠(x6)[ exp= ]
+    long:  这是一个简陋的小厨房。四壁已被油烟薰的分不出原来的颜色。
+### d/village/valley1 | 忘情谷外 | 
+    exits: north->忘情谷外2  eastdown->水下岩洞
+    long:  这里是忘情谷外的一条小路，向着南和北延伸。山岭上树木繁茂，绿
+### d/village/valley2 | 忘情谷外2 | 
+    exits: south->忘情谷外  east->青石小路2
+    long:  这里是忘情谷外的一条小路，往东就进了名叫傅家坡的小村庄。从村

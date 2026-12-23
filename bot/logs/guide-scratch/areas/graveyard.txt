@@ -1,0 +1,6 @@
+### d/graveyard/grave1 | 乱葬岗 | outdoors=graveyard
+    exits: southeast->黄土小径
+    long:  你现在正站在一处乱葬岗的草丛里，放眼望去四面都是一坟坟的土
+### d/graveyard/road1 | 黄土小径 | outdoors=graveyard
+    exits: northwest->乱葬岗
+    long:  这是一条铺著黄土的小径，弯弯曲曲地穿过一片夹杂著矮树丛跟杂

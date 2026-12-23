@@ -1,0 +1,2 @@
+05:24:27 pot 老者
+exp=209311 pot=30 kee=2997/2997 gin=100% water=83 force=11110/11110 sword=116 F=128 parry=100 base_force=855 celestial=0 attack_level=186 attack_power=2354211 cap=127 farm=0/0 online=285.6h room=青石峪

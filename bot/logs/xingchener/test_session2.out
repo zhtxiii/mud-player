@@ -1,0 +1,8 @@
+05:51:46 gear: ['你身上带著下列这些东西(负重 8%)：', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '□布衣(Cloth)', '三百六十二文钱(Coin)', '一百五十五两银子(Silver)']
+05:51:48 start: in 城隍庙 | exp 190968 pot 1 kee 131/307 gin 220 force 350/350 food 9 water 72 | 伏蛟功 33 基本内功 35 轻功 58 剑法 91 招架 65 | begun 8 skills, loop 0.23 | lessons 246, practices 63, selflearn 0, stretches 0
+05:58:56 pot: 老者: 137 bouts, 136 of ours landed, 1 of his (1170/h), +97 exp +97 pot in 7.0 min, followed 0, waited 0; sword 91 unarmed 42 (pot)
+06:02:10 learn: force -> 41: 99 lessons for 98 potential, 精 3, 内力 4/350, exp 191065 (pot)
+06:10:34 pot: 老者: 145 bouts, 144 of ours landed, 1 of his (1074/h), +98 exp +98 pot in 8.0 min, followed 0, waited 0; sword 91 unarmed 42 (pot)
+06:10:53 learn: force -> 44: 57 lessons for 57 potential, 精 17, 内力 32/350, exp 191163 (time)
+06:11:07 saved and quit (城隍庙)
+exit 0

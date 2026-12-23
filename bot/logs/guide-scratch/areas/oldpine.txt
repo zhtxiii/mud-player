@@ -1,0 +1,123 @@
+### d/oldpine/cave1 | 山洞3 | 
+    long:  你现在已经到达山洞的深处了, 四面八方都是些黑漆漆的小石洞,
+### d/oldpine/cave2 | 山洞2 | 
+    long:  你现在已经到达山洞的深处了, 四面八方都是些黑漆漆的小石洞,
+### d/oldpine/cave3 | 山洞6 | 
+    long:  你现在已经到达山洞的深处了, 四面八方都是些黑漆漆的小石洞,
+### d/oldpine/cave4 | 山洞5 | 
+    long:  你现在已经到达山洞的深处了, 四面八方都是些黑漆漆的小石洞,
+### d/oldpine/cave5 | 山洞4 | 
+    exits: eastdown->瀑布前  ACT:do_bury(bury)
+    npcs:  一具已经腐朽的骸骨(x1)[ exp= ]
+    long:  你现在已经到达山洞的深处了, 耶...东面就是洞口了, 还可以听
+### d/oldpine/clearing | 林间空地 |  | kw=climb
+    exits: west->林间小路6  north->林间小路5  east->林间小路4  ACT:do_climb(climb)
+    long:  这是一块林间空地，四周的树木花草像是被人修剪过一般，环绕著
+### d/oldpine/cliff1 | 山壁上的窄穴2 | outdoors=oldpine | kw=climb
+    exits: ACT:do_climb(climb)
+    long:  你现在正栖身在一个山壁上勉强足以容纳一个人休息的岩穴中，从
+### d/oldpine/cliff2 | 山壁上的窄穴 | outdoors=oldpine | kw=climb
+    exits: ACT:do_climb(climb)
+    long:  你现在正栖身在一个山壁上勉强足以容纳一个人休息的岩穴中，从
+### d/oldpine/cliffdown | 林间....不....悬崖边 | outdoors=oldpine | kw=climb
+    exits: ACT:do_climb(climb)
+    long:  你现在正站在一个松树林间的小空地上，你的北边、东边、南边都
+### d/oldpine/cliffside | 林间....不....悬崖边2 | outdoors=oldpine
+    exits: north->松树林6
+    long:  你现在正站在一个松树林间的小空地上，你的北边、东边、南边都
+### d/oldpine/epath1 | 林间小路4 | outdoors=oldpine
+    exits: west->林间空地  east->小石桥
+    long:  你现在正走在一条松树林中的小路，这里的松树树干上都有著一些
+### d/oldpine/epath2 | 小石桥 | outdoors=oldpine
+    exits: west->林间小路4  east->林间小路
+    long:  你现在正站在一座长满青苔的古桥上，桥下是一条山涧，几股清泉
+### d/oldpine/epath3 | 林间小路 | outdoors=oldpine
+    exits: west->小石桥
+    npcs:  疯老头子(x1)[ exp=40000 ]
+    long:  你现在正走在一条松树林间的小路，西边有一座小石桥横跨在一条
+### d/oldpine/keep1 | 老松寨秘密入口 | 
+    exits: west->松树林4  east->老松寨2
+    npcs:  土匪喽罗(x4)[aggressive exp=3600 ]
+    long:  这里只见一个木头搭成的大门，门框上挂著四、五的不知道是什么
+### d/oldpine/keep2 | 老松寨2 | 
+    exits: west->老松寨秘密入口  east->老松寨
+    npcs:  土匪喽罗(x2)[aggressive exp=3600 ]  土匪首领(x1)[aggressive exp=14000 ]
+    long:  这里应该是老松寨了，虽然围绕著你的墙都是木头搭成的，但是仔
+### d/oldpine/keep3 | 老松寨 | 
+    exits: west->老松寨2
+    npcs:  土匪首领(x3)[aggressive exp=14000 ]  常老大(x1)[aggressive exp=260000 ]
+    long:  这里就是老松寨的大厅了，靠北边的地面上铺了一张巨大的熊皮，
+### d/oldpine/lake | 水潭 | 
+    exits: north->山涧之中2
+    npcs:  黑冠巨蟒(x5)[aggressive exp=250000 ]
+    long:  你现在正站在一个深不见底的水潭边上，从潭底不时有气泡冒上来
+### d/oldpine/npath1 | 林间小路3 | outdoors=oldpine
+    exits: south->林间小路2  north->山路11
+    long:  你现在正走在一条林间的小路，往北不远处走出这座林子就是雪亭
+### d/oldpine/npath2 | 林间小路2 | outdoors=oldpine
+    exits: southeast->林间小路6  north->林间小路3
+    long:  你现在正走在一条林间的小路上，小路两旁长满了高耸的松树，从
+### d/oldpine/npath3 | 林间小路6 | outdoors=oldpine
+    exits: east->林间空地  northwest->林间小路2
+    long:  你现在正走在一条林间的小路上，小路往东似乎通往一处空地，林
+### d/oldpine/passage | 秘密通道入口 | 
+    exits: north->秘密通道  south->瀑布前
+    long:  你现在正站在一个岩石的通道之中，在你南边有一片亮晶晶的帘幕
+### d/oldpine/path3 | 秘密通道2 |  | kw=climb
+    exits: south->秘密通道  ACT:do_climb(climb)
+    long:  你现在正站在一个阴森森的山洞之中, 一条昂首吐信的金银花蛇,
+### d/oldpine/pine1 | 松树林6 | outdoors=oldpine
+    npcs:  土匪(x1)[aggressive exp=900 ]  土匪(x1)[aggressive exp=500 ]
+    long:  你现在正站在一个松树林里，嗯....这是一个松树林....你所知就
+### d/oldpine/pine2 | 松树林4 | outdoors=oldpine
+    long:  你现在正站在一个松树林里，嗯....这是一个松树林....你所知就
+### d/oldpine/pine3 | 松树林2 | outdoors=oldpine
+    long:  你现在正站在一个松树林里，嗯....这是一个松树林....你所知就
+### d/oldpine/pine4 | 松树林 | outdoors=oldpine
+    long:  你现在正站在一个松树林里，嗯....这是一个松树林....你所知就
+### d/oldpine/pine5 | 松树林7 | outdoors=oldpine
+    long:  你现在正站在一个松树林里，嗯....这是一个松树林....你所知就
+### d/oldpine/pine6 | 松树林5 | outdoors=oldpine
+    long:  你现在正站在一个松树林里，嗯....这是一个松树林....你所知就
+### d/oldpine/pine7 | 松树林3 | outdoors=oldpine
+    npcs:  狼狗(x1)[aggressive exp=10000 ]
+    long:  你现在正站在一个松树林里，嗯....这是一个松树林....你所知就
+### d/oldpine/riverbank1 | 山涧之中2 | outdoors=oldpine | kw=climb
+    exits: north->山涧之中  south->水潭  ACT:do_climb(climb)
+    long:  你现在正站在一条山涧中的岩石上，几股泉水正从你脚边流过，水
+### d/oldpine/riverbank2 | 山涧之中 | outdoors=oldpine
+    exits: north->瀑布前  south->山涧之中2
+    long:  你现在正站在一条山涧中的岩石上，一座小石桥正高高地从你的头
+### d/oldpine/secrectpath1 | 秘密通道 | 
+    exits: north->秘密通道2  south->秘密通道入口
+    long:  你现在正站在一个岩石通道之中，从南边隐隐传来哗哗的水声，岩
+### d/oldpine/spath1 | 林间小路5 | outdoors=oldpine
+    exits: south->林间空地  north->下坡道3
+    npcs:  土匪爪牙(x3)[aggressive exp=6000 ]
+    long:  你现在正走在一片松树林中的小路上，小路往北通往一处空地，一
+### d/oldpine/spath2 | 下坡道3 | outdoors=oldpine
+    exits: south->林间小路5  north->下坡道
+    long:  这是一条笔直的坡道，北高南低，道路两旁长满了许多松树，从松
+### d/oldpine/spath3 | 下坡道 | outdoors=oldpine
+    exits: north->下坡道2  south->下坡道3
+    long:  这是一条笔直的坡道，北高南低，道路两旁长满了许多松树，从松
+### d/oldpine/spath4 | 下坡道2 | outdoors=oldpine
+    exits: south->下坡道
+    long:  这是一条笔直的坡道，北高南低，道路两旁长满了许多松树，从松
+### d/oldpine/stone | 大青石上 |  | kw=climb
+    exits: ACT:do_climb(climb)
+    npcs:  金银花蛇(x1)[aggressive exp=30000 ]
+    long:  你现在正站在一块突出的大青石上, 虽然有点滑, 你还是能站稳,
+### d/oldpine/tree1 | 大松树上2 | 
+    exits: up->大松树上  down->林间空地
+    npcs:  黑衣人(x1)[ exp=6000 ]
+    long:  你现在正攀附在一株大松树的树干上，从这里可以很清楚地望见树
+### d/oldpine/tree2 | 大松树上 | 
+    exits: up->大松树顶  down->大松树上2
+    long:  你现在正攀附在一株大松树的树干上，这里离地面已经有七、八丈
+### d/oldpine/tree3 | 大松树顶 | outdoors=oldpine
+    exits: down->大松树上
+    long:  哇....你终于爬上这株松树的树顶了，一阵阵凉风从四面八方吹来
+### d/oldpine/waterfall | 瀑布前 | 
+    exits: south->山涧之中
+    long:  你现在正站在瀑布前的一个小水潭里，水潭大约深可及胸，淹不死

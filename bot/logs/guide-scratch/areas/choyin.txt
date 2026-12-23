@@ -1,0 +1,214 @@
+### d/choyin/altar | 火龙将军庙2 | no_fight=1 valid_startroom=1
+    exits: down->火龙将军庙
+    npcs:  功德箱(x1)[ exp= ]  妇人(x1)[peaceful exp=10 ]
+    long:  这里就是奉祀火龙将军的大殿，火龙将军高大威武的神像(statue)
+### d/choyin/bridge1 | 曲桥3 | outdoors=choyin
+    exits: north->南门广场  east->曲桥5
+    npcs:  游客(x4)[friendly exp=5000 ]
+    long:  这是一座弯弯曲曲的曲桥，横过翠柳湖连接东岸的雨桥庄跟西岸的
+### d/choyin/bridge2 | 曲桥5 | outdoors=choyin
+    exits: west->曲桥3  north->曲桥
+    npcs:  书生(x2)[peaceful exp=10 ]
+    long:  这是一座弯弯曲曲的曲桥，横过翠柳湖连接东岸的雨桥庄跟西岸的
+### d/choyin/bridge3 | 曲桥 | outdoors=choyin
+    exits: south->曲桥5  east->曲桥2
+    npcs:  游客(x4)[friendly exp=5000 ]
+    long:  这是一座弯弯曲曲的曲桥，横过翠柳湖连接东岸的雨桥庄跟西岸的
+### d/choyin/bridge4 | 曲桥2 | outdoors=choyin
+    exits: south->曲桥4  west->曲桥
+    npcs:  昭仪(x1)[ exp=4000 ]  丫鬟(x2)[peaceful exp=10 ]
+    long:  这是一座弯弯曲曲的曲桥，横过翠柳湖连接东岸的雨桥庄跟西岸的
+### d/choyin/bridge5 | 曲桥4 | outdoors=choyin
+    exits: north->曲桥2  east->曼雩台2
+    long:  这是一座弯弯曲曲的曲桥，横过翠柳湖连接东岸的雨桥庄跟西岸的
+### d/choyin/cloudpool | 云梦大泽 | 
+    exits: southwest->荒野小径
+    npcs:  黑冠巨蟒(x4)[aggressive exp=500000 ]
+    long:  云梦大泽八百里,雾气沼沼,商旅绝行.
+### d/choyin/club | 草堂 | no_fight=1
+    exits: west->庭院  east->竹林  ACT:do_pray(pray)  ACT:do_dance(dancing)  ACT:do_scratch(scratch)
+    long:  一间由白茅草搭成的草堂，室内仅有一竹榻，一矮几，四把竹椅．堂前一幅拓片装裱精
+### d/choyin/court1 | 县府衙门 | outdoors=choyin
+    exits: south->十字路口3
+    npcs:  衙役(x4)[heroism exp=8000 ]  带刀侍卫(x2)[heroism exp=1000000 ]
+    long:  这里是乔阴县府衙门的大门，就像你印象中的衙门一般，高大的大
+### d/choyin/craneroom | 树冠 | 
+    exits: down->绝壁
+    npcs:  仙鹤(x4)[peaceful exp=1000000 ]
+    long:  古树果非寻常之物，树冠白雾升腾，上接霄汉，如仙境一般，让人流连忘返...
+### d/choyin/crossroad | 十字路口3 | outdoors=choyin
+    exits: south->乔阴县城南门  north->县府衙门  east->承安街2
+    long:  这里是昌平街跟承安街的交叉路口，往南就是乔阴县城的南门，往
+### d/choyin/dragon_temple | 火龙将军庙 | no_fight=1
+    exits: up->火龙将军庙2  west->乔阴县城南门  east->街道
+    npcs:  乾瘪老太婆(x1)[friendly exp= ]
+    long:  这里是乔阴县城香火最盛的火龙将军庙，火龙将军据说就是两百年
+### d/choyin/e_gate | 东城门 | 
+    exits: west->东大街  east->土路2
+    npcs:  守城官兵(x2)[peaceful exp=100000 ]  孤魂野鬼(x1)[ exp= ]
+    long:  这里乔阴县城的东门，一座高大的石牌楼上面刻著「北门」两个大
+### d/choyin/e_street1 | 东大街 | 
+    exits: west->树王坟2  east->东城门
+    long:  这里是乔阴县城的东大街，西边不远处的石台便是远近驰名的「树
+### d/choyin/entrance | 曼雩台2 | valid_startroom=no_clean_up
+    exits: west->曲桥4
+    npcs:  骆云舟(x1)[peaceful exp=1000000 ]
+    long:  这里是雨桥庄西边的曼雩台，也是乔阴县城的文人墨客时常聚集谈
+### d/choyin/fence | 竹林 | 
+    exits: west->草堂  eastup->青石峪
+    long:  诺大的一片竹林，密密匝匝，望不道尽头。游目四顾，没有路了。
+### d/choyin/guyehill | 绝壁 | outdoors=choyin | kw=climb
+    exits: northdown->砾石路  ACT:do_climb(climb)  ACT:do_hold(hold)
+    long:  采药人言曰：有仙人乘鹤飞升，径入此山，不知所终.....
+### d/choyin/halfhole | 山洞 | 
+    exits: down->绝壁
+    npcs:  goldenrope(x1)
+    long:  这里就是半山腰处的山洞。四壁空无一物，极为荒凉......
+### d/choyin/hollow | 寒谷 | 
+    exits: east->寒谷3
+    long:  两面皆为峭壁，光滑无物。一阵寒谷幽香，沁人心脾，却不知来自何方。。。
+### d/choyin/hollow1 | 寒谷3 | 
+    exits: north->寒谷2  south->寒谷3  west->寒谷
+    long:  两面皆为峭壁，光滑无物。一阵寒谷幽香，沁人心脾，却不知来自何方。。。
+### d/choyin/hollow2 | 寒谷2 | 
+    exits: west->寒谷尽头  south->寒谷3
+    long:  两面皆为峭壁，光滑无物。一阵寒谷幽香，沁人心脾，却不知来自何方。。。
+### d/choyin/hollow3 | 寒谷尽头 | 
+    exits: east->寒谷3  ACT:do_interject(interject)
+    npcs:  orchid(x1)
+    long:  两面皆为峭壁，光滑无物。一株寒谷幽兰,暗香浮动，沁人心脾。山壁天然行成
+### d/choyin/hotel1 | 福林酒楼 | 
+    exits: up->福林酒楼2  west->福林大街4
+    npcs:  汤掌柜(x1)[peaceful exp=1000 ]  武官(x1)[ exp=250000 ]
+    long:  这里便是乔阴县驰名远近的福林酒楼，连乔阴县最热闹的一条大街
+### d/choyin/hotel2 | 福林酒楼2 | 
+    exits: up->福林酒楼3  down->福林酒楼
+    npcs:  贵公子(x1)[peaceful exp=2500 ]  仆役(x3)[friendly exp=100 ]
+    long:  这里是福林酒楼的二楼雅座，这里的客人大多衣冠鲜明，若不是富
+### d/choyin/hotel3 | 福林酒楼3 | 
+    exits: down->福林酒楼2
+    npcs:  水烟阁武士(x3)[peaceful exp=20000 ]
+    long:  这里是福林酒楼的客房，住的都是一些从外地来的富商大贾，为了
+### d/choyin/lionroom | 神秘洞穴 | 
+    exits: ACT:do_smell(smell)
+    npcs:  护草神兽(x1)[aggressive exp=100000 ]
+    long:  洞内黑漆漆的，几乎什么都看不见，只是在一个角落里
+### d/choyin/n_gate | 乔阴县城北门 | outdoors=choyin
+    exits: west->山脚小路  south->福林大街
+    npcs:  守城官兵(x2)[peaceful exp=100000 ]  孤魂野鬼(x1)[ exp= ]  garrison(x2)
+    long:  这里乔阴县城的北门，一座高大的石牌楼上面刻著「北门」两个大
+### d/choyin/n_street1 | 福林大街 | outdoors=choyin
+    exits: south->福林大街3  north->乔阴县城北门
+    npcs:  卖饼大叔(x1)[friendly exp=30 ]  陆得财(x1)[peaceful exp=1000000 ]
+    long:  你现在正走在一条宽敞的街道上，这里是乔阴县城联通北门与南
+### d/choyin/n_street2 | 福林大街3 | outdoors=choyin
+    exits: south->福林大街5  north->福林大街
+    long:  你现在正走在一条宽敞的街道上，这里是乔阴县联通南北城门的福
+### d/choyin/n_street3 | 福林大街5 | outdoors=choyin
+    exits: west->石板空地  north->福林大街3  south->树王坟2
+    npcs:  卖包子的(x1)[friendly exp=30 ]
+    long:  你现在正走在一条宽敞的大街上，街道往北边笔直地延伸，南边则
+### d/choyin/nw_street | 石板空地 | outdoors=choyin
+    exits: south->西大街4  east->福林大街5
+    long:  这里是树王坟西北边的石板空地，因为树王的根范围太广，因此树
+### d/choyin/platform | 云台 | 
+    exits: ACT:do_touch(touch)
+    npcs:  紫衣童子(x2)[friendly exp=1200000 ]
+    long:  姑射之巅，祥云朵朵，瑞彩千条。藐姑射之山，有神人居焉，肌肤若冰雪，绰约如处子..
+### d/choyin/rockpath1 | 青石小路9 | 
+    exits: northdown->青石小路10  southup->青石峪
+    long:  铺路的青石采自桐柏山.因行人稀少,已快被茅草遮没.
+### d/choyin/rockpath2 | 青石小路10 | 
+    exits: north->土路2  southup->青石小路9
+    long:  铺路的青石采自桐柏山.因行人稀少,已快被茅草遮没.
+### d/choyin/rockroad | 砾石路 | outdoors=choyin
+    exits: north->土路  southup->绝壁
+    long:  这是一条铺著砾石的上路，险峻难行。南面一座高山，云雾
+### d/choyin/rockyu | 青石峪 | 
+    exits: northdown->青石小路9  westdown->竹林  southup->桐柏山
+    npcs:  老公公(x1)[friendly exp=70 ]
+    long:  此地山势平缓,山坡尽是湘妃竹.南面就是桐柏山了,西面即为隐士结庐修身之所
+### d/choyin/s_gate | 乔阴县城南门 | outdoors=choyin
+    exits: north->十字路口3  east->火龙将军庙  south->土路
+    npcs:  守城官兵(x2)[peaceful exp=100000 ]
+    long:  这里是乔阴县城的南门，由于这个南门是十多年前重建的，因此和
+### d/choyin/s_street1 | 南门广场 | outdoors=choyin
+    exits: south->曲桥3  north->福林大街4  west->承安街  southwest->街道  ACT:do_drink(drink)
+    npcs:  卖糖葫芦的(x1)[friendly exp=30 ]  卖包子的(x1)[friendly exp=30 ]
+    long:  这里便是乔阴县城最大的一处广场，往北是贯通县城南北门的福林
+### d/choyin/s_street2 | 福林大街4 | outdoors=choyin
+    exits: north->福林大街2  south->南门广场  east->福林酒楼
+    long:  这里是乔阴县城的福林大街，东首一栋雕梁画栋，美仑美奂的华厦
+### d/choyin/s_street3 | 福林大街2 | outdoors=choyin
+    exits: south->福林大街4  north->树王坟2
+    long:  这里是乔阴县城的福林大街，往北是一座高台，台上便是著名的「
+### d/choyin/s_street4 | 承安街 | outdoors=choyin
+    exits: west->承安街2  east->南门广场
+    long:  这里是乔阴县城城南的承安街，街道十分宽敞，南北两边都是一些
+### d/choyin/s_street5 | 承安街2 | outdoors=choyin
+    exits: west->十字路口3  east->承安街
+    long:  这里是乔阴县城南的承安街，往东可以通往热闹的南门广场，西边
+### d/choyin/solidpath1 | 土路2 | 
+    exits: west->东城门  south->青石小路10  north->荒野小径
+    long:  黄土铺就的小路.阴雨天,泥泞难行.往南就上山了.
+### d/choyin/solidpath2 | 荒野小径 | 
+    exits: northeast->云梦大泽  south->土路2
+    long:  荒野中的小路,依稀可变,蜿蜒曲折,不知通向何方.
+### d/choyin/spath | 土路 | outdoors=choyin
+    exits: north->乔阴县城南门  south->砾石路
+    long:  这是一条土路，路旁隐约可见房舍，皆已破败。往南是一座高山，
+### d/choyin/stonehole | 石室3 | 
+    long:  石室黑漆漆的,双目不见物.你的双手好象触到了什么东西(object),惧意顿生.
+### d/choyin/stove | 丹炉 | 
+    exits: out->桐柏山
+    npcs:  tablet(x5)
+    long:  雷霆不断击向一粒粒仙丹,仙丹慢慢由黑转为红色.你注意到炉门好象开着.
+### d/choyin/sw_road1 | 街道 | outdoors=choyin
+    exits: northeast->南门广场  west->火龙将军庙
+    long:  这是一条沿著湖岸的街道，往东北可以通到人车来往的南门广场，
+### d/choyin/taolin | 桃林2 | 
+    exits: south->桃林2  north->桃林2  west->桃林2  east->桃林2  northwest->桃林2  southeast->桃林2  ACT:do_read(read)  ACT:do_go(go)
+    long:  这是很大的一片桃林。每年花开的季节，这里一片桃花灿烂，总引得
+### d/choyin/tomb1 | 树王坟 | 
+    exits: north->树王坟内部2  west->树王坟内部  up->树王坟2
+    npcs:  朦胧鬼影(x3)[aggressive exp=200000 ]
+    long:  这里是树王坟内部的树洞，由于这棵大树实在太大，因此你站在树
+### d/choyin/tomb2 | 树王坟内部 | 
+    exits: east->树王坟
+    long:  这里是树王坟树洞的内部，你的北、西、南三面都是盘根错节的树
+### d/choyin/tomb3 | 树王坟内部2 | 
+    exits: south->树王坟
+    npcs:  桃木箱(x1)[ exp= ]
+    long:  这里是树王坟树洞的内部，你在这里可以闻到一股浓郁的檀香，奇
+### d/choyin/tongbhill | 桐柏山 | 
+    exits: northdown->青石峪
+    long:  鬼神皆修于桐柏,故而此地人烟稀少,仅山下青石峪的那位隐士结庐在此.东边山
+### d/choyin/tree_tomb | 树王坟2 | outdoors=choyin
+    exits: north->福林大街5  west->西大街3  south->福林大街2  east->东大街
+    long:  你现在来到了著名的「树王坟」前，这里是个高台，中央约两丈见方
+### d/choyin/w_street1 | 西大街 | outdoors=choyin
+    exits: south->西大街3  ACT:do_lift(lift)  ACT:do_check(check)
+    long:  这里是乔阴县城的西大街，西边就是县城的西门，一座巨大的牌楼
+### d/choyin/w_street2 | 西大街2 | outdoors=choyin
+    exits: west->西大街4  east->西大街3
+    long:  这里是乔阴县城的西大街，西门就在你的西边几十丈外，望东则是
+### d/choyin/w_street3 | 西大街3 | outdoors=choyin
+    exits: west->西大街2  east->树王坟2
+    long:  这里是乔阴县城的西大街，东边不远处的石台便是远近驰名的「树
+### d/choyin/w_street4 | 西大街4 | 
+    exits: east->西大街2  north->石板空地
+    long:  这里是乔阴县城的西大街.
+### d/choyin/yamen | 大堂 | 
+    exits: north->内厅  south->县衙内院
+    npcs:  程不平(x1)[friendly exp=5000000 ]  带刀侍卫(x2)[heroism exp=1000000 ]  ?(x8)[heroism exp=500000 ]
+    long:  正中高悬一匾(borad),匾下的书案上放着笔,墨,纸,砚,惊堂木等物.两旁各置屏风.堂下摆着各式刑具,你从未见过.
+### d/choyin/yamen_iner | 内厅 | 
+    exits: south->大堂
+    long:  内厅是老爷与好友叙话, 品茶, 吟诗, 作画之所; 格外幽静......
+### d/choyin/yamen_yard | 县衙内院 | 
+    exits: south->县府衙门  north->大堂
+    npcs:  带刀侍卫(x4)[heroism exp=1000000 ]
+    long:  院内草木繁茂,亭榭错落有致,可见这位县太爷也是位雅人.
+### d/choyin/yard | 庭院 | 
+    exits: east->草堂
+    long:  这是一间什麽也没有的空房间。

@@ -1,0 +1,5 @@
+顾星尘's save: MUD-ES2/mudlib/data/user/x/xingchen.o (2026-12-13 15:19:13)
+what differs in the copy: title: '封山剑派第十四代弟子' -> '普通百姓'; startroom: '/d/snow/schoolhall' -> '/d/snow/temple'; id: 'xingchen' -> 'xingchener'; name: '顾星尘' -> '顾星尘二'; betrayer: 1 -> 0; enter_time: 1795754550 -> None; family: None -> 0; generation: 14 -> None; privs: 0 -> None
+skills: [('fonxanforce', 40), ('force', 27), ('liuh-ken', 9), ('unarmed', 42), ('dodge', 58), ('sword', 91), ('spring-blade', 13), ('fonxansword', 123), ('parry', 65)] | exp 190772 | max_force 350 | autoload "/obj/money/coin:12","/obj/money/gold:1","/obj/money/silver:61"
+record: /home/user/project/mud_player/mud-migration-20261130/evidence/於兰天武/H-副本入花紫会-20261221.txt
+exit 0

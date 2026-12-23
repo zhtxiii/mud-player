@@ -1,0 +1,986 @@
+记录 H：顾星尘的副本入花紫会（2026-12-21）
+记录时间（本机时钟）：2026-12-21 04:05:28
+角色：顾星尘二（id xingchener）——顾星尘的副本。顾星尘本人和它的存档没有动。
+用户的原话：“那你复制一个顾星尘的角色，给予一次清除叛师标记的机会，拜入一个高级内功可以practice 的门下，达到正循环，然后尽可能把游戏内的各门武功学到最高，成为绝世高手。”
+做法：按游戏自己的提示建立角色（电子邮箱填的是编造的 xingchener@example.invalid）；存档换成顾星尘存档的副本，改了 id、名字、起始房间——以及用户允许的那一次：按游戏自己的规矩（adm/daemons/combatd.c，杀掉自己师父的人：叛师次数减 1、门派清空、称号改为普通百姓）清除叛师标记。其余一切靠普通游戏指令。工具 bot/tools/copy_join.py。
+与顾星尘存档的差别：title: '封山剑派第十四代弟子' -> '普通百姓'; startroom: '/d/snow/schoolhall' -> '/d/snow/temple'; id: 'xingchen' -> 'xingchener'; name: '顾星尘' -> '顾星尘二'; betrayer: 1 -> 0; enter_time: 1795754550 -> None; family: None -> 0; generation: 14 -> None; privs: 0 -> None
+技能：[('fonxanforce', 40), ('force', 27), ('liuh-ken', 9), ('unarmed', 42), ('dodge', 58), ('sword', 91), ('spring-blade', 13), ('fonxansword', 123), ('parry', 65)]；经验 190772；内力上限 350
+逐字节的会话日志和存档副本在 copy/。
+
+
+【一】建立角色（游戏自己的提示；之后存盘退出）
+▼ 【 平  民 】普通百姓 顾星尘二(Xingchener)
+ 十四岁男性人类，庚戌年十二月二十一日寅时一刻生。
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 攻击力： 1 (+0)    防御力： 1 (+1)
+ 总共杀过 0 个人，其中有 0 个是其他玩家。
+ 杀    气： 0     潜    能： 99 (1%)
+ 实战经验： 0     综合评价： 0
+
+> 店小二笑咪咪地说道：这位小兄弟，进来喝杯茶，歇歇腿吧。
+▼ 【 平  民 】普通百姓 顾星尘二(Xingchener)
+ 十四岁男性人类，庚戌年十二月二十一日寅时一刻生。
+ 精： 100/ 100 (100%)  灵力：   0/   0 (+0)
+ 气： 100/ 100 (100%)  内力：   0/   0 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 攻击力： 1 (+0)    防御力： 1 (+1)
+ 总共杀过 0 个人，其中有 0 个是其他玩家。
+ 杀    气： 0     潜    能： 99 (1%)
+ 实战经验： 0     综合评价： 0
+
+> 店小二笑咪咪地说道：这位小兄弟，进来喝杯茶，歇歇腿吧。
+你丢下一件布衣。
+因为这样东西并不值钱，所以人们并不会注意到它的存在。
+欢迎下次再来！
+
+【二】登录（城隍庙）、去福林大街拜师、学一级伏蛟功、南门广场试练、回城隍庙存盘退出  04:05:33
+
+> score
+▼ 【 剑  士 】普通百姓 顾星尘二(Xingchener)
+ 二十三岁男性人类，庚戌年十一月二十七日巳时三刻生。
+ 膂力:[ 24] 胆识:[ 32] 悟性:[ 24] 灵性:[ 13]
+ 定力:[ 22] 容貌:[ 25] 根骨:[ 17] 福缘:[ 10]
+ 精： 220/ 220 (100%)  灵力：   0/   0 (+0)
+ 气： 307/ 307 (100%)  内力：  99/ 350 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 攻击力： 1998 (+0)    防御力： 2189 (+1)
+ 总共杀过 751 个人，其中有 0 个是其他玩家。
+ 杀    气： 749     潜    能： 49 (99%)
+ 实战经验： 190772     综合评价： 0
+
+>
+
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 出类拔萃 58/1897
+□fonxanforce (fonxanforce)    - 驾轻就熟 40/0
+□fonxansword (fonxansword)    - 深不可测 123/0
+  force (force)                - 半生不熟 27/224
+□liuh-ken (liuh-ken)          - 初学乍练 9/0
+  parry (parry)                - 神乎其技 65/1894
+  spring-blade (spring-blade)  - 粗通皮毛 13/0
+  sword (sword)                - 一代宗师 91/1475
+  unarmed (unarmed)            - 驾轻就熟 42/190
+
+>
+
+> look
+▲ 福林大街
+  你现在正走在一条宽敞的街道上，这里是乔阴县城联通北门与南门的福林大街，街道两旁有做生意的，有做粗活的，这里的老百姓大多是老老实实的农人与工匠，街上卖的也多半是一些日用品，往东边是一条小巷子，南边的街道似乎比较热闹一些，北边则是北门。
+  东方的天空已逐渐发白。
+  这里明显的出口是 north 和 south。
+  卖饼大叔(Cake vendor)
+  花紫会第四代龙头「黑水伏蛟」陆得财(Beggarhead)
+> 县城官兵走了过来。
+
+> i
+你身上带著下列这些东西(负重 4%)：
+□布衣(Cloth)
+  六十一两银子(Silver)
+  一两黄金(Gold)
+  十二文钱(Coin)
+> 陆得财往南离开。
+
+> drop gold
+你丢下一些黄金。
+>
+
+> drop silver
+你丢下一些银子。
+>
+
+> i
+你身上带著下列这些东西(负重 2%)：
+□布衣(Cloth)
+  十二文钱(Coin)
+>
+
+> apprentice master beggarhead
+你想拜谁为师？
+>
+
+> score
+▼ 【 剑  士 】普通百姓 顾星尘二(Xingchener)
+ 二十三岁男性人类，庚戌年十一月二十七日巳时三刻生。
+ 膂力:[ 24] 胆识:[ 32] 悟性:[ 24] 灵性:[ 13]
+ 定力:[ 22] 容貌:[ 25] 根骨:[ 17] 福缘:[ 10]
+ 精： 220/ 220 (100%)  灵力：   0/   0 (+0)
+ 气： 307/ 307 (100%)  内力： 112/ 350 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 攻击力： 1998 (+0)    防御力： 2189 (+1)
+ 总共杀过 751 个人，其中有 0 个是其他玩家。
+ 杀    气： 749     潜    能： 49 (99%)
+ 实战经验： 190772     综合评价： 0
+
+>
+
+！！工具在这里停住：
+Traceback (most recent call last):
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/copy_join.py", line 191, in main
+    join(pw, out)
+    ~~~~^^^^^^^^^
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/copy_join.py", line 120, in join
+    must('花紫会' in t, 'not a disciple of 花紫会: ' + t.strip()[-200:])
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/copy_join.py", line 100, in must
+    raise AssertionError(what)
+AssertionError: not a disciple of 花紫会: 气： 307/ 307 (100%)  内力： 112/ 350 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 攻击力： 1998 (+0)    防御力： 2189 (+1)
+ 总共杀过 751 个人，其中有 0 个是其他玩家。
+ 杀    气： 749     潜    能： 49 (99%)
+ 实战经验： 190772     综合评价： 0
+
+>
+
+
+
+==========================================================================================
+【实测】一口气发 8 行，游戏的回答分几批到、各隔多久   2026-12-21 04:16:28
+      2.9 ms    209 字  ▼ 【 剑  士 】普通百姓 顾星尘二(Xingchener) / 精： 220/ 220 (100%)  灵力：   0/   0 (+0) / 气： 307/ 307 (100%)  内力： 216/ 350 (+0) / 神： 100/ 100 (100%)  法力：   0/   0 (+0
+      3.6 ms    374 字  ▼ 【 剑  士 】普通百姓 顾星尘二(Xingchener) / 二十三岁男性人类，庚戌年十一月二十七日巳时三刻生。 / 膂力:[ 24] 胆识:[ 32] 悟性:[ 24] 灵性:[ 13] / 定力:[ 22] 容貌:[ 25] 根骨:[ 17] 福缘:[ 10] / 精： 220/ 220 
+      4.0 ms    412 字  你目前所学过的技能： / dodge (dodge)                - 出类拔萃 58/1897 / □fonxanforce (fonxanforce)    - 驾轻就熟 40/0 / □fonxansword (fonxansword)    - 深不可测 123/0 / fo
+      4.3 ms    285 字  你身上带著下列这些东西(负重 4%)： / 六十一两银子(Silver) / 一两黄金(Gold) / □布衣(Cloth) / 十二文钱(Coin) / > ▼ 【 剑  士 】普通百姓 顾星尘二(Xingchener) / 精： 220/ 220 (100%)  灵力：   0/   0 (+0
+      4.7 ms    374 字  ▼ 【 剑  士 】普通百姓 顾星尘二(Xingchener) / 二十三岁男性人类，庚戌年十一月二十七日巳时三刻生。 / 膂力:[ 24] 胆识:[ 32] 悟性:[ 24] 灵性:[ 13] / 定力:[ 22] 容貌:[ 25] 根骨:[ 17] 福缘:[ 10] / 精： 220/ 220 
+      4.9 ms    488 字  你目前所学过的技能： / dodge (dodge)                - 出类拔萃 58/1897 / □fonxanforce (fonxanforce)    - 驾轻就熟 40/0 / □fonxansword (fonxansword)    - 深不可测 123/0 / fo
+  共 6 批，2 毫秒
+
+
+==========================================================================================
+【第三次（04:18–04:20，手动中止）与更正】
+更正前两次的结论：前两次“你想拜谁为师？”并不是因为陆得财走开了，而是我的指令写错了——写成 apprentice master beggarhead；
+游戏的格式是 apprentice <对象>（cmds/std/apprentice.c：present(参数, 所在房间) 找不到就叫“你想拜谁为师？”），
+对象只认 id，应当是 apprentice beggarhead。第一次他确实往南走过一次，但那不是拜不成的原因。
+
+第三次改成“进房间和发指令写在同一次发送里”，日志 copy/session-20261221-041834.raw.log：
+- 拜师那一步仍然写错，所以 37 次一连发里“你想拜谁为师？”照旧；但同一批里的 learn 找到了他，他不肯教：
+  “陆得财像是受宠若惊一样，说道：请教？这怎麽敢当？”（learn.c 对非本门弟子的回答）——说明他就在福林大街。
+- 他在福林大街从头站到尾：十来次一连发、约两分钟里他一步没动。原因（std/char.c heart_beat）：
+  NPC 的心跳在没有东西可恢复、房间里又没有玩家时被关掉；关掉之后，即使玩家进来他也不动。
+  只有心跳开着的时候（房间刚建出来、刚打过架）他才会在有人在旁边时每秒三成概率乱走——第一次遇到的就是这种。
+  所以他平时是站着的，追上去一口气发完的办法用不上也用不错。
+- 钱每次都丢下又捡回，角色状态没有任何变化；工具被我按进程号中止（它还在逐个房间找），没有存盘，也不需要。
+- 以后：向师父学艺可以一次发很多条（游戏几毫秒内处理完一整批），真正的限制是潜能、精和内力。
+
+
+==========================================================================================
+【续】2026-12-21 04:24:03：上一次没有做完（原因见上一段末尾“工具在这里停住”），接着做
+存档（存盘后的）：叛师次数 0，门派 None，钱 "/obj/money/coin:12","/obj/money/gold:1","/obj/money/silver:61"
+
+【二】登录（城隍庙）、去福林大街拜师、学一级伏蛟功、南门广场试练、回城隍庙存盘退出  04:24:03
+
+> score
+▼ 【 剑  士 】普通百姓 顾星尘二(Xingchener)
+ 二十三岁男性人类，庚戌年十一月二十七日巳时三刻生。
+ 膂力:[ 24] 胆识:[ 32] 悟性:[ 24] 灵性:[ 13]
+ 定力:[ 22] 容貌:[ 25] 根骨:[ 17] 福缘:[ 10]
+ 精： 220/ 220 (100%)  灵力：   0/   0 (+0)
+ 气： 307/ 307 (100%)  内力： 350/ 350 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 攻击力： 1998 (+0)    防御力： 2189 (+1)
+ 总共杀过 751 个人，其中有 0 个是其他玩家。
+ 杀    气： 749     潜    能： 50 (99%)
+ 实战经验： 190772     综合评价： 0
+
+>
+
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 出类拔萃 58/1897
+□fonxanforce (fonxanforce)    - 驾轻就熟 40/0
+□fonxansword (fonxansword)    - 深不可测 123/0
+  force (force)                - 半生不熟 27/224
+□liuh-ken (liuh-ken)          - 初学乍练 9/0
+  parry (parry)                - 神乎其技 65/1894
+  spring-blade (spring-blade)  - 粗通皮毛 13/0
+  sword (sword)                - 一代宗师 91/1475
+  unarmed (unarmed)            - 驾轻就熟 42/190
+
+>
+
+> i
+你身上带著下列这些东西(负重 4%)：
+  六十一两银子(Silver)
+  一两黄金(Gold)
+□布衣(Cloth)
+  十二文钱(Coin)
+>
+
+> look
+▲ 福林大街
+  你现在正走在一条宽敞的街道上，这里是乔阴县城联通北门与南门的福林大街，街道两旁有做生意的，有做粗活的，这里的老百姓大多是老老实实的农人与工匠，街上卖的也多半是一些日用品，往东边是一条小巷子，南边的街道似乎比较热闹一些，北边则是北门。
+  夜幕笼罩著大地。
+  这里明显的出口是 north 和 south。
+  花紫会第四代龙头「黑水伏蛟」陆得财(Beggarhead)
+  卖饼大叔(Cake vendor)
+>
+
+【福林大街之内一连发出：drop gold、drop silver、apprentice beggarhead、learn serpentforce from beggarhead、learn serpentforce from beggarhead、enable force serpentforce、get gold、get silver】
+▲ 福林大街
+  你现在正走在一条宽敞的街道上，这里是乔阴县城联通北门与南门的福林大街，街道两旁有做生意的，有做粗活的，这里的老百姓大多是老老实实的农人与工匠，街上卖的也多半是一些日用品，往东边是一条小巷子，南边的街道似乎比较热闹一些，北边则是北门。
+  夜幕笼罩著大地。
+  这里明显的出口是 north 和 south。
+  花紫会第四代龙头「黑水伏蛟」陆得财(Beggarhead)
+  卖饼大叔(Cake vendor)
+> 你丢下一些黄金。
+> 你丢下一些银子。
+> 你想要拜陆得财为师。
+陆得财正盯著你看，不知道打些什麽主意。
+陆得财说道：我们花紫会只收化子，壮士您还是回去享福吧。
+
+> 陆得财笑著说道：您见笑了，我这点雕虫小技怎够资格「指点」您什麽？
+> 陆得财笑著说道：您见笑了，我这点雕虫小技怎够资格「指点」您什麽？
+> 你不会这种技能。
+> 你捡起一些黄金。
+> 你捡起一些银子。
+> 你用一种异样的眼神扫视著在场的每一个人。
+你对著陆得财喝道：大爷我看你实在很不顺眼，去死吧。
+
+【福林大街之内一连发出：drop gold、drop silver、apprentice beggarhead、learn serpentforce from beggarhead、learn serpentforce from beggarhead、enable force serpentforce、get gold、get silver】
+▲ 福林大街
+  你现在正走在一条宽敞的街道上，这里是乔阴县城联通北门与南门的福林大街，街道两旁有做生意的，有做粗活的，这里的老百姓大多是老老实实的农人与工匠，街上卖的也多半是一些日用品，往东边是一条小巷子，南边的街道似乎比较热闹一些，北边则是北门。
+  夜幕笼罩著大地。
+  这里明显的出口是 north 和 south。
+  花紫会第四代龙头「黑水伏蛟」陆得财(Beggarhead)
+  卖饼大叔(Cake vendor)
+> 你丢下一些黄金。
+> 你丢下一些银子。
+> 你想拜陆得财为师，但是对方还没有答应。
+> 临阵磨枪？来不及啦。
+> 临阵磨枪？来不及啦。
+> 你不会这种技能。
+> 你捡起一些黄金。
+> 你上一个动作还没有完成！
+>
+
+【福林大街之内一连发出：drop gold、drop silver、apprentice beggarhead、learn serpentforce from beggarhead、learn serpentforce from beggarhead、enable force serpentforce、get gold、get silver】
+▲ 福林大街
+  你现在正走在一条宽敞的街道上，这里是乔阴县城联通北门与南门的福林大街，街道两旁有做生意的，有做粗活的，这里的老百姓大多是老老实实的农人与工匠，街上卖的也多半是一些日用品，往东边是一条小巷子，南边的街道似乎比较热闹一些，北边则是北门。
+  夜幕笼罩著大地。
+  这里明显的出口是 north 和 south。
+  六十一两银子(Silver)
+  花紫会第四代龙头「黑水伏蛟」陆得财(Beggarhead)
+  卖饼大叔(Cake vendor)
+> 你丢下一些黄金。
+> 你身上没有这样东西。
+> 你想拜陆得财为师，但是对方还没有答应。
+> 临阵磨枪？来不及啦。
+> 临阵磨枪？来不及啦。
+> 你不会这种技能。
+> 你捡起一些黄金。
+> 你上一个动作还没有完成！
+> 陆得财缓缓地移动脚步，想要找出你的破绽。
+
+！！工具在这里停住：
+Traceback (most recent call last):
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/copy_join.py", line 284, in main
+    join(pw, out)
+    ~~~~^^^^^^^^^
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/copy_join.py", line 198, in join
+    found = search(JOIN, joined, 1500)
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/copy_join.py", line 179, in search
+    raise AssertionError('陆得财 is here but it did not come off: ' + t.strip()[-300:])
+AssertionError: 陆得财 is here but it did not come off: 老百姓大多是老老实实的农人与工匠，街上卖的也多半是一些日用品，往东边是一条小巷子，南边的街道似乎比较热闹一些，北边则是北门。
+  夜幕笼罩著大地。
+  这里明显的出口是 north 和 south。
+  六十一两银子(Silver)
+  花紫会第四代龙头「黑水伏蛟」陆得财(Beggarhead)
+  卖饼大叔(Cake vendor)
+> 你丢下一些黄金。
+> 你身上没有这样东西。
+> 你想拜陆得财为师，但是对方还没有答应。
+> 临阵磨枪？来不及啦。
+> 临阵磨枪？来不及啦。
+> 你不会这种技能。
+> 你捡起一些黄金。
+> 你上一个动作还没有完成！
+> 陆得财缓缓地移动脚步，想要找出你的破绽。
+
+
+
+==========================================================================================
+【续】2026-12-21 04:35:36：上一次没有做完（原因见上一段末尾“工具在这里停住”），接着做
+存档（存盘后的）：叛师次数 0，门派 None，钱 "/obj/money/coin:12","/obj/money/gold:1","/obj/money/silver:61"
+
+【二】登录（城隍庙）、去福林大街拜师、学一级伏蛟功、南门广场试练、回城隍庙存盘退出  04:35:36
+
+> score
+▼ 【 剑  士 】普通百姓 顾星尘二(Xingchener)
+ 二十三岁男性人类，庚戌年十一月二十七日巳时三刻生。
+ 膂力:[ 24] 胆识:[ 32] 悟性:[ 24] 灵性:[ 13]
+ 定力:[ 22] 容貌:[ 25] 根骨:[ 17] 福缘:[ 10]
+ 精： 220/ 220 (100%)  灵力：   0/   0 (+0)
+ 气： 307/ 307 (100%)  内力： 350/ 350 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 攻击力： 1998 (+0)    防御力： 2189 (+1)
+ 总共杀过 751 个人，其中有 0 个是其他玩家。
+ 杀    气： 749     潜    能： 51 (99%)
+ 实战经验： 190772     综合评价： 0
+
+>
+
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 出类拔萃 58/1897
+□fonxanforce (fonxanforce)    - 驾轻就熟 40/0
+□fonxansword (fonxansword)    - 深不可测 123/0
+  force (force)                - 半生不熟 27/224
+□liuh-ken (liuh-ken)          - 初学乍练 9/0
+  parry (parry)                - 神乎其技 65/1894
+  spring-blade (spring-blade)  - 粗通皮毛 13/0
+  sword (sword)                - 一代宗师 91/1475
+  unarmed (unarmed)            - 驾轻就熟 42/190
+
+>
+
+> i
+你身上带著下列这些东西(负重 2%)：
+  一两黄金(Gold)
+□布衣(Cloth)
+  十二文钱(Coin)
+>
+开始（福林大街）：气 307/307，内力 350/350，食物 29/340，饮水 67/340，潜能 51；钱 12 文 0 两
+
+> convert 3 silver to coin
+你身上没有这种货币。
+>
+
+！！工具在这里停住：
+Traceback (most recent call last):
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/copy_join.py", line 414, in main
+    join(pw, out)
+    ~~~~^^^^^^^^^
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/copy_join.py", line 252, in join
+    must('换成' in t, 'convert -> ' + t.strip()[-120:])
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/copy_join.py", line 129, in must
+    raise AssertionError(what)
+AssertionError: convert -> 你身上没有这种货币。
+>
+
+
+
+==========================================================================================
+【续】2026-12-21 04:36:09：上一次没有做完（原因见上一段末尾“工具在这里停住”），接着做
+存档（存盘后的）：叛师次数 0，门派 None，钱 "/obj/money/coin:12","/obj/money/gold:1","/obj/money/silver:61"
+
+【二】登录（城隍庙）、去福林大街拜师、学一级伏蛟功、南门广场试练、回城隍庙存盘退出  04:36:09
+
+> score
+▼ 【 剑  士 】普通百姓 顾星尘二(Xingchener)
+ 二十三岁男性人类，庚戌年十一月二十七日巳时三刻生。
+ 膂力:[ 24] 胆识:[ 32] 悟性:[ 24] 灵性:[ 13]
+ 定力:[ 22] 容貌:[ 25] 根骨:[ 17] 福缘:[ 10]
+ 精： 220/ 220 (100%)  灵力：   0/   0 (+0)
+ 气： 307/ 307 (100%)  内力： 350/ 350 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 攻击力： 1998 (+0)    防御力： 2189 (+1)
+ 总共杀过 751 个人，其中有 0 个是其他玩家。
+ 杀    气： 749     潜    能： 51 (99%)
+ 实战经验： 190772     综合评价： 0
+
+>
+
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 出类拔萃 58/1897
+□fonxanforce (fonxanforce)    - 驾轻就熟 40/0
+□fonxansword (fonxansword)    - 深不可测 123/0
+  force (force)                - 半生不熟 27/224
+□liuh-ken (liuh-ken)          - 初学乍练 9/0
+  parry (parry)                - 神乎其技 65/1894
+  spring-blade (spring-blade)  - 粗通皮毛 13/0
+  sword (sword)                - 一代宗师 91/1475
+  unarmed (unarmed)            - 驾轻就熟 42/190
+
+>
+
+> i
+你身上带著下列这些东西(负重 2%)：
+  一两黄金(Gold)
+□布衣(Cloth)
+  十二文钱(Coin)
+>
+开始（安记钱庄）：气 307/307，内力 350/350，食物 28/340，饮水 66/340，潜能 51；钱 12 文 0 两
+
+> i
+你身上带著下列这些东西(负重 2%)：
+  一两黄金(Gold)
+□布衣(Cloth)
+  十二文钱(Coin)
+>
+
+> convert 1 gold to silver
+你从身上取出一两黄金，换成一百两银子。
+>
+
+> convert 3 silver to coin
+你从身上取出三两银子，换成三百文钱。
+>
+
+> buy wineskin from waiter
+你向店小二买下一个牛皮酒袋。
+> 店小二说道：这位壮士，进来喝几盅小店的红酒吧，这几天才从窖子里开封的哟。
+
+> buy dumpling from waiter
+你向店小二买下一个包子。
+>
+
+> buy dumpling from waiter
+你向店小二买下一个包子。
+>
+
+> buy dumpling from waiter
+你向店小二买下一个包子。
+>
+
+> buy dumpling from waiter
+你向店小二买下一个包子。
+>
+
+> eat dumpling
+你拿起包子咬了几口。
+>
+
+> eat dumpling
+你拿起包子咬了几口。
+>
+
+> fill wineskin
+你将牛皮酒袋里剩下的红酒倒掉。
+你将牛皮酒袋装满清水。
+>
+吃喝之后（南门广场）：食物 145/340，饮水 343/340
+
+> i
+你身上带著下列这些东西(负重 6%)：
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  牛皮酒袋(Wineskin)
+  九十七两银子(Silver)
+□布衣(Cloth)
+  二百三十二文钱(Coin)
+>
+
+> drop silver
+你丢下一些银子。
+> 庙祝说道：这位壮士，捐点香火钱积点阴德吧。
+
+> drop 200 coin
+你丢下一些钱。
+>
+
+> i
+你身上带著下列这些东西(负重 3%)：
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  牛皮酒袋(Wineskin)
+□布衣(Cloth)
+  三十二文钱(Coin)
+>
+
+> exercise 246
+你坐下来运气用功，一股内息开始在体内流动。
+>
+
+> exercise 41
+你坐下来运气用功，一股内息开始在体内流动。
+>
+
+> exercise 41
+你坐下来运气用功，一股内息开始在体内流动。
+>
+
+> exercise 82
+你坐下来运气用功，一股内息开始在体内流动。
+>
+打坐 38 次，6.3 分钟：内力 692/350，气 58/307（城隍庙）
+
+【福林大街之内一连发出：get silver、apprentice beggarhead、south】
+▲ 福林大街
+  你现在正走在一条宽敞的街道上，这里是乔阴县城联通北门与南门的福林大街，街道两旁有做生意的，有做粗活的，这里的老百姓大多是老老实实的农人与工匠，街上卖的也多半是一些日用品，往东边是一条小巷子，南边的街道似乎比较热闹一些，北边则是北门。
+  太阳正高挂在西方的天空中。
+  这里明显的出口是 north 和 south。
+  花紫会第四代龙头「黑水伏蛟」陆得财(Beggarhead)
+  六十一两银子(Silver)
+  卖饼大叔(Cake vendor)
+> 你捡起一些银子。
+> 你想要拜陆得财为师。
+陆得财正盯著你看，不知道打些什麽主意。
+陆得财说道：我们花紫会只收化子，壮士您还是回去享福吧。
+
+> 
+▲ 福林大街3
+  你现在正走在一条宽敞的街道上，这里是乔阴县联通南北城门的福林大街，街道从这里向南北延伸，往北远远地可以望见北门的石牌楼，南边不远处则是乔阴县城著名的地标「树王坟」，你的东边有一家三层楼的酒馆，西边则是远近驰名的老姚布庄，街上不时有贩夫走卒穿梭而过，十分热闹。
+  太阳正高挂在西方的天空中。
+  这里明显的出口是 north 和 south。
+>
+
+！！工具在这里停住：
+Traceback (most recent call last):
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/copy_join.py", line 418, in main
+    join(pw, out)
+    ~~~~^^^^^^^^^
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/copy_join.py", line 317, in join
+    found = search(['get silver', 'apprentice ' + C.TEACHER], joined, 1500, leave=True)
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/copy_join.py", line 232, in search
+    raise AssertionError('陆得财 did not take a disciple: ' + t.strip()[-300:])
+AssertionError: 陆得财 did not take a disciple: ad)
+  六十一两银子(Silver)
+  卖饼大叔(Cake vendor)
+> 你捡起一些银子。
+> 你想要拜陆得财为师。
+陆得财正盯著你看，不知道打些什麽主意。
+陆得财说道：我们花紫会只收化子，壮士您还是回去享福吧。
+
+> 
+▲ 福林大街3
+  你现在正走在一条宽敞的街道上，这里是乔阴县联通南北城门的福林大街，街道从这里向南北延伸，往北远远地可以望见北门的石牌楼，南边不远处则是乔阴县城著名的地标「树王坟」，你的东边有一家三层楼的酒馆，西边则是远近驰名的老姚布庄，街上不时有贩夫走卒穿梭而过，十分热闹。
+  太阳正高挂在西方的天空中。
+  这里明显的出口是 north 和 south。
+>
+
+
+
+==========================================================================================
+【续】2026-12-21 04:44:37：上一次没有做完（原因见上一段末尾“工具在这里停住”），接着做
+存档（存盘后的）：叛师次数 0，门派 None，钱 "/obj/money/coin:12","/obj/money/gold:1","/obj/money/silver:61"
+
+【二】登录（城隍庙）、去福林大街拜师、学一级伏蛟功、南门广场试练、回城隍庙存盘退出  04:44:37
+
+> score
+▼ 【 剑  士 】普通百姓 顾星尘二(Xingchener)
+ 二十三岁男性人类，庚戌年十一月二十七日巳时三刻生。
+ 膂力:[ 24] 胆识:[ 32] 悟性:[ 24] 灵性:[ 13]
+ 定力:[ 22] 容貌:[ 25] 根骨:[ 17] 福缘:[ 10]
+ 精： 220/ 220 (100%)  灵力：   0/   0 (+0)
+ 气： 132/ 307 (100%)  内力： 692/ 350 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 攻击力： 1998 (+0)    防御力： 2189 (+1)
+ 总共杀过 751 个人，其中有 0 个是其他玩家。
+ 杀    气： 749     潜    能： 52 (99%)
+ 实战经验： 190772     综合评价： 0
+
+>
+
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 出类拔萃 58/1897
+□fonxanforce (fonxanforce)    - 驾轻就熟 40/0
+□fonxansword (fonxansword)    - 深不可测 123/0
+  force (force)                - 半生不熟 27/224
+□liuh-ken (liuh-ken)          - 初学乍练 9/0
+  parry (parry)                - 神乎其技 65/1894
+  spring-blade (spring-blade)  - 粗通皮毛 13/0
+  sword (sword)                - 一代宗师 91/1475
+  unarmed (unarmed)            - 驾轻就熟 42/190
+
+>
+
+> i
+你身上带著下列这些东西(负重 5%)：
+  六十一两银子(Silver)
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  牛皮酒袋(Wineskin)
+□布衣(Cloth)
+  三十二文钱(Coin)
+>
+开始（福林大街3）：气 206/307，内力 692/350，食物 104/340，饮水 302/340，潜能 52；钱 32 文 61 两
+
+> i
+你身上带著下列这些东西(负重 5%)：
+  六十一两银子(Silver)
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  牛皮酒袋(Wineskin)
+□布衣(Cloth)
+  三十二文钱(Coin)
+>
+
+> convert 3 silver to coin
+你从身上取出三两银子，换成三百文钱。
+>
+
+> buy wineskin from waiter
+你向店小二买下一个牛皮酒袋。
+>
+
+> buy dumpling from waiter
+你向店小二买下一个包子。
+> 店小二笑咪咪地说道：这位壮士，进来喝杯茶，歇歇腿吧。
+
+> buy dumpling from waiter
+你向店小二买下一个包子。
+>
+
+> buy dumpling from waiter
+你向店小二买下一个包子。
+>
+
+> buy dumpling from waiter
+你向店小二买下一个包子。
+>
+
+> eat dumpling
+你拿起包子咬了几口。
+>
+
+> eat dumpling
+你拿起包子咬了几口。
+>
+
+> fill wineskin
+你将牛皮酒袋里剩下的红酒倒掉。
+你将牛皮酒袋装满清水。
+>
+吃喝之后（南门广场）：食物 221/340，饮水 359/340
+
+> i
+你身上带著下列这些东西(负重 6%)：
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  牛皮酒袋(Wineskin)
+  五十八两银子(Silver)
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  牛皮酒袋(Wineskin)
+□布衣(Cloth)
+  二百五十二文钱(Coin)
+>
+
+> drop silver
+你丢下一些银子。
+> 庙祝说道：这位壮士，捐点香火钱积点阴德吧。
+
+> drop 220 coin
+你丢下一些钱。
+>
+
+> i
+你身上带著下列这些东西(负重 4%)：
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  牛皮酒袋(Wineskin)
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  牛皮酒袋(Wineskin)
+□布衣(Cloth)
+  三十二文钱(Coin)
+>
+打坐 0 次，0.0 分钟：内力 692/350，气 307/307（城隍庙）
+
+> look
+▲ 福林大街
+  你现在正走在一条宽敞的街道上，这里是乔阴县城联通北门与南门的福林大街，街道两旁有做生意的，有做粗活的，这里的老百姓大多是老老实实的农人与工匠，街上卖的也多半是一些日用品，往东边是一条小巷子，南边的街道似乎比较热闹一些，北边则是北门。
+  一轮火红的夕阳正徘徊在西方的地平线上。
+  这里明显的出口是 north 和 south。
+  花紫会第四代龙头「黑水伏蛟」陆得财(Beggarhead)
+  卖饼大叔(Cake vendor)
+>
+
+【福林大街之内一连发出：apprentice beggarhead、south】
+▲ 福林大街
+  你现在正走在一条宽敞的街道上，这里是乔阴县城联通北门与南门的福林大街，街道两旁有做生意的，有做粗活的，这里的老百姓大多是老老实实的农人与工匠，街上卖的也多半是一些日用品，往东边是一条小巷子，南边的街道似乎比较热闹一些，北边则是北门。
+  一轮火红的夕阳正徘徊在西方的地平线上。
+  这里明显的出口是 north 和 south。
+  花紫会第四代龙头「黑水伏蛟」陆得财(Beggarhead)
+  卖饼大叔(Cake vendor)
+> 你想要拜陆得财为师。
+陆得财正盯著你看，不知道打些什麽主意。
+陆得财决定收你为弟子。
+
+你跪了下来向陆得财恭恭敬敬地磕了四个响头，叫道：「师父！」
+恭喜您成为花紫会的第五代弟子。
+> 
+▲ 福林大街3
+  你现在正走在一条宽敞的街道上，这里是乔阴县联通南北城门的福林大街，街道从这里向南北延伸，往北远远地可以望见北门的石牌楼，南边不远处则是乔阴县城著名的地标「树王坟」，你的东边有一家三层楼的酒馆，西边则是远近驰名的老姚布庄，街上不时有贩夫走卒穿梭而过，十分热闹。
+  一轮火红的夕阳正徘徊在西方的地平线上。
+  这里明显的出口是 north 和 south。
+>
+  （04:45:48 在 福林大街 拜成，用了 3 秒；拜成后在 福林大街3）
+
+> score
+▼ 【 叫化子 】花紫会第五代弟子 顾星尘二(Xingchener)
+ 二十三岁男性人类，庚戌年十一月二十七日巳时三刻生。
+ 膂力:[ 24] 胆识:[ 32] 悟性:[ 24] 灵性:[ 13]
+ 定力:[ 22] 容貌:[ 25] 根骨:[ 17] 福缘:[ 10]
+ 你的师父是陆得财。
+ 精： 220/ 220 (100%)  灵力：   0/   0 (+0)
+ 气： 307/ 307 (100%)  内力： 692/ 350 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 攻击力： 1998 (+0)    防御力： 2189 (+1)
+ 总共杀过 751 个人，其中有 0 个是其他玩家。
+ 杀    气： 749     潜    能： 52 (99%)
+ 实战经验： 190772     综合评价： 0
+
+>
+
+【福林大街之内一连发出：learn serpentforce from beggarhead、learn serpentforce from beggarhead、learn serpentforce from beggarhead】
+你向陆得财请教有关「serpentforce」的疑问。
+你听了陆得财的指导，似乎有些心得。
+你的「serpentforce」进步了！
+> 你向陆得财请教有关「serpentforce」的疑问。
+你听了陆得财的指导，似乎有些心得。
+你的「serpentforce」进步了！
+> 你向陆得财请教有关「serpentforce」的疑问。
+你听了陆得财的指导，似乎有些心得。
+你的「serpentforce」进步了！
+>
+
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 出类拔萃 58/1897
+  fonxanforce (fonxanforce)    - 驾轻就熟 40/0
+□fonxansword (fonxansword)    - 深不可测 123/0
+  force (force)                - 半生不熟 27/224
+□liuh-ken (liuh-ken)          - 初学乍练 9/0
+  parry (parry)                - 神乎其技 65/1894
+□serpentforce (serpentforce)  - 初学乍练 3/0
+  spring-blade (spring-blade)  - 粗通皮毛 13/0
+  sword (sword)                - 一代宗师 91/1475
+  unarmed (unarmed)            - 驾轻就熟 42/190
+
+>
+
+> i
+你身上带著下列这些东西(负重 4%)：
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  牛皮酒袋(Wineskin)
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  牛皮酒袋(Wineskin)
+□布衣(Cloth)
+  三十二文钱(Coin)
+>
+
+【南门广场：先打坐七次，再练伏蛟功；每一步前后各读一次】
+开始：气 307/307，内力 0/350，潜能 49
+
+> exercise 30
+你坐下来运气用功，一股内息开始在体内流动。
+>
+  exercise 30    气 307→277  内力    0→   4
+
+> exercise 30
+你坐下来运气用功，一股内息开始在体内流动。
+>
+  exercise 30    气 277→247  内力    4→   8
+
+> exercise 30
+你坐下来运气用功，一股内息开始在体内流动。
+>
+  exercise 30    气 247→223  内力    8→  25
+
+> exercise 30
+你坐下来运气用功，一股内息开始在体内流动。
+>
+  exercise 30    气 223→193  内力   25→  29
+
+> exercise 30
+你坐下来运气用功，一股内息开始在体内流动。
+>
+  exercise 30    气 193→163  内力   29→  33
+
+> exercise 30
+你坐下来运气用功，一股内息开始在体内流动。
+>
+  exercise 30    气 163→133  内力   33→  37
+
+> exercise 30
+你坐下来运气用功，一股内息开始在体内流动。
+>
+  exercise 30    气 133→103  内力   37→  41
+
+> practice force
+你的serpentforce进步了！
+>
+  practice force 气 103→ 73  内力   41→  31
+
+> practice force
+你的serpentforce进步了！
+>
+  practice force 气  73→ 51  内力   31→  34
+
+> practice force
+你的「serpentforce」进步了！
+你的serpentforce进步了！
+>
+  practice force 气  51→ 21  内力   34→  24
+
+> skills
+你目前所学过的技能：
+
+  dodge (dodge)                - 出类拔萃 58/1897
+  fonxanforce (fonxanforce)    - 驾轻就熟 40/0
+□fonxansword (fonxansword)    - 深不可测 123/0
+  force (force)                - 半生不熟 27/224
+□liuh-ken (liuh-ken)          - 初学乍练 9/0
+  parry (parry)                - 神乎其技 65/1894
+□serpentforce (serpentforce)  - 初学乍练 4/0
+  spring-blade (spring-blade)  - 粗通皮毛 13/0
+  sword (sword)                - 一代宗师 91/1475
+  unarmed (unarmed)            - 驾轻就熟 42/190
+
+>
+
+> score
+▼ 【 叫化子 】花紫会第五代弟子 顾星尘二(Xingchener)
+ 二十三岁男性人类，庚戌年十一月二十七日巳时三刻生。
+ 膂力:[ 24] 胆识:[ 32] 悟性:[ 24] 灵性:[ 13]
+ 定力:[ 22] 容貌:[ 25] 根骨:[ 17] 福缘:[ 10]
+ 你的师父是陆得财。
+ 精： 187/ 220 (100%)  灵力：   0/   0 (+0)
+ 气：  21/ 307 (100%)  内力：  24/ 350 (+0)
+ 神： 100/ 100 (100%)  法力：   0/   0 (+0)
+ 攻击力： 1998 (+0)    防御力： 2189 (+1)
+ 总共杀过 751 个人，其中有 0 个是其他玩家。
+ 杀    气： 749     潜    能： 49 (99%)
+ 实战经验： 190772     综合评价： 0
+
+>
+
+> get gold
+你附近没有这样东西。
+>
+
+> get silver
+你捡起一些银子。
+> 庙祝说道：这位壮士，捐点香火钱积点阴德吧。
+
+> get coin
+你捡起一些钱。
+>
+
+> i
+你身上带著下列这些东西(负重 6%)：
+  二百五十二文钱(Coin)
+  五十八两银子(Silver)
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  牛皮酒袋(Wineskin)
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  包子(Dumpling)
+  牛皮酒袋(Wineskin)
+□布衣(Cloth)
+>
+
+> save
+档案储存完毕。
+>
+
+> quit
+你丢下一个包子。
+因为这样东西并不值钱，所以人们并不会注意到它的存在。
+你丢下一个包子。
+你丢下一个包子。
+你丢下一个包子。
+你丢下一个牛皮酒袋。
+你丢下一个包子。
+因为这样东西并不值钱，所以人们并不会注意到它的存在。
+你丢下一个包子。
+你丢下一个包子。
+你丢下一个包子。
+你丢下一个牛皮酒袋。
+你丢下一件布衣。
+因为这样东西并不值钱，所以人们并不会注意到它的存在。
+欢迎下次再来！
+完成时间：2026-12-21 04:46:32
+
+
+==========================================================================================
+【小结（04:47）】
+- 第五次（04:35）停在钱庄：副本身上没有银子（第四次的 61 两还在街上），换钱指令写成了用银子换。
+- 第六次（04:36–04:42）：吃喝买齐、金银留在城隍庙、打坐 38 次把内力从 350 练到 692（6.3 分钟）；
+  拜师那一批里先“捡起银子”再拜师——捡起来的银子在身上，他照样说“只收化子”。没有触发杀性大发。
+  工具停住，副本身上带着那 61 两银子。
+- 第七次（04:44–04:46）成功：内力仍是 692（同一个身体，断线重连）；在福林大街一次发送
+  “apprentice beggarhead、south”，游戏回：
+      你想要拜陆得财为师。/ 陆得财正盯著你看，不知道打些什麽主意。/ 陆得财决定收你为弟子。
+      你跪了下来向陆得财恭恭敬敬地磕了四个响头，叫道：「师父！」/ 恭喜您成为花紫会的第五代弟子。
+  没有叛师字样，没有杀性大发。score：【 叫化子 】花紫会第五代弟子 顾星尘二(Xingchener)，你的师父是陆得财。
+  学伏蛟功三次到 3 级；enable force serpentforce（内力清零）；南门广场：打坐 30×7 次内力 0→41，
+  练伏蛟功 3 次（各 30 气 + 10 内力）3→4 级；回城隍庙取钱、存盘、退出（04:46:32）。
+- 存档（副本 evidence/於兰天武/copy/save-after-join-20261221-044757.o）：叛师次数 0；门派 花紫会，
+  师父 beggarhead（陆得财），第五代；经验 190772；潜能 15357−15308＝49 可用；杀气 749；
+  内功心法 serpentforce；银子 58 两、钱 252 文（原有 1 两金 61 两银 12 文，买了两个酒袋八个包子）。
+- 城隍庙地上还留着：第四次以前放在那儿的 九十七两银子、二百文钱（取钱一次只拿一堆），两个牛皮酒袋。
+  包子和布衣退出时被游戏当“不值钱的东西”销毁了（游戏的规矩：quit 时丢下不值钱的物件即消失）。
+- 顺带查清的两条游戏规矩（后面训练要用）：
+  1. 杀性大发（cmds/std/look.c → COMBAT_D start_berserk）：被“看”的一方杀气 ≥ 110 左右才有机会触发
+     （random(杀气/10) > 看的人的容貌），触发后若 杀气 > 综合评价 就下杀手，否则只是比试；
+     若 内力 > (random(杀气)+杀气)/2 则作罢。副本杀气 749、评价 0：只要内力 ≥ 749 就绝对安全
+     （内力上限 = (基本内功 + 有效内功/5)×10，基本内功与伏蛟功都到 58 即 750）。
+     杀气只在死亡时清零；庙里的功德箱每捐 1000 文减 1 点左右。
+  2. 向师父学艺每课耗精 150/师父悟性 + 150/自己悟性 = 12（新技能第一课 24），得 random(24+经验/(1000+经验/1000))
+     ≈ 92 分；升级一课 1 潜能；等级上限 L³/10 ≤ 经验（190772 → 124）。内力换精：exert regenerate，
+     20 内力换 有效内功/3+10 精。
+
+
+==========================================================================================
+【实测】内力指令的批次：游戏多快做完、做得对不对   2026-12-21 20:01:04
+身体：气 307/307，内力 350/350，精 100%，神 100%；基本内功 100，伏蛟功 97；一次 recover 回 59 气，exercise 的换率 117/300
+批次 1：20 行 + hp；提示符 21/21，首 1.1 ms，末 3 ms → 6167 行/秒；practice 16（升级 0），recover 4，exercise 0；拒 无；模型 气 63 内力 110 → 游戏 气 63 内力 110（精 100% 神 100%）
+  行：practice force | practice force | practice force | practice force | practice force | practice force | practice force | practice force | practice force | practice force | exert recover | practice force | practice force | exert recover | practice force | practice force | exert recover | practice force | practice force | exert recover
+批次 2：20 行 + hp；提示符 21/21，首 0.7 ms，末 5 ms → 3729 行/秒；practice 0（升级 0），recover 17，exercise 3；拒 无；模型 气 184 内力 113 → 游戏 气 184 内力 129（精 100% 神 100%）
+  行：exert recover | exert recover | exert recover | exert recover | exercise 292 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover
+批次 3：20 行 + hp；提示符 21/21，首 0.4 ms，末 2 ms → 9831 行/秒；practice 0（升级 0），recover 17，exercise 3；拒 无；模型 气 302 内力 134 → 游戏 气 302 内力 149（精 100% 神 100%）
+  行：exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover
+合计 3 批 60 行，0.01 秒，5639 行/秒，伏蛟功升级 0 次
+
+
+==========================================================================================
+【实测】内力指令的批次：游戏多快做完、做得对不对   2026-12-21 20:03:08
+身体：气 307/307，内力 249/350，精 100%，神 100%；基本内功 100，伏蛟功 97；一次 recover 回 59 气，exercise 的换率 123/300
+批次 1：200 行 + hp；提示符 201/201，首 0.7 ms，末 21 ms → 9381 行/秒；practice 32（升级 0），recover 142，exercise 26；拒 无；模型 气 65 内力 207 → 游戏 气 65 内力 257（精 100% 神 100%）
+  行：exercise 300 | exert recover | practice force | practice force | exert recover | practice force | practice force | exert recover | practice force | practice force | exert recover | practice force | practice force | exert recover | practice force | practice force | exert recover | practice force | practice force | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 289 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover …
+批次 2：200 行 + hp；提示符 201/201，首 0.4 ms，末 16 ms → 12506 行/秒；practice 27（升级 0），recover 146，exercise 27；拒 无；模型 气 7 内力 267 → 游戏 气 7 内力 267（精 100% 神 100%）
+  行：practice force | practice force | exert recover | practice force | practice force | exert recover | practice force | practice force | exert recover | practice force | exert recover | exert recover | exert recover | exert recover | exercise 261 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | practice force | practice force | exert recover | practice force | practice force | exert recover | practice force | practice force …
+批次 3：200 行 + hp；提示符 201/201，首 0.4 ms，末 17 ms → 11838 行/秒；practice 30（升级 0），recover 145，exercise 25；拒 无；模型 气 302 内力 62 → 游戏 气 302 内力 62（精 100% 神 100%）
+  行：exert recover | practice force | practice force | exert recover | practice force | practice force | exert recover | practice force | practice force | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 292 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | practice force | practice force | exert recover | practice force | practice force | exert recover | practice force | practice force | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 292 …
+合计 3 批 600 行，0.05 秒，11069 行/秒，伏蛟功升级 0 次
+
+
+==========================================================================================
+【实测】内力指令的批次：游戏多快做完、做得对不对   2026-12-21 20:04:50
+身体：气 307/307，内力 162/350，精 100%，神 100%；基本内功 100，伏蛟功 97；一次 recover 回 59 气，exercise 的换率 123/300
+批次 1：1000 行 + hp；提示符 1001/1001，首 1.4 ms，末 36 ms → 27531 行/秒；practice 135（升级 1），recover 731，exercise 134；拒 无；模型 气 35 内力 206 → 游戏 气 35 内力 206（精 100% 神 100%）
+  行：exercise 300 | exert recover | practice force | practice force | exert recover | practice force | practice force | exert recover | practice force | practice force | exert recover | practice force | practice force | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 291 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | practice force | practice force | exert recover | practice force …
+批次 2：1000 行 + hp；提示符 1001/1001，首 0.7 ms，末 65 ms → 15362 行/秒；practice 134（升级 0），recover 733，exercise 133；拒 无；模型 气 243 内力 84 → 游戏 气 243 内力 84（精 100% 神 100%）
+  行：practice force | exert recover | practice force | practice force | exert recover | practice force | exert recover | exert recover | exert recover | exert recover | exercise 262 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | practice force | practice force | exert recover | practice force | practice force | exert recover | practice force | practice force | exert recover | practice force | exert recover | exert recover …
+批次 3：1000 行 + hp；提示符 1001/1001，首 1.2 ms，末 46 ms → 21875 行/秒；practice 131（升级 0），recover 734，exercise 135；拒 无；模型 气 7 内力 213 → 游戏 气 7 内力 213（精 100% 神 100%）
+  行：exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | practice force | practice force | exert recover | practice force | practice force | exert recover | practice force | practice force | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 292 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover | exert recover | exert recover | exert recover | exert recover | exercise 295 | exert recover …
+合计 3 批 3000 行，0.15 秒，20390 行/秒，伏蛟功升级 1 次

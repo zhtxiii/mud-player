@@ -1,0 +1,17 @@
+07:12:50 rekit: login in 城隍庙: exp 209318 pot 5  气 2997/2997 (100 %)  神 100/100 (100 %)  内力 (11110, 11110, 1)
+07:12:52 rekit: carrying ['你身上带著下列这些东西(负重 6%)：', '□布衣(Cloth)', '一两黄金(Gold)', '九十一两银子(Silver)', '九百三十二文钱(Coin)']
+07:12:58 rekit: list -> 牛皮盾(leather shield)：   340文钱 | 牛皮盾(Leather shield) | 牛皮盾(Leather shield) | 牛皮盾(leather shield)：   340文钱
+07:12:58 rekit: buy leather shield -> 面牛皮盾。 | >  | > | ▲ 兵器屋 | 你现在正站在兵器屋里    靠近门口的地方有一块乌木雕成的招牌(sign)。 | 这里唯一的出口是 west。 | 兵器屋 兵器贩子(Weaponor) | > 你向兵器贩子买下一面牛皮盾。
+07:12:59 rekit: wear shield -> 你装备牛皮盾。 | >  | > 你装备牛皮盾。
+07:13:07 rekit: the 竹剑 not found (in 兵器储藏室)
+07:13:09 rekit: not fit for the bandits now: 气 (2997, 2997, 100, 100) 内力 (11110, 11110, 1); carrying ['你身上带著下列这些东西(负重 11%)：', '□牛皮盾(Leather shield)', '□布衣(Cloth)', '一两黄金(Gold)', '八十八两银子(Silver)', '八百九十二文钱(Coin)']
+07:13:30 gear: 0 water bag(s) lying in 南门广场
+07:13:44 gear: ['你身上带著下列这些东西(负重 23%)：', '牛皮酒袋(Wineskin)', '鬼头刀(Blade)', '竹剑(Bamboo sword)', '牛皮盾(Leather shield)', '□牛皮盾(Leather shield)', '□布衣(Cloth)', '一两黄金(Gold)', '八十八两银子(Silver)', '八百七十二文钱(Coin)']
+07:13:46 change: 1 silver -> coin: ok
+07:14:03 rekit: buy dumpling -> 1 carried
+07:14:04 rekit: buy dumpling -> 2 carried
+07:14:05 rekit: buy dumpling -> 3 carried
+07:14:05 rekit: buy dumpling -> 4 carried
+07:14:06 rekit: carrying at the end: ['你身上带著下列这些东西(负重 24%)：', '包子(Dumpling)', '包子(Dumpling)', '包子(Dumpling)', '包子(Dumpling)', '牛皮酒袋(Wineskin)', '牛皮酒袋(Wineskin)', '鬼头刀(Blade)', '竹剑(Bamboo sword)', '牛皮盾(Leather shield)', '□牛皮盾(Leather shield)', '□布衣(Cloth)', '一两黄金(Gold)', '八十七两银子(Silver)', '八百九十二文钱(Coin)']
+07:14:06 rekit: end - exp 209318 pot 5  气 2997/2997  神 100/100  内力 11110/11110
+07:14:20 saved and quit (城隍庙)
