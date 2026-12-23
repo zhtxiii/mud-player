@@ -1,6 +1,6 @@
 # 於兰天武 —— 证据索引
 
-生成时间：2026-12-23 11:27:08（`python -X utf8 bot/tx_index.py`，只读扫描；2026-12-05 起在 Linux 上运行，路径按脚本位置推算）。
+生成时间：2026-12-23 12:34:28（`python -X utf8 bot/tx_index.py`，只读扫描；2026-12-05 起在 Linux 上运行，路径按脚本位置推算）。
 
 目标（用户 2026-11-27）：打败於兰天武，不作任何作弊；用户 13:50 补充：不限 24 小时，取高胜率的办法。
 允许且仅允许：读代码；在留下记录的前提下修改关键的源代码错误。本目录中与源代码有关的只有一处，见下。
@@ -39,6 +39,7 @@ exp=190770 pot=49 kee=307/307 gin=100% water=96 force=34/350 sword=91 F=123 parr
 - ` M mudlib/d/canyon/camp7.c`
 - ` M mudlib/d/canyon/npc/adviser.c`
 - ` M mudlib/d/canyon/npc/general.c`
+- ` M mudlib/d/choyin/entrance.c`
 - ` M mudlib/d/choyin/npc/cityguard.c`
 - ` M mudlib/d/choyin/npc/crone.c`
 - ` M mudlib/d/choyin/npc/obj/chest.c`
@@ -138,7 +139,7 @@ exp=190770 pot=49 kee=307/307 gin=100% water=96 force=34/350 sword=91 F=123 parr
 | `C-计划修正-训练经济与决斗风险.txt` | 4642 | 2026-11-27 19:19:40 | 7e353f9b38d27051 |
 | `D-事件-24小时属性重掷已发生.txt` | 2010 | 2026-11-29 18:07:46 | 73412bb419f8a956 |
 | `D-胜利.txt` | 107 | 2026-12-13 15:18:57 | 0246a3330490ff32 |
-| `E-迁移Linux与调度器重写-20261205.txt` | 622478 | 2026-12-23 11:25:25 | 3f30e9de84b61e79 |
+| `E-迁移Linux与调度器重写-20261205.txt` | 635344 | 2026-12-23 12:34:28 | 4aa53b2a2f07bb4f |
 | `F-封山剑派阶段.txt` | 5942 | 2026-11-27 13:42:24 | 542671367d52f5e2 |
 | `F-训练阶段.txt` | 202820 | 2026-11-30 05:43:20 | 665e89b475273769 |
 | `G-正循环实测-20261221.txt` | 29852 | 2026-12-21 03:43:42 | a74ced39c63ebd2d |
@@ -999,6 +1000,7 @@ exp=190770 pot=49 kee=307/307 gin=100% water=96 force=34/350 sword=91 F=123 parr
 | `migration-20261205/save-before-first-linux-start/user/x/xingchen.o` | 1366 | 2026-11-30 08:42:28 | 99005425f8731449 |
 | `migration-20261205/save-before-first-linux-start/user/y/yunwuxin.o` | 1151 | 2026-11-28 17:00:56 | c5f7d115a8e8d9df |
 | `model/duel_sim.py` | 4438 | 2026-12-05 18:07:24 |  |
+| `scholar/walk-20261223-121001.txt` | 26609 | 2026-12-23 12:10:01 | 9ed0eca2d7666790 |
 | `scout/A-源码挖掘-加速杠杆.md` | 8564 | 2026-11-29 18:52:04 |  |
 | `scout/B-实地侦察.md` | 11284 | 2026-11-29 20:02:22 |  |
 | `scout/C-决斗数学重算.md` | 3719 | 2026-11-29 19:15:19 |  |

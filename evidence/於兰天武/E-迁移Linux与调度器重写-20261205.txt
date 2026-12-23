@@ -2668,7 +2668,7 @@ bot/logs/xingchen/run_events.log、status.txt。
              陆得财  花紫会，丰登当铺 / 福林大街。内功 100、serpentforce 100。身上拿不出 100 文才收（can_afford）。
              玄智和尚 山烟寺，大雄宝殿。内功 100、lotusforce 100。要男性、先剃度出家（class bonze）、每次开机只收十个。
              骆云舟  步玄派掌门人，曼雩台2。内功 80、mystforce 100、读书识字 150、剑法 100 / mystsword 100、轻功 100 / mysterrier 120。
-                     先要走过桃林的小迷宫（marks/桃林）。
+                     先要走过桃林的小迷宫（marks/桃林）。【2026-12-23 修好了进桃林的路，见 (57)：先 apprentice master scholar，他放行。】
          · 不能用的：瑷伦（晚月庄东厢房，内功 150 / iceforce 130）只收女徒；绝尘子（石室大厅，120 / juechen-force 120）——
            身上带门派的人一问就 public 喊“要叛师”并当场追杀（kill_ob），只收“普通百姓”；逍遥子 150、龙若法王 100、金□ 100、
            早川直义 60、逄义 65（本门封山剑派第 13 代）没有被任何房间引用。柳淳风自己是内功 40。
@@ -3999,6 +3999,7 @@ ak. 【2026-12-21 04:05 – 05:10】副本顾星尘二：清除一次叛师标�
       结果：公开仓库 https://github.com/zhtxiii/mud-player 的 main 从 60a4339（12-13）推到 711efe5（12-23 09:38:19），349 个文件、12.9 MB，
       远端核对过（第三节）。本条和收尾的记录随后紧跟的一个小提交带上去。(54) 里“没有推到 GitHub”那句从这一条起作废。zhtxiii/MUD-ES2 没有动：
       公开副本里的游戏文件仍是 9271cfd 的快照，运行目录和它只差 mudlib/log/static/CRASHES 一份运行期日志。
+      【第三次同步（12-23 12:25）起是 42efa6c = 9271cfd 加曼雩台2 往东出口那一行，见 (57)。】
 
       **一、带上去的**（12-13 之后本目录新增和改过的全部）
       1. 副本顾星尘二这一段（12-21 上午起的记录，(20)–(53)）：代码 bot/ 下 6 个（copylib.py、copy_run.py、copy_keep.py、copy_duel.py、play.py、
@@ -4070,10 +4071,10 @@ ak. 【2026-12-21 04:05 – 05:10】副本顾星尘二：清除一次叛师标�
       法术到不了新房间：cast dun 回城隍庙；conjure drift_sense 传到任何一个已经加载的人身边（find_living，对方没有灵力时必成）；
       阴界传送符是活着进鬼门关。
 
-      **三、到不了的 72 间**
+      **三、到不了的 72 间**【12-23 修复去桃林的路以后是 71 间，见 (57)】
       黑松山、黑松城堡一带（d/chuenyu 整个目录）37 间：没有任何入口（里面自己有爬墙、拉绳等通道，只有黄土大道能单向出去）。
       黄石穿林路、梦幻迷境、竹林道 10 间：只有单向出口到隘口小路。乔阴县 10 间：西大街（石狮那间）没有入口，连带它下面的神秘洞穴；
-      县衙大堂、内厅、县衙内院；树王坟内部 3 间；桃林2（出口被注释掉）；石室3。阴间 3 间（空房间3、绿岛、墙边小路），乱葬岗 2 间，
+      县衙大堂、内厅、县衙内院；树王坟内部 3 间；桃林2（出口被注释掉）【2026-12-23 已修复，现在到得了，见 (57)】；石室3。阴间 3 间（空房间3、绿岛、墙边小路），乱葬岗 2 间，
       药铺密室，灵心观旧经楼和书库 2 间，巫师的交谊厅、简报室、法院 3 间，daemon/class 下三份旧拷贝，obj/void（最後乐园）。
 
       **四、这次新查清的通道**（上次攻略的 ACT 表里没有的）
@@ -4105,9 +4106,106 @@ ak. 【2026-12-21 04:05 – 05:10】副本顾星尘二：清除一次叛师标�
       7. 县衙那套抓人、断案的代码不会跑：巡捕、县官只放在大堂里，而大堂没有任何入口、没人加载；magistra 的 greeting 没有地方调用
          （击鼓的 temp have_beat_drum 没人设置）。给卧龙岗强盗 10 两黄金买来的 marks/强盗，正是县官 test_crime 眼里的通缉记号——
          好在那套是死的。
-      8. 攻略 README 的“565 间房”改成 560（到得了 488）。攻略现在 14 个文件、2,489 行。
+      8. 攻略 README 的“565 间房”改成 560（到得了 488）【现为 489，见 (57)】。攻略现在 14 个文件、2,489 行。
 
       **六、没核实的**
       可达性全是读代码推出来的，没有逐条实地走。没有读全的：玛瑙手镯和舞曲谱各自的前置条件（晚月庄里的功课）、太白酒楼店小二
       （他只拦 go up，直接打 up 走的是普通出口，没试）、松树林随机出口的规律。这次没有登录任何角色。
       改之前的攻略各章和两个生成脚本备份在 bot/logs/guide-scratch/*.before-1226-map.*。
+
+ (57) 2026-12-23 11:40–12:40 用户：“推送GitHub,还有修复去往骆云舟的路，一并更新这一门派的资料。”——三件事都做完了。
+      结果：游戏程序改了一行（整个项目里唯一一次动 mudlib，用户点名要的）：d/choyin/entrance.c 恢复了曼雩台2 往东去桃林的出口，
+      步玄派从此拜得成。运行中的游戏没有重启，只把这一间房重新加载，并用替身角色实走了一遍。玩家攻略补上了步玄派一节，房间数重数：
+      到得了 489 间、到不了 71 间。第三次同步：zhtxiii/mud-player 的 main 从 27fec5f 推到 edec54a（12:25:15，51 个文件），远端核对过（第五节）。
+      zhtxiii/MUD-ES2 没有推送：这一行修复是 MUD-ES2 本地分支 fix-choyin-entrance 上的提交 42efa6c（第四节）。本条和收尾的记录随后一个小提交带上去。
+
+      **一、改了什么**
+      d/choyin/entrance.c 第 20 行，set("exits") 里：
+        改前   \t\t/* "east" :\t__DIR__"taolin",*/
+        改后   \t\t    "east" :\t__DIR__"taolin",
+      文件其余字节没动（UTF-8、CRLF 都在；1,178 → 1,173 字节；mtime 12:03:28）。文件末尾的 valid_leave 原样：往东而没有 marks/书生，
+      回“东行的道路被骆云舟挡住了.”；有记号就把 taolin_steps 设成 3。
+
+      **二、运行中的游戏**
+      1. 没有重启 mud-server（重启会毁掉淳风武馆大厅地上的装备）。新写的 bot/tools/wiz_update_room.py 让刷新员（巫师 abc）到那间房 look，
+         确认里面没有试剑角色、顾星尘、尸体，也没有别的玩家，再 update /d/choyin/entrance.c：“重新编译 /d/choyin/entrance.c：成功！”。
+         其实刷新员去的时候 look 已经显示“west 和 east”：文件改完以后，屋里只剩以这间房为出生点的骆云舟，驱动的清理机制已经把它从磁盘
+         重新加载过一次。当时在线的只有刷新员。记录 bot/logs/duel-lab/abc/update-20261223-120635.txt。
+      2. 实走（bot/tools/lab_scholar_test.py，替身试剑甲 shiyana，记录 evidence/於兰天武/scholar/walk-20261223-121001.txt）：
+         在城隍庙登录，go_to 曼雩台2（35 步，卧龙岗没有动手，气 307/307）；
+         apprentice master scholar → “骆云舟说道：你还是先走一趟东边的桃林吧。”
+         east → 桃林2。
+         read note → “--风卷地白草折，胡天八月即飞雪”，go north；read note → “孔雀--飞,五里一徘徊”，go southeast；
+         read note → “春草绿色,春水碧波,送君--埔,伤之如何”，go south → “你走出了桃林”，回到曼雩台2。
+         apprentice master scholar → “你决定背叛师门，改投入骆云舟门下！！……恭喜您成为步玄派的第八代弟子。”
+         score：【书生】步玄派第八代弟子，你的师父是骆云舟；learn literate from master scholar → 读书识字 1；
+         learn mystforce from master scholar → 步玄心法 1。走回城隍庙，quit。
+         测完把 shiyana 的存档从 shiyana.pristine.o 还原（封山剑派，betrayer 1，经验 215,000，杀气 749）。
+      3. 顺带实测了一件事：指令的目标只认英文名。bot/tools/wiz_say.py 让刷新员在城隍庙试：
+         ask 庙祝 about 回家 → “这里没有这个人。”；apprentice 庙祝 → “你想拜谁为师？”；look 庙祝、look 功德箱 → “你要看什麽？”；
+         id here → “庙祝 = keeper”“功德箱 = denotation box, box”；ask keeper about 回家、apprentice keeper、look keeper、look box 都有回应。
+         原因在 feature/name.c 的 id()：只比 id 和别名。攻略 03 原先写“指人和物可以用中文名，也可以用英文名（look 卖包子的、look seller 都行）”，
+         是错的，已改。打铁铺 buy 铁锤 from smith 的“铁锤”是货名，原样传给店主的 buy_object，另一回事。
+
+      **三、骆云舟和步玄派（读源码；走通了的部分见二.2）**
+      骆云舟：daemon/class/scholar/master.c，id master scholar、master；步玄派第七代掌门人；经验 1,000,000，attitude peaceful；站在曼雩台2（存盘点）。
+      技能：读书识字 150（全游戏最高的老师，其次绝尘子 120）、步玄七诀 120、小步玄剑 100、步玄心法 100、轻功 100、行动 100、音律 100、
+      剑法 100、招架 90、内功 80、听风辨器之术 80、乐器 70、拳脚 60。
+      收徒：男女都收，不看经验、属性。attempt_apprentice：有 marks/桃林 就 recruit（class scholar；收完把 marks/书生、marks/桃林 都清成 0，
+      所以拜成以后东边又过不去了）；没有就说上面那句，并记 marks/书生 = 1——valid_leave 把它转成字符串再判断，按代码看问过一次就一直能过
+      （没有试第二次）。从别的门派转来和投别的师父一样：betrayer +1、score 归零（cmds/std/apprentice.c）。prevent_learn（std/char/master.c）：
+      叛过师 n 次，能学的上限减 20n；同门非嫡传只到三分之一。称号在 adm/daemons/rankd.c：书生 / 才女。
+      桃林（d/choyin/taolin.c，short 桃林2）：六个出口 south、north、west、east、northwest、southeast 都通回自己（northeast、southwest 注释掉了）。
+      read note 给出 Note_Msg 里的一句（缺一个字，缺的字就是方向）；房间自己的 add_action("do_go","go")：方向对 → taolin_steps −1，进屋时是 3，
+      减到 ≤1 就出去（记 marks/桃林，move 回曼雩台2）；不对 → +3。每打一次 go，msg_no 重新随机，字条换一句。do_go 除了最后出口都 return 0，
+      所以紧接着普通的 go 指令还会执行（人在原地）。直接打方向只是原地打转，不算。十一句：
+        夜郎--  西  ·  春水向--流  东  ·  依旧只流--  东  ·  --朝四百八十寺  南  ·  孔雀--飞  东南  ·  帘卷--风  西  ·  醉别--楼  西  ·
+        送君--埔  南  ·  --望，射天狼  西北  ·  --风卷地白草折  北  ·  青山横--郭  北
+      三门功夫（daemon/skill/）：
+        小步玄剑 mystsword：配在 sword、parry 上；学要步玄心法 ≥ 30、内力上限 ≥ 100、手里拿着剑；练一次 30 气 + 5 内力。
+        步玄七诀 mysterrier：配在 dodge、move 上；学要配着的内功是 mystforce、音律 ≥ 步玄七诀 ÷ 2；练一次 20 气 + 20 神。
+          招式「玄羽乱舞」perform move.hasten（daemon/class/scholar/mysterrier/hasten.c）：只能在战斗中，气 ≥ 70，内力比上限多 70；
+          出手 步玄七诀 ÷ 20 + 2 次（最多 7），每次 10 气、10 内力，之后 busy 3。
+        步玄心法 mystforce：只能学（没有 practice，也没有专用的运功功能；scholar/fonxanforce 目录不存在）。音律、乐器是知识类。
+
+      **四、游戏仓库里的提交**
+      这次才看清 MUD-ES2 本地仓库的状态：main 和 origin/main 都停在克隆时的 de4f3bb（11-25 克隆）；11-28 的四个提交 77f8650、533ab3c、
+      e748e84、9271cfd 在这边不在任何分支上（悬空对象；README-迁移说明第四节说它们已推送到 GitHub）；暂存区里有三个文件（message.c、score.c、
+      guildhall.c）；工作区对 main 有 100 个文件不同、1 个未跟踪的运行期日志，内容就是 9271cfd。
+      所以没有在 main 上提交。做法：临时暂存区（GIT_INDEX_FILE 指到 _publish/ 下）read-tree 9271cfd，add mudlib/d/choyin/entrance.c
+      （照仓库的 autocrlf 规则存成 LF，和其余文件一样），write-tree，commit-tree -p 9271cfd，得到
+      42efa6c4e00cd85aabcf8dee7329290ef59fe5f0（短 42efa6c，作者 zhtxiii），挂在本地分支 fix-choyin-entrance 上。核对：对 9271cfd 只差
+      entrance.c 一行；工作区对 42efa6c 只差 mudlib/log/static/CRASHES；main 仍是 de4f3bb，暂存区的树（fec9c57）前后一样，工作区没有变。
+      没有推送到 zhtxiii/MUD-ES2：用户没有要求。那边 main 现在是什么没有查（本机到 GitHub 的大流量 HTTPS 不通）。
+
+      **五、第三次同步**
+      bot/tools/publish_export.py：默认的游戏提交改成 GAME_COMMIT = 42efa6c…；脚本头、它写进副本 README 的 MUD-ES2 一行和第 4 条，
+      都写明 42efa6c = 9271cfd 加这一行、只在本地分支上、没有推送到那个仓库。
+      推送前：原目录扫描 45 个文件带密钥值（09:38 记的是 43 个；差的两个在不进公开副本的 __pycache__ 和 MUD-ES2 的登录存档里，
+      没有逐个去对）。第二次同步以后新出现、带密钥值的文件只有一个：bot/logs/guide-scratch/publish_export.before-1226-scholar.py
+      （发布工具的改前备份，类别同 12-23 那份备份，替换规则一样管用）。git -C MUD-ES2 diff 42efa6c --stat 只有 CRASHES。
+      刷新：51 个文件替换、0 个删除。副本里读 6,354 个文件，剩密钥 0；对副本单独再扫一遍，干净；accounts.json 的 8 个密码字段全是占位符。
+      提交 edec54a（12:25:15，51 个文件，+27,423 / −83）：游戏文件 entrance.c；攻略 01、03、07、08、09、10、11、12、README；
+      bot/tools 下 publish_export.py、lab_scholar_test.py、wiz_say.py、wiz_update_room.py；guide-scratch 下 reach_scan.py、reach_all.py 及其 json、
+      quest_tables2.py、build_quest2.py 和各份改前备份；E 记录 (56)、INDEX.md、scholar/ 实走记录、刷新员的记录；12-23 09:50 以后的原始日志
+      4 个；run/ 下两份运行日志；README-迁移说明.md 和 README.md。
+      推送 27fec5f..edec54a。远端核对：head 相同；6,354 个树条目逐个相同；点名取回 6 个文件（entrance.c 1,173 字节、攻略 07、09、
+      publish_export.py、reach_all.py、E 记录）哈希相同、密钥 0。
+
+      **六、攻略改了什么**（改之前的备份 bot/logs/guide-scratch/*.before-1226-scholar.*。两份 README 都叫 README，备份名撞过一次：
+      现在攻略 README 的是 攻略README.before-1226-scholar.md，迁移说明的是 README-迁移说明.before-1226-scholar.md，内容没有丢）
+      07：一 加一条“<师父> 只能写英文名”；二 “八个门派”改成九个，加步玄派一行；三 新增“步玄派（骆云舟）”：技能表、四步走法、十一句字条的
+      答案表（字条照游戏原文，逗号是半角的也照抄）、学功夫的条件；ask 玄智 about 剃度 → ask master bonze about 剃度，
+      apprentice 萧辟尘 → apprentice master fighter；五 去掉步玄派那一行，写明 12-23 修复；六 加两行。
+      08：剑法、轻功、读书识字、听风辨器之术四行的老师里加上骆云舟；音律、乐器从“只有骆云舟会（拜不成）”改成骆云舟 100 / 70；
+      步玄七诀、小步玄剑从“学不到”里拿出来；步玄心法一行改成骆云舟教到 100、只能学。
+      09：乔阴县一段加骆云舟和桃林；六 通道表加两行（曼雩台2 east、桃林2 read note / go）；八 去掉桃林2，乔阴县 10 → 9，72 → 71；
+      九 488 → 489、15 → 16、165 → 166。12：缺陷表那一行改成“2026-12-23 已修复”。01：taoist 一行。03：只能用英文名（实测）。README：489，
+      加一句“只改过游戏程序一处”。自查：全部表格列数一致；publish_scan.py 玩家攻略 干净。攻略现在 14 个文件、2,538 行。
+      数房间的工具：reach_scan.py 重跑（曼雩台2 的 east 出口现在在了）；reach_all.py 的 REQ 加 ('d/choyin/entrance', 'east')，SP 加桃林回
+      曼雩台2 一条，兵器库 swear 那条的说明文字改成对的（四.3 in (56)）。重数：560 个文件；只靠走 323；有条件的出口 16（累计 339）；
+      特殊通道 150（累计 489）；到不了 71。(56) 里的 488 / 72 / 15 从这一条起作废。
+
+      **七、没核实的**
+      走错一次 +3 步只读了代码，没有故意走错；玄羽乱舞没有实际用过（没有练步玄七诀的角色）；音律、乐器学来做什么用；女角色的称号“才女”
+      只读了 rankd.c；拜成以后 marks 被清零、再往东走会怎样没有试。
