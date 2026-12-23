@@ -28,6 +28,12 @@ START = 'u/cloud/god2'        # 朱鸿雪's room
 LEVELS = ["1000", "1500", "2000", "3000", "5000", "8000", "10000", "13000", "17000", "22000", "40000", "50000",
           "60000", "80000", "100000"]
 CATS = ['来得及', '来不及', '靠运气', '走不到', '做不成']
+# rooms a player cannot just walk into: what has to be done first (read in the code; reach_all.py)
+GATED = {
+    'd/canyon/camp7': '要先给小队长营帐2 的大队长 3,000 文以上的东西，不然一进去就被扔出来',
+    'd/canyon/camp8': '要先给小队长营帐2 的大队长 3,000 文以上的东西才进得来',
+    'd/canyon/blackmarket': '要先能进将军营帐，再给赫造基 800 文以上，回到隘口中道 swear 我爱东方故事II 才会被传进来',
+}
 
 g = json.load(open(os.path.join(HERE, 'graph_g.json')))
 rooms, npcs, loaders = g['rooms'], g['npcs'], g['loaders']
@@ -92,7 +98,7 @@ for lv in LEVELS:
                 if d is None and d2 is not None:
                     rs.append((d2, '%s(%d 步，要钻松树林迷宫)' % (short.get(r, os.path.basename(r)), d2), True))
                 elif d is not None:
-                    rs.append((d, '%s(%d 步)' % (short.get(r, os.path.basename(r)), d), False))
+                    rs.append((d, '%s(%d 步%s)' % (short.get(r, os.path.basename(r)), d, '；' + GATED[r] if r in GATED else ''), False))
                 else:
                     rs.append((9999, '%s(走不到)' % short.get(r, os.path.basename(r)), False))
             rs.sort()

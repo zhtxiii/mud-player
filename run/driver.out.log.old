@@ -1301,3 +1301,18 @@ d/choyin/fence.c: cannot replace a program with function references, ignored.
 /d/snow/weapon_storage.c:81:1: warning: Unused local variable 'dir'
    81 | }
       | ^
+/cmds/std/apprentice.c:87:1: warning: Unused local variable 'skills'
+   87 | }
+      | ^
+/cmds/std/apprentice.c:87:1: warning: Unused local variable 'i'
+   87 | }
+      | ^
+/cmds/std/apprentice.c:87:1: warning: Unused local variable 'skname'
+   87 | }
+      | ^
+/d/choyin/taolin.c:49:93: warning: Function pointer returning string constant is NOT a function call
+   49 |                 "note": (: "这是一张指示路径的字条.似乎可以读(read)它.\n" :),
+      |                                                                                             ^
+/cmds/std/recruit.c:94:1: warning: Unused local variable 'i'
+   94 | }
+      | ^
