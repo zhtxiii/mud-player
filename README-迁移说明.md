@@ -10,7 +10,7 @@
 | 路径 | 内容 | 必需? |
 |---|---|---|
 | `MUD-ES2/` | 游戏主体：mudlib（LPC 源码）+ `.git` + `bin/config.ES2` + 角色存档 `mudlib/data/` | **必需**（服务器本体） |
-| `MUD-ES2-push/` | 用于向 GitHub 推送的干净稀疏克隆（含已提交的 4 个修复） | 可选（备份用） |
+| `MUD-ES2-push/` | 用于向 GitHub 推送的干净稀疏克隆（含已提交的 5 个修复） | 可选（备份用） |
 | `_downloads/fluffos-2026.1101/extracted/` | FluffOS 驱动 `driver.exe` **及全部工具**（lpcc/lpcshell/o2json/json2o/symbol，虽非运行必需，按要求一并打包） | **必需**（driver.exe） |
 | `bot/` | 练功机器人全部 Python 代码 + 配置 + `logs/`（每个连接会话的逐字游戏输出，约 90 MB） | **必需**（要续跑训练） |
 | `evidence/` | 证据与记录：修复记录、里程碑快照、存档副本、侦察报告 `於兰天武/scout/` | 建议保留 |
@@ -64,7 +64,7 @@
 
 要确认修复生效需要**重启服务器**（FluffOS 不热重载已加载对象）。
 
-**2026-12-23 加的一处**（用户要求“修复去往骆云舟的路”）：`d/choyin/entrance.c` 第 20 行，恢复曼雩台2 往东去桃林的出口（原先被注释掉），步玄派从此拜得成；只改这一行。这一次没有重启服务器：用巫师指令 `update /d/choyin/entrance.c` 重载了这一间房，并用替身角色实走了一遍。这个改动是 MUD-ES2 本地分支 `fix-choyin-entrance` 上的提交 `42efa6c`（接在 `9271cfd` 后面；本地 `main` 仍停在 `de4f3bb`，暂存区和工作区没有动），**没有推送到 `zhtxiii/MUD-ES2`**。公开副本里的游戏文件从第三次同步起取这一版。
+**2026-12-23 加的一处**（用户要求“修复去往骆云舟的路”）：`d/choyin/entrance.c` 第 20 行，恢复曼雩台2 往东去桃林的出口（原先被注释掉），步玄派从此拜得成；只改这一行。这一次没有重启服务器：用巫师指令 `update /d/choyin/entrance.c` 重载了这一间房，并用替身角色实走了一遍。这个改动是提交 `42efa6c`（接在 `9271cfd` 后面），**已推送到 `zhtxiii/MUD-ES2` 的 main**（12-23 12:40，用户要求“都同步，全部同步GitHub”）。本地 `MUD-ES2` 的 `main` 仍停在 `de4f3bb`，暂存区和工作区没有动（就是本节说的状态），只是 `origin/main` 跟着到了 `42efa6c`；`MUD-ES2-push/` 快进到了 `42efa6c`。公开副本里的游戏文件从第三次同步起取这一版。
 
 ---
 
@@ -627,6 +627,15 @@ MD5 `4611f981903a24f59287525ba1a4127c`）。`run/start-mud.sh` 会自动导出 `
   都和本地相同。
 
 公开副本里的游戏文件现在是 `42efa6c`（= `9271cfd` 加这一行），发布工具 `bot/tools/publish_export.py` 的默认值和它写的说明都改了。
-`zhtxiii/MUD-ES2` 没有推送。
+`zhtxiii/MUD-ES2` 当时没有推送。【12-23 12:40 按用户“都同步，全部同步GitHub”推了，见下一小节。】
 新写的工具：`bot/tools/wiz_update_room.py`（巫师重载一间房，先看清里面没有人）、`lab_scholar_test.py`（替身角色实走骆云舟之路，
 测完要用 `duel_lab.py` 的还原命令把存档放回去）、`wiz_say.py`（让刷新员替你问游戏几句话）。
+
+### 都同步：MUD-ES2 也推送到 GitHub（2026-12-23 12:38–12:55，E 记录 ak (58)）
+
+用户的要求：“都同步，全部同步GitHub”。
+**结果：已推送。**`zhtxiii/MUD-ES2` 的 main 从 `9271cfd` 快进到 `42efa6c`，只多这一个提交（`d/choyin/entrance.c` 一行）；
+推之前先看了远端停在 `9271cfd`，推之后 `ls-remote` 核对 main = `42efa6c`，没有强推。
+本地：`MUD-ES2` 的 `origin/main` 跟着到了 `42efa6c`，`main`、暂存区、工作区有意没动（见第四节：工作区的改动一直不在本地提交，
+现在 `git status` 会说 main 落后 origin/main 5 个提交）；`MUD-ES2-push/` 快进到了 `42efa6c`。
+运行期日志和人物存档不在任何提交里，照旧不推。细节在 E 记录 ak (58)。

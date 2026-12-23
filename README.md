@@ -23,10 +23,10 @@
 
 | 路径 | 是什么 |
 | --- | --- |
-| `MUD-ES2/` | 游戏：FluffOS 驱动的配置、ES2 mudlib（1,816 个 LPC 文件）、网页客户端。是 [zhtxiii/MUD-ES2](https://github.com/zhtxiii/MUD-ES2) 在提交 `9271cfd` 的全部 2,769 个文件，加上 2026-12-23 的一处修复（提交 `42efa6c`：恢复了曼雩台2 往东去桃林的出口，`mudlib/d/choyin/entrance.c` 一行，步玄派从此拜得成；这个提交只在本地分支 `fix-choyin-entrance` 上，没有推送到那个仓库），也就是现在服务器实际运行的那一份（运行目录与它只差一份运行期日志；仓库里的 `fluffos_src` 只是另一个仓库的子模块引用，不在其中）；其余游戏的提交历史在那个仓库里 |
+| `MUD-ES2/` | 游戏：FluffOS 驱动的配置、ES2 mudlib（1,816 个 LPC 文件）、网页客户端。是 [zhtxiii/MUD-ES2](https://github.com/zhtxiii/MUD-ES2) 在提交 `42efa6c`（它的 main）的全部 2,769 个文件：`9271cfd`（两次培养期间的那一份）加上 2026-12-23 的一处修复（恢复了曼雩台2 往东去桃林的出口，`mudlib/d/choyin/entrance.c` 一行，步玄派从此拜得成；已推送到那个仓库），也就是现在服务器实际运行的那一份（运行目录与它只差一份运行期日志；仓库里的 `fluffos_src` 只是另一个仓库的子模块引用，不在其中）；其余游戏的提交历史在那个仓库里 |
 | `bot/` | 机器人：顾星尘的调度器 `tx_run.py`、比武代码 `tx_duel.py`；顾星尘二的训练 `copy_run.py`、守护 `copy_keep.py`、比试 `copy_duel.py`；`tools/` 下是补丁、演练、比试模型 `bout_sim.py`、经验模型 `exp_routes.py`、发布工具等一百多个脚本；`backups/` 是每个补丁之前的备份 |
 | `bot/logs/` | 运行记录：`xingchen/`（顾星尘）和 `xingchener/`（顾星尘二）里每一班会话的原始日志（逐字节，含颜色码）、`long.out`、逐项活动 `run_events.log`；`duel-lab/` 是比武实验室六个替身角色的记录；`guide-scratch/` 是写攻略时的事实表和生成表格的脚本 |
-| `evidence/` | 证据：从 `INDEX.md` 进。`於兰天武/E-迁移Linux与调度器重写-20261205.txt` 是 12-05 起的工作日志（现在 4,211 行，更正都在原地用【】标出）；`duel/` 是打赢於兰天武那一场的逐字记录与存档副本；`copy-duel/`、`K-副本训练阶段.txt`、`L-副本比试柳淳风.txt` 是顾星尘二的训练与七场比试 |
+| `evidence/` | 证据：从 `INDEX.md` 进。`於兰天武/E-迁移Linux与调度器重写-20261205.txt` 是 12-05 起的工作日志（现在 4,245 行，更正都在原地用【】标出）；`duel/` 是打赢於兰天武那一场的逐字记录与存档副本；`copy-duel/`、`K-副本训练阶段.txt`、`L-副本比试柳淳风.txt` 是顾星尘二的训练与七场比试 |
 | `report-20261213/` | 报告一的 PDF、生成它的脚本、十三张截图及其来源清单 |
 | `report-20261222-copy/` | 报告二的 PDF、Markdown 和生成它的脚本 |
 | `玩家攻略/` | 玩家攻略：README 导读和 13 章 |
@@ -70,7 +70,7 @@
    它最后会整棵树再查一遍（压缩的日志解开查），确认一个密钥都不剩。
 2. 不带 `_downloads/`（1.2 GB 的第三方下载）和两份报告的中间产物（转换出来的字体、页图、试排文件）。
 3. 原始会话日志逐个 xz 压缩。
-4. `MUD-ES2/` 取的是已推送的那一版（`9271cfd`）加上 2026-12-23 修复去往骆云舟之路的那一行（本地提交 `42efa6c`，没有推送到 zhtxiii/MUD-ES2），运行期日志 `mudlib/log/` 与存档 `mudlib/data/` 不在其中。
+4. `MUD-ES2/` 取的是 zhtxiii/MUD-ES2 的 main（`42efa6c`：`9271cfd` 加上 2026-12-23 修复去往骆云舟之路的那一行，已推送），运行期日志 `mudlib/log/` 与存档 `mudlib/data/` 不在其中。
 
 ## 谁做的
 

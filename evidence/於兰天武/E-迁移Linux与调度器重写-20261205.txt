@@ -4118,6 +4118,7 @@ ak. 【2026-12-21 04:05 – 05:10】副本顾星尘二：清除一次叛师标�
       步玄派从此拜得成。运行中的游戏没有重启，只把这一间房重新加载，并用替身角色实走了一遍。玩家攻略补上了步玄派一节，房间数重数：
       到得了 489 间、到不了 71 间。第三次同步：zhtxiii/mud-player 的 main 从 27fec5f 推到 edec54a（12:25:15，51 个文件），远端核对过（第五节）。
       zhtxiii/MUD-ES2 没有推送：这一行修复是 MUD-ES2 本地分支 fix-choyin-entrance 上的提交 42efa6c（第四节）。本条和收尾的记录随后一个小提交带上去。
+      【同日 12:40 按用户“都同步，全部同步GitHub”推了，见 (58)。】
 
       **一、改了什么**
       d/choyin/entrance.c 第 20 行，set("exits") 里：
@@ -4177,10 +4178,11 @@ ak. 【2026-12-21 04:05 – 05:10】副本顾星尘二：清除一次叛师标�
       42efa6c4e00cd85aabcf8dee7329290ef59fe5f0（短 42efa6c，作者 zhtxiii），挂在本地分支 fix-choyin-entrance 上。核对：对 9271cfd 只差
       entrance.c 一行；工作区对 42efa6c 只差 mudlib/log/static/CRASHES；main 仍是 de4f3bb，暂存区的树（fec9c57）前后一样，工作区没有变。
       没有推送到 zhtxiii/MUD-ES2：用户没有要求。那边 main 现在是什么没有查（本机到 GitHub 的大流量 HTTPS 不通）。
+      【同日 12:40 推了：那边 main 当时在 9271cfd，快进到 42efa6c，见 (58)。】
 
       **五、第三次同步**
       bot/tools/publish_export.py：默认的游戏提交改成 GAME_COMMIT = 42efa6c…；脚本头、它写进副本 README 的 MUD-ES2 一行和第 4 条，
-      都写明 42efa6c = 9271cfd 加这一行、只在本地分支上、没有推送到那个仓库。
+      都写明 42efa6c = 9271cfd 加这一行、只在本地分支上、没有推送到那个仓库。【(58) 起改成“已推送”。】
       推送前：原目录扫描 45 个文件带密钥值（09:38 记的是 43 个；差的两个在不进公开副本的 __pycache__ 和 MUD-ES2 的登录存档里，
       没有逐个去对）。第二次同步以后新出现、带密钥值的文件只有一个：bot/logs/guide-scratch/publish_export.before-1226-scholar.py
       （发布工具的改前备份，类别同 12-23 那份备份，替换规则一样管用）。git -C MUD-ES2 diff 42efa6c --stat 只有 CRASHES。
@@ -4209,3 +4211,35 @@ ak. 【2026-12-21 04:05 – 05:10】副本顾星尘二：清除一次叛师标�
       **七、没核实的**
       走错一次 +3 步只读了代码，没有故意走错；玄羽乱舞没有实际用过（没有练步玄七诀的角色）；音律、乐器学来做什么用；女角色的称号“才女”
       只读了 rankd.c；拜成以后 marks 被清零、再往东走会怎样没有试。
+
+ (58) 2026-12-23 12:38–12:55 用户：“都同步，全部同步GitHub。”——MUD-ES2 的那一行修复也推上去了。
+      背景：(57) 里 zhtxiii/MUD-ES2 没有推送（用户没有要求），汇报时说了“要推的话说一声”。用户这句话就是让推。本条和跟着改的
+      文字由随后的小提交带上去（提交号不写在这里：带它的提交在它之后）。
+
+      **一、推之前**
+      git ls-remote（SSH，登记过的那把钥匙）：zhtxiii/MUD-ES2 的 main 在 9271cfd——11-28 那四个提交确实早就在那边；另有一个
+      refs/pull/1/head，没有动。9271cfd 正是 42efa6c 的父提交，所以是快进：只多一个提交、一个文件、一行，新推上去的内容里没有密钥
+      （只有 entrance.c）。推送不改本地任何文件，运行中的游戏不受影响。
+
+      **二、推送**
+      从 MUD-ES2 目录推：GIT_SSH_COMMAND 指定钥匙，git -c "url.git@github.com:.insteadOf=https://github.com/" push origin
+      fix-choyin-entrance:main。那边的 origin 是 HTTPS 地址、本机没有令牌，所以这一条命令临时把它改写成 SSH，没有存进配置。
+      结果 9271cfd..42efa6c；推完再 ls-remote：main = 42efa6c4e00cd85aabcf8dee7329290ef59fe5f0。
+      本地 MUD-ES2：origin/main 跟着到了 42efa6c；main 仍是 de4f3bb，暂存区的树仍是 fec9c57，工作区仍是 100 个 M、1 个 ??——有意不动：
+      README-迁移说明第四节记的就是这种状态（工作区的改动不提交在本地，提交过的那一版在 GitHub），现在 git status 会说 main
+      落后 origin/main 5 个提交。分支 fix-choyin-entrance 留着（和远端 main 指同一个提交）。
+      MUD-ES2-push/（README 第一节说的“专用来推送的干净稀疏克隆”）：它那里 git status 列着 2,510 个“已修改”，全是换行符
+      （diff --ignore-cr-at-eol 为空；磁盘上 CRLF，仓库里 LF，这个克隆没设 autocrlf）。做法：fetch origin；把 entrance.c 恢复成已提交的
+      内容（和索引只差换行符）；merge --ff-only origin/main。结果 main = origin/main = 42efa6c，entrance.c 在那里是 1,131 字节的 LF 版；
+      别的文件没有动，“已修改”还是 2,509 个换行符差异。
+      提交 42efa6c 的说明最后一句写的是“也没有推送到 zhtxiii/MUD-ES2”——写的时候是实话。提交说明改不了（改了哈希就变，公开副本里
+      到处引用这个哈希），以本条为准。
+
+      **三、跟着改的**
+      bot/tools/publish_export.py：脚本头、GAME_COMMIT 的注释、它写进公开副本 README 的 MUD-ES2 一行和第 4 条，都改成
+      “42efa6c = zhtxiii/MUD-ES2 的 main，已推送”；README-迁移说明第一节表格（5 个修复）、第四节末、第八节新加一小节；本条；
+      (57) 里三处“没有推送”在原地用【】标出。第四次同步 mud-player 把这些改动带上去；带它的提交在它之后，所以提交号不写在这里。
+
+      **四、没做的**
+      本地 MUD-ES2 的 main 没有快进到 42efa6c（见上，用户要的话一句话的事：git update-ref 加一次混合 reset，工作区不用动）；
+      运行期日志和人物存档不在任何提交里，照旧不推。
