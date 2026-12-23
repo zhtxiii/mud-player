@@ -1,6 +1,6 @@
 # 於兰天武 —— 证据索引
 
-生成时间：2026-12-23 12:44:04（`python -X utf8 bot/tx_index.py`，只读扫描；2026-12-05 起在 Linux 上运行，路径按脚本位置推算）。
+生成时间：2026-12-23 12:49:13（`python -X utf8 bot/tx_index.py`，只读扫描；2026-12-05 起在 Linux 上运行，路径按脚本位置推算）。
 
 目标（用户 2026-11-27）：打败於兰天武，不作任何作弊；用户 13:50 补充：不限 24 小时，取高胜率的办法。
 允许且仅允许：读代码；在留下记录的前提下修改关键的源代码错误。本目录中与源代码有关的只有一处，见下。
@@ -22,106 +22,7 @@ exp=190770 pot=49 kee=307/307 gin=100% water=96 force=34/350 sword=91 F=123 parr
 
 仓库 `MUD-ES2` 当前未提交的改动（`git status --short`；两个 `D` 是稀疏检出本来就排除的 Windows 非法路径；2026-12-05 迁移到 Linux 后没有再改动 mudlib）：
 
-- `M mudlib/adm/daemons/combatd.c`
-- ` M mudlib/adm/daemons/ftpd.c`
-- ` M mudlib/adm/daemons/logind.c`
-- ` M mudlib/adm/obj/master.c`
-- `M  mudlib/adm/simul_efun/message.c`
-- ` M mudlib/adm/simul_efun/path.c`
-- ` M mudlib/cmds/std/enable.c`
-- ` M mudlib/cmds/std/get.c`
-- ` M mudlib/cmds/std/learn.c`
-- ` M mudlib/cmds/std/unwield.c`
-- ` M mudlib/cmds/usr/id.c`
-- ` M mudlib/cmds/usr/inventory.c`
-- `M  mudlib/cmds/usr/score.c`
-- ` M mudlib/d/canyon/bamboo/train.c`
-- ` M mudlib/d/canyon/camp7.c`
-- ` M mudlib/d/canyon/npc/adviser.c`
-- ` M mudlib/d/canyon/npc/general.c`
-- ` M mudlib/d/choyin/entrance.c`
-- ` M mudlib/d/choyin/npc/cityguard.c`
-- ` M mudlib/d/choyin/npc/crone.c`
-- ` M mudlib/d/choyin/npc/obj/chest.c`
-- ` M mudlib/d/choyin/npc/obj/cloth_piece.c`
-- ` M mudlib/d/choyin/npc/obj/denotation.c`
-- ` M mudlib/d/choyin/obj/chest.c`
-- ` M mudlib/d/choyin/obj/cloth_piece.c`
-- ` M mudlib/d/choyin/obj/denotation.c`
-- ` M mudlib/d/choyin/obj/red_guay.c`
-- ` M mudlib/d/city/jitan.c`
-- ` M mudlib/d/death/inn1.c`
-- ` M mudlib/d/force/recover.c`
-- ` M mudlib/d/force/refresh.c`
-- ` M mudlib/d/force/regenerate.c`
-- ` M mudlib/d/goathill/npc/bandit_leader.c`
-- ` M mudlib/d/green/npc/s.c`
-- ` M mudlib/d/green/npc/shen.c`
-- ` M mudlib/d/green/npc/shen1.c`
-- ` M mudlib/d/green/npc/woman1.c`
-- ` M mudlib/d/green/npc/woman2.c`
-- ` M mudlib/d/jail/cityguard.c`
-- ` M mudlib/d/latemoon/entrance.c`
-- ` M mudlib/d/latemoon/gate.c`
-- ` M mudlib/d/latemoon/latemoon7.c`
-- ` M mudlib/d/oldpine/cliffdown.c`
-- ` M mudlib/d/oldpine/cliffside.c`
-- ` M mudlib/d/oldpine/epath2.c`
-- ` M mudlib/d/oldpine/keep2.c`
-- ` M mudlib/d/oldpine/npc/bandit_chief.c`
-- ` M mudlib/d/oldpine/npc/bandit_leader.c`
-- ` M mudlib/d/oldpine/npc/obj/bamboo_pipe.c`
-- ` M mudlib/d/oldpine/npc/obj/book.c`
-- ` M mudlib/d/oldpine/obj/bamboo_pipe.c`
-- ` M mudlib/d/oldpine/obj/book.c`
-- ` M mudlib/d/sanyen/kitchen.c`
-- ` M mudlib/d/sanyen/npc/bonze.c`
-- ` M mudlib/d/sanyen/npc/cripple.c`
-- ` M mudlib/d/sanyen/npc/greeting.c`
-- ` M mudlib/d/sanyen/npc/work_bonze.c`
-- ` M mudlib/d/skill/celestial.c`
-- ` M mudlib/d/skill/celestial/powerup.c`
-- ` M mudlib/d/skill/celestrike.c`
-- ` M mudlib/d/skill/fonxanforce.c`
-- ` M mudlib/d/skill/fonxansword.c`
-- ` M mudlib/d/skill/force.c`
-- ` M mudlib/d/skill/force/recover.c`
-- ` M mudlib/d/skill/force/refresh.c`
-- ` M mudlib/d/skill/force/regenerate.c`
-- ` M mudlib/d/skill/gouyee.c`
-- ` M mudlib/d/skill/gouyee/concentrate.c`
-- ` M mudlib/d/skill/necromancy/earth-warp.c`
-- ` M mudlib/d/skill/snowshade-force.c`
-- ` M mudlib/d/snow/npc/keeper.c`
-- ` M mudlib/d/snow/npc/obj/agaric.c`
-- ` M mudlib/d/snow/npc/obj/ebony_lotus.c`
-- ` M mudlib/d/snow/npc/obj/ice_lotus.c`
-- ` M mudlib/d/snow/npc/old_farmer.c`
-- ` M mudlib/d/snow/npc/worker.c`
-- ` M mudlib/d/snow/obj/ebony_lotus.c`
-- ` M mudlib/d/snow/obj/ice_lotus.c`
-- ` M mudlib/d/snow/school1.c`
-- ` M mudlib/d/snow/school2.c`
-- ` M mudlib/d/snow/weapon_storage.c`
-- ` M mudlib/d/temple/npc/taoist.c`
-- ` M mudlib/d/temple/trainroom.c`
-- ` M mudlib/d/village/npc/woman1.c`
-- `M  mudlib/d/waterfog/guildhall.c`
-- ` M mudlib/d/waterfog/npc/elder5.c`
-- ` M mudlib/d/waterfog/npc/elder6.c`
-- ` M mudlib/d/waterfog/npc/elder7.c`
-- ` M mudlib/d/waterfog/npc/servant.c`
-- ` M mudlib/daemon/class/bonze/essencemagic/heart_sense.c`
-- ` M mudlib/daemon/class/bonze/lotusforce/heal.c`
-- ` M mudlib/daemon/class/bonze/lotusforce/lifeheal.c`
-- ` M mudlib/daemon/class/dancer/master.c`
-- ` M mudlib/include/net/ftpdsupp.h`
-- ` M mudlib/log/static/CRASHES`
-- ` M mudlib/obj/example/drooler.c`
-- ` M mudlib/obj/mailbox.c`
-- ` M mudlib/u/cp/chater.c`
-- ` M mudlib/u/cp/drooler.c`
-- ` M mudlib/u/cp/teller.c`
+- `M mudlib/log/static/CRASHES`
 - `?? mudlib/log/static/CALL_PLAYER`
 
 - `mudlib/d/waterfog/guildhall.c`：2026-11-27 应用户要求补上三个 NPC 路径里缺的斜杠（目标达成之后、本目标之前的修改）。
@@ -139,7 +40,7 @@ exp=190770 pot=49 kee=307/307 gin=100% water=96 force=34/350 sword=91 F=123 parr
 | `C-计划修正-训练经济与决斗风险.txt` | 4642 | 2026-11-27 19:19:40 | 7e353f9b38d27051 |
 | `D-事件-24小时属性重掷已发生.txt` | 2010 | 2026-11-29 18:07:46 | 73412bb419f8a956 |
 | `D-胜利.txt` | 107 | 2026-12-13 15:18:57 | 0246a3330490ff32 |
-| `E-迁移Linux与调度器重写-20261205.txt` | 638917 | 2026-12-23 12:44:04 | 8e91595a97ad547a |
+| `E-迁移Linux与调度器重写-20261205.txt` | 640581 | 2026-12-23 12:49:13 | 5578213ea40247a4 |
 | `F-封山剑派阶段.txt` | 5942 | 2026-11-27 13:42:24 | 542671367d52f5e2 |
 | `F-训练阶段.txt` | 202820 | 2026-11-30 05:43:20 | 665e89b475273769 |
 | `G-正循环实测-20261221.txt` | 29852 | 2026-12-21 03:43:42 | a74ced39c63ebd2d |

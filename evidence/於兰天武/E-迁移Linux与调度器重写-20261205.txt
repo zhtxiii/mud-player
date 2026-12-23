@@ -4228,6 +4228,7 @@ ak. 【2026-12-21 04:05 – 05:10】副本顾星尘二：清除一次叛师标�
       本地 MUD-ES2：origin/main 跟着到了 42efa6c；main 仍是 de4f3bb，暂存区的树仍是 fec9c57，工作区仍是 100 个 M、1 个 ??——有意不动：
       README-迁移说明第四节记的就是这种状态（工作区的改动不提交在本地，提交过的那一版在 GitHub），现在 git status 会说 main
       落后 origin/main 5 个提交。分支 fix-choyin-entrance 留着（和远端 main 指同一个提交）。
+      【同日 12:50 用户说“跟到”：main 已快进到 42efa6c，见 (59)。】
       MUD-ES2-push/（README 第一节说的“专用来推送的干净稀疏克隆”）：它那里 git status 列着 2,510 个“已修改”，全是换行符
       （diff --ignore-cr-at-eol 为空；磁盘上 CRLF，仓库里 LF，这个克隆没设 autocrlf）。做法：fetch origin；把 entrance.c 恢复成已提交的
       内容（和索引只差换行符）；merge --ff-only origin/main。结果 main = origin/main = 42efa6c，entrance.c 在那里是 1,131 字节的 LF 版；
@@ -4241,5 +4242,17 @@ ak. 【2026-12-21 04:05 – 05:10】副本顾星尘二：清除一次叛师标�
       (57) 里三处“没有推送”在原地用【】标出。第四次同步 mud-player 把这些改动带上去；带它的提交在它之后，所以提交号不写在这里。
 
       **四、没做的**
-      本地 MUD-ES2 的 main 没有快进到 42efa6c（见上，用户要的话一句话的事：git update-ref 加一次混合 reset，工作区不用动）；
-      运行期日志和人物存档不在任何提交里，照旧不推。
+      本地 MUD-ES2 的 main 没有快进到 42efa6c（见上，用户要的话一句话的事：git update-ref 加一次混合 reset，工作区不用动）
+      【同日 12:50 用户说“跟到”：做了，见 (59)】；运行期日志和人物存档不在任何提交里，照旧不推。
+
+ (59) 2026-12-23 12:48–12:55 用户：“跟到”（回答我上一条末尾的提议：让本地 MUD-ES2 的 main 跟到 42efa6c）——做了。
+      做法：git update-ref（带着旧值 de4f3bb 作比对，只有 main 还在那里时才动）把 main 指到 42efa6c；再 git reset（混合方式，
+      只让暂存区变成 main 的内容）。两步都不写工作区的文件。
+      结果：main = origin/main = 42efa6c；暂存区的树和 main 的树相同（16f40d5，原先是 fec9c57）；git status 只剩
+      mudlib/log/static/CRASHES（改过）和未跟踪的 CALL_PLAYER，都是运行期日志。原先列的 100 个“已修改”和 3 个暂存的文件，现在都在
+      main 的历史里了。
+      核对：动之前在目录外放了一个时间戳记号，动完找 MUD-ES2 里比记号新的文件（.git 和游戏自己写的 mudlib/log/ 除外）——一个也没有。
+      服务器没有重启，游戏照常在跑。
+      跟着改的：README-迁移说明第四节末和第八节；(58) 里两处“有意不动”在原地用【】标出。带上去的提交在它之后，提交号不写在这里。
+      现在 MUD-ES2 本地是普通状态：main 和远端相同，没有暂存的东西。以后用户再要求改游戏文件，可以照常在这个仓库里只 add 那一个
+      文件再提交、推送（别 add 运行期日志），不必再用 (57) 第四节的临时暂存区；改完房间文件仍用 wiz_update_room.py 重载，不用重启。
