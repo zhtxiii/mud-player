@@ -3994,3 +3994,50 @@ ak. 【2026-12-21 04:05 – 05:10】副本顾星尘二：清除一次叛师标�
 
       **四、同步** README-迁移说明.md 第八节加了一小节并更正“采花”那条；记忆 mud-player-guide.md 新建，
       mud-copy-campaign.md 里“不采晚月庄的花”已更正；索引重建。
+
+ (55) 2026-12-23 08:45 起 用户：“本项目所有信息都同步到github”——第二次同步，已完成。
+      结果：公开仓库 https://github.com/zhtxiii/mud-player 的 main 从 60a4339（12-13）推到 711efe5（12-23 09:38:19），349 个文件、12.9 MB，
+      远端核对过（第三节）。本条和收尾的记录随后紧跟的一个小提交带上去。(54) 里“没有推到 GitHub”那句从这一条起作废。zhtxiii/MUD-ES2 没有动：
+      公开副本里的游戏文件仍是 9271cfd 的快照，运行目录和它只差 mudlib/log/static/CRASHES 一份运行期日志。
+
+      **一、带上去的**（12-13 之后本目录新增和改过的全部）
+      1. 副本顾星尘二这一段（12-21 上午起的记录，(20)–(53)）：代码 bot/ 下 6 个（copylib.py、copy_run.py、copy_keep.py、copy_duel.py、play.py、
+         play-xingchener.sh），bot/tools/ 下 18 个（bout_sim.py、copy_blade.py、exp_routes.py、npc_rank.py、npc_stats.py、copy_*.py 等）；
+         bot/logs/ 下的日志 227 个（原始日志 xz 压缩）；evidence/於兰天武/ 下 69 个（G、H、K、L 四份记录，copy/ 和 copy-duel/ 里的日志、
+         存档副本、比试记录，INDEX.md）。
+      2. 第二份报告 report-20261222-copy/：15 页的 PDF、同内容的 Markdown、生成脚本 5 个。
+      3. 玩家攻略/ 14 个文件，2,416 行。
+      4. 记录：E 记录从 3,226 行到 3,996 行；README-迁移说明.md；公开副本的 README.md 重写（分三部分：顾星尘全程、副本、攻略）。
+      5. run/ 下副本的 systemd 用户单元 3 个、运行日志 2 个；.gitignore。
+
+      **二、发布工具的改动**（bot/tools/publish_export.py；先在原目录上跑过、看过结果才提交）
+      1. secrets() 把 bot/logs/duel-lab/accounts.json 里每个账号的密码都读进来。12-13 只读实验室那几个；副本 xingchener 是 12-21 才有的，
+         不改的话它的密码会原样带上去。副本里 8 个密码字段现在都是占位符。
+      2. 两份报告的生成目录只带脚本和成品：fonts/、pages/、view/、skel/、试排的封面和正文 PDF 不再复制（REPORT_BUILD_SKIP），
+         .gitignore 里也列了。这些中间产物能由生成脚本重新做出。
+      3. 公开副本的 README.md 重写：标题、三部分、两个报告和攻略的链接、目录表（加了 bot/logs/xingchener/、guide-scratch/、
+         report-20261222-copy/、玩家攻略/、run/）、怎么读怎么跑（密钥放在不发布的文件里）、和本目录的差别。
+
+      **三、核对**
+      1. 同步前：副本仓库干净，停在 60a4339；SSH 问好是“Hi zhtxiii!”。原目录扫出 43 个带密钥值的文件（12-13 是 37 个：多出来的是三份
+         README 备份和副本的登录存档），分六类，都是知道的类别。新文件里像邮箱的字符串只有 git@github.com、提交用的 noreply 身份、
+         you@example.com、example.invalid。
+      2. 生成 15.7 秒：原始日志 577 个，617.8 MB → 12.2 MB；换了 349 个文件，删 0 个；“secret values left in the copy: 0 | files read: 6323 |
+         87.0 MB”。按目录：bot/logs 227、evidence/於兰天武 69、bot/tools 18、玩家攻略 14、bot 6、report-20261222-copy/build 5、
+         run/systemd-user 3、report-20261222-copy 2、run/log 1、run 1，另有 README.md、README-迁移说明.md、.gitignore。
+         副本里 bot/secrets.json 和 bot/tools/bark.key 不存在，bark.sh 从文件读密钥。两份报告 PDF 的正文抽出来查过（35 页、15 页），0 处。
+      3. 提交 711efe5（09:38:19，以 zhtxiii 的名义，91994 行增、55 行删），推送 13 秒（60a4339..711efe5）。
+      4. 远端核对（publish_remote_check.py）：远端 main 的提交号 = 本地 HEAD；树 6,323 项两边相同，差 0 项；点名取回 9 个文件
+         （两个 README、accounts.json、txlib.py、bark.sh、一份 README 备份、evidence/登录指南.md、玩家攻略/README.md、一份副本的原始日志）
+         哈希相同、密钥 0。
+      5. 没带上去的，和 12-13 相同，是有意的：_downloads/（驱动程序、ICU 数据）、MUD-ES2 的运行期日志和人物存档、__pycache__、
+         两份报告的中间产物；密钥本身不发布，副本里换成占位符，或者从不发布的文件读。
+      6. 第二遍生成（带这些记录）：换 6 个文件、删 1 个、加 1 个，仍是 6,323 个文件，密钥残留 0。删掉的那个是第一遍的疏忽：当时工具的输出重定向到
+         bot/logs/guide-scratch/publish-refresh-1.out，一个 0 字节的空文件被带进了 711efe5；输出以后写到项目目录外面。
+
+      **四、顺手改的一处** 复查攻略时发现《物品与装备》武器表里铁锤写的是 `buy hammer from smith`，另外四处都是 `buy 铁锤 from smith`。
+      对了代码：d/snow/npc/smith.c 的 buy_object 只认“铁锤”，cmds/std/buy.c 把打出来的名字原样传给它。武器表改成 `buy 铁锤 from smith`。
+
+      **五、同步** README-迁移说明.md 第八节：攻略那一小节的“只在本地”改掉，加“第二次同步”一小节，⑳ 里“公开副本到那一行为止”改掉；
+      E 记录里【给读公开副本的人】那一行改成“12-23 第二次同步起，之后的内容也公开”；记忆 mud-report-and-github-sync.md 改写，
+      mud-player-guide.md、mud-copy-campaign.md 和 MEMORY.md 里“没有推”的说法去掉；索引重建。然后又同步了一次，把这第二遍的记录带上去。
