@@ -1,0 +1,157 @@
+15:35:23 配着：None；咒文配着：None；内力上限 0
+15:35:25 走到 城隍庙：到了（城隍庙，1 秒）
+> inventory
+你身上带著下列这些东西(负重 2%)： □布衣(Cloth) 五文钱(Coin) > 你身上带著下列这些东西(负重 2%)： □布衣(Cloth) 五文钱(Coin) > 庙祝说道：这位小师父，捐点香火钱积点阴德吧。
+> get wineskin
+你捡起一个牛皮酒袋。 > 绝尘徒捡起一个包子。 天邪客捡起一个包子。 振远镖捡起一个牛皮酒袋。 步玄生捡起一个牛皮酒袋。 晚月舞捡起一个包子。 你捡起一个牛皮酒袋。 > 绝尘徒捡起一个包子。 天邪客捡起一个包子。 振远镖捡起一个牛皮酒袋。 步玄生捡起一个牛皮酒袋。 晚月舞捡起一个包子。
+> get wineskin
+绝尘徒捡起一个包子。 你捡起一个牛皮酒袋。 > 晚月舞捡起一个包子。 天邪客捡起一个包子。 振远镖捡起一个牛皮酒袋。 步玄生捡起一个牛皮酒袋。 绝尘徒捡起一个包子。 你捡起一个牛皮酒袋。 > 晚月舞捡起一个包子。 天邪客捡起一个包子。 振远镖捡起一个牛皮酒袋。 步玄生捡起一个牛皮酒袋。 封山客走了过来。
+> get wineskin
+绝尘徒捡起一个包子。 你捡起一个牛皮酒袋。 > 晚月舞捡起一个包子。 天邪客捡起一个包子。 步玄生捡起一个牛皮酒袋。 绝尘徒捡起一个包子。 你捡起一个牛皮酒袋。 > 晚月舞捡起一个包子。 天邪客捡起一个包子。 步玄生捡起一个牛皮酒袋。 庙祝说道：这位小老弟，捐点香火钱积点阴德吧。
+> get wineskin
+晚月舞捡起一个包子。 步玄生捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 > 绝尘徒捡起一个包子。 天邪客捡起一个包子。 晚月舞捡起一个包子。 步玄生捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 > 绝尘徒捡起一个包子。 天邪客捡起一个包子。
+> get wineskin
+振远镖捡起一个包子。 晚月舞捡起一个包子。 步玄生捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 > 绝尘徒捡起一个包子。 天邪客捡起一个包子。 花紫丐走了过来。 振远镖捡起一个包子。 晚月舞捡起一个包子。 步玄生捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 > 绝尘徒捡起一个包子。 天邪客捡起一个包子。 花紫丐走了过来。
+> get wineskin
+振远镖捡起一个包子。 晚月舞捡起一个包子。 绝尘徒捡起一个包子。 天邪客捡起一个包子。 你捡起一个牛皮酒袋。 > 振远镖捡起一个包子。 晚月舞捡起一个包子。 绝尘徒捡起一个包子。 天邪客捡起一个包子。 你捡起一个牛皮酒袋。 > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+> get wineskin
+你附近没有这样东西。 > 振远镖捡起一个包子。 晚月舞捡起一个包子。 你附近没有这样东西。 > 振远镖捡起一个包子。 晚月舞捡起一个包子。 天邪客捡起一个包子。
+> inventory
+绝尘徒捡起一个包子。 你身上带著下列这些东西(负重 4%)： 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin) > 晚月舞捡起一个包子。 步玄生捡起一个包子。 振远镖捡起一个包子。 绝尘徒捡起一个包子。 你身上带著下列这些东西(负重 4%)： 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin) > 晚月舞捡起一个包子。 步玄生捡起一个包子。 振远镖捡起一个包子。
+> get dumpling
+花紫丐捡起一个包子。 你捡起一个包子。 > 封山客捡起一个包子。 花紫丐捡起一个包子。 你捡起一个包子。 > 封山客捡起一个包子。 绝尘徒捡起一个包子。 晚月舞捡起一个包子。 步玄生捡起一个包子。 振远镖捡起一个包子。
+> get dumpling
+封山客捡起一个包子。 你捡起一个包子。 > 花紫丐捡起一个包子。 天邪客捡起一个包子。 封山客捡起一个包子。 你捡起一个包子。 > 花紫丐捡起一个包子。 天邪客捡起一个包子。 振远镖捡起一个包子。 步玄生捡起一个包子。 晚月舞捡起一个包子。 绝尘徒捡起一个包子。
+> get dumpling
+花紫丐捡起一个包子。 你捡起一个包子。 > 封山客捡起一个包子。 天邪客捡起一个包子。 花紫丐捡起一个包子。 你捡起一个包子。 > 封山客捡起一个包子。 天邪客捡起一个包子。 晚月舞捡起一个包子。 振远镖捡起一个包子。 步玄生捡起一个包子。 绝尘徒捡起一个包子。
+> get dumpling
+花紫丐捡起一个包子。 封山客捡起一个包子。 你捡起一个包子。 > 天邪客捡起一个包子。 花紫丐捡起一个包子。 封山客捡起一个包子。 你捡起一个包子。 > 天邪客捡起一个包子。 步玄生捡起一个包子。 振远镖捡起一个包子。 绝尘徒捡起一个包子。 晚月舞捡起一个包子。
+> get dumpling
+封山客捡起一个包子。 天邪客捡起一个包子。 花紫丐捡起一个包子。 你捡起一个包子。 > 封山客捡起一个包子。 天邪客捡起一个包子。 花紫丐捡起一个包子。 你捡起一个包子。 > 步玄生捡起一个包子。 晚月舞捡起一个包子。 振远镖捡起一个包子。 绝尘徒捡起一个包子。
+> get dumpling
+花紫丐捡起一个包子。 你捡起一个包子。 > 封山客捡起一个包子。 天邪客捡起一个包子。 花紫丐捡起一个包子。 你捡起一个包子。 > 封山客捡起一个包子。 天邪客捡起一个包子。 振远镖捡起一个包子。 晚月舞捡起一个包子。 步玄生捡起一个包子。 绝尘徒捡起一个包子。
+> get dumpling
+花紫丐捡起一个包子。 你捡起一个包子。 > 天邪客捡起一个包子。 封山客捡起一个包子。 花紫丐捡起一个包子。 你捡起一个包子。 > 天邪客捡起一个包子。 封山客捡起一个包子。 振远镖捡起一个包子。 晚月舞捡起一个包子。 绝尘徒捡起一个包子。 步玄生捡起一个包子。
+> get dumpling
+封山客捡起一个包子。 你捡起一个包子。 > 天邪客捡起一个包子。 花紫丐捡起一个包子。 封山客捡起一个包子。 你捡起一个包子。 > 天邪客捡起一个包子。 花紫丐捡起一个包子。 步玄生捡起一个包子。 振远镖捡起一个包子。 绝尘徒捡起一个包子。 晚月舞捡起一个包子。
+> get dumpling
+花紫丐捡起一个包子。 封山客捡起一个包子。 天邪客捡起一个包子。 你捡起一个包子。 > 花紫丐捡起一个包子。 封山客捡起一个包子。 天邪客捡起一个包子。 你捡起一个包子。 > 振远镖捡起一个包子。 晚月舞捡起一个包子。 绝尘徒捡起一个包子。 步玄生捡起一个包子。
+> get dumpling
+花紫丐捡起一个包子。 天邪客捡起一个包子。 你捡起一个包子。 > 封山客捡起一个包子。 花紫丐捡起一个包子。 天邪客捡起一个包子。 你捡起一个包子。 > 封山客捡起一个包子。 步玄生捡起一个包子。 振远镖捡起一个包子。 绝尘徒捡起一个包子。 晚月舞捡起一个包子。
+> get dumpling
+步玄生捡起一个包子。 封山客捡起一个包子。 振远镖捡起一个包子。 绝尘徒捡起一个包子。 你捡起一个包子。 > 花紫丐捡起一个包子。 天邪客捡起一个包子。 步玄生捡起一个包子。 封山客捡起一个包子。 振远镖捡起一个包子。 绝尘徒捡起一个包子。 你捡起一个包子。 > 花紫丐捡起一个包子。 天邪客捡起一个包子。
+> get dumpling
+步玄生捡起一个包子。 封山客捡起一个包子。 你捡起一个包子。 > 天邪客捡起一个包子。 花紫丐捡起一个包子。 绝尘徒捡起一个包子。 振远镖捡起一个包子。 步玄生捡起一个包子。 封山客捡起一个包子。 你捡起一个包子。 > 天邪客捡起一个包子。 花紫丐捡起一个包子。 绝尘徒捡起一个包子。 振远镖捡起一个包子。
+> get dumpling
+振远镖捡起一个包子。 你捡起一个包子。 > 绝尘徒捡起一个包子。 封山客捡起一个包子。 花紫丐捡起一个包子。 天邪客捡起一个包子。 晚月舞往西离开。 振远镖捡起一个包子。 你捡起一个包子。 > 绝尘徒捡起一个包子。 封山客捡起一个包子。 花紫丐捡起一个包子。 天邪客捡起一个包子。 晚月舞往西离开。
+> get dumpling
+绝尘徒捡起一个包子。 振远镖捡起一个包子。 你捡起一个包子。 > 步玄生捡起一个包子。 封山客捡起一个包子。 花紫丐捡起一个包子。 绝尘徒捡起一个包子。 振远镖捡起一个包子。 你捡起一个包子。 > 步玄生捡起一个包子。 封山客捡起一个包子。 花紫丐捡起一个包子。 天邪客捡起一个包子。
+> get dumpling
+步玄生捡起一个包子。 绝尘徒捡起一个包子。 振远镖捡起一个包子。 封山客捡起一个包子。 你捡起一个包子。 > 花紫丐捡起一个包子。 步玄生捡起一个包子。 绝尘徒捡起一个包子。 振远镖捡起一个包子。 封山客捡起一个包子。 你捡起一个包子。 > 花紫丐捡起一个包子。
+> get dumpling
+花紫丐捡起一个包子。 封山客捡起一个包子。 你捡起一个包子。 > 振远镖捡起一个包子。 绝尘徒捡起一个包子。 花紫丐捡起一个包子。 封山客捡起一个包子。 你捡起一个包子。 > 振远镖捡起一个包子。 绝尘徒捡起一个包子。
+> get dumpling
+振远镖捡起一个包子。 花紫丐捡起一个包子。 封山客捡起一个包子。 你捡起一个包子。 > 天邪客往西离开。 振远镖捡起一个包子。 花紫丐捡起一个包子。 封山客捡起一个包子。 你捡起一个包子。 > 天邪客往西离开。
+> get dumpling
+封山客捡起一个包子。 振远镖捡起一个包子。 花紫丐捡起一个包子。 步玄生捡起一个包子。 你捡起一个包子。 > 封山客捡起一个包子。 振远镖捡起一个包子。 花紫丐捡起一个包子。 步玄生捡起一个包子。 你捡起一个包子。
+> get dumpling
+步玄生捡起一个包子。 你捡起一个包子。 > 花紫丐捡起一个包子。 绝尘徒往西离开。 步玄生捡起一个包子。 你捡起一个包子。 > 花紫丐捡起一个包子。 绝尘徒往西离开。 振远镖捡起一个包子。
+> get dumpling
+封山客捡起一个包子。 你捡起一个包子。 > 步玄生捡起一个包子。 花紫丐捡起一个包子。 封山客捡起一个包子。 你捡起一个包子。 > 步玄生捡起一个包子。 花紫丐捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 封山客捡起一个包子。 花紫丐捡起一个包子。 步玄生捡起一个包子。 你捡起一个包子。 > 封山客捡起一个包子。 花紫丐捡起一个包子。 步玄生捡起一个包子。
+> get dumpling
+封山客捡起一个包子。 你捡起一个包子。 > 花紫丐捡起一个包子。 封山客捡起一个包子。 你捡起一个包子。 > 花紫丐捡起一个包子。 步玄生捡起一个包子。
+> get dumpling
+封山客捡起一个包子。 你附近没有这样东西。 > 封山客捡起一个包子。 你附近没有这样东西。
+> inventory
+你身上带著下列这些东西(负重 5%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin) > > 你身上带著下列这些东西(负重 5%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(
+15:36:05 带着 6 个酒袋、22 个包子
+15:36:07 走到 饮风客栈：到了（饮风客栈，2 秒）
+> inventory
+你身上带著下列这些东西(负重 5%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin) > > 你身上带著下列这些东西(负重 5%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(
+> inventory
+你身上带著下列这些东西(负重 5%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin) > 你身上带著下列这些东西(负重 5%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Du
+15:36:11 走到 广场：到了（广场，1 秒）
+15:36:13 从广场走 north north east：到了（谷物加工厂）
+> inventory
+你身上带著下列这些东西(负重 5%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin) > 你身上带著下列这些东西(负重 5%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Du
+> work
+你辛苦的工作终于结束了，可人也累的要死。 老板对你说：这是你的工钱。 > > 你辛苦的工作终于结束了，可人也累的要死。 老板对你说：这是你的工钱。
+> inventory
+你身上带著下列这些东西(负重 6%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin) > > 你身上带著下列这些东西(负重 6%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(
+15:36:18 往回走 west south south：到了（广场）
+15:36:19 从广场走 north west：到了（安记钱庄）
+> inventory
+你身上带著下列这些东西(负重 6%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin) > > 你身上带著下列这些东西(负重 6%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(
+> convert 1 silver to coin
+你从身上取出一两银子，换成一百文钱。 > 你从身上取出一两银子，换成一百文钱。
+> inventory
+你身上带著下列这些东西(负重 6%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百零五文钱(Coin) > > 你身上带著下列这些东西(负重 6%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 
+15:36:22 换了零钱：1 两银子，100 文钱
+15:36:24 走到 饮风客栈：到了（饮风客栈，2 秒）
+> inventory
+你身上带著下列这些东西(负重 7%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin) > 你身上带著下列这些东西(负重 7%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineski
+15:36:27 现有 8 个酒袋、26 个包子
+15:36:28 走到 广场：到了（广场，1 秒）
+15:36:32 从广场走 north north north north north east east east：到了（工作站2）
+> fill wineskin
+你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。 > 你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。 > 花紫丐拿起牛皮酒袋咕噜噜地喝了几口清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > 步玄生拿起牛皮酒袋咕噜噜地喝了几口清水。 你丢下一个牛皮酒袋。 > 步玄生拿起牛皮酒袋咕噜噜地喝了几口清水。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > 花紫丐拿起牛皮酒袋咕噜噜地喝了几口清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。 > 花紫丐拿起牛皮酒袋咕噜噜地喝了几口清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+步玄生拿起牛皮酒袋咕噜噜地喝了几口清水。 你丢下一个牛皮酒袋。 > 步玄生拿起牛皮酒袋咕噜噜地喝了几口清水。 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > 花紫丐拿起包子咬了几口。 > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > 花紫丐拿起包子咬了几口。
+> drop wineskin
+你丢下一个牛皮酒袋。 > 你丢下一个牛皮酒袋。 > 花紫丐将剩下的包子吃得乾乾净净。 步玄生拿起包子咬了几口。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > 步玄生拿起包子咬了几口。 > 你丢下一个牛皮酒袋。 > 步玄生拿起包子咬了几口。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > 步玄生将剩下的包子吃得乾乾净净。
+> drop wineskin
+你丢下一个牛皮酒袋。 > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > 花紫丐往西离开。
+> get all
+你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 Ok。 > 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 Ok。
+> drink wineskin
+你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 封山客丢下一个牛皮酒袋。 > 你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 封山客丢下一个牛皮酒袋。
+> drink wineskin
+你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 封山客丢下一个牛皮酒袋。 > 你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 封山客丢下一个牛皮酒袋。
+> drink wineskin
+你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 封山客丢下一个牛皮酒袋。 > 你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 封山客丢下一个牛皮酒袋。
+> eat dumpling
+你拿起包子咬了几口。 > 你拿起包子咬了几口。 > 封山客将牛皮酒袋里剩下的红酒倒掉。 封山客将牛皮酒袋装满清水。
+15:37:27 备好了（装满了 8 个酒袋）：水 422/400，食物 422/400
+15:37:27 备粮：成
+15:37:43 走到 大雄宝殿：到了（大雄宝殿，16 秒）
+> score
+▼ 【 僧 人 】山烟寺第二十七代弟子 虚山烟(Shanyan) 十四岁男性人类，庚戌年十二月二十三日未时一刻生。 你的师父是玄智和尚。 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 攻击力： 1013213 (+0) 防御力： 1114535 (+1) 总共杀过 0 个人，其中有 0 个是其他玩家。 杀 气： 0 潜 能： 25328701 (0%) 实战经验： 101321296 综合评价： 0 > > ▼ 【 僧 人 】山烟寺第二十七代弟子 虚山烟(Shanyan) 十四岁男性人类，庚戌年十二月二十三日未时一刻生。 你的师父是玄智和尚。 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 攻击力： 1013213 (+0) 防御力： 1114535 (+1) 总共杀过 0 个人，其中有 0 个是其他玩家。 杀 气： 0 潜 能： 25328701 (0%) 实战经验： 101321296 综合评价： 0
+15:37:59 buddhism 到 30 级：9 课，5 轮，用时 16 秒
+15:37:59 buddhism → 30 级：done
+15:37:59 第 1 步 learn buddhism 30：成（32 秒）
+15:43:04 5 分：lotusforce 24 级  课 30（6/分）  气 100  内力 0/0  精 10  神 100  法力 0/0  learn 39
+15:45:04 lotusforce 到 30 级：41 课，126 轮，用时 424 秒
+15:45:04 lotusforce → 30 级：done
+15:45:04 第 2 步 learn lotusforce 30：成（424 秒）
+> enable force lotusforce
+Ok. 你改用另一种内功，内力必须重新锻炼。 > > Ok. 你改用另一种内功，内力必须重新锻炼。
+15:45:05 第 3 步 enable force lotusforce：成（1 秒）
+15:46:23 force → 100 级：stopped
+15:46:23 第 4 步 learn force 100：没成（78 秒）
+15:46:23 技能：buddhism 30 dodge 2 force 30 lotusforce 30* parry 1 unarmed 4
+15:46:23 精 90/100  气 15/100  神 100/100  内力 2/2  法力 0/0  经验 101321296  潜能 25328651
+15:46:36 走到 城隍庙：到了（城隍庙，13 秒）

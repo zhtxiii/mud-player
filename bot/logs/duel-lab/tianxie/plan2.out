@@ -1,0 +1,34 @@
+ 5 learn celestial 1
+ 6 enable force celestial
+ 7 learn force 100
+ 8 learn literate 60
+ 9 learn perception 80
+10 learn sword 60
+11 learn parry 60
+12 learn dodge 60
+13 learn blade 40
+14 learn throwing 40
+15 push 100
+16 learn six-chaos-sword 80
+17 learn celestial 100
+18 learn unarmed 100
+19 learn celestrike 100
+20 learn pyrobat-steps 50
+21 home
+登录在：饮风客栈（ok）
+配着：None；咒文配着：None；内力上限 0
+走到 水烟阁正厅：到了（水烟阁正厅，8 秒）
+celestial：一课耗精 22
+celestial 到 1 级：0 课，1 轮，用时 53 秒
+celestial → 1 级：done
+第 1 步 learn celestial 1：成（61 秒）
+第 2 步 enable force celestial：成（1 秒）
+force：一课耗精 11
+5 分：force 37 级  课 21（4/分）  气 65  内力 2/2  精 65  神 100  法力 0/0  exercise 2 learn 21 内力增强了 2
+force → 100 级：stopped
+第 3 步 learn force 100：没成（462 秒）
+技能：celestial 1* dodge 2 force 41 parry 1 unarmed 4
+精 62/100  气 20/100  神 100/100  内力 4/4  法力 0/0  经验 100720829  潜能 25178600
+走到 城隍庙：到了（城隍庙，8 秒）
+> save: 档案储存完毕。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 62/ 100 (100%) 灵力： 0/ 0 (+0) 气： 2
+记录：/home/user/project/mud_player/mud-migration-20261130/bot/logs/duel-lab/tianxie/plan-天邪派-5-20261223-153436.txt

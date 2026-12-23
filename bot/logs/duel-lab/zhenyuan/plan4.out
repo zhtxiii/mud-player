@@ -1,0 +1,26 @@
+ 3 learn blade 100
+ 4 learn spring-blade 120
+ 5 learn parry 100
+ 6 learn dodge 60
+ 7 learn unarmed 60
+ 8 learn literate 40
+ 9 learn force 20
+10 home
+登录在：饮风客栈（ok）
+配着：None；咒文配着：None；内力上限 0
+走到 城隍庙：到了（城隍庙，1 秒）
+带着 8 个酒袋、24 个包子
+走到 饮风客栈：到了（饮风客栈，1 秒）
+现有 8 个酒袋、24 个包子
+走到 广场：到了（广场，1 秒）
+从广场走 north north north north north east east east：到了（工作站2）
+备好了（装满了 8 个酒袋）：水 415/400，食物 417/400
+备粮：成
+走到 镖局：到了（镖局，10 秒）
+blade → 100 级：stopped
+第 1 步 learn blade 100：没成（262 秒）
+技能：blade 59 unarmed 5
+精 21/100  气 100/100  神 100/100  内力 0/0  法力 0/0  经验 2004323  潜能 500059
+走到 城隍庙：到了（城隍庙，8 秒）
+> save: 档案储存完毕。 > > ▼ 【 平 民 】振远镖局第二代弟子 振远镖(Zhenyuan) 精： 1/ 100 (100%) 灵力： 0/ 0 (+0) 气： 1
+记录：/home/user/project/mud_player/mud-migration-20261130/bot/logs/duel-lab/zhenyuan/plan-振远镖局-3-20261223-155314.txt

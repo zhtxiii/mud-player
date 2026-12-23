@@ -1,0 +1,6 @@
+#/obj/user.c
+dbase (["force":2580,"max_force":1300,"sen":100,"title":"花紫会第五代弟子","gift_tag":1,"water":338,"channels":({"chat",}),"per":30,"birthday":1798002810,"class":"beggar","default_actions":,"race":"人类","kee":100,"gender":"男性","con":30,"max_gin":100,"cor":30,"potential":25154840,"spi":30,"max_kee":100,"name":"花紫丐","mud_age":9868,"int":30,"eff_gin":100,"id":"huazi","combat_exp":100625471,"actions":,"cps":30,"food":339,"learned_points":126,"kar":30,"eff_sen":100,"age":14,"eff_kee":100,"str":30,"family":(["enter_time":1798011158,"privs":0,"title":"弟子","master_id":"beggarhead","family_name":"花紫会","master_name":"陆得财","generation":5,]),"max_sen":100,"gin":27,])
+skills (["unarmed":80,"staff":90,"blade":70,"throwing":60,"force":100,"parry":60,"dodge":100,"perception":80,"stealing":40,"spicyclaw":100,"serpentforce":100,])
+learned (["unarmed":0,"staff":0,"blade":0,"throwing":0,"force":0,"parry":0,"dodge":0,"perception":0,"stealing":0,"spicyclaw":0,"serpentforce":0,])
+skill_map (["unarmed":"spicyclaw","force":"serpentforce",])
+autoload ({})

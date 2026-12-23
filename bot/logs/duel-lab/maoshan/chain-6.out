@@ -1,0 +1,26 @@
+  1 part 九、补做：阴界传送符（只画不用；上一遍贴符时僵尸反过来打人，画不成）
+  2 walk 城隍庙
+  3 cmd get paper seal
+  4 cmd scribe earth-warp on paper seal
+  5 cmd inventory
+  6 drop sheet
+  7 home
+登录在：饮风客栈（ok）
+配着：gouyee；咒文配着：necromancy；法术配着：None；内力上限 450
+======== 九、补做：阴界传送符（只画不用；上一遍贴符时僵尸反过来打人，画不成） ========
+第 1 步 part 九、补做：阴界传送符（只画不用；上一遍贴符时僵尸反过来打人，画不成）：成（0 秒）
+走到 城隍庙：到了（城隍庙，1 秒）
+第 2 步 walk 城隍庙：成（1 秒）
+第 3 步 cmd get paper seal：成（1 秒）
+   前后：精 200/200  气 192/193  神 350/350  内力 710/450  灵力 400/400  法力 1000/1000 → 精 200/200  气 192/193  神 350/350  内力 710/450  灵力 400/400  法力 1000/1000
+第 4 步 cmd scribe earth-warp on paper seal：成（2 秒）
+第 5 步 cmd inventory：成（1 秒）
+第 6 步 drop sheet：没成（1 秒）
+走到 城隍庙：到了（城隍庙，0 秒）
+第 7 步 home：成（0 秒）
+技能：dodge 40 force 30 gouyee 60* literate 70 magic 40 necromancy 100* parry 40 scratching 100* spells 100 sword 40 taoism 100 unarmed 30
+精 200/200  气 192/193  神 350/350  内力 710/450  法力 0/0  经验 162446931  潜能 40609994
+走到 城隍庙：到了（城隍庙，0 秒）
+> save: 档案储存完毕。 > > ▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相
+记录：/home/user/project/mud_player/mud-migration-20261130/bot/logs/duel-lab/maoshan/demo-maoshan-20261223-174215.txt
+演示记录：/home/user/project/mud_player/mud-migration-20261130/bot/tools/../../evidence/於兰天武/schools/演示-茅山派-maoshan-20261223-174204.txt

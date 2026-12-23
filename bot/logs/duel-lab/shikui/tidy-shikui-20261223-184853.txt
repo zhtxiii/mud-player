@@ -1,0 +1,802 @@
+18:43:24 配着：fonxanforce；咒文配着：None；法术配着：None；内力上限 13
+18:43:25 走到 城隍庙：到了（城隍庙，1 秒）
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> hp
+▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132 > > ▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132
+> inventory
+你身上带著下列这些东西(负重 3%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) □布衣(Cloth) 三十五文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) □布衣(Cloth) 三十
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> hp
+▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132 > > ▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132
+> inventory
+你身上带著下列这些东西(负重 4%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) □布衣(Cloth) 三十五文钱(Coin) > > 你身上带著下列这些东西(负重 4%)： 包子(Dumpling) 
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> hp
+▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132 > > ▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132
+> inventory
+你身上带著下列这些东西(负重 5%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpl
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> hp
+▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132 > > ▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132
+> inventory
+你身上带著下列这些东西(负重 6%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpl
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> hp
+▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132 > > ▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132
+> inventory
+你身上带著下列这些东西(负重 7%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpl
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> hp
+▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132 > > ▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132
+> inventory
+你身上带著下列这些东西(负重 8%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpl
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> hp
+▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132 > > ▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132
+> inventory
+你身上带著下列这些东西(负重 9%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpl
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> hp
+▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132 > > ▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132
+> inventory
+你身上带著下列这些东西(负重 10%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dump
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> hp
+▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132 > > ▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132
+> inventory
+你身上带著下列这些东西(负重 11%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dump
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> hp
+▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132 > > ▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132
+> inventory
+你身上带著下列这些东西(负重 12%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dump
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> hp
+▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132 > > ▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132
+> inventory
+你身上带著下列这些东西(负重 13%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dump
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> hp
+▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132 > > ▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132
+> inventory
+你身上带著下列这些东西(负重 14%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dump
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> hp
+▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132 > > ▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132
+> inventory
+你身上带著下列这些东西(负重 15%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dump
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你附近没有这样东西。 > > 你附近没有这样东西。
+18:47:20    第 1 趟：捡了 包子 264 件
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> hp
+▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132 > > ▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132
+> inventory
+你身上带著下列这些东西(负重 25%)： 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dum
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> hp
+▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132 > > ▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132
+> inventory
+你身上带著下列这些东西(负重 34%)： 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wine
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> hp
+▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132 > > ▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132
+> inventory
+你身上带著下列这些东西(负重 44%)： 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wine
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> hp
+▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132 > > ▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 103/ 103 (100%) 内力： 19/ 13 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 0/ 400 潜能： 1391639 饮水： 0/ 400 经验： 5571132
+> inventory
+你身上带著下列这些东西(负重 53%)： 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wine
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你附近没有这样东西。 > > 你附近没有这样东西。
+18:48:42    第 1 趟：捡了 酒袋 92 件
+18:48:44 走到 客房2：到了（客房2，3 秒）
+> drop all
+你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛皮酒袋。 你丢下一个牛
+18:48:48    期间：精 100/100  气 103/103  神 100/100  内力 19/13  灵力 0/0  法力 0/0
+> inventory
+目前你身上没有任何东西。 > > 目前你身上没有任何东西。
+18:48:49    到 客房2，放下 356 件；身上还有：目前你身上没有任何东西。 > > 目前你身上没有任何东西。
+18:48:49    地上已经没有干粮和酒袋了（一共搬走 356 件）
+18:48:49 第 1 步 tidy 客房2：成（325 秒）
+18:48:51 走到 城隍庙：到了（城隍庙，2 秒）
+18:48:51 第 2 步 home：成（2 秒）
+18:48:51 技能：dodge 3 fonxanforce 5* force 15 literate 16 parry 2 unarmed 3
+18:48:51 精 100/100  气 103/103  神 100/100  内力 19/13  法力 0/0  经验 5571132  潜能 1391639
+18:48:52 走到 城隍庙：到了（城隍庙，1 秒）

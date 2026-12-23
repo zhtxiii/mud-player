@@ -1,0 +1,31 @@
+登录在：饮风客栈（ok）
+走到 城隍庙：到了（城隍庙，1 秒）
+带着 0 个酒袋、0 个包子
+走到 饮风客栈：到了（饮风客栈，1 秒）
+走到 广场：到了（广场，1 秒）
+从广场走 north north east：到了（谷物加工厂）
+往回走 west south south：到了（广场）
+从广场走 north west：到了（安记钱庄）
+换了零钱：0 两银子，100 文钱
+走到 饮风客栈：到了（饮风客栈，2 秒）
+走到 广场：到了（广场，1 秒）
+从广场走 north north north north north east east east：到了（工作站2）
+有吃有喝了：水 255，食物 285
+往回走 west west west south south south south south：到了（广场）
+从广场走 north north east：到了（谷物加工厂）
+往回走 west south south：到了（广场）
+从广场走 north west：到了（安记钱庄）
+换了零钱：0 两银子，455 文钱
+走到 饮风客栈：到了（饮风客栈，2 秒）
+现有 14 个酒袋、44 个包子
+走到 广场：到了（广场，1 秒）
+从广场走 north north north north north east east east：到了（工作站2）
+备好了（装满了 14 个酒袋）：水 421/400，食物 451/400
+第 1 步 provision：成（200 秒）
+fonxanforce → 2 级：refused: 你要向谁求教？ > > 你要向谁求教？
+第 2 步 learn fonxanforce 2 master swordsman：没成（1 秒）
+技能：dodge 3 fonxanforce 0 force 15 parry 2 unarmed 3
+气 100/100  内力 0/0  法力 0/0  经验 22069  潜能 5513
+走到 城隍庙：到了（城隍庙，4 秒）
+> save: 档案储存完毕。 > > 你目前所学过的技能： dodge (dodge) - 初学乍练 3/1 fonxanforce (fonxanforce) - 初学乍练
+记录：/home/user/project/mud_player/mud-migration-20261130/bot/logs/duel-lab/shikui/step-20261223-144346.txt

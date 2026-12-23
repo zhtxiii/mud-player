@@ -1,0 +1,40 @@
+ 3 learn mystforce 30
+ 4 enable force mystforce
+ 5 learn force 80
+ 6 learn mystforce 100
+ 7 learn literate 150
+ 8 learn music 100
+ 9 learn instruments 70
+10 learn dodge 100
+11 learn move 100
+12 learn perception 80
+13 learn parry 90
+14 learn sword 100
+15 learn unarmed 60
+16 learn mysterrier 120
+17 push 100
+18 learn mystsword 100
+19 home
+登录在：饮风客栈（ok）
+配着：mystforce；咒文配着：None；内力上限 10
+走到 城隍庙：到了（城隍庙，1 秒）
+带着 8 个酒袋、24 个包子
+走到 饮风客栈：到了（饮风客栈，1 秒）
+现有 8 个酒袋、24 个包子
+走到 广场：到了（广场，1 秒）
+从广场走 north north north north north east east east：到了（工作站2）
+备好了（装满了 8 个酒袋）：水 406/400，食物 438/400
+备粮：成
+走到 曼雩台2：到了（曼雩台2，18 秒）
+mystforce → 30 级：done
+第 1 步 learn mystforce 30：成（18 秒）
+第 2 步 enable force mystforce：成（1 秒）
+5 分：force 50 级  课 31（6/分）  气 8  内力 18/14  精 80  神 100  法力 0/0  exercise 7 learn 31 内力增强了 4
+10 分：force 53 级  课 58（6/分）  气 102  内力 27/15  精 80  神 100  法力 0/0  exercise 13 learn 58 内力增强了 5
+force → 80 级：stopped
+第 3 步 learn force 80：没成（734 秒）
+技能：force 55 mystforce 30* unarmed 5
+精 90/100  气 48/102  神 100/100  内力 31/17  法力 0/0  经验 2016371  潜能 503068
+走到 城隍庙：到了（城隍庙，15 秒）
+> save: 档案储存完毕。 > > ▼ 【 书 生 】步玄派第八代弟子 步玄生(Buxuan) 精： 80/ 100 (100%) 灵力： 0/ 0 (+0) 气： 35/
+记录：/home/user/project/mud_player/mud-migration-20261130/bot/logs/duel-lab/buxuan/plan-步玄派-3-20261223-160145.txt

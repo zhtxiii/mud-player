@@ -1,0 +1,41 @@
+ 3 learn force 40
+ 4 learn fonxanforce 60
+ 5 enable force fonxanforce
+ 6 learn literate 60
+ 7 learn unarmed 40
+ 8 learn liuh-ken 60
+ 9 learn dodge 80
+10 learn parry 120
+11 push 50
+12 learn chaos-steps 100
+13 learn sword 150
+14 learn fonxansword 150
+15 home
+登录在：饮风客栈（ok）
+配着：None；咒文配着：None；内力上限 0
+走到 城隍庙：到了（城隍庙，1 秒）
+带着 3 个酒袋、23 个包子
+走到 饮风客栈：到了（饮风客栈，1 秒）
+走到 广场：到了（广场，1 秒）
+从广场走 north north east：到了（谷物加工厂）
+往回走 west south south：到了（广场）
+从广场走 north west：到了（安记钱庄）
+换了零钱：2 两银子，200 文钱
+走到 饮风客栈：到了（饮风客栈，2 秒）
+现有 8 个酒袋、43 个包子
+走到 广场：到了（广场，1 秒）
+从广场走 north north north north north east east east：到了（工作站2）
+备好了（装满了 8 个酒袋）：水 413/400，食物 413/400
+备粮：成
+走到 淳风武馆大厅：到了（淳风武馆大厅，4 秒）
+5 分：force 36 级  课 32（6/分）  气 100  内力 0/0  精 11  神 100  法力 0/0  learn 32
+force 到 40 级：49 课，145 轮，用时 498 秒
+force → 40 级：done
+第 1 步 learn force 40：成（503 秒）
+fonxanforce → 60 级：stopped
+第 2 步 learn fonxanforce 60：没成（24 秒）
+技能：dodge 2 fonxanforce 1 force 40 parry 1 unarmed 3
+精 12/100  气 100/100  神 100/100  内力 0/0  法力 0/0  经验 100253234  潜能 25061729
+走到 城隍庙：到了（城隍庙，2 秒）
+> save: 档案储存完毕。 > > ▼ 【 剑 士 】封山剑派第十四代弟子 封山客(Fengshan) 精： 2/ 100 (100%) 灵力： 0/ 0 (+0) 气： 
+记录：/home/user/project/mud_player/mud-migration-20261130/bot/logs/duel-lab/fengshan/plan-封山剑派-3-20261223-154626.txt

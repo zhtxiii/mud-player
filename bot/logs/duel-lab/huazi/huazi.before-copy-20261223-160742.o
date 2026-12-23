@@ -1,0 +1,5 @@
+#/obj/user.c
+dbase (["sen":100,"title":"花紫会第五代弟子","gift_tag":1,"water":338,"channels":({"chat",}),"per":30,"birthday":1798002810,"class":"beggar","default_actions":,"race":"人类","kee":100,"gender":"男性","con":30,"max_gin":100,"cor":30,"potential":25154840,"spi":30,"max_kee":100,"name":"花紫丐","mud_age":9868,"int":30,"eff_gin":100,"id":"huazi","combat_exp":100625471,"actions":,"cps":30,"food":339,"learned_points":126,"kar":30,"eff_sen":100,"age":14,"eff_kee":100,"str":30,"family":(["enter_time":1798011158,"privs":0,"title":"弟子","master_id":"beggarhead","family_name":"花紫会","master_name":"陆得财","generation":5,]),"max_sen":100,"gin":27,])
+skills (["force":50,"unarmed":4,"dodge":2,"parry":1,])
+learned (["force":0,"unarmed":8,"dodge":0,"parry":4,])
+autoload ({})

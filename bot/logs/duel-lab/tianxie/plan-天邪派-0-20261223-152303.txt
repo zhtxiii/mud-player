@@ -1,0 +1,303 @@
+15:10:52 配着：None；咒文配着：None；内力上限 0
+15:10:53 走到 城隍庙：到了（城隍庙，1 秒）
+> inventory
+你身上带著下列这些东西(负重 2%)： □布衣(Cloth) 五文钱(Coin) > 晚月舞捡起一个牛皮酒袋。 > 你身上带著下列这些东西(负重 2%)： □布衣(Cloth) 五文钱(Coin) > 晚月舞捡起一个牛皮酒袋。 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+> get wineskin
+你捡起一个牛皮酒袋。 > 晚月舞捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 > 晚月舞捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > 晚月舞捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 > 晚月舞捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > 晚月舞捡起一个牛皮酒袋。 绝尘徒走了过来。 你捡起一个牛皮酒袋。 > 晚月舞捡起一个牛皮酒袋。 绝尘徒走了过来。
+> get wineskin
+你捡起一个牛皮酒袋。 > 晚月舞捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 > 晚月舞捡起一个牛皮酒袋。 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+> get wineskin
+你捡起一个牛皮酒袋。 > 你捡起一个牛皮酒袋。
+> get wineskin
+绝尘徒捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 > 绝尘徒捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > 绝尘徒捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 > 绝尘徒捡起一个牛皮酒袋。
+> get wineskin
+晚月舞捡起一个包子。 你附近没有这样东西。 > 晚月舞捡起一个包子。 你附近没有这样东西。
+> inventory
+你身上带著下列这些东西(负重 5%)： 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin) > 你身上带著下列这些东西(负重 5%)： 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin)
+> get dumpling
+你捡起一个包子。 > 绝尘徒捡起一个包子。 晚月舞捡起一个包子。 > 你捡起一个包子。 > 绝尘徒捡起一个包子。 晚月舞捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 绝尘徒捡起一个包子。 晚月舞捡起一个包子。 你捡起一个包子。 > 绝尘徒捡起一个包子。 晚月舞捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 绝尘徒捡起一个包子。 晚月舞捡起一个包子。 你捡起一个包子。 > 绝尘徒捡起一个包子。 晚月舞捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 绝尘徒捡起一个包子。 晚月舞捡起一个包子。 你捡起一个包子。 > 绝尘徒捡起一个包子。 晚月舞捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 晚月舞捡起一个包子。 绝尘徒捡起一个包子。 你捡起一个包子。 > 晚月舞捡起一个包子。 绝尘徒捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 晚月舞捡起一个包子。 绝尘徒捡起一个包子。 你捡起一个包子。 > 晚月舞捡起一个包子。 绝尘徒捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 绝尘徒捡起一个包子。 晚月舞捡起一个包子。 你捡起一个包子。 > 绝尘徒捡起一个包子。 晚月舞捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 绝尘徒捡起一个包子。 晚月舞捡起一个包子。 你捡起一个包子。 > 绝尘徒捡起一个包子。 晚月舞捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 绝尘徒捡起一个包子。 晚月舞捡起一个包子。 你捡起一个包子。 > 绝尘徒捡起一个包子。 晚月舞捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 绝尘徒捡起一个包子。 晚月舞捡起一个包子。 你捡起一个包子。 > 绝尘徒捡起一个包子。 晚月舞捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 绝尘徒捡起一个包子。 晚月舞捡起一个包子。 你捡起一个包子。 > 绝尘徒捡起一个包子。 晚月舞捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 晚月舞捡起一个包子。 绝尘徒捡起一个包子。 你捡起一个包子。 > 晚月舞捡起一个包子。 绝尘徒捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 晚月舞捡起一个包子。 绝尘徒捡起一个包子。 你捡起一个包子。 > 晚月舞捡起一个包子。 绝尘徒捡起一个包子。
+> get dumpling
+晚月舞捡起一个包子。 你捡起一个包子。 > 绝尘徒捡起一个包子。 晚月舞捡起一个包子。 你捡起一个包子。 > 绝尘徒捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 晚月舞捡起一个包子。 绝尘徒捡起一个包子。 你捡起一个包子。 > 晚月舞捡起一个包子。 绝尘徒捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 晚月舞捡起一个包子。 绝尘徒捡起一个包子。 你捡起一个包子。 > 晚月舞捡起一个包子。 绝尘徒捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 晚月舞捡起一个包子。 绝尘徒捡起一个包子。 你捡起一个包子。 > 晚月舞捡起一个包子。 绝尘徒捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 绝尘徒捡起一个包子。 晚月舞捡起一个包子。 你捡起一个包子。 > 绝尘徒捡起一个包子。 晚月舞捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 晚月舞捡起一个包子。 绝尘徒捡起一个包子。 你捡起一个包子。 > 晚月舞捡起一个包子。 绝尘徒捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 绝尘徒捡起一个包子。 你捡起一个包子。 > 绝尘徒捡起一个包子。 晚月舞捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 绝尘徒捡起一个包子。 你捡起一个包子。 > 绝尘徒捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 绝尘徒捡起一个包子。 你捡起一个包子。 > 绝尘徒捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 绝尘徒捡起一个包子。 晚月舞往西离开。 你捡起一个包子。 > 绝尘徒捡起一个包子。 晚月舞往西离开。
+> get dumpling
+绝尘徒捡起一个包子。 你捡起一个包子。 > ▼ 【 平 民 】普通百姓 天邪客(Tianxie) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 162/ 400 潜能： 25178681 饮水： 162/ 400 经验： 100720829 > 绝尘徒捡起一个包子。 你捡起一个包子。
+> inventory
+你身上带著下列这些东西(负重 6%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin) > > 你身上带著下列这些东西(负重 6%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包
+15:11:28 带着 7 个酒袋、24 个包子
+15:11:30 走到 饮风客栈：到了（饮风客栈，2 秒）
+> inventory
+你身上带著下列这些东西(负重 6%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin) > > 你身上带著下列这些东西(负重 6%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包
+> inventory
+你身上带著下列这些东西(负重 6%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin) > 你身上带著下列这些东西(负重 6%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(
+15:11:33 走到 广场：到了（广场，1 秒）
+15:11:36 从广场走 north north east：到了（谷物加工厂）
+> inventory
+你身上带著下列这些东西(负重 6%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin) > > 你身上带著下列这些东西(负重 6%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包
+> work
+你辛苦的工作终于结束了，可人也累的要死。 老板对你说：这是你的工钱。 > > 你辛苦的工作终于结束了，可人也累的要死。 老板对你说：这是你的工钱。
+> inventory
+你身上带著下列这些东西(负重 6%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin) > > 你身上带著下列这些东西(负重 6%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包
+15:11:42 往回走 west south south：到了（广场）
+15:11:43 从广场走 north west：到了（安记钱庄）
+> inventory
+你身上带著下列这些东西(负重 6%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin) > > 你身上带著下列这些东西(负重 6%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包
+> convert 1 silver to coin
+你从身上取出一两银子，换成一百文钱。 > 绝尘徒从身上取出一两银子，换成一百文钱。 > 你从身上取出一两银子，换成一百文钱。 > 绝尘徒从身上取出一两银子，换成一百文钱。
+> inventory
+你身上带著下列这些东西(负重 6%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百零五文钱(Coin) > 你身上带著下列这些东西(负重 6%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 
+15:11:46 换了零钱：1 两银子，100 文钱
+15:11:48 走到 饮风客栈：到了（饮风客栈，2 秒）
+> inventory
+你身上带著下列这些东西(负重 7%)： 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 八十五文钱(Coin) > 店小二用脖子上的毛巾抹了抹手，说道：这位小兄弟，请进请进。 你身上带著下列这些东西(负重 7%)： 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dum
+15:11:49 现有 8 个酒袋、24 个包子
+15:11:51 走到 广场：到了（广场，1 秒）
+15:11:56 从广场走 north north north north north east east east：到了（工作站2）
+> fill wineskin
+你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。 > 晚月舞拿起包子咬了几口。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > 晚月舞拿起包子咬了几口。 > 你丢下一个牛皮酒袋。 > 晚月舞拿起包子咬了几口。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > 晚月舞将剩下的包子吃得乾乾净净。
+> drop wineskin
+你丢下一个牛皮酒袋。 > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > 晚月舞拿起包子咬了几口。 > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > 晚月舞拿起包子咬了几口。
+> drop wineskin
+你丢下一个牛皮酒袋。 > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > 晚月舞往西离开。 > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > 晚月舞往西离开。
+> drop wineskin
+你丢下一个牛皮酒袋。 > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> get all
+你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 Ok。 > > 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 Ok。
+> drink wineskin
+你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 绝尘徒丢下一个牛皮酒袋。 > 你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 绝尘徒丢下一个牛皮酒袋。
+> drink wineskin
+你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 绝尘徒丢下一个牛皮酒袋。 > 你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 绝尘徒丢下一个牛皮酒袋。
+> drink wineskin
+你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 绝尘徒丢下一个牛皮酒袋。 > 你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 绝尘徒丢下一个牛皮酒袋。
+> drink wineskin
+你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 绝尘徒丢下一个牛皮酒袋。 > 你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 绝尘徒丢下一个牛皮酒袋。
+> drink wineskin
+你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 绝尘徒丢下一个牛皮酒袋。 > 你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 绝尘徒丢下一个牛皮酒袋。
+> drink wineskin
+你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 绝尘徒丢下一个牛皮酒袋。 > 你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 绝尘徒丢下一个牛皮酒袋。
+> drink wineskin
+你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 绝尘徒丢下一个牛皮酒袋。 > 你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 绝尘徒丢下一个牛皮酒袋。
+> drink wineskin
+你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 绝尘徒捡起一个牛皮酒袋。 绝尘徒捡起一个牛皮酒袋。 绝尘徒捡起一个牛皮酒袋。 绝尘徒捡起一个牛皮酒袋。 绝尘徒捡起一个牛皮酒袋。 绝尘徒捡起一个牛皮酒袋。 绝尘徒捡起一个牛皮酒袋。 > 你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 绝尘徒捡起一个牛皮酒袋。 绝尘徒捡起一个牛皮酒袋。 绝尘徒捡起一个牛皮酒袋。 绝尘徒捡起一个牛皮酒袋。 绝尘徒捡起一个牛皮酒袋。 绝尘徒捡起一个牛皮酒袋。 绝尘徒捡起一个牛皮酒袋。
+> drink wineskin
+你拿起牛皮酒袋咕噜噜地喝了几口清水。 > > 你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 绝尘徒拿起牛皮酒袋咕噜噜地喝了几口清水。
+> eat dumpling
+你拿起包子咬了几口。 > 你拿起包子咬了几口。
+> eat dumpling
+你拿起包子咬了几口。 > 绝尘徒拿起牛皮酒袋咕噜噜地喝了几口清水。 > 你拿起包子咬了几口。 > 绝尘徒拿起牛皮酒袋咕噜噜地喝了几口清水。
+> eat dumpling
+你将剩下的包子吃得乾乾净净。 > > 你将剩下的包子吃得乾乾净净。 > 绝尘徒拿起牛皮酒袋咕噜噜地喝了几口清水。
+> eat dumpling
+你拿起包子咬了几口。 > > 你拿起包子咬了几口。
+> eat dumpling
+你拿起包子咬了几口。 > 你拿起包子咬了几口。
+15:12:29 备好了（装满了 8 个酒袋）：水 427/400，食物 457/400
+15:12:29 第 1 步 provision：成（97 秒）
+15:12:40 走到 水烟阁正厅：到了（水烟阁正厅，11 秒）
+15:12:40 第 2 步 walk 水烟阁正厅：成（10 秒）
+> apprentice master fighter
+你想要拜萧辟尘为师。 萧辟尘说道：我天邪派门规甚严，小兄弟如果真的有心，且发个誓(swear)来。 > > 你想要拜萧辟尘为师。 萧辟尘说道：我天邪派门规甚严，小兄弟如果真的有心，且发个誓(swear)来。
+15:12:41 第 3 步 cmd apprentice master fighter 誓：成（1 秒）
+> swear 守门规
+你发誓道：守门规 萧辟尘说道：这就是了。 萧辟尘决定收你为弟子。 你跪了下来向萧辟尘恭恭敬敬地磕了四个响头，叫道：「师父！」 恭喜您成为天邪派的第十七代弟子。 > > 你发誓道：守门规 萧辟尘说道：这就是了。 萧辟尘决定收你为弟子。 你跪了下来向萧辟尘恭恭敬敬地磕了四个响头，叫道：「师父！」 恭喜您成为天邪派的第十七代弟子。
+15:12:42 第 4 步 until swear 守门规 代弟子 3：成（1 秒）
+> learn force from master fighter
+你向萧辟尘请教有关「force」的疑问。 你听了萧辟尘的指导，似乎有些心得。 你的「force」进步了！ > > 你向萧辟尘请教有关「force」的疑问。 你听了萧辟尘的指导，似乎有些心得。 你的「force」进步了！
+15:12:43 force：一课耗精 22
+15:17:46 5 分：force 25 级  课 31（6/分）  气 100  内力 0/0  精 17  神 100  法力 0/0  learn 31
+15:20:16 force 到 30 级：43 课，126 轮，用时 453 秒
+15:20:16 force → 30 级：done
+15:20:16 第 5 步 learn force 30：成（453 秒）
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 409/ 400 潜能： 25178637 饮水： 379/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 409/ 400 潜能： 25178637 饮水： 379/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 10/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 408/ 400 潜能： 25178637 饮水： 378/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 408/ 400 潜能： 25178637 饮水： 378/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 408/ 400 潜能： 25178637 饮水： 378/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 408/ 400 潜能： 25178637 饮水： 378/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 10/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 407/ 400 潜能： 25178637 饮水： 377/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 407/ 400 潜能： 25178637 饮水： 377/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 407/ 400 潜能： 25178637 饮水： 377/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 407/ 400 潜能： 25178637 饮水： 377/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 10/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 406/ 400 潜能： 25178637 饮水： 376/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 406/ 400 潜能： 25178637 饮水： 376/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 406/ 400 潜能： 25178637 饮水： 376/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 10/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 405/ 400 潜能： 25178637 饮水： 375/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 405/ 400 潜能： 25178637 饮水： 375/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 405/ 400 潜能： 25178637 饮水： 375/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 10/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 404/ 400 潜能： 25178637 饮水： 374/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 404/ 400 潜能： 25178637 饮水： 374/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 404/ 400 潜能： 25178637 饮水： 374/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 10/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 403/ 400 潜能： 25178637 饮水： 373/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 403/ 400 潜能： 25178637 饮水： 373/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 403/ 400 潜能： 25178637 饮水： 373/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 10/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 402/ 400 潜能： 25178637 饮水： 372/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 402/ 400 潜能： 25178637 饮水： 372/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 402/ 400 潜能： 25178637 饮水： 372/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 10/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 401/ 400 潜能： 25178637 饮水： 371/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 401/ 400 潜能： 25178637 饮水： 371/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 401/ 400 潜能： 25178637 饮水： 371/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 401/ 400 潜能： 25178637 饮水： 371/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 401/ 400 潜能： 25178637 饮水： 371/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 10/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 400/ 400 潜能： 25178637 饮水： 370/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 400/ 400 潜能： 25178637 饮水： 370/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 400/ 400 潜能： 25178637 饮水： 370/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 10/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 399/ 400 潜能： 25178637 饮水： 369/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 平 民 】天邪派第十七代弟子 天邪客(Tianxie) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 399/ 400 潜能： 25178637 饮水： 369/ 400 经验： 100720829 > 你向萧辟尘请教有关「celestial」的疑问。 你今天太累了，结果什麽也没有学到。
+15:22:54 celestial → 1 级：absent
+15:22:54 第 6 步 learn celestial 1：没成（158 秒）
+15:22:54 技能：celestial 0 dodge 2 force 30 parry 1 unarmed 4
+15:22:54 气 100/100  内力 0/0  法力 0/0  经验 100720829  潜能 25178637
+15:23:02 走到 城隍庙：到了（城隍庙，8 秒）

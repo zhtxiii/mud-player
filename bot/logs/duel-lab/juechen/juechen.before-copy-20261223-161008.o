@@ -1,0 +1,6 @@
+#/obj/user.c
+dbase (["八卦阵":1,"sen":100,"title":"绝尘派第二代弟子","gift_tag":1,"water":332,"channels":({"chat",}),"per":30,"birthday":1798002855,"mana":1500,"class":"taoist","default_actions":,"race":"人类","kee":102,"gender":"男性","con":30,"max_gin":475,"cor":30,"potential":25198992,"spi":30,"max_kee":490,"name":"绝尘徒","mud_age":9332,"int":30,"eff_gin":100,"id":"juechen","combat_exp":100801962,"actions":,"cps":30,"food":332,"learned_points":215,"kar":30,"force":3100,"atman":1500,"eff_sen":100,"max_force":1560,"age":14,"max_atman":1500,"eff_kee":102,"str":30,"family":(["enter_time":1798009973,"privs":0,"title":"弟子","master_id":"master outer","family_name":"绝尘派","master_name":"绝尘子","generation":2,]),"max_sen":475,"max_mana":1500,"gin":100,])
+skills (["force":120,"tao-mystery":120,"literate":120,"unarmed":80,"magic-array":120,"staff":100,"juechen-force":120,"dodge":100,"magic":150,"perception":100,"sword":100,"jingang-staff":100,"spells":150,"parry":120,])
+learned (["force":0,"tao-mystery":0,"literate":0,"unarmed":0,"magic-array":0,"staff":0,"juechen-force":0,"dodge":0,"magic":0,"perception":0,"sword":0,"jingang-staff":0,"spells":0,"parry":0,])
+skill_map (["force":"juechen-force","staff":"jingang-staff","spells":"magic-array",])
+autoload ({"/obj/money/coin:5",})

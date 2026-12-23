@@ -1,0 +1,50 @@
+ 2 until apprentice beggarhead 代弟子 200
+ 3 learn force 100
+ 4 learn serpentforce 100
+ 5 enable force serpentforce
+ 6 learn unarmed 80
+ 7 learn dodge 100
+ 8 learn staff 90
+ 9 learn blade 70
+10 learn parry 60
+11 learn throwing 60
+12 learn perception 80
+13 learn stealing 40
+14 push 80
+15 learn spicyclaw 100
+16 home
+登录在：饮风客栈（ok）
+配着：None；咒文配着：None；内力上限 0
+走到 城隍庙：到了（城隍庙，1 秒）
+带着 0 个酒袋、22 个包子
+走到 饮风客栈：到了（饮风客栈，1 秒）
+走到 广场：到了（广场，1 秒）
+从广场走 north north east：到了（谷物加工厂）
+往回走 west south south：到了（广场）
+从广场走 north west：到了（安记钱庄）
+换了零钱：0 两银子，100 文钱
+走到 饮风客栈：到了（饮风客栈，2 秒）
+走到 广场：到了（广场，1 秒）
+从广场走 north north north north north east east east：到了（工作站2）
+有吃有喝了：水 263，食物 294
+往回走 west west west south south south south south：到了（广场）
+从广场走 north north east：到了（谷物加工厂）
+往回走 west south south：到了（广场）
+从广场走 north west：到了（安记钱庄）
+换了零钱：1 两银子，185 文钱
+走到 饮风客栈：到了（饮风客栈，2 秒）
+现有 8 个酒袋、41 个包子
+走到 广场：到了（广场，1 秒）
+从广场走 north north north north north east east east：到了（工作站2）
+备好了（装满了 8 个酒袋）：水 408/400，食物 409/400
+备粮：成
+第 1 步 until apprentice beggarhead 代弟子 200：成（63 秒）
+走到 福林大街：到了（福林大街，13 秒）
+5 分：force 33 级  课 38（7/分）  气 100  内力 0/0  精 2  神 100  法力 0/0  learn 38
+force → 100 级：stopped
+第 2 步 learn force 100：没成（433 秒）
+技能：dodge 2 force 35 parry 1 unarmed 4
+精 4/100  气 100/100  神 100/100  内力 0/0  法力 0/0  经验 100625471  潜能 25154777
+走到 城隍庙：到了（城隍庙，10 秒）
+> save: 档案储存完毕。 > 晚月舞走了过来。 > ▼ 【 叫化子 】花紫会第五代弟子 花紫丐(Huazi) 精： 4/ 100 (100%) 灵力： 0/ 0 (+0)
+记录：/home/user/project/mud_player/mud-migration-20261130/bot/logs/duel-lab/huazi/plan-花紫会-2-20261223-154634.txt

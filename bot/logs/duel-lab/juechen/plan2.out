@@ -1,0 +1,35 @@
+ 4 learn juechen-force 30
+ 5 enable force juechen-force
+ 6 learn force 120
+ 7 learn juechen-force 120
+ 8 learn tao-mystery 120
+ 9 learn magic 150
+10 learn spells 150
+11 learn literate 120
+12 learn dodge 100
+13 learn parry 120
+14 learn sword 100
+15 learn staff 100
+16 learn unarmed 80
+17 learn perception 100
+18 learn magic-array 120
+19 push 200
+20 learn jingang-staff 100
+21 home
+登录在：饮风客栈（ok）
+配着：None；咒文配着：None；内力上限 0
+走到 石室大厅：到了（石室大厅，9 秒）
+juechen-force：一课耗精 20
+5 分：juechen-force 23 级  课 28（6/分）  气 100  内力 0/0  精 20  神 100  法力 0/0  learn 28
+juechen-force 到 30 级：43 课，121 轮，用时 472 秒
+juechen-force → 30 级：done
+第 1 步 learn juechen-force 30：成（482 秒）
+第 2 步 enable force juechen-force：成（1 秒）
+force：一课耗精 10
+force → 120 级：stopped
+第 3 步 learn force 120：没成（52 秒）
+技能：dodge 2 force 30 juechen-force 30* parry 1 unarmed 5
+精 50/100  气 100/100  神 100/100  内力 0/0  法力 0/0  经验 100801962  潜能 25198906
+走到 城隍庙：到了（城隍庙，9 秒）
+> save: 档案储存完毕。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 50/ 100 (100%) 灵力： 0/ 0 (+0) 气： 10
+记录：/home/user/project/mud_player/mud-migration-20261130/bot/logs/duel-lab/juechen/plan-绝尘派-4-20261223-153451.txt

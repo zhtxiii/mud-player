@@ -30,5 +30,55 @@
  "xingchener": {
   "password": "<PASSWORD-lab-password>",
   "name": "顾星尘二"
+ },
+ "shikui": {
+  "password": "<PASSWORD-lab-password>",
+  "name": "试傀",
+  "gender": "m"
+ },
+ "fengshan": {
+  "password": "<PASSWORD-lab-password>",
+  "name": "封山客",
+  "gender": "m"
+ },
+ "huazi": {
+  "password": "<PASSWORD-lab-password>",
+  "name": "花紫丐",
+  "gender": "m"
+ },
+ "maoshan": {
+  "password": "<PASSWORD-lab-password>",
+  "name": "茅山道",
+  "gender": "m"
+ },
+ "wanyue": {
+  "password": "<PASSWORD-lab-password>",
+  "name": "晚月舞",
+  "gender": "f"
+ },
+ "shanyan": {
+  "password": "<PASSWORD-lab-password>",
+  "name": "山烟僧",
+  "gender": "m"
+ },
+ "tianxie": {
+  "password": "<PASSWORD-lab-password>",
+  "name": "天邪客",
+  "gender": "m"
+ },
+ "juechen": {
+  "password": "<PASSWORD-lab-password>",
+  "name": "绝尘徒",
+  "gender": "m"
+ },
+ "buxuan": {
+  "password": "<PASSWORD-lab-password>",
+  "name": "步玄生",
+  "gender": "m"
+ },
+ "zhenyuan": {
+  "password": "<PASSWORD-lab-password>",
+  "name": "振远镖",
+  "gender": "m"
  }
 }

@@ -1,0 +1,290 @@
+15:10:56 配着：None；咒文配着：None；内力上限 0
+15:10:57 走到 城隍庙：到了（城隍庙，1 秒）
+> inventory
+你身上带著下列这些东西(负重 2%)： □布衣(Cloth) 五文钱(Coin) > 天邪客捡起一个牛皮酒袋。 晚月舞捡起一个牛皮酒袋。 > 你身上带著下列这些东西(负重 2%)： □布衣(Cloth) 五文钱(Coin) > 天邪客捡起一个牛皮酒袋。 晚月舞捡起一个牛皮酒袋。 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+> get wineskin
+你捡起一个牛皮酒袋。 > 天邪客捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 > 天邪客捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > 天邪客捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 > 天邪客捡起一个牛皮酒袋。
+> get wineskin
+天邪客捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 > 天邪客捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。
+> get wineskin
+你附近没有这样东西。 > 你附近没有这样东西。
+> inventory
+你身上带著下列这些东西(负重 3%)： 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin) > 你身上带著下列这些东西(负重 3%)： 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin)
+> get dumpling
+天邪客捡起一个包子。 你捡起一个包子。 > 晚月舞捡起一个包子。 > 天邪客捡起一个包子。 你捡起一个包子。 > 晚月舞捡起一个包子。
+> get dumpling
+天邪客捡起一个包子。 你捡起一个包子。 > 晚月舞捡起一个包子。 天邪客捡起一个包子。 你捡起一个包子。 > 晚月舞捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 晚月舞捡起一个包子。 你捡起一个包子。 > 晚月舞捡起一个包子。
+> get dumpling
+天邪客捡起一个包子。 你捡起一个包子。 > 晚月舞捡起一个包子。 天邪客捡起一个包子。 你捡起一个包子。 > 晚月舞捡起一个包子。
+> get dumpling
+晚月舞捡起一个包子。 你捡起一个包子。 > 晚月舞捡起一个包子。 你捡起一个包子。
+> get dumpling
+晚月舞捡起一个包子。 你捡起一个包子。 > 晚月舞捡起一个包子。 你捡起一个包子。
+> get dumpling
+天邪客捡起一个包子。 你捡起一个包子。 > 晚月舞捡起一个包子。 > 天邪客捡起一个包子。 你捡起一个包子。 > 晚月舞捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 晚月舞捡起一个包子。 你捡起一个包子。 > 晚月舞捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 晚月舞捡起一个包子。 你捡起一个包子。 > 晚月舞捡起一个包子。
+> get dumpling
+天邪客捡起一个包子。 你捡起一个包子。 > 晚月舞捡起一个包子。 天邪客捡起一个包子。 你捡起一个包子。 > 晚月舞捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 晚月舞捡起一个包子。 你捡起一个包子。 > 晚月舞捡起一个包子。
+> get dumpling
+天邪客捡起一个包子。 晚月舞捡起一个包子。 你捡起一个包子。 > 天邪客捡起一个包子。 晚月舞捡起一个包子。 你捡起一个包子。
+> get dumpling
+天邪客捡起一个包子。 晚月舞捡起一个包子。 你捡起一个包子。 > > 天邪客捡起一个包子。 晚月舞捡起一个包子。 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 你捡起一个包子。
+> get dumpling
+天邪客捡起一个包子。 晚月舞捡起一个包子。 你捡起一个包子。 > > 天邪客捡起一个包子。 晚月舞捡起一个包子。 你捡起一个包子。
+> get dumpling
+晚月舞捡起一个包子。 你捡起一个包子。 > 晚月舞捡起一个包子。 你捡起一个包子。
+> get dumpling
+晚月舞捡起一个包子。 你捡起一个包子。 > 晚月舞捡起一个包子。 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 晚月舞捡起一个包子。 你捡起一个包子。 > 晚月舞捡起一个包子。
+> get dumpling
+天邪客捡起一个包子。 晚月舞捡起一个包子。 你捡起一个包子。 > 天邪客捡起一个包子。 晚月舞捡起一个包子。 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 你捡起一个包子。 > 晚月舞捡起一个包子。
+> get dumpling
+天邪客捡起一个包子。 你捡起一个包子。 > 天邪客捡起一个包子。 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 你捡起一个包子。
+> get dumpling
+天邪客捡起一个包子。 你捡起一个包子。 > 晚月舞往西离开。 > 天邪客捡起一个包子。 你捡起一个包子。 > 晚月舞往西离开。
+> get dumpling
+你捡起一个包子。 > 天邪客捡起一个包子。 ▼ 【 平 民 】普通百姓 绝尘徒(Juechen) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 106/ 400 潜能： 25198992 饮水： 166/ 400 经验： 100801962 > 你捡起一个包子。 > 天邪客捡起一个包子。
+> inventory
+你身上带著下列这些东西(负重 4%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin) > 你身上带著下列这些东西(负重 4%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling
+15:11:28 带着 3 个酒袋、24 个包子
+15:11:30 走到 饮风客栈：到了（饮风客栈，2 秒）
+> inventory
+你身上带著下列这些东西(负重 4%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin) > > 你身上带著下列这些东西(负重 4%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpli
+> inventory
+你身上带著下列这些东西(负重 4%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin) > 你身上带著下列这些东西(负重 4%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling
+15:11:34 走到 广场：到了（广场，1 秒）
+15:11:36 从广场走 north north east：到了（谷物加工厂）
+> inventory
+你身上带著下列这些东西(负重 4%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin) > > 你身上带著下列这些东西(负重 4%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpli
+> work
+你辛苦的工作终于结束了，可人也累的要死。 老板对你说：这是你的工钱。 > > 你辛苦的工作终于结束了，可人也累的要死。 老板对你说：这是你的工钱。
+> inventory
+你身上带著下列这些东西(负重 4%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin) > > 你身上带著下列这些东西(负重 4%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpli
+15:11:42 往回走 west south south：到了（广场）
+15:11:43 从广场走 north west：到了（安记钱庄）
+> inventory
+你身上带著下列这些东西(负重 4%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin) > > 你身上带著下列这些东西(负重 4%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpli
+> convert 1 silver to coin
+你从身上取出一两银子，换成一百文钱。 > 你从身上取出一两银子，换成一百文钱。
+> inventory
+你身上带著下列这些东西(负重 4%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百零五文钱(Coin) > > 你身上带著下列这些东西(负重 4%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dum
+15:11:46 换了零钱：1 两银子，100 文钱
+15:11:48 走到 饮风客栈：到了（饮风客栈，2 秒）
+> inventory
+你身上带著下列这些东西(负重 7%)： 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin) > 店小二用脖子上的毛巾抹了抹手，说道：这位小兄弟，请进请进。 > 你身上带著下列这些东西(负重 7%)： 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin
+15:11:49 现有 8 个酒袋、24 个包子
+15:11:51 走到 广场：到了（广场，1 秒）
+15:11:56 从广场走 north north north north north east east east：到了（工作站2）
+> fill wineskin
+你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。 > 你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> get all
+你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 Ok。 > 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 Ok。
+> drink wineskin
+你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 你拿起牛皮酒袋咕噜噜地喝了几口清水。
+> drink wineskin
+你拿起牛皮酒袋咕噜噜地喝了几口清水。 > > 你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 天邪客拿起包子咬了几口。
+> drink wineskin
+你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 你拿起牛皮酒袋咕噜噜地喝了几口清水。
+> drink wineskin
+你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 你拿起牛皮酒袋咕噜噜地喝了几口清水。
+> drink wineskin
+你拿起牛皮酒袋咕噜噜地喝了几口清水。 > > 你拿起牛皮酒袋咕噜噜地喝了几口清水。 > 天邪客拿起包子咬了几口。
+> drink wineskin
+你拿起牛皮酒袋咕噜噜地喝了几口清水。 > > 你拿起牛皮酒袋咕噜噜地喝了几口清水。
+> drink wineskin
+你拿起牛皮酒袋咕噜噜地喝了几口清水。 > > 你拿起牛皮酒袋咕噜噜地喝了几口清水。
+> drink wineskin
+你拿起牛皮酒袋咕噜噜地喝了几口清水。 > > 你拿起牛皮酒袋咕噜噜地喝了几口清水。
+> eat dumpling
+你拿起包子咬了几口。 > > 你拿起包子咬了几口。
+> eat dumpling
+你拿起包子咬了几口。 > > 你拿起包子咬了几口。
+> eat dumpling
+你将剩下的包子吃得乾乾净净。 > > 你将剩下的包子吃得乾乾净净。
+> eat dumpling
+你拿起包子咬了几口。 > > 你拿起包子咬了几口。
+> eat dumpling
+你拿起包子咬了几口。 > > 你拿起包子咬了几口。
+15:12:38 备好了（装满了 8 个酒袋）：水 400/400，食物 400/400
+15:12:38 第 1 步 provision：成（102 秒）
+15:12:45 走到 迷阵7：到了（迷阵7，7 秒）
+15:12:52 第 2 步 maze：成（14 秒）
+> apprentice master outer
+你想要拜绝尘子为师。 绝尘子说道：很好小兄弟多加努力他日必定有成。 绝尘子决定收你为弟子。 你跪了下来向绝尘子恭恭敬敬地磕了四个响头，叫道：「师父！」 恭喜您成为绝尘派的第二代弟子。 > > 你想要拜绝尘子为师。 绝尘子说道：很好小兄弟多加努力他日必定有成。 绝尘子决定收你为弟子。 你跪了下来向绝尘子恭恭敬敬地磕了四个响头，叫道：「师父！」 恭喜您成为绝尘派的第二代弟子。
+15:12:54 第 3 步 until apprentice master outer 代弟子：成（1 秒）
+> learn force from master outer
+你向绝尘子请教有关「force」的疑问。 你听了绝尘子的指导，似乎有些心得。 你的「force」进步了！ > > 你向绝尘子请教有关「force」的疑问。 你听了绝尘子的指导，似乎有些心得。 你的「force」进步了！
+15:12:55 force：一课耗精 20
+15:17:55 5 分：force 26 级  课 34（7/分）  气 100  内力 0/0  精 10  神 100  法力 0/0  learn 34
+15:18:48 force 到 30 级：39 课，100 轮，用时 354 秒
+15:18:48 force → 30 级：done
+15:18:48 第 4 步 learn force 30：成（354 秒）
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 361/ 400 潜能： 25198952 饮水： 361/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 361/ 400 潜能： 25198952 饮水： 361/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 361/ 400 潜能： 25198952 饮水： 361/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 361/ 400 潜能： 25198952 饮水： 361/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 10/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 360/ 400 潜能： 25198952 饮水： 360/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 360/ 400 潜能： 25198952 饮水： 360/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 360/ 400 潜能： 25198952 饮水： 360/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 360/ 400 潜能： 25198952 饮水： 360/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 360/ 400 潜能： 25198952 饮水： 360/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 10/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 359/ 400 潜能： 25198952 饮水： 359/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 359/ 400 潜能： 25198952 饮水： 359/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 359/ 400 潜能： 25198952 饮水： 359/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 359/ 400 潜能： 25198952 饮水： 359/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 359/ 400 潜能： 25198952 饮水： 359/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 359/ 400 潜能： 25198952 饮水： 359/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 10/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 358/ 400 潜能： 25198952 饮水： 358/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 358/ 400 潜能： 25198952 饮水： 358/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 358/ 400 潜能： 25198952 饮水： 358/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 358/ 400 潜能： 25198952 饮水： 358/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 10/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 357/ 400 潜能： 25198952 饮水： 357/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 357/ 400 潜能： 25198952 饮水： 357/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 10/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 356/ 400 潜能： 25198952 饮水： 356/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 356/ 400 潜能： 25198952 饮水： 356/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 356/ 400 潜能： 25198952 饮水： 356/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 10/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 355/ 400 潜能： 25198952 饮水： 355/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 355/ 400 潜能： 25198952 饮水： 355/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 355/ 400 潜能： 25198952 饮水： 355/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 355/ 400 潜能： 25198952 饮水： 355/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 10/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 354/ 400 潜能： 25198952 饮水： 354/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 354/ 400 潜能： 25198952 饮水： 354/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 354/ 400 潜能： 25198952 饮水： 354/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 354/ 400 潜能： 25198952 饮水： 354/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 10/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 353/ 400 潜能： 25198952 饮水： 353/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 353/ 400 潜能： 25198952 饮水： 353/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。 > > ▼ 【 道 士 】绝尘派第二代弟子 绝尘徒(Juechen) 精： 0/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 353/ 400 潜能： 25198952 饮水： 353/ 400 经验： 100801962 > 你向绝尘子请教有关「juechen-force」的疑问。 你今天太累了，结果什麽也没有学到。
+15:21:26 juechen-force → 30 级：absent
+15:21:26 第 5 步 learn juechen-force 30：没成（158 秒）
+15:21:26 技能：dodge 2 force 30 juechen-force 0 parry 1 unarmed 5
+15:21:26 气 100/100  内力 0/0  法力 0/0  经验 100801962  潜能 25198952
+15:21:36 走到 城隍庙：到了（城隍庙，10 秒）

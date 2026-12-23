@@ -1,0 +1,14 @@
+== 17:26:15 demo shanyan 3  → logs/duel-lab/shanyan/chain-1.out
+   17:28:23 退出码 0
+== 17:28:23 wound fengshan
+fengshan：气 130/130（最大 240），精 50
+    已写入（原档备份：fengshan.before-wound-20261223-172823.o）
+== 17:28:23 demo fengshan (全部)  → logs/duel-lab/fengshan/chain-3.out
+   17:33:35 退出码 0
+== 17:33:35 demo wanyue (全部)  → logs/duel-lab/wanyue/chain-4.out
+   17:38:56 退出码 0
+== 17:38:56 demo buxuan (全部)  → logs/duel-lab/buxuan/chain-5.out
+   17:42:04 退出码 0
+== 17:42:04 demo maoshan 9  → logs/duel-lab/maoshan/chain-6.out
+   17:42:17 退出码 0
+== 17:42:17 链条走完

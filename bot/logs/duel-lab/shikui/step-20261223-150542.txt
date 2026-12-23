@@ -1,0 +1,135 @@
+14:58:25 走到 城隍庙：到了（城隍庙，1 秒）
+> inventory
+你身上带著下列这些东西(负重 2%)： □布衣(Cloth) 三十五文钱(Coin) > > 你身上带著下列这些东西(负重 2%)： □布衣(Cloth) 三十五文钱(Coin) > 庙祝说道：这位小老弟，捐点香火钱积点阴德吧。
+> get wineskin
+你捡起一个牛皮酒袋。 > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> inventory
+你身上带著下列这些东西(负重 5%)： 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 三十五文钱(Coin) > > 你身上带著下列这些东西(负重 5%)： 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 三十五文钱(Coin)
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > ▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 57/ 100 ( 98%) 内力： 18/ 9 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 396/ 400 潜能： 5506 饮水： 366/ 400 经验： 22069 > 你捡起一个包子。
+> inventory
+你身上带著下列这些东西(负重 7%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 三十五文钱(Coin) > > 你身上带著下列这些东西(负重 7%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumplin
+14:59:00 带着 8 个酒袋、24 个包子
+14:59:02 走到 饮风客栈：到了（饮风客栈，1 秒）
+> inventory
+你身上带著下列这些东西(负重 7%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 三十五文钱(Coin) > > 你身上带著下列这些东西(负重 7%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumplin
+> inventory
+你身上带著下列这些东西(负重 7%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 三十五文钱(Coin) > 店小二用脖子上的毛巾抹了抹手，说道：这位小老弟，请进请进。 > 你身上带著下列这些东西(负重 7%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dum
+14:59:03 现有 8 个酒袋、24 个包子
+14:59:05 走到 广场：到了（广场，1 秒）
+14:59:08 从广场走 north north north north north east east east：到了（工作站2）
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> get all
+你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 Ok。 > > 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 Ok。
+> drink wineskin
+你拿起牛皮酒袋咕噜噜地喝了几口清水。 > > 你拿起牛皮酒袋咕噜噜地喝了几口清水。
+> drink wineskin
+你拿起牛皮酒袋咕噜噜地喝了几口清水。 > > 你拿起牛皮酒袋咕噜噜地喝了几口清水。
+> eat dumpling
+你拿起包子咬了几口。 > > 你拿起包子咬了几口。
+14:59:26 备好了（装满了 8 个酒袋）：水 423/400，食物 453/400
+14:59:26 第 1 步 provision：成（62 秒）
+14:59:31 走到 淳风武馆大厅：到了（淳风武馆大厅，5 秒）
+14:59:31 第 2 步 walk 淳风武馆大厅：成（4 秒）
+14:59:31 第 3 步 goal 25：成（0 秒）
+> learn literate from master swordsman
+你向柳淳风请教有关「literate」的疑问。 你听了柳淳风的指导，似乎有些心得。 > > 你向柳淳风请教有关「literate」的疑问。 你听了柳淳风的指导，似乎有些心得。
+14:59:32 literate：一课耗精 22
+15:04:34 5 分：literate 10 级  课 29（6/分）  气 102  内力 18/9  精 18  神 100  法力 0/0  learn 29
+15:05:38 literate 到 12 级：36 课，103 轮，用时 367 秒
+15:05:38 literate → 12 级：done
+15:05:38 第 4 步 learn literate 12 master swordsman：成（367 秒）
+15:05:41 走到 城隍庙：到了（城隍庙，3 秒）
+15:05:41 第 5 步 home：成（2 秒）
+15:05:41 技能：dodge 3 fonxanforce 5* force 15 literate 12 parry 2 unarmed 3
+15:05:41 气 102/102  内力 18/9  法力 0/0  经验 22069  潜能 5469
+15:05:42 走到 城隍庙：到了（城隍庙，1 秒）

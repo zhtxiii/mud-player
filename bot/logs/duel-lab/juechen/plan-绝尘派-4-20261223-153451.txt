@@ -1,0 +1,22 @@
+15:25:45 配着：None；咒文配着：None；内力上限 0
+15:25:54 走到 石室大厅：到了（石室大厅，9 秒）
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你听了绝尘子的指导，似乎有些心得。 你的「juechen-force」进步了！ > > 你向绝尘子请教有关「juechen-force」的疑问。 你听了绝尘子的指导，似乎有些心得。 你的「juechen-force」进步了！
+15:26:26 juechen-force：一课耗精 20
+> learn juechen-force from master outer
+你向绝尘子请教有关「juechen-force」的疑问。 你听了绝尘子的指导，似乎有些心得。 你的「juechen-force」进步了！ > > 你向绝尘子请教有关「juechen-force」的疑问。 你听了绝尘子的指导，似乎有些心得。 你的「juechen-force」进步了！
+15:30:55 5 分：juechen-force 23 级  课 28（6/分）  气 100  内力 0/0  精 20  神 100  法力 0/0  learn 28
+15:33:47 juechen-force 到 30 级：43 课，121 轮，用时 472 秒
+15:33:47 juechen-force → 30 级：done
+15:33:47 第 1 步 learn juechen-force 30：成（482 秒）
+> enable force juechen-force
+Ok. 你改用另一种内功，内力必须重新锻炼。 > > Ok. 你改用另一种内功，内力必须重新锻炼。
+15:33:48 第 2 步 enable force juechen-force：成（1 秒）
+> learn force from master outer
+你向绝尘子请教有关「force」的疑问。 你听了绝尘子的指导，似乎有些心得。 > > 你向绝尘子请教有关「force」的疑问。 你听了绝尘子的指导，似乎有些心得。
+15:34:40 force：一课耗精 10
+15:34:40 force → 120 级：stopped
+15:34:40 第 3 步 learn force 120：没成（52 秒）
+15:34:41 技能：dodge 2 force 30 juechen-force 30* parry 1 unarmed 5
+15:34:41 精 50/100  气 100/100  神 100/100  内力 0/0  法力 0/0  经验 100801962  潜能 25198906
+15:34:50 走到 城隍庙：到了（城隍庙，9 秒）

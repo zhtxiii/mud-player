@@ -1,0 +1,52 @@
+ 0 provision
+ 1 walk 大雄宝殿
+ 2 cmd ask master bonze about 剃度 跪下
+ 3 cmd kneel 剃
+ 4 until apprentice master bonze 代弟子
+ 5 learn force 30
+ 6 learn buddhism 30
+ 7 learn lotusforce 30
+ 8 enable force lotusforce
+ 9 learn force 100
+10 learn buddhism 100
+11 learn lotusforce 100
+12 learn literate 60
+13 learn staff 100
+14 learn magic 100
+15 learn unarmed 80
+16 learn parry 50
+17 learn dodge 30
+18 learn essencemagic 100
+19 learn chanting 100
+20 push 200
+21 learn cloudstaff 100
+22 home
+登录在：饮风客栈（ok）
+配着：None；咒文配着：None；内力上限 0
+走到 城隍庙：到了（城隍庙，1 秒）
+带着 8 个酒袋、24 个包子
+走到 饮风客栈：到了（饮风客栈，1 秒）
+现有 8 个酒袋、24 个包子
+走到 广场：到了（广场，1 秒）
+从广场走 north north north north north east east east：到了（工作站2）
+备好了（装满了 8 个酒袋）：水 427/400，食物 457/400
+第 1 步 provision：成（73 秒）
+走到 大雄宝殿：到了（大雄宝殿，16 秒）
+第 2 步 walk 大雄宝殿：成（16 秒）
+第 3 步 cmd ask master bonze about 剃度 跪下：成（1 秒）
+第 4 步 cmd kneel 剃：成（1 秒）
+第 5 步 until apprentice master bonze 代弟子：成（3 秒）
+force：一课耗精 20
+5 分：force 27 级  课 34（7/分）  气 100  内力 0/0  精 20  神 100  法力 0/0  learn 34
+force 到 30 级：40 课，103 轮，用时 355 秒
+force → 30 级：done
+第 6 步 learn force 30：成（355 秒）
+buddhism：一课耗精 20
+5 分：buddhism 21 级  课 28（6/分）  气 100  内力 0/0  精 20  神 100  法力 0/0  learn 68
+buddhism → 30 级：stopped
+第 7 步 learn buddhism 30：没成（417 秒）
+技能：buddhism 26 dodge 2 force 30 parry 1 unarmed 4
+精 30/100  气 100/100  神 100/100  内力 0/0  法力 0/0  经验 101321296  潜能 25328701
+走到 城隍庙：到了（城隍庙，17 秒）
+> save: 档案储存完毕。 > > ▼ 【 僧 人 】山烟寺第二十七代弟子 虚山烟(Shanyan) 精： 20/ 100 (100%) 灵力： 0/ 0 (+0) 气： 
+记录：/home/user/project/mud_player/mud-migration-20261130/bot/logs/duel-lab/shanyan/plan-山烟寺-0-20261223-153449.txt

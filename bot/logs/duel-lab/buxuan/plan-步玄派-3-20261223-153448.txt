@@ -1,0 +1,24 @@
+15:21:28 配着：None；咒文配着：None；内力上限 0
+15:21:43 走到 曼雩台2：到了（曼雩台2，15 秒）
+> learn mystforce from master scholar
+你向骆云舟请教有关「mystforce」的疑问。 你听了骆云舟的指导，似乎有些心得。 你的「mystforce」进步了！ > > 你向骆云舟请教有关「mystforce」的疑问。 你听了骆云舟的指导，似乎有些心得。 你的「mystforce」进步了！
+15:21:44 mystforce：一课耗精 20
+> learn mystforce from master scholar
+你向骆云舟请教有关「mystforce」的疑问。 你听了骆云舟的指导，似乎有些心得。 > > 你向骆云舟请教有关「mystforce」的疑问。 你听了骆云舟的指导，似乎有些心得。
+15:26:46 5 分：mystforce 22 级  课 30（6/分）  气 100  内力 0/0  精 20  神 100  法力 0/0  learn 30
+15:30:21 mystforce 到 30 级：50 课，145 轮，用时 518 秒
+15:30:21 mystforce → 30 级：done
+15:30:21 第 1 步 learn mystforce 30：成（533 秒）
+> enable force mystforce
+Ok. 你改用另一种内功，内力必须重新锻炼。 > > Ok. 你改用另一种内功，内力必须重新锻炼。
+15:30:22 第 2 步 enable force mystforce：成（1 秒）
+> learn force from master scholar
+你向骆云舟请教有关「force」的疑问。 你听了骆云舟的指导，似乎有些心得。 > > 你向骆云舟请教有关「force」的疑问。 你听了骆云舟的指导，似乎有些心得。
+15:31:05 force：一课耗精 10
+> learn force from master scholar
+你向骆云舟请教有关「force」的疑问。 你听了骆云舟的指导，似乎有些心得。 > > 你向骆云舟请教有关「force」的疑问。 你听了骆云舟的指导，似乎有些心得。
+15:34:28 force → 80 级：stopped
+15:34:28 第 3 步 learn force 80：没成（245 秒）
+15:34:28 技能：force 34 mystforce 30* unarmed 5
+15:34:28 精 50/100  气 100/100  神 100/100  内力 0/0  法力 0/0  经验 2016371  潜能 503191
+15:34:47 走到 城隍庙：到了（城隍庙，19 秒）

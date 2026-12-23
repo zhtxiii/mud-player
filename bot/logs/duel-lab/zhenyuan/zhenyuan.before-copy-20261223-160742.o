@@ -1,0 +1,5 @@
+#/obj/user.c
+dbase (["sen":100,"title":"振远镖局第二代弟子","gift_tag":1,"water":373,"birthday":1798002873,"per":30,"channels":({"chat",}),"class":"guardman","default_actions":,"race":"人类","kee":100,"gender":"男性","con":30,"max_gin":100,"cor":30,"spi":30,"potential":500302,"max_kee":100,"mud_age":7732,"name":"振远镖","int":30,"eff_gin":100,"id":"zhenyuan","actions":,"combat_exp":2004323,"cps":30,"food":405,"learned_points":281,"kar":30,"eff_sen":100,"age":14,"eff_kee":100,"str":30,"family":(["enter_time":1798009551,"privs":0,"title":"弟子","master_id":"master guardman","family_name":"振远镖局","master_name":"陈剑秋","generation":2,]),"max_sen":100,"gin":12,])
+skills (["blade":62,"unarmed":5,])
+learned (["blade":526,"unarmed":16,])
+autoload ({"/obj/money/coin:60",})

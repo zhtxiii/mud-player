@@ -1,0 +1,37 @@
+ 4 learn iceforce 100
+ 5 enable force iceforce
+ 6 walk 东厢房
+ 7 learn force 50 eelon
+ 8 walk 晚月庄大厅
+ 9 learn literate 100
+10 learn perception 100
+11 learn throwing 100
+12 learn dodge 100
+13 learn unarmed 40
+14 learn whip 100
+15 learn parry 70
+16 learn sword 70
+17 push 150
+18 learn stormdance 100
+19 learn tenderzhi 100
+20 learn snowwhip 90
+21 home
+登录在：饮风客栈（ok）
+配着：None；咒文配着：None；内力上限 0
+走到 城隍庙：到了（城隍庙，1 秒）
+带着 8 个酒袋、24 个包子
+走到 饮风客栈：到了（饮风客栈，1 秒）
+现有 8 个酒袋、24 个包子
+走到 广场：到了（广场，1 秒）
+从广场走 north north north north north east east east：到了（工作站2）
+备好了（装满了 8 个酒袋）：水 415/400，食物 416/400
+备粮：成
+走到 晚月庄大厅：到了（晚月庄大厅，12 秒）
+5 分：iceforce 43 级  课 36（7/分）  气 100  内力 0/0  精 10  神 100  法力 0/0  learn 36
+iceforce → 100 级：stopped
+第 1 步 learn iceforce 100：没成（599 秒）
+技能：dodge 2 force 30 iceforce 48 parry 1 unarmed 4
+精 10/100  气 100/100  神 100/100  内力 0/0  法力 0/0  经验 100600761  潜能 25148553
+走到 城隍庙：到了（城隍庙，9 秒）
+> save: 档案储存完毕。 > 花紫丐丢下一个牛皮酒袋。 花紫丐丢下一个牛皮酒袋。 花紫丐丢下一个牛皮酒袋。 花紫丐丢下一个牛皮酒袋。 花紫丐丢下一个牛皮酒袋。 花紫丐丢下
+记录：/home/user/project/mud_player/mud-migration-20261130/bot/logs/duel-lab/wanyue/plan-晚月庄-4-20261223-154635.txt

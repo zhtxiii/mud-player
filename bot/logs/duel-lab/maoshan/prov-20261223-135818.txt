@@ -1,0 +1,217 @@
+> inventory
+你身上带著下列这些东西(负重 2%)： □布衣(Cloth) 二百一十四文钱(Coin) > 店小二用脖子上的毛巾抹了抹手，说道：这位小兄弟，请进请进。 > 你身上带著下列这些东西(负重 2%)： □布衣(Cloth) 二百一十四文钱(Coin) > 店小二用脖子上的毛巾抹了抹手，说道：这位小兄弟，请进请进。
+> inventory
+你身上带著下列这些东西(负重 2%)： □布衣(Cloth) 二百一十四文钱(Coin) > 你身上带著下列这些东西(负重 2%)： □布衣(Cloth) 二百一十四文钱(Coin)
+13:52:46 走到 饮风客栈：到了（饮风客栈，0 秒）
+> buy wineskin from waiter
+你向店小二买下一个牛皮酒袋。 > > 你向店小二买下一个牛皮酒袋。
+> buy dumpling from waiter
+你向店小二买下一个包子。 > > 你向店小二买下一个包子。
+> buy dumpling from waiter
+你向店小二买下一个包子。 > > 你向店小二买下一个包子。
+13:52:50 走到 广场：到了（广场，1 秒）
+13:52:54 从广场走 north north north north north east east east：到了（工作站2）
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> get all
+你捡起一个牛皮酒袋。 你捡起一个包子。 你捡起一个包子。 Ok。 > > 你捡起一个牛皮酒袋。 你捡起一个包子。 你捡起一个包子。 Ok。
+> eat dumpling
+你拿起包子咬了几口。 > 你觉得脑中昏昏沉沉，身子轻飘飘地，大概是醉了。 > 你拿起包子咬了几口。 > 你觉得脑中昏昏沉沉，身子轻飘飘地，大概是醉了。
+> eat dumpling
+你拿起包子咬了几口。 > > 你拿起包子咬了几口。
+13:52:59 有吃有喝了：水 412，食物 293
+> inventory
+你身上带著下列这些东西(负重 3%)： 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+13:53:04 往回走 west west west south south south south south：到了（广场）
+13:53:06 从广场走 north north east：到了（谷物加工厂）
+> inventory
+你身上带著下列这些东西(负重 3%)： 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > 你觉得脑中昏昏沉沉，身子轻飘飘地，大概是醉了。
+> work
+你辛苦的工作终于结束了，可人也累的要死。 老板对你说：这是你的工钱。 > > 你辛苦的工作终于结束了，可人也累的要死。 老板对你说：这是你的工钱。
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > 你觉得脑中昏昏沉沉，身子轻飘飘地，大概是醉了。 > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > 你觉得脑中昏昏沉沉，身子轻飘飘地，大概是醉了。
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > 你觉得脑中昏昏沉沉，身子轻飘飘地，大概是醉了。
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > ▼ 【 平 民 】普通百姓 茅山道(Maoshan) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 20/ 100 (100%) 法力： 0/ 0 (+0) 食物： 276/ 400 潜能： 1098 饮水： 395/ 400 经验： 2385 > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > ▼ 【 平 民 】普通百姓 茅山道(Maoshan) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 20/ 100 (100%) 法力： 0/ 0 (+0) 食物： 275/ 400 潜能： 1098 饮水： 394/ 400 经验： 2385 > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > ▼ 【 平 民 】普通百姓 茅山道(Maoshan) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 20/ 100 (100%) 法力： 0/ 0 (+0) 食物： 275/ 400 潜能： 1098 饮水： 394/ 400 经验： 2385 > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > ▼ 【 平 民 】普通百姓 茅山道(Maoshan) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 34/ 100 (100%) 法力： 0/ 0 (+0) 食物： 273/ 400 潜能： 1098 饮水： 392/ 400 经验： 2385 > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > ▼ 【 平 民 】普通百姓 茅山道(Maoshan) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 34/ 100 (100%) 法力： 0/ 0 (+0) 食物： 273/ 400 潜能： 1098 饮水： 392/ 400 经验： 2385 > 你身上带著下列这些东西(负重 3%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> work
+你辛苦的工作终于结束了，可人也累的要死。 老板对你说：这是你的工钱。 > > 你辛苦的工作终于结束了，可人也累的要死。 老板对你说：这是你的工钱。
+> inventory
+你身上带著下列这些东西(负重 3%)： 二两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 二两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 二两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 二两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 二两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 二两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 二两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 二两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 二两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > 你觉得一阵酒意上冲，眼皮有些沉重了。 > 你身上带著下列这些东西(负重 3%)： 二两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > 你觉得一阵酒意上冲，眼皮有些沉重了。
+> inventory
+你身上带著下列这些东西(负重 3%)： 二两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > 你身上带著下列这些东西(负重 3%)： 二两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 二两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 二两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 二两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 二两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> work
+你辛苦的工作终于结束了，可人也累的要死。 老板对你说：这是你的工钱。 > > 你辛苦的工作终于结束了，可人也累的要死。 老板对你说：这是你的工钱。
+> inventory
+你身上带著下列这些东西(负重 3%)： 三两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 三两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 三两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 三两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 三两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 三两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 三两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 三两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 三两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 三两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 三两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 三两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 三两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 三两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 三两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 三两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> work
+你辛苦的工作终于结束了，可人也累的要死。 老板对你说：这是你的工钱。 > > 你辛苦的工作终于结束了，可人也累的要死。 老板对你说：这是你的工钱。
+> inventory
+你身上带著下列这些东西(负重 3%)： 四两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 四两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 四两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > 你身上带著下列这些东西(负重 3%)： 四两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+13:57:33 往回走 west south south：到了（广场）
+13:57:35 从广场走 north west：到了（安记钱庄）
+> inventory
+你身上带著下列这些东西(负重 3%)： 四两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 四两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 四两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 四两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 一百六十四文钱(Coin)
+> convert 4 silver to coin
+你从身上取出四两银子，换成四百文钱。 > > 你从身上取出四两银子，换成四百文钱。
+> inventory
+你身上带著下列这些东西(负重 3%)： 四两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 五百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 四两银子(Silver) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 五百六十四文钱(Coin)
+> inventory
+你身上带著下列这些东西(负重 3%)： 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 五百六十四文钱(Coin) > > 你身上带著下列这些东西(负重 3%)： 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 五百六十四文钱(Coin)
+13:57:39 换了零钱：0 两银子，564 文钱
+13:57:41 走到 饮风客栈：到了（饮风客栈，2 秒）
+> inventory
+你身上带著下列这些东西(负重 7%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 四文钱(Coin) > > 你身上带
+13:57:44 买了：你身上带著下列这些东西(负重 7%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling
+13:57:45 走到 广场：到了（广场，1 秒）
+13:57:49 从广场走 north north north north north east east east：到了（工作站2）
+> fill wineskin
+你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。 > 你觉得一阵酒意上冲，眼皮有些沉重了。
+> drop wineskin
+你丢下一个牛皮酒袋。 > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。 > 太阳开始从西方的天空中慢慢西沉。
+> drop wineskin
+你丢下一个牛皮酒袋。 > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。
+> get all
+你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 Ok。 > > 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 Ok。
+> drink wineskin
+你拿起牛皮酒袋咕噜噜地喝了几口清水。 > > 你拿起牛皮酒袋咕噜噜地喝了几口清水。
+> drink wineskin
+你已经喝太多了，再也灌不下一滴水了。 > > 你已经喝太多了，再也灌不下一滴水了。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> inventory
+你身上带著下列这些东西(负重 7%)： 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 四文钱(Coin) > > 你身上带著下列这些东西(负重 7%)：
+> drink wineskin
+你已经喝太多了，再也灌不下一滴水了。 > > 你已经喝太多了，再也灌不下一滴水了。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> inventory
+你身上带著下列这些东西(负重 6%)： 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 四文钱(Coin) > > 你身上带著下列这些东西(负重 6%)： 牛皮酒袋(Wineskin)
+> drink wineskin
+你已经喝太多了，再也灌不下一滴水了。 > > 你已经喝太多了，再也灌不下一滴水了。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> inventory
+你身上带著下列这些东西(负重 6%)： 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) □布衣(Cloth) 四文钱(Coin) > > 你身上带著下列这些东西(负重 6%)： 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin)
+> eat dumpling
+你拿起包子咬了几口。 > > 你拿起包子咬了几口。
+> eat dumpling
+你拿起包子咬了几口。 > > 你拿起包子咬了几口。
+> eat dumpling
+你将剩下的包子吃得乾乾净净。 > > 你将剩下的包子吃得乾乾净净。
+> eat dumpling
+你已经吃太饱了，再也塞不下任何东西了。 > > 你已经吃太饱了，再也塞不下任何东西了。
+13:58:18 没有吃的了
+13:58:18 备好了（装满了 8 个酒袋）：水 409/400，食物 440/400

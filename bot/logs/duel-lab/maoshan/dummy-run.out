@@ -1,0 +1,31 @@
+登录在：饮风客栈（ok）
+走到 淳风武馆教练场：到了（淳风武馆教练场，2 秒）
+   8 秒  气   100/  100 (100%)  神 100%  内力 0/0  经验        16  潜能     107  fight
+  69 秒  气   100/  100 (100%)  神 100%  内力 0/0  经验       143  潜能     168  fight
+ 130 秒  气   100/  100 (100%)  神 100%  内力 0/0  经验       276  潜能     228  fight
+ 190 秒  气   100/  100 (100%)  神 100%  内力 0/0  经验       399  潜能     289  fight
+ 251 秒  气   100/  100 (100%)  神 100%  内力 0/0  经验       519  潜能     349  fight
+ 311 秒  气   100/  100 (100%)  神 100%  内力 0/0  经验       641  潜能     410  fight
+ 372 秒  气   100/  100 (100%)  神 100%  内力 0/0  经验       761  潜能     470  fight
+ 433 秒  气   100/  100 (100%)  神 100%  内力 0/0  经验       883  潜能     531  fight
+ 493 秒  气    83/  100 ( 83%)  神 100%  内力 0/0  经验      1003  潜能     591  fight
+ 554 秒  气    81/  100 ( 81%)  神 100%  内力 0/0  经验      1126  潜能     652  fight
+ 614 秒  气    77/  100 ( 77%)  神 100%  内力 0/0  经验      1249  潜能     712  fight
+ 675 秒  气    71/  100 ( 71%)  神 100%  内力 0/0  经验      1375  潜能     773  fight
+ 735 秒  气    71/  100 ( 71%)  神 100%  内力 0/0  经验      1496  潜能     833  fight
+ 796 秒  气    60/  100 ( 60%)  神 100%  内力 0/0  经验      1677  潜能     894  fight
+ 857 秒  气    58/  100 ( 58%)  神 100%  内力 0/0  经验      1857  潜能     954  fight
+ 917 秒  气    47/  100 ( 47%)  神 100%  内力 0/0  经验      2053  潜能    1015  fight
+ 978 秒  气    38/  100 ( 38%)  神 100%  内力 0/0  经验      2293  潜能    1075  fight
+1000 秒  气到 34%，退到北边歇息
+1039 秒  气    32/  100 ( 32%)  神 100%  内力 0/0  经验      2385  潜能    1098  out
+Traceback (most recent call last):
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/school_lab.py", line 260, in <module>
+    sys.exit(main(sys.argv[1:]))
+             ~~~~^^^^^^^^^^^^^^
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/school_lab.py", line 248, in main
+    return cmd_dummy(cid, float(args[0]), low, to)
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/school_lab.py", line 166, in cmd_dummy
+    time.sleep(5)
+    ~~~~~~~~~~^^^
+KeyboardInterrupt

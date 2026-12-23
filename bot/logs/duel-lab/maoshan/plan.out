@@ -1,0 +1,43 @@
+ 0 provision
+ 1 walk 灵心观大殿
+ 2 until apprentice master taolord 代弟子
+ 3 learn force 30
+ 4 learn gouyee 1
+ 5 enable force gouyee
+ 6 learn taoism 20
+ 7 learn spells 20
+ 8 learn necromancy 20
+ 9 enable spells necromancy
+10 learn taoism 100
+11 learn spells 100
+12 learn necromancy 100
+13 learn literate 70
+14 learn magic 40
+15 learn sword 40
+16 learn parry 40
+17 learn dodge 40
+18 learn unarmed 30
+19 learn gouyee 60
+20 learn scratching 100
+21 home
+登录在：饮风客栈（ok）
+配着：None；咒文配着：None；内力上限 0
+走到 城隍庙：到了（城隍庙，1 秒）
+带着 8 个酒袋、24 个包子
+走到 饮风客栈：到了（饮风客栈，1 秒）
+现有 8 个酒袋、24 个包子
+走到 广场：到了（广场，1 秒）
+从广场走 north north north north north east east east：到了（工作站2）
+备好了（装满了 8 个酒袋）：水 402/400，食物 433/400
+第 1 步 provision：成（74 秒）
+走到 灵心观大殿：到了（灵心观大殿，9 秒）
+第 2 步 walk 灵心观大殿：成（8 秒）
+第 3 步 until apprentice master taolord 代弟子：成（3 秒）
+force：一课耗精 20
+force → 30 级：stopped
+第 4 步 learn force 30：没成（174 秒）
+技能：dodge 2 force 19 parry 2 unarmed 4
+精 30/100  气 100/100  神 100/100  内力 0/0  法力 0/0  经验 100970426  潜能 25241036
+走到 城隍庙：到了（城隍庙，5 秒）
+> save: 档案储存完毕。 > > ▼ 【 道 士 】茅山派第六代弟子 茅山道(Maoshan) 精： 20/ 100 (100%) 灵力： 0/ 0 (+0) 气： 10
+记录：/home/user/project/mud_player/mud-migration-20261130/bot/logs/duel-lab/maoshan/plan-茅山派-0-20261223-153821.txt

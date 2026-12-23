@@ -1,0 +1,26 @@
+ 3 learn mystforce 30
+ 4 enable force mystforce
+ 5 learn force 80
+ 6 learn mystforce 100
+ 7 learn literate 150
+ 8 learn music 100
+ 9 learn instruments 70
+10 learn dodge 100
+11 learn move 100
+12 learn perception 80
+13 learn parry 90
+14 learn sword 100
+15 learn unarmed 60
+16 learn mysterrier 120
+17 push 100
+18 learn mystsword 100
+19 home
+登录在：饮风客栈（ok）
+配着：None；咒文配着：None；内力上限 0
+mystforce → 30 级：refused: 你要向谁求教？ > > 你要向谁求教？
+第 1 步 learn mystforce 30：没成（52 秒）
+技能：force 30 mystforce 0 unarmed 5
+精 60/100  气 100/100  神 100/100  内力 0/0  法力 0/0  经验 2016371  潜能 503262
+走到 城隍庙：到了（城隍庙，1 秒）
+> save: 档案储存完毕。 > > 你目前所学过的技能： force (force) - 马马虎虎 30/0 mystforce (mystforce) - 初学乍练 0/
+记录：/home/user/project/mud_player/mud-migration-20261130/bot/logs/duel-lab/buxuan/plan-步玄派-3-20261223-152100.txt

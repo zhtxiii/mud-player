@@ -1,0 +1,7 @@
+> learn fonxanforce from master swordsman
+你向柳淳风请教有关「fonxanforce」的疑问。 你今天太累了，结果什麽也没有学到。 > > 你向柳淳风请教有关「fonxanforce」的疑问。 你今天太累了，结果什麽也没有学到。
+14:33:31 fonxanforce → 2 级：refused: 太累了
+14:33:31 第 1 步 learn fonxanforce 2 master swordsman：没成（1 秒）
+14:33:31 技能：dodge 3 fonxanforce 0 force 15 parry 2 unarmed 3
+14:33:32 气 100/100  内力 0/0  法力 0/0  经验 22069  潜能 5513
+14:33:34 走到 城隍庙：到了（城隍庙，2 秒）

@@ -1,0 +1,123 @@
+15:31:30 配着：None；咒文配着：None；内力上限 0
+15:31:32 走到 城隍庙：到了（城隍庙，1 秒）
+> inventory
+你身上带著下列这些东西(负重 2%)： □布衣(Cloth) 五文钱(Coin) > > 你身上带著下列这些东西(负重 2%)： □布衣(Cloth) 五文钱(Coin) > 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+> get wineskin
+你捡起一个牛皮酒袋。 > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> get wineskin
+你捡起一个牛皮酒袋。 > > 你捡起一个牛皮酒袋。
+> inventory
+你身上带著下列这些东西(负重 5%)： 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin) > > 你身上带著下列这些东西(负重 5%)： 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin)
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > > ▼ 【 平 民 】普通百姓 花紫丐(Huazi) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 141/ 400 潜能： 25154840 饮水： 200/ 400 经验： 100625471 > 你捡起一个包子。
+> inventory
+你身上带著下列这些东西(负重 7%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) 五文钱(Coin) > > 你身上带著下列这些东西(负重 7%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling)
+15:32:07 带着 8 个酒袋、24 个包子
+15:32:08 走到 广场：到了（广场，1 秒）
+15:32:12 从广场走 north north north north north east east east：到了（工作站2）
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> get all
+你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 Ok。 > > 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 Ok。
+15:32:25 第 1 步 provision nobuy：成（54 秒）
+15:32:37 走到 福林大街：到了（福林大街，13 秒）
+15:32:37 第 2 步 walk 福林大街：成（12 秒）
+> apprentice beggarhead
+你想要拜陆得财为师。 陆得财正盯著你看，不知道打些什麽主意。 陆得财决定收你为弟子。 你跪了下来向陆得财恭恭敬敬地磕了四个响头，叫道：「师父！」 恭喜您成为花紫会的第五代弟子。 > > 你想要拜陆得财为师。 陆得财正盯著你看，不知道打些什麽主意。 陆得财决定收你为弟子。 你跪了下来向陆得财恭恭敬敬地磕了四个响头，叫道：「师父！」 恭喜您成为花紫会的第五代弟子。
+15:32:39 第 3 步 until apprentice beggarhead 代弟子 200：成（1 秒）
+> learn force from beggarhead
+你向陆得财请教有关「force」的疑问。 你听了陆得财的指导，似乎有些心得。 你的「force」进步了！ > > 你向陆得财请教有关「force」的疑问。 你听了陆得财的指导，似乎有些心得。 你的「force」进步了！
+15:32:40 force：一课耗精 22
+> learn force from beggarhead
+你向陆得财请教有关「force」的疑问。 你听了陆得财的指导，似乎有些心得。 你的「force」进步了！ > > 你向陆得财请教有关「force」的疑问。 你听了陆得财的指导，似乎有些心得。 你的「force」进步了！
+15:34:29 force → 100 级：stopped
+15:34:29 第 4 步 learn force 100：没成（110 秒）
+15:34:29 技能：dodge 2 force 13 parry 1 unarmed 4
+15:34:30 精 12/100  气 100/100  神 100/100  内力 0/0  法力 0/0  经验 100625471  潜能 25154823
+15:34:42 走到 城隍庙：到了（城隍庙，13 秒）

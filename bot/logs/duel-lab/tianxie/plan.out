@@ -1,0 +1,54 @@
+ 0 provision
+ 1 walk 水烟阁正厅
+ 2 cmd apprentice master fighter 誓
+ 3 until swear 守门规 代弟子 3
+ 4 learn force 30
+ 5 learn celestial 1
+ 6 enable force celestial
+ 7 learn force 100
+ 8 learn literate 60
+ 9 learn perception 80
+10 learn sword 60
+11 learn parry 60
+12 learn dodge 60
+13 learn blade 40
+14 learn throwing 40
+15 push 100
+16 learn six-chaos-sword 80
+17 learn celestial 100
+18 learn unarmed 100
+19 learn celestrike 100
+20 learn pyrobat-steps 50
+21 home
+登录在：饮风客栈（ok）
+配着：None；咒文配着：None；内力上限 0
+走到 城隍庙：到了（城隍庙，1 秒）
+带着 7 个酒袋、24 个包子
+走到 饮风客栈：到了（饮风客栈，2 秒）
+走到 广场：到了（广场，1 秒）
+从广场走 north north east：到了（谷物加工厂）
+往回走 west south south：到了（广场）
+从广场走 north west：到了（安记钱庄）
+换了零钱：1 两银子，100 文钱
+走到 饮风客栈：到了（饮风客栈，2 秒）
+现有 8 个酒袋、24 个包子
+走到 广场：到了（广场，1 秒）
+从广场走 north north north north north east east east：到了（工作站2）
+备好了（装满了 8 个酒袋）：水 427/400，食物 457/400
+第 1 步 provision：成（97 秒）
+走到 水烟阁正厅：到了（水烟阁正厅，11 秒）
+第 2 步 walk 水烟阁正厅：成（10 秒）
+第 3 步 cmd apprentice master fighter 誓：成（1 秒）
+第 4 步 until swear 守门规 代弟子 3：成（1 秒）
+force：一课耗精 22
+5 分：force 25 级  课 31（6/分）  气 100  内力 0/0  精 17  神 100  法力 0/0  learn 31
+force 到 30 级：43 课，126 轮，用时 453 秒
+force → 30 级：done
+第 5 步 learn force 30：成（453 秒）
+celestial → 1 级：absent
+第 6 步 learn celestial 1：没成（158 秒）
+技能：celestial 0 dodge 2 force 30 parry 1 unarmed 4
+气 100/100  内力 0/0  法力 0/0  经验 100720829  潜能 25178637
+走到 城隍庙：到了（城隍庙，8 秒）
+> save: 档案储存完毕。 > > 你目前所学过的技能： celestial (celestial) - 初学乍练 0/0 dodge (dodge) - 初学乍练 2/0
+记录：/home/user/project/mud_player/mud-migration-20261130/bot/logs/duel-lab/tianxie/plan-天邪派-0-20261223-152303.txt

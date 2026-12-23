@@ -1,0 +1,32 @@
+茅山道（maoshan）各门功夫演示
+记录时间：2026-12-23 17:42:16
+原始日志：/home/user/project/mud_player/mud-migration-20261130/bot/logs/duel-lab/maoshan/session-20261223-174204.raw.log
+技能（□ = 配着的）：dodge 40 force 30 gouyee 60□ literate 70 magic 40 necromancy 100□ parry 40 scratching 100□ spells 100 sword 40 taoism 100 unarmed 30
+精 200/200  气 192/193  神 350/350  内力 710/450  灵力 400/400  法力 1000/1000
+
+==== 指令、回答和前后数字 ====
+
+17:42:06 配着：gouyee；咒文配着：necromancy；法术配着：None；内力上限 450
+17:42:06 ======== 九、补做：阴界传送符（只画不用；上一遍贴符时僵尸反过来打人，画不成） ========
+17:42:06 第 1 步 part 九、补做：阴界传送符（只画不用；上一遍贴符时僵尸反过来打人，画不成）：成（0 秒）
+17:42:07 走到 城隍庙：到了（城隍庙，1 秒）
+17:42:07 第 2 步 walk 城隍庙：成（1 秒）
+> get paper seal
+你捡起一叠桃符纸。
+17:42:09 第 3 步 cmd get paper seal：成（1 秒）
+> scribe earth-warp on paper seal
+指令格式：scribe <符咒> on <物品> > 指令格式：scribe <符咒> on <物品>
+17:42:11 第 4 步 cmd scribe earth-warp on paper seal：成（2 秒）
+17:42:11    前后：精 200/200  气 192/193  神 350/350  内力 710/450  灵力 400/400  法力 1000/1000 → 精 200/200  气 192/193  神 350/350  内力 710/450  灵力 400/400  法力 1000/1000
+> inventory
+你身上带著下列这些东西(负重 2%)： 一张桃符纸(Paper seal) □布衣(Cloth) 二十四文钱(Coin)
+17:42:12 第 5 步 cmd inventory：成（1 秒）
+> drop sheet
+你身上没有这样东西。
+17:42:13 第 6 步 drop sheet：没成（1 秒）
+17:42:14 走到 城隍庙：到了（城隍庙，0 秒）
+17:42:14 第 7 步 home：成（0 秒）
+17:42:14 技能：dodge 40 force 30 gouyee 60* literate 70 magic 40 necromancy 100* parry 40 scratching 100* spells 100 sword 40 taoism 100 unarmed 30
+17:42:14 精 200/200  气 192/193  神 350/350  内力 710/450  法力 0/0  经验 162446931  潜能 40609994
+17:42:15 走到 城隍庙：到了（城隍庙，0 秒）
+17:42:15 记录：/home/user/project/mud_player/mud-migration-20261130/bot/logs/duel-lab/maoshan/demo-maoshan-20261223-174215.txt

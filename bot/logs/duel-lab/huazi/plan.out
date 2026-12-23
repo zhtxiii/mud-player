@@ -1,0 +1,35 @@
+ 0 provision nobuy
+ 1 walk 福林大街
+ 2 until apprentice beggarhead 代弟子 200
+ 3 learn force 100
+ 4 learn serpentforce 100
+ 5 enable force serpentforce
+ 6 learn unarmed 80
+ 7 learn dodge 100
+ 8 learn staff 90
+ 9 learn blade 70
+10 learn parry 60
+11 learn throwing 60
+12 learn perception 80
+13 learn stealing 40
+14 push 80
+15 learn spicyclaw 100
+16 home
+登录在：饮风客栈（ok）
+配着：None；咒文配着：None；内力上限 0
+走到 城隍庙：到了（城隍庙，1 秒）
+带着 8 个酒袋、24 个包子
+走到 广场：到了（广场，1 秒）
+从广场走 north north north north north east east east：到了（工作站2）
+第 1 步 provision nobuy：成（54 秒）
+走到 福林大街：到了（福林大街，13 秒）
+第 2 步 walk 福林大街：成（12 秒）
+第 3 步 until apprentice beggarhead 代弟子 200：成（1 秒）
+force：一课耗精 22
+force → 100 级：stopped
+第 4 步 learn force 100：没成（110 秒）
+技能：dodge 2 force 13 parry 1 unarmed 4
+精 12/100  气 100/100  神 100/100  内力 0/0  法力 0/0  经验 100625471  潜能 25154823
+走到 城隍庙：到了（城隍庙，13 秒）
+> save: 档案储存完毕。 > > ▼ 【 叫化子 】花紫会第五代弟子 花紫丐(Huazi) 精： 12/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/
+记录：/home/user/project/mud_player/mud-migration-20261130/bot/logs/duel-lab/huazi/plan-花紫会-0-20261223-153443.txt

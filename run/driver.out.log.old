@@ -1316,3 +1316,125 @@ d/choyin/fence.c: cannot replace a program with function references, ignored.
 /cmds/std/recruit.c:94:1: warning: Unused local variable 'i'
    94 | }
       | ^
+/d/snow/weapon_storage.c:81:1: warning: Unused local variable 'dir'
+   81 | }
+      | ^
+/cmds/std/kill.c:42:1: warning: Unused local variable 'killer'
+   42 | }
+      | ^
+d/snow/mstreet3.c: cannot replace a program with function references, ignored.
+/d/green/station0.c:68:1: warning: Unused local variable 'dir'
+   68 | }
+      | ^
+/cmds/std/kill.c:42:1: warning: Unused local variable 'killer'
+   42 | }
+      | ^
+/cmds/std/apprentice.c:87:1: warning: Unused local variable 'skills'
+   87 | }
+      | ^
+/cmds/std/apprentice.c:87:1: warning: Unused local variable 'i'
+   87 | }
+      | ^
+/cmds/std/apprentice.c:87:1: warning: Unused local variable 'skname'
+   87 | }
+      | ^
+/cmds/std/recruit.c:94:1: warning: Unused local variable 'i'
+   94 | }
+      | ^
+d/snow/mstreet3.c: cannot replace a program with function references, ignored.
+/d/green/station0.c:68:1: warning: Unused local variable 'dir'
+   68 | }
+      | ^
+/d/snow/weapon_storage.c:81:1: warning: Unused local variable 'dir'
+   81 | }
+      | ^
+/cmds/std/apprentice.c:87:1: warning: Unused local variable 'skills'
+   87 | }
+      | ^
+/cmds/std/apprentice.c:87:1: warning: Unused local variable 'i'
+   87 | }
+      | ^
+/cmds/std/apprentice.c:87:1: warning: Unused local variable 'skname'
+   87 | }
+      | ^
+/cmds/std/recruit.c:94:1: warning: Unused local variable 'i'
+   94 | }
+      | ^
+/d/choyin/taolin.c:49:93: warning: Function pointer returning string constant is NOT a function call
+   49 |                 "note": (: "这是一张指示路径的字条.似乎可以读(read)它.\n" :),
+      |                                                                                             ^
+/cmds/std/exert.c:37:1: warning: Unused local variable 'result'
+   37 | }
+      | ^
+d/green/cave0.c: cannot replace a program with function references, ignored.
+d/green/cave1.c: cannot replace a program with function references, ignored.
+/cmds/std/kill.c:42:1: warning: Unused local variable 'killer'
+   42 | }
+      | ^
+d/sanyen/road1.c: cannot replace a program with function references, ignored.
+d/sanyen/temple.c: cannot replace a program with function references, ignored.
+/d/snow/weapon_storage.c:81:1: warning: Unused local variable 'dir'
+   81 | }
+      | ^
+/cmds/std/exert.c:37:1: warning: Unused local variable 'result'
+   37 | }
+      | ^
+/cmds/std/kill.c:42:1: warning: Unused local variable 'killer'
+   42 | }
+      | ^
+/d/snow/weapon_storage.c:81:1: warning: Unused local variable 'dir'
+   81 | }
+      | ^
+/cmds/std/exert.c:37:1: warning: Unused local variable 'result'
+   37 | }
+      | ^
+d/sanyen/road1.c: cannot replace a program with function references, ignored.
+d/sanyen/temple.c: cannot replace a program with function references, ignored.
+/obj/npc/zombie.c:56:1: warning: Unused local variable 'corpse'
+   56 | }
+      | ^
+/std/weapon/fork.c:19:21: warning: Expression has no side effects, and the value is unused
+   19 |   set("actions", (: WEAPON_D, "query_action" :) );
+      |                     ^
+/include/globals.h:33:9: note: expanded from macro 'WEAPON_D'
+   33 | #define WEAPON_D  "/adm/daemons/weapond"
+      |         ^
+  note: while loading '/std/weapon/fork' inherited by '/obj/npc/obj/steel_fork'
+/std/weapon/sword.c:22:20: warning: Expression has no side effects, and the value is unused
+   22 |   action_func = (: WEAPON_D, "query_action" :);
+      |                    ^
+/include/globals.h:33:9: note: expanded from macro 'WEAPON_D'
+   33 | #define WEAPON_D  "/adm/daemons/weapond"
+      |         ^
+  note: while loading '/std/weapon/sword' inherited by '/obj/npc/obj/golden_sword'
+/cmds/std/perform.c:41:1: warning: Unused local variable 'result'
+   41 | }
+      | ^
+/std/weapon/whip.c:19:21: warning: Expression has no side effects, and the value is unused
+   19 |   set("actions", (: WEAPON_D, "query_action" :) );
+      |                     ^
+/include/globals.h:33:9: note: expanded from macro 'WEAPON_D'
+   33 | #define WEAPON_D  "/adm/daemons/weapond"
+      |         ^
+  note: while loading '/std/weapon/whip' inherited by '/obj/weapon/whip'
+/daemon/class/dancer/iceforce/chillgaze.c:49:1: warning: Unused local variable 'ob'
+   49 | }
+      | ^
+/daemon/class/dancer/iceforce/chillgaze.c:49:1: warning: Unused local variable 'i'
+   49 | }
+      | ^
+d/sanyen/road1.c: cannot replace a program with function references, ignored.
+d/sanyen/temple.c: cannot replace a program with function references, ignored.
+/d/city/jitan.c:109:1: warning: Unused local variable 'dir'
+  109 | }
+      | ^
+/std/weapon/blade.c:19:21: warning: Expression has no side effects, and the value is unused
+   19 |   set("actions", (: WEAPON_D, "query_action" :) );
+      |                     ^
+/include/globals.h:33:9: note: expanded from macro 'WEAPON_D'
+   33 | #define WEAPON_D  "/adm/daemons/weapond"
+      |         ^
+d/snow/mstreet3.c: cannot replace a program with function references, ignored.
+/d/green/station0.c:68:1: warning: Unused local variable 'dir'
+   68 | }
+      | ^

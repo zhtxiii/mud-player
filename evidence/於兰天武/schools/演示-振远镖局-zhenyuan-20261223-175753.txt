@@ -1,0 +1,478 @@
+振远镖（zhenyuan）各门功夫演示
+记录时间：2026-12-23 18:05:57
+原始日志：/home/user/project/mud_player/mud-migration-20261130/bot/logs/duel-lab/zhenyuan/session-20261223-175753.raw.log
+技能（□ = 配着的）：blade 100 dodge 60 force 20 literate 40 parry 100 spring-blade 120□ unarmed 60
+精 80/100  气 70/100  神 90/100  内力 0/0  灵力 0/0  法力 0/0
+
+==== 指令、回答和前后数字 ====
+
+17:57:55 配着：None；咒文配着：None；法术配着：None；内力上限 0
+17:57:55 ======== 一、振远镖局：没有内功心法，运功和打坐都被拒绝 ========
+17:57:55 第 1 步 part 一、振远镖局：没有内功心法，运功和打坐都被拒绝：成（0 秒）
+> exert recover
+你请先用 enable 指令选择你要使用的内功。
+17:57:58 第 2 步 cmd exert recover：成（2 秒）
+17:57:58    前后：精 50/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0 → 精 50/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> exercise 30
+你必须先用 enable 选择你要用的内功心法。
+17:58:01 第 3 步 cmd exercise 30：成（2 秒）
+17:58:01    前后：精 50/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0 → 精 50/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> exert regenerate
+你请先用 enable 指令选择你要使用的内功。
+17:58:03 第 4 步 cmd exert regenerate：成（2 秒）
+17:58:03    前后：精 50/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0 → 精 50/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+17:58:03 ======== 二、春风快意刀 ========
+17:58:03 第 5 步 part 二、春风快意刀：成（0 秒）
+> inventory
+你身上带著下列这些东西(负重 2%)： □布衣(Cloth) 六十文钱(Coin)
+17:58:06 走到 城隍庙：到了（城隍庙，1 秒）
+> get blade
+你捡起一柄单刀。
+> inventory
+你身上带著下列这些东西(负重 4%)： 单刀(Blade) □布衣(Cloth) 六十文钱(Coin) > 你身上带著下列这些东西(负重 4%)： 单刀(Blade) □布衣(Cloth) 六十文钱(Coin)
+17:58:08 （单刀 是在地上捡的）
+17:58:08 第 6 步 weapon blade：成（4 秒）
+> wield blade
+你抽出一把明晃晃的单刀握在手中。
+17:58:09 第 7 步 wield blade：成（1 秒）
+> enable blade spring-blade
+Ok.
+17:58:11 第 8 步 cmd enable blade spring-blade：成（2 秒）
+17:58:11    前后：精 60/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0 → 精 60/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> enable parry spring-blade
+Ok.
+17:58:14 第 9 步 cmd enable parry spring-blade：成（2 秒）
+17:58:14    前后：精 60/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0 → 精 60/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> practice blade
+你的spring-blade进步了！
+17:58:16 第 10 步 cmd practice blade：成（2 秒）
+17:58:16    前后：精 60/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0 → 精 60/100  气 60/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+17:58:18 走到 淳风武馆教练场：到了（淳风武馆教练场，2 秒）
+17:58:18 第 11 步 walk 淳风武馆教练场：成（2 秒）
+> wield blade
+你已经装备著了。
+17:58:19 第 12 步 wield blade：成（1 秒）
+> kill dummy
+你对著修炼傀儡喝道：「老匹夫！今日不是你死就是我活！」 看起来修炼傀儡想杀死你！
+17:58:26    期间：精 70/100  气 70/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+17:58:41    期间：精 90/100  气 90/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+17:58:56    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+17:59:11    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+17:59:26    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+17:59:42    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+17:59:54 第 13 步 fight 90：成（94 秒）
+> enforce 50
+你必须先 enable 一种内功。 > 修炼傀儡对准你的头部用力挥出一拳！ 但是被你及时避开。 你使一招「春风拂人醉」，手中单刀轻飘飘地向修炼傀儡的右臂斩去！！ 结果「嗤」地一声划出一道又长又深的伤口，溅得你满脸鲜血！ ( 修炼傀儡看起来可能有些累了。 ) 你必须先 enable 一种内功。 > 修炼傀儡对准你的头部用力挥出一拳！ 但是被你及时避开。 你使一招「春风拂人醉」，手中单刀轻飘飘地向修炼傀儡的右臂斩去！！ 结果「嗤」地一声划出一道又长又深的伤口，溅得你满脸鲜血！ ( 修炼傀儡看起来可能有些累了。 )
+17:59:57 第 14 步 cmd enforce 50：成（3 秒）
+17:59:57    前后：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0 → 精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> kill dummy
+你对著修炼傀儡喝道：「老匹夫！今日不是你死就是我活！」 看起来修炼傀儡想杀死你！ > 你对著修炼傀儡喝道：「老匹夫！今日不是你死就是我活！」 看起来修炼傀儡想杀死你！ > 修炼傀儡往你的右手一抓！ 但是你身子一侧，闪了开去。 你金刃劈风，单刀随著一招「远山伴人痴」由下而上撩往修炼傀儡的左脚！ 结果「嗤」地一声划出一道血淋淋的伤口！ ( 修炼傀儡看起来可能有些累了。 ) 修炼傀儡往你的头部一抓！ 但是你身子一侧，闪了开去。 你身形一转，一招「飞花逐人香」单刀刀光不定，斩向修炼傀儡的左手！ 结果「嗤」地一声划出一道血淋淋的伤口！ ( 修炼傀儡看起来可能有些累了。 ) 修炼傀儡往你的左腿狠狠地踢了一脚！ 但是你身子一侧，闪了开去。 你使一招「春风拂人醉」，手中单刀轻飘飘地向修炼傀儡的头部斩去！！ 结果「嗤」地一声划出一道又长又深的伤口，溅得你满脸鲜血！ ( 修炼傀儡看起来可能有些累了。 )
+18:00:04    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+18:00:19    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+18:00:34    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+18:00:50    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+18:01:01 第 15 步 fight 60：成（64 秒）
+> north
+▲ 兵器储藏室 这是一间堆满各式兵器、刀械的储藏室，各式武器都依照种类、长短、依次放在一起，并且擦拭得一尘不染，储藏室的出口在你的南边，面对出口的左手边有一个架子(shelf)。 这里唯一的出口是 south。 > ▲ 兵器储藏室 这是一间堆满各式兵器、刀械的储藏室，各式武器都依照种类、长短、依次放在一起，并且擦拭得一尘不染，储藏室的出口在你的南边，面对出口的左手边有一个架子(shelf)。 这里唯一的出口是 south。
+18:01:05    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+18:01:11 第 16 步 stepout：成（9 秒）
+18:01:14 走到 城隍庙：到了（城隍庙，2 秒）
+18:01:14 第 17 步 home：成（2 秒）
+> drop blade
+你丢下一柄单刀。
+18:01:15 第 18 步 drop blade：成（1 秒）
+18:01:15 ======== 三、总镖头陈天星的推荐信（按代码：抬西大街的石狮掉进神秘洞穴，杀护草神兽得忘忧草，交陈剑秋换信，信送京师振远总局） ========
+18:01:15 第 19 步 part 三、总镖头陈天星的推荐信（按代码：抬西大街的石狮掉进神秘洞穴，杀护草神兽得忘忧草，交陈剑秋换信，信送京师振远总局）：成（0 秒）
+18:01:15 走到 西大街：没到（城隍庙，0 秒）
+18:01:15 第 20 步 walk 西大街：没成（0 秒）
+> look statue
+你要看什麽？
+18:01:16 第 21 步 cmd look statue：成（1 秒）
+> lift statue
+什么？
+> lift statue
+什么？
+> lift statue
+什么？
+> lift statue
+什么？
+> lift statue
+什么？
+> lift statue
+什么？
+> lift statue
+什么？
+> lift statue
+什么？
+18:01:38 第 22 步 until lift statue 神秘洞穴 8：没成（21 秒）
+> kill guarder
+这里不准战斗。
+18:01:42    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:01:48    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:01:55    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:02:02    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:02:08    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:02:15    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:02:22    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:02:28    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:02:35    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:02:42    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:02:48    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:02:55    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:03:01    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:03:08    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:03:15    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:03:21    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:03:28    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:03:35    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:03:41    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:03:48    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:03:55    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:04:01    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:04:08    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:04:15    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:04:21    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:04:28    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:04:35    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:04:41    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:04:48    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:04:54    期间：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:05:02 第 23 步 kill guarder 120：成（204 秒）
+> get grass from corpse
+你找不到 corpse 这样东西。
+18:05:03 第 24 步 get grass from corpse：成（1 秒）
+> inventory
+你身上带著下列这些东西(负重 2%)： □布衣(Cloth) 六十文钱(Coin)
+18:05:04 第 25 步 cmd inventory：成（1 秒）
+> smell grass
+什么？
+18:05:05 第 26 步 cmd smell grass：没成（1 秒）
+> look
+▲ 城隍庙 这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。 这里明显的出口是 west 和 south。 单刀(Blade) 竹剑(Bamboo sword) 一张桃符纸(Paper seal) 一张桃符纸(Paper seal) 皮鞭(Whip) 竹扫把(Bamboo broom) 牛皮酒袋(Wineskin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(
+18:05:06 第 27 步 cmd look：成（1 秒）
+> give grass to guardman
+这里没有这个人。
+18:05:07 第 28 步 cmd give grass to guardman：成（1 秒）
+> inventory
+你身上带著下列这些东西(负重 2%)： □布衣(Cloth) 六十文钱(Coin)
+18:05:08 第 29 步 cmd inventory：成（1 秒）
+18:05:10 走到 饮风客栈：到了（饮风客栈，1 秒）
+18:05:10 第 30 步 walk 饮风客栈：成（1 秒）
+18:05:12 一步步走 east south west west west southwest → 碎石小路：到了（碎石小路）
+18:05:12 第 31 步 dirs ('east', 'south', 'west', 'west', 'west', 'southwest') 碎石小路：成（2 秒）
+18:05:13    养息：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0（足了）
+18:05:13 第 32 步 rest：成（0 秒）
+> climb chain
+你手脚并用，努力地沿著铁索向下攀爬而去。 ▲ 黄石隘口尾 脚下为碎石黄土路，两侧是高耸入云的荒山，向上仰望乃似无边无际穹空，北缘为一山壁，壁上有一长达十七、八丈的铁索(chain) ，上面大概就是人家所谓的「关外绿洲－雪亭镇」。 这里唯一的出口是 southwest。
+18:05:18    期间：精 80/100  气 70/100  神 90/100  内力 0/0  灵力 0/0  法力 0/0
+18:05:21 第 33 步 climb：成（7 秒）
+18:05:23 一步步走 southwest south south → 隘口中道：到了（隘口中道）
+18:05:23 第 34 步 dirs ('southwest', 'south', 'south') 隘口中道：成（1 秒）
+18:05:26 一步步走 south south south south south south south → 三叉路口3：没到（北驿道）
+18:05:26 第 35 步 dirs ('south', 'south', 'south', 'south', 'south', 'south', 'south') 三叉路口3：没成（3 秒）
+18:05:28 一步步走 south south south south south → 十字路口2：没到（神武门）
+18:05:28 第 36 步 dirs ('south', 'south', 'south', 'south', 'south') 十字路口2：没成（2 秒）
+18:05:30 一步步走 south south east north → 振远总局：到了（振远总局）
+18:05:30 第 37 步 dirs ('south', 'south', 'east', 'north') 振远总局：成（2 秒）
+> look
+▲ 振远总局 你来到了振远总局里。镖局虽然不大，但在京师这块土地上，已无人不知其名。尤其是其总镖头，俨然是以京城武林领袖自居。 这里唯一的出口是 south。 振远镖局总镖头「刀拳双绝」陈天星(Master chen)
+18:05:31 第 38 步 cmd look：成（1 秒）
+> give letter to master chen
+你身上没有这样东西。
+18:05:32 第 39 步 cmd give letter to master chen：成（1 秒）
+> score
+▼ 【 平 民 】振远镖局第二代弟子 振远镖(Zhenyuan) 十四岁男性人类，庚戌年十二月二十三日未时三刻生。 你的师父是陈剑秋。 精： 90/ 100 (100%) 灵力： 0/ 0 (+0) 气： 80/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 攻击力： 27793 (+0) 防御力： 30573 (+1) 总共杀过 0 个人，其中有 0 个是其他玩家。 杀 气： 0 潜 能： 691453 (0%) 实战经验： 2770280 综合评价： 0
+18:05:33 第 40 步 cmd score：成（1 秒）
+18:05:33 ======== 四、原路回来（往上攀铁索更费精气神） ========
+18:05:33 第 41 步 part 四、原路回来（往上攀铁索更费精气神）：成（0 秒）
+18:05:35 一步步走 south west north north → 十字路口2：到了（十字路口2）
+18:05:35 第 42 步 dirs ('south', 'west', 'north', 'north') 十字路口2：成（2 秒）
+18:05:38 一步步走 north north north north north → 三叉路口3：到了（三叉路口3）
+18:05:38 第 43 步 dirs ('north', 'north', 'north', 'north', 'north') 三叉路口3：成（2 秒）
+18:05:41 一步步走 north north north north north north north → 隘口中道：没到（隘口小路）
+18:05:41 第 44 步 dirs ('north', 'north', 'north', 'north', 'north', 'north', 'north') 隘口中道：没成（3 秒）
+18:05:43 一步步走 north north northeast → 黄石隘口尾：到了（黄石隘口尾）
+18:05:43 第 45 步 dirs ('north', 'north', 'northeast') 黄石隘口尾：成（1 秒）
+18:05:44    养息：精 100/100  气 100/100  神 100/100  内力 0/0  灵力 0/0  法力 0/0（足了）
+18:05:44 第 46 步 rest：成（0 秒）
+> climb chain
+你手脚并用，努力地沿著铁索向上攀缘上去了 ▲ 碎石小路 你正走在碎石小路上，荒凉的景色，不难想像，这□人烟稀少，很少人会走到这□来，在路尾是一半圆形的土堆，其下有一铁索，爬下铁索(chain)就可以通达黄石隘口，而东北方是衔接至雪亭镇的青石官道。 这里唯一的出口是 northeast。
+18:05:48    期间：精 70/100  气 60/100  神 80/100  内力 0/0  灵力 0/0  法力 0/0
+18:05:51 第 47 步 climb：成（7 秒）
+18:05:54 走到 城隍庙：到了（城隍庙，3 秒）
+18:05:54 第 48 步 walk 城隍庙：成（2 秒）
+18:05:54 技能：blade 100 dodge 60 force 20 literate 40 parry 100 spring-blade 120* unarmed 60
+18:05:55 精 80/100  气 70/100  神 90/100  内力 0/0  法力 0/0  经验 2770280  潜能 691453
+18:05:55 走到 城隍庙：到了（城隍庙，1 秒）
+18:05:56 记录：/home/user/project/mud_player/mud-migration-20261130/bot/logs/duel-lab/zhenyuan/demo-zhenyuan-20261223-180556.txt
+
+==== 和修炼傀儡交手 90 秒 → 和修炼傀儡交手 60 秒 → 走开以后（游戏原文，按出现的先后；相同的行并成一行，括号里是次数）====
+
+（2）你对著修炼傀儡喝道：「老匹夫！今日不是你死就是我活！」
+（2）看起来修炼傀儡想杀死你！
+（2）修炼傀儡往你的左手一抓！
+（31）但是你已有准备，不慌不忙的躲开。
+（2）你移步侧身，使一招「彩蝶灼人衣」刀光霍霍斩向修炼傀儡的颈部！
+（108）结果「嗤」地一声划出一道血淋淋的伤口！
+（1）修炼傀儡挥拳攻击你的右臂！
+（2）你舞动单刀，一招「柳叶随人笑」迅捷无伦地劈向修炼傀儡的左臂！
+（37）结果「嗤」地一声划出一道伤口！
+（2）修炼傀儡往你的腰间一抓！
+（34）但是你身子一侧，闪了开去。
+（2）你手中单刀一晃，一招「倩影惹人怜」往修炼傀儡的左肩斜斜砍出一刀！
+（4）修炼傀儡往你的右手一抓！
+（36）但是被你及时避开。
+（3）你手中单刀一晃，一招「倩影惹人怜」往修炼傀儡的腰间斜斜砍出一刀！
+（2）修炼傀儡往你的右肩狠狠地踢了一脚！
+（4）但是和你右肩偏了几寸。
+（1）你提刀过肩，蓄劲发力，一招「芦雪碎人影」直劈修炼傀儡小腹！
+（1）修炼傀儡挥拳攻击你的左臂！
+（2）你金刃劈风，单刀随著一招「远山伴人痴」由下而上撩往修炼傀儡的後心！
+（3）修炼傀儡往你的胸口一抓！
+（2）你身形一转，一招「飞花逐人香」单刀刀光不定，斩向修炼傀儡的左腿！
+（2）修炼傀儡往你的右脚狠狠地踢了一脚！
+（2）修炼傀儡挥拳攻击你的颈部！
+（3）但是和你颈部偏了几寸。
+（3）你舞动单刀，一招「柳叶随人笑」迅捷无伦地劈向修炼傀儡的後心！
+（3）修炼傀儡对准你的胸口用力挥出一拳！
+（30）但是被你机灵地躲开了。
+（1）你手中单刀一晃，一招「倩影惹人怜」往修炼傀儡的右肩斜斜砍出一刀！
+（2）修炼傀儡提起拳头往你的腰间捶去！
+（4）你提刀过肩，蓄劲发力，一招「芦雪碎人影」直劈修炼傀儡右腿！
+（3）修炼傀儡对准你的左手用力挥出一拳！
+（2）你手中单刀一晃，一招「倩影惹人怜」往修炼傀儡的左臂斜斜砍出一刀！
+（4）修炼傀儡挥拳攻击你的後心！
+（2）你舞动单刀，一招「柳叶随人笑」迅捷无伦地劈向修炼傀儡的右臂！
+（2）修炼傀儡往你的颈部一抓！
+（2）你手中单刀一晃，一招「倩影惹人怜」往修炼傀儡的左手斜斜砍出一刀！
+（3）修炼傀儡往你的颈部狠狠地踢了一脚！
+（1）你金刃劈风，单刀随著一招「远山伴人痴」由下而上撩往修炼傀儡的右腿！
+（3）修炼傀儡往你的左脚一抓！
+（3）你舞动单刀，一招「柳叶随人笑」迅捷无伦地劈向修炼傀儡的右手！
+（3）修炼傀儡往你的右肩一抓！
+（1）你移步侧身，使一招「彩蝶灼人衣」刀光霍霍斩向修炼傀儡的头部！
+（4）修炼傀儡提起拳头往你的右腿捶去！
+（2）但是和你右腿偏了几寸。
+（3）你提刀过肩，蓄劲发力，一招「芦雪碎人影」直劈修炼傀儡右肩！
+（3）但是和你左脚偏了几寸。
+（1）你手中单刀一晃，一招「倩影惹人怜」往修炼傀儡的右手斜斜砍出一刀！
+（3）修炼傀儡挥拳攻击你的右肩！
+（1）修炼傀儡提起拳头往你的左肩捶去！
+（1）你金刃劈风，单刀随著一招「远山伴人痴」由下而上撩往修炼傀儡的左肩！
+（1）刷新员离开游戏。
+（1）修炼傀儡对准你的右臂用力挥出一拳！
+（1）你移步侧身，使一招「彩蝶灼人衣」刀光霍霍斩向修炼傀儡的左肩！
+（1）修炼傀儡对准你的左肩用力挥出一拳！
+（1）你使一招「春风拂人醉」，手中单刀轻飘飘地向修炼傀儡的後心斩去！！
+（17）结果「嗤」地一声划出一道又长又深的伤口，溅得你满脸鲜血！
+（5）修炼傀儡对准你的头部用力挥出一拳！
+（1）你舞动单刀，一招「柳叶随人笑」迅捷无伦地劈向修炼傀儡的左手！
+（4）修炼傀儡往你的腰间狠狠地踢了一脚！
+（2）你身形一转，一招「飞花逐人香」单刀刀光不定，斩向修炼傀儡的左手！
+（4）修炼傀儡提起拳头往你的右手捶去！
+（3）你身形一转，一招「飞花逐人香」单刀刀光不定，斩向修炼傀儡的右腿！
+（2）修炼傀儡提起拳头往你的左脚捶去！
+（3）你移步侧身，使一招「彩蝶灼人衣」刀光霍霍斩向修炼傀儡的右臂！
+（3）修炼傀儡往你的胸口狠狠地踢了一脚！
+（2）你提刀过肩，蓄劲发力，一招「芦雪碎人影」直劈修炼傀儡腰间！
+（2）你提刀过肩，蓄劲发力，一招「芦雪碎人影」直劈修炼傀儡胸口！
+（3）修炼傀儡对准你的右脚用力挥出一拳！
+（1）修炼傀儡提起拳头往你的小腹捶去！
+（1）你移步侧身，使一招「彩蝶灼人衣」刀光霍霍斩向修炼傀儡的後心！
+（2）你金刃劈风，单刀随著一招「远山伴人痴」由下而上撩往修炼傀儡的右手！
+（4）修炼傀儡往你的後心一抓！
+（1）你舞动单刀，一招「柳叶随人笑」迅捷无伦地劈向修炼傀儡的小腹！
+（2）修炼傀儡往你的右手狠狠地踢了一脚！
+（2）你使一招「春风拂人醉」，手中单刀轻飘飘地向修炼傀儡的胸口斩去！！
+（1）修炼傀儡提起拳头往你的头部捶去！
+（2）你手中单刀一晃，一招「倩影惹人怜」往修炼傀儡的头部斜斜砍出一刀！
+（2）修炼傀儡挥拳攻击你的左肩！
+（1）你金刃劈风，单刀随著一招「远山伴人痴」由下而上撩往修炼傀儡的颈部！
+（2）修炼傀儡对准你的後心用力挥出一拳！
+（1）你提刀过肩，蓄劲发力，一招「芦雪碎人影」直劈修炼傀儡右臂！
+（2）修炼傀儡往你的左手狠狠地踢了一脚！
+（4）你舞动单刀，一招「柳叶随人笑」迅捷无伦地劈向修炼傀儡的腰间！
+（4）修炼傀儡挥拳攻击你的右脚！
+（3）你手中单刀一晃，一招「倩影惹人怜」往修炼傀儡的颈部斜斜砍出一刀！
+（4）修炼傀儡提起拳头往你的左手捶去！
+（2）你身形一转，一招「飞花逐人香」单刀刀光不定，斩向修炼傀儡的颈部！
+（1）修炼傀儡往你的左肩狠狠地踢了一脚！
+（3）你使一招「春风拂人醉」，手中单刀轻飘飘地向修炼傀儡的左肩斩去！！
+（1）你金刃劈风，单刀随著一招「远山伴人痴」由下而上撩往修炼傀儡的腰间！
+（2）你身形一转，一招「飞花逐人香」单刀刀光不定，斩向修炼傀儡的左肩！
+（2）你手中单刀一晃，一招「倩影惹人怜」往修炼傀儡的左脚斜斜砍出一刀！
+（2）修炼傀儡对准你的右腿用力挥出一拳！
+（1）你移步侧身，使一招「彩蝶灼人衣」刀光霍霍斩向修炼傀儡的左腿！
+（4）修炼傀儡对准你的右手用力挥出一拳！
+（1）你金刃劈风，单刀随著一招「远山伴人痴」由下而上撩往修炼傀儡的右肩！
+（2）你移步侧身，使一招「彩蝶灼人衣」刀光霍霍斩向修炼傀儡的右手！
+（1）你金刃劈风，单刀随著一招「远山伴人痴」由下而上撩往修炼傀儡的头部！
+（2）修炼傀儡往你的头部一抓！
+（1）但是和你头部偏了几寸。
+（3）你金刃劈风，单刀随著一招「远山伴人痴」由下而上撩往修炼傀儡的左脚！
+（2）修炼傀儡往你的左肩一抓！
+（1）你舞动单刀，一招「柳叶随人笑」迅捷无伦地劈向修炼傀儡的左肩！
+（5）修炼傀儡挥拳攻击你的腰间！
+（1）你移步侧身，使一招「彩蝶灼人衣」刀光霍霍斩向修炼傀儡的右腿！
+（2）你金刃劈风，单刀随著一招「远山伴人痴」由下而上撩往修炼傀儡的左腿！
+（1）你舞动单刀，一招「柳叶随人笑」迅捷无伦地劈向修炼傀儡的右脚！
+（3）但是和你後心偏了几寸。
+（1）你金刃劈风，单刀随著一招「远山伴人痴」由下而上撩往修炼傀儡的胸口！
+（2）你金刃劈风，单刀随著一招「远山伴人痴」由下而上撩往修炼傀儡的左手！
+（1）你手中单刀一晃，一招「倩影惹人怜」往修炼傀儡的左腿斜斜砍出一刀！
+（2）修炼傀儡挥拳攻击你的头部！
+（2）修炼傀儡挥拳攻击你的右手！
+（3）但是和你右手偏了几寸。
+（3）你舞动单刀，一招「柳叶随人笑」迅捷无伦地劈向修炼傀儡的左腿！
+（1）你使一招「春风拂人醉」，手中单刀轻飘飘地向修炼傀儡的右肩斩去！！
+（3）修炼傀儡提起拳头往你的左臂捶去！
+（1）你舞动单刀，一招「柳叶随人笑」迅捷无伦地劈向修炼傀儡的右肩！
+（3）修炼傀儡挥拳攻击你的胸口！
+（2）你身形一转，一招「飞花逐人香」单刀刀光不定，斩向修炼傀儡的後心！
+（3）修炼傀儡往你的左臂狠狠地踢了一脚！
+（1）你身形一转，一招「飞花逐人香」单刀刀光不定，斩向修炼傀儡的胸口！
+（3）但是和你腰间偏了几寸。
+（2）你身形一转，一招「飞花逐人香」单刀刀光不定，斩向修炼傀儡的头部！
+（3）修炼傀儡对准你的颈部用力挥出一拳！
+（1）你金刃劈风，单刀随著一招「远山伴人痴」由下而上撩往修炼傀儡的小腹！
+（3）修炼傀儡提起拳头往你的後心捶去！
+（1）你移步侧身，使一招「彩蝶灼人衣」刀光霍霍斩向修炼傀儡的左手！
+（4）修炼傀儡对准你的左臂用力挥出一拳！
+（3）你使一招「春风拂人醉」，手中单刀轻飘飘地向修炼傀儡的腰间斩去！！
+（1）修炼傀儡提起拳头往你的颈部捶去！
+（3）你使一招「春风拂人醉」，手中单刀轻飘飘地向修炼傀儡的头部斩去！！
+（1）你使一招「春风拂人醉」，手中单刀轻飘飘地向修炼傀儡的右手斩去！！
+（4）但是和你胸口偏了几寸。
+（2）你手中单刀一晃，一招「倩影惹人怜」往修炼傀儡的右腿斜斜砍出一刀！
+（1）你使一招「春风拂人醉」，手中单刀轻飘飘地向修炼傀儡的左手斩去！！
+（2）你舞动单刀，一招「柳叶随人笑」迅捷无伦地劈向修炼傀儡的胸口！
+（3）修炼傀儡往你的右臂一抓！
+（1）修炼傀儡提起拳头往你的右肩捶去！
+（1）你移步侧身，使一招「彩蝶灼人衣」刀光霍霍斩向修炼傀儡的右脚！
+（1）你移步侧身，使一招「彩蝶灼人衣」刀光霍霍斩向修炼傀儡的右肩！
+（2）修炼傀儡往你的左腿狠狠地踢了一脚！
+（3）你手中单刀一晃，一招「倩影惹人怜」往修炼傀儡的後心斜斜砍出一刀！
+（1）你提刀过肩，蓄劲发力，一招「芦雪碎人影」直劈修炼傀儡左脚！
+（2）修炼傀儡挥拳攻击你的左腿！
+（2）但是和你左腿偏了几寸。
+（1）你舞动单刀，一招「柳叶随人笑」迅捷无伦地劈向修炼傀儡的左脚！
+（2）修炼傀儡往你的右腿狠狠地踢了一脚！
+（1）blade (blade)                - 深不可测 100/0
+（1）dodge (dodge)                - 神乎其技 60/0
+（1）force (force)                - 半生不熟 20/0
+（1）literate (literate)          - 已有小成 40/0
+（1）parry (parry)                - 深不可测 100/0
+（1）□spring-blade (spring-blade)  - 深不可测 120/21
+（1）unarmed (unarmed)            - 神乎其技 60/0
+（1）修炼傀儡提起拳头往你的左腿捶去！
+（3）你使一招「春风拂人醉」，手中单刀轻飘飘地向修炼傀儡的左脚斩去！！
+（1）修炼傀儡挥拳攻击你的右腿！
+（1）你必须先 enable 一种内功。
+（2）你使一招「春风拂人醉」，手中单刀轻飘飘地向修炼傀儡的右臂斩去！！
+（3）你使一招「春风拂人醉」，手中单刀轻飘飘地向修炼傀儡的右腿斩去！！
+（2）你身形一转，一招「飞花逐人香」单刀刀光不定，斩向修炼傀儡的小腹！
+（1）你手中单刀一晃，一招「倩影惹人怜」往修炼傀儡的右脚斜斜砍出一刀！
+（4）修炼傀儡往你的右脚一抓！
+（2）你金刃劈风，单刀随著一招「远山伴人痴」由下而上撩往修炼傀儡的右臂！
+（1）你舞动单刀，一招「柳叶随人笑」迅捷无伦地劈向修炼傀儡的右腿！
+（1）但是和你右脚偏了几寸。
+（3）你身形一转，一招「飞花逐人香」单刀刀光不定，斩向修炼傀儡的左脚！
+（1）修炼傀儡提起拳头往你的右脚捶去！
+（3）你身形一转，一招「飞花逐人香」单刀刀光不定，斩向修炼傀儡的右臂！
+（1）你使一招「春风拂人醉」，手中单刀轻飘飘地向修炼傀儡的右脚斩去！！
+（1）你提刀过肩，蓄劲发力，一招「芦雪碎人影」直劈修炼傀儡头部！
+（1）你使一招「春风拂人醉」，手中单刀轻飘飘地向修炼傀儡的左臂斩去！！
+（1）你提刀过肩，蓄劲发力，一招「芦雪碎人影」直劈修炼傀儡後心！
+（2）修炼傀儡往你的後心狠狠地踢了一脚！
+（2）你身形一转，一招「飞花逐人香」单刀刀光不定，斩向修炼傀儡的右脚！
+（2）但是和你右臂偏了几寸。
+（1）你手中单刀一晃，一招「倩影惹人怜」往修炼傀儡的小腹斜斜砍出一刀！
+（1）你提刀过肩，蓄劲发力，一招「芦雪碎人影」直劈修炼傀儡左手！
+（1）修炼傀儡往你的小腹一抓！
+（2）你金刃劈风，单刀随著一招「远山伴人痴」由下而上撩往修炼傀儡的右脚！
+（1）修炼傀儡提起拳头往你的右臂捶去！
+（3）修炼傀儡对准你的小腹用力挥出一拳！
+（1）你身形一转，一招「飞花逐人香」单刀刀光不定，斩向修炼傀儡的右手！
+（1）你舞动单刀，一招「柳叶随人笑」迅捷无伦地劈向修炼傀儡的头部！
+（1）你身形一转，一招「飞花逐人香」单刀刀光不定，斩向修炼傀儡的右肩！
+（1）修炼傀儡往你的左腿一抓！
+（1）你提刀过肩，蓄劲发力，一招「芦雪碎人影」直劈修炼傀儡颈部！
+（1）修炼傀儡对准你的腰间用力挥出一拳！
+（1）修炼傀儡对准你的左脚用力挥出一拳！
+（1）这是一间堆满各式兵器、刀械的储藏室，各式武器都依照种类、长短、依次放在一起，并且擦拭得一尘不染，储藏室的出口在你的南边，面对出口的左手边有一个架子(shelf)。
+（1）这里唯一的出口是 south。
+
+==== 杀 guarder（游戏原文，按出现的先后；相同的行并成一行，括号里是次数）====
+
+（1）这里不准战斗。
+（61）这是一间十分老旧的城隍庙，在你面前的神桌上供奉著一尊红脸的城隍，庙虽老旧，但是神案四周已被香火薰成乌黑的颜色，显示这里必定相当受到信徒的敬仰。
+（61）这里明显的出口是 west 和 south。
+（61）单刀(Blade)
+（61）竹剑(Bamboo sword)
+（122）一张桃符纸(Paper seal)
+（61）皮鞭(Whip)
+（61）竹扫把(Bamboo broom)
+（5612）牛皮酒袋(Wineskin)
+（16104）包子(Dumpling)
+（61）功德箱(Denotation box)
+（61）庙祝(Keeper)

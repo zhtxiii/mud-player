@@ -1,0 +1,22 @@
+15:25:42 配着：None；咒文配着：None；内力上限 0
+15:25:50 走到 水烟阁正厅：到了（水烟阁正厅，8 秒）
+> learn celestial from master fighter
+你向萧辟尘请教有关「celestial」的疑问。 你听了萧辟尘的指导，似乎有些心得。 你的「celestial」进步了！ > > 你向萧辟尘请教有关「celestial」的疑问。 你听了萧辟尘的指导，似乎有些心得。 你的「celestial」进步了！
+15:26:42 celestial：一课耗精 22
+15:26:43 celestial 到 1 级：0 课，1 轮，用时 53 秒
+15:26:43 celestial → 1 级：done
+15:26:43 第 1 步 learn celestial 1：成（61 秒）
+> enable force celestial
+Ok. 你改用另一种内功，内力必须重新锻炼。 > > Ok. 你改用另一种内功，内力必须重新锻炼。
+15:26:44 第 2 步 enable force celestial：成（1 秒）
+> learn force from master fighter
+你向萧辟尘请教有关「force」的疑问。 你听了萧辟尘的指导，似乎有些心得。 > > 你向萧辟尘请教有关「force」的疑问。 你听了萧辟尘的指导，似乎有些心得。
+15:27:06 force：一课耗精 11
+> learn force from master fighter
+你向萧辟尘请教有关「force」的疑问。 你听了萧辟尘的指导，似乎有些心得。 你的「force」进步了！ > > 你向萧辟尘请教有关「force」的疑问。 你听了萧辟尘的指导，似乎有些心得。 你的「force」进步了！
+15:31:46 5 分：force 37 级  课 21（4/分）  气 65  内力 2/2  精 65  神 100  法力 0/0  exercise 2 learn 21 内力增强了 2
+15:34:26 force → 100 级：stopped
+15:34:26 第 3 步 learn force 100：没成（462 秒）
+15:34:26 技能：celestial 1* dodge 2 force 41 parry 1 unarmed 4
+15:34:27 精 62/100  气 20/100  神 100/100  内力 4/4  法力 0/0  经验 100720829  潜能 25178600
+15:34:35 走到 城隍庙：到了（城隍庙，8 秒）

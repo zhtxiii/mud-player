@@ -1,0 +1,24 @@
+登录在：饮风客栈（ok）
+走到 城隍庙：到了（城隍庙，1 秒）
+带着 8 个酒袋、24 个包子
+走到 饮风客栈：到了（饮风客栈，1 秒）
+现有 8 个酒袋、24 个包子
+走到 广场：到了（广场，1 秒）
+从广场走 north north north north north east east east：到了（工作站2）
+备好了（装满了 8 个酒袋）：水 415/400，食物 445/400
+第 1 步 provision：成（59 秒）
+走到 淳风武馆大厅：到了（淳风武馆大厅，5 秒）
+第 2 步 walk 淳风武馆大厅：成（4 秒）
+fonxanforce：一课耗精 22
+fonxanforce 到 2 级：6 课，2 轮，用时 4 秒
+fonxanforce → 2 级：done
+第 3 步 learn fonxanforce 2 master swordsman：成（4 秒）
+第 4 步 enable force fonxanforce：成（1 秒）
+5 分：- - 级  课 0（0/分）  气 12  内力 10/7  精 100  神 100  法力 0/0  exercise 13 learn 6 内力增强了 7
+内力上限 → 25：stopped
+第 5 步 push 25：没成（465 秒）
+技能：dodge 3 fonxanforce 5* force 15 parry 2 unarmed 3
+气 24/100  内力 18/9  法力 0/0  经验 22069  潜能 5506
+走到 城隍庙：到了（城隍庙，3 秒）
+> save: 档案储存完毕。 > > ▼ 【 剑 士 】封山剑派第十四代弟子 试傀(Shikui) 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 1
+记录：/home/user/project/mud_player/mud-migration-20261130/bot/logs/duel-lab/shikui/step-20261223-145748.txt

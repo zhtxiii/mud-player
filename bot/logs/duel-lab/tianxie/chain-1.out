@@ -1,0 +1,22 @@
+  1 part 三、补做：空手的天邪掌法（教练场里的武馆弟子和李火狮被虎啸惹恼了，换到塔林对扫地僧）
+  2 unwield sword
+  3 cmd enable unarmed celestrike
+  4 walk 塔林
+  5 kill work bonze 120
+登录在：饮风客栈（ok）
+配着：celestial；咒文配着：None；法术配着：None；内力上限 1300
+======== 三、补做：空手的天邪掌法（教练场里的武馆弟子和李火狮被虎啸惹恼了，换到塔林对扫地僧） ========
+第 1 步 part 三、补做：空手的天邪掌法（教练场里的武馆弟子和李火狮被虎啸惹恼了，换到塔林对扫地僧）：成（0 秒）
+第 2 步 unwield sword：成（1 秒）
+   前后：精 100/100  气 425/425  神 10/100  内力 2020/1300  灵力 0/0  法力 0/0 → 精 100/100  气 425/425  神 10/100  内力 2020/1300  灵力 0/0  法力 0/0
+第 3 步 cmd enable unarmed celestrike：成（2 秒）
+走到 塔林：到了（塔林，15 秒）
+第 4 步 walk 塔林：成（14 秒）
+   期间：精 100/100  气 425/425  神 20/100  内力 2020/1300  灵力 0/0  法力 0/0
+第 5 步 kill work bonze 120：成（10 秒）
+技能：blade 40 celestial 100* celestrike 100* dodge 60 force 100 literate 60 move 0 parry 60 perception 80 pyrobat-steps 50* six-chaos-sword 80* stormdance 50 sword 60 throwing 40 unarmed 100
+精 100/100  气 425/425  神 30/100  内力 2020/1300  法力 0/0  经验 158839840  潜能 39708145
+走到 城隍庙：到了（城隍庙，15 秒）
+> save: 档案储存完毕。 > > 你目前所学过的技能： blade (blade) - 驾轻就熟 40/0 □celestial (celestial) - 深不可测 1
+记录：/home/user/project/mud_player/mud-migration-20261130/bot/logs/duel-lab/tianxie/demo-tianxie-20261223-180048.txt
+演示记录：/home/user/project/mud_player/mud-migration-20261130/bot/tools/../../evidence/於兰天武/schools/演示-天邪派-tianxie-20261223-180001.txt

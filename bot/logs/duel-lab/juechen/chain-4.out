@@ -1,0 +1,21 @@
+school_demo.py - the demonstration, in play, of every art a school's master teaches, and the transcript of what the
+game said.
+
+Why (2026-12-23, the user: “各个门派角色都修炼一个到顶级，然后把各个功夫和特殊招式都演示一下，最后获得资料添加到攻略里面。”,
+and 16:03 “别练等级了，直接把master的skills copy过去设置好就开始”):  the nine school characters carry their
+master's skills (tools/school_set.py); here each art is tried for real - every exert function, perform move,
+cast / conjure / scribe of the school, its attack, dodge and parry messages in a fight with the training dummy, and
+what `practice` says - with the body read before and after each.
+
+    cd bot && python3 -X utf8 tools/school_demo.py <id> [a[,b…]]        # the whole demonstration, or parts a, b, …
+    cd bot && python3 -X utf8 tools/school_demo.py <id> --list [a[,b…]]
+    cd bot && python3 -X utf8 tools/school_demo.py <id> --stand <room> [分钟]   # just stand there (the patient, the target)
+
+Every command and its answer goes into the transcript, the fights into it as the raw text of the session log (colour
+codes removed, equal lines counted); the file is written to evidence/於兰天武/schools/.  A command that is refused is a
+result too: the demonstration goes on and the transcript keeps the refusal.  Nothing here is a wizard command: the
+characters walk, work for their coins, buy, wield and fight like anybody.  The dummy never wounds anybody (its blows
+do 0 damage).  The three characters whose school has 运功疗伤 start wounded (tools/school_set.py) and cure themselves
+first thing after login, before anything else - the wound closes by itself at 1 a tick; 茅山道, wounded the same way,
+stands by as the patient of 真气疗伤.
+

@@ -1,0 +1,49 @@
+ 6 learn buddhism 30
+ 7 learn lotusforce 30
+ 8 enable force lotusforce
+ 9 learn force 100
+10 learn buddhism 100
+11 learn lotusforce 100
+12 learn literate 60
+13 learn staff 100
+14 learn magic 100
+15 learn unarmed 80
+16 learn parry 50
+17 learn dodge 30
+18 learn essencemagic 100
+19 learn chanting 100
+20 push 200
+21 learn cloudstaff 100
+22 home
+登录在：饮风客栈（ok）
+配着：None；咒文配着：None；内力上限 0
+走到 城隍庙：到了（城隍庙，1 秒）
+带着 6 个酒袋、22 个包子
+走到 饮风客栈：到了（饮风客栈，2 秒）
+走到 广场：到了（广场，1 秒）
+从广场走 north north east：到了（谷物加工厂）
+往回走 west south south：到了（广场）
+从广场走 north west：到了（安记钱庄）
+换了零钱：1 两银子，100 文钱
+走到 饮风客栈：到了（饮风客栈，2 秒）
+现有 8 个酒袋、26 个包子
+走到 广场：到了（广场，1 秒）
+从广场走 north north north north north east east east：到了（工作站2）
+备好了（装满了 8 个酒袋）：水 422/400，食物 422/400
+备粮：成
+走到 大雄宝殿：到了（大雄宝殿，16 秒）
+buddhism 到 30 级：9 课，5 轮，用时 16 秒
+buddhism → 30 级：done
+第 1 步 learn buddhism 30：成（32 秒）
+5 分：lotusforce 24 级  课 30（6/分）  气 100  内力 0/0  精 10  神 100  法力 0/0  learn 39
+lotusforce 到 30 级：41 课，126 轮，用时 424 秒
+lotusforce → 30 级：done
+第 2 步 learn lotusforce 30：成（424 秒）
+第 3 步 enable force lotusforce：成（1 秒）
+force → 100 级：stopped
+第 4 步 learn force 100：没成（78 秒）
+技能：buddhism 30 dodge 2 force 30 lotusforce 30* parry 1 unarmed 4
+精 90/100  气 15/100  神 100/100  内力 2/2  法力 0/0  经验 101321296  潜能 25328651
+走到 城隍庙：到了（城隍庙，13 秒）
+> save: 档案储存完毕。 > > ▼ 【 僧 人 】山烟寺第二十七代弟子 虚山烟(Shanyan) 精： 80/ 100 (100%) 灵力： 0/ 0 (+0) 气： 
+记录：/home/user/project/mud_player/mud-migration-20261130/bot/logs/duel-lab/shanyan/plan-山烟寺-6-20261223-154638.txt

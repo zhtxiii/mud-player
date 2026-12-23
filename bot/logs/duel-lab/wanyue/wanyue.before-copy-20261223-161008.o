@@ -1,0 +1,6 @@
+#/obj/user.c
+dbase (["force":1040,"max_force":530,"sen":100,"title":"晚月庄第二代弟子","gift_tag":1,"water":367,"channels":({"chat",}),"per":30,"birthday":1798002828,"class":"dancer","default_actions":,"race":"人类","kee":100,"gender":"女性","con":30,"max_gin":100,"cor":30,"potential":25148704,"spi":30,"max_kee":100,"name":"晚月舞","mud_age":9230,"int":30,"eff_gin":100,"id":"wanyue","combat_exp":100600761,"actions":,"cps":30,"food":398,"learned_points":230,"kar":30,"eff_sen":100,"age":14,"eff_kee":100,"str":30,"family":(["enter_time":1798009939,"privs":0,"title":"弟子","master_id":"master dancer","family_name":"晚月庄","master_name":"蓝止萍","generation":2,]),"max_sen":100,"gin":20,])
+skills (["unarmed":40,"sword":70,"throwing":100,"force":30,"parry":70,"dodge":100,"literate":100,"perception":100,"whip":100,"stormdance":100,"tenderzhi":100,"iceforce":100,"snowwhip":90,])
+learned (["unarmed":0,"sword":0,"throwing":0,"force":0,"parry":0,"dodge":0,"literate":0,"perception":0,"whip":0,"stormdance":0,"tenderzhi":0,"iceforce":0,"snowwhip":0,])
+skill_map (["dodge":"stormdance","unarmed":"tenderzhi","force":"iceforce","whip":"snowwhip",])
+autoload ({"/obj/money/coin:85",})

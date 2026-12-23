@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 """publish_export.py - builds the copy of the project that goes onto GitHub (2026-12-13).
 
-    python3 -X utf8 bot/tools/publish_export.py <new or empty directory> [--game-commit 42efa6c4e00cd85aabcf8dee7329290ef59fe5f0]
+    python3 -X utf8 bot/tools/publish_export.py <new or empty directory> [--game-commit 0611796f8f80534f4bfbf755e9bce1c07855c877]
     python3 -X utf8 bot/tools/publish_export.py <the copy made earlier> --refresh     # once the records changed
 
 What the copy holds, and what was done to it (the originals in this tree are not touched):
   * the game: MUD-ES2/ is `git archive` of the given commit - the very files the server runs.  Default
-    GAME_COMMIT: 42efa6c = main of zhtxiii/MUD-ES2, i.e. 9271cfd (the files of both trainings) plus the one fix
-    of 2026-12-23 that repaired the way to 骆云舟 (one line of mudlib/d/choyin/entrance.c; pushed there at
-    12:40 that day at the user's request) (git -C MUD-ES2 diff <commit>: only a run-time log differs);
+    GAME_COMMIT: 0611796 = main of zhtxiii/MUD-ES2, i.e. 9271cfd (the files of both trainings) plus two one-line
+    changes of 2026-12-23 asked for by the user: the way to 骆云舟 repaired (mudlib/d/choyin/entrance.c, 42efa6c,
+    pushed 12:40) and the 修炼傀儡 loaded again in 淳风武馆教练场 (mudlib/d/snow/school2.c, pushed 19:10)
+    (git -C MUD-ES2 diff <commit>: only a run-time log differs);
   * everything else of this tree, minus _downloads/ (third-party downloads: the driver, ICU data), MUD-ES2-push/,
     __pycache__, pid files and the report's intermediates (converted fonts, page pictures, trial builds, digests);
   * every raw session log xz-compressed - byte for byte the same again after bot/tools/unpack_logs.sh;
@@ -43,7 +44,7 @@ REPORT_BUILD_SKIP = {
     'report-20261222-copy': re.compile(r'^(fonts|pages|view|summary-cover\.pdf$|summary-body\.pdf$)'),
 }
 TOOLS_SELF = ('publish_export.py', 'publish_scan.py', 'publish_remote_check.py')     # in bot/tools: their text names the hash's shape
-GAME_COMMIT = '42efa6c4e00cd85aabcf8dee7329290ef59fe5f0'   # main of zhtxiii/MUD-ES2: 9271cfd + the fix of 2026-12-23 (pushed 12-23 12:40)
+GAME_COMMIT = '0611796f8f80534f4bfbf755e9bce1c07855c877'   # main of zhtxiii/MUD-ES2: 9271cfd + two one-line changes of 2026-12-23 (pushed 12:40 and 19:10)
 
 
 def game_commit_files(dest, commit):
@@ -226,7 +227,7 @@ README = '''# 东方故事Ⅱ（ES2 mudlib）：不作弊打败於兰天武的�
 
 | 路径 | 是什么 |
 | --- | --- |
-| `MUD-ES2/` | 游戏：FluffOS 驱动的配置、ES2 mudlib（1,816 个 LPC 文件）、网页客户端。是 [zhtxiii/MUD-ES2](https://github.com/zhtxiii/MUD-ES2) 在提交 `42efa6c`（它的 main）的全部 2,769 个文件：`9271cfd`（两次培养期间的那一份）加上 2026-12-23 的一处修复（恢复了曼雩台2 往东去桃林的出口，`mudlib/d/choyin/entrance.c` 一行，步玄派从此拜得成；已推送到那个仓库），也就是现在服务器实际运行的那一份（运行目录与它只差一份运行期日志；仓库里的 `fluffos_src` 只是另一个仓库的子模块引用，不在其中）；其余游戏的提交历史在那个仓库里 |
+| `MUD-ES2/` | 游戏：FluffOS 驱动的配置、ES2 mudlib（1,816 个 LPC 文件）、网页客户端。是 [zhtxiii/MUD-ES2](https://github.com/zhtxiii/MUD-ES2) 在提交 `0611796`（它的 main）的全部 2,769 个文件：`9271cfd`（两次培养期间的那一份）加上 2026-12-23 按要求改的两行（恢复了曼雩台2 往东去桃林的出口，`mudlib/d/choyin/entrance.c`，步玄派从此拜得成；恢复了淳风武馆教练场里的修炼傀儡，`mudlib/d/snow/school2.c`；都已推送到那个仓库），也就是现在服务器实际运行的那一份（运行目录与它只差一份运行期日志；仓库里的 `fluffos_src` 只是另一个仓库的子模块引用，不在其中）；其余游戏的提交历史在那个仓库里 |
 | `bot/` | 机器人：顾星尘的调度器 `tx_run.py`、比武代码 `tx_duel.py`；顾星尘二的训练 `copy_run.py`、守护 `copy_keep.py`、比试 `copy_duel.py`；`tools/` 下是补丁、演练、比试模型 `bout_sim.py`、经验模型 `exp_routes.py`、发布工具等一百多个脚本；`backups/` 是每个补丁之前的备份 |
 | `bot/logs/` | 运行记录：`xingchen/`（顾星尘）和 `xingchener/`（顾星尘二）里每一班会话的原始日志（逐字节，含颜色码）、`long.out`、逐项活动 `run_events.log`；`duel-lab/` 是比武实验室六个替身角色的记录；`guide-scratch/` 是写攻略时的事实表和生成表格的脚本 |
 | `evidence/` | 证据：从 `INDEX.md` 进。`於兰天武/E-迁移Linux与调度器重写-20261205.txt` 是 12-05 起的工作日志（现在 {lines} 行，更正都在原地用【】标出）；`duel/` 是打赢於兰天武那一场的逐字记录与存档副本；`copy-duel/`、`K-副本训练阶段.txt`、`L-副本比试柳淳风.txt` 是顾星尘二的训练与七场比试 |
@@ -273,7 +274,7 @@ README = '''# 东方故事Ⅱ（ES2 mudlib）：不作弊打败於兰天武的�
    它最后会整棵树再查一遍（压缩的日志解开查），确认一个密钥都不剩。
 2. 不带 `_downloads/`（1.2 GB 的第三方下载）和两份报告的中间产物（转换出来的字体、页图、试排文件）。
 3. 原始会话日志逐个 xz 压缩。
-4. `MUD-ES2/` 取的是 zhtxiii/MUD-ES2 的 main（`42efa6c`：`9271cfd` 加上 2026-12-23 修复去往骆云舟之路的那一行，已推送），运行期日志 `mudlib/log/` 与存档 `mudlib/data/` 不在其中。
+4. `MUD-ES2/` 取的是 zhtxiii/MUD-ES2 的 main（`0611796`：`9271cfd` 加上 2026-12-23 按要求改的两行——修复去往骆云舟之路、恢复修炼傀儡——都已推送），运行期日志 `mudlib/log/` 与存档 `mudlib/data/` 不在其中。
 
 ## 谁做的
 

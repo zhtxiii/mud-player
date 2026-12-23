@@ -1,0 +1,22 @@
+登录在：饮风客栈（ok）
+走到 城隍庙：到了（城隍庙，1 秒）
+技能：dodge 3 fonxanforce 0 force 15 parry 2 unarmed 3
+气 100/100  内力 0/0  法力 0/0  经验 22069  潜能 5513
+走到 城隍庙：到了（城隍庙，1 秒）
+> save: 档案储存完毕。 > ▲ 饮风客栈 你现在正站在雪亭镇南边的一家小客栈里，这家客栈虽小，却是方圆五百里内最负盛名的一家，客栈的主人据说是一位云游四海的仙人，如果你
+记录：/home/user/project/mud_player/mud-migration-20261130/bot/logs/duel-lab/shikui/step-20261223-144614.txt
+Traceback (most recent call last):
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/school_train.py", line 527, in <module>
+    sys.exit(main(sys.argv[1:]) or 0)
+             ~~~~^^^^^^^^^^^^^^
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/school_train.py", line 516, in main
+    return run_steps(cid, parse_steps(argv[2:]), title='step')
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/school_train.py", line 444, in run_steps
+    ok = B.do(step)
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/school_train.py", line 274, in do
+    return S.provision(self, buy=not args)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/project/mud_player/mud-migration-20261130/bot/tools/school_lab.py", line 512, in provision
+    collect(B, skins, dumplings)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'bool' object is not callable

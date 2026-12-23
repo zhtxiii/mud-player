@@ -1,0 +1,6 @@
+#/obj/user.c
+dbase (["sen":350,"title":"茅山派第六代弟子","gift_tag":1,"water":340,"birthday":1798002819,"per":30,"channels":({"chat",}),"mana":1000,"class":"taoist","default_actions":,"race":"人类","kee":207,"startroom":"/d/snow/inn","gender":"男性","con":30,"max_gin":200,"cor":30,"spi":30,"potential":25241057,"max_kee":212,"mud_age":8780,"name":"茅山道","int":30,"eff_gin":200,"id":"maoshan","actions":,"combat_exp":100970426,"cps":30,"food":341,"learned_points":98,"force":880,"kar":30,"atman":400,"eff_sen":350,"max_force":450,"age":14,"max_atman":400,"eff_kee":208,"str":30,"family":(["enter_time":1798011319,"privs":0,"title":"弟子","master_id":"master taolord","family_name":"茅山派","master_name":"林忌","generation":6,]),"max_sen":350,"max_mana":1000,"gin":200,])
+skills (["taoism":100,"gouyee":60,"force":30,"literate":70,"unarmed":30,"scratching":100,"dodge":40,"sword":40,"magic":40,"necromancy":100,"spells":100,"parry":40,])
+learned (["taoism":0,"gouyee":0,"force":0,"literate":0,"unarmed":0,"scratching":0,"dodge":0,"sword":0,"magic":0,"necromancy":0,"spells":0,"parry":0,])
+skill_map (["force":"gouyee","spells":"necromancy",])
+autoload ({"/obj/money/coin:24",})

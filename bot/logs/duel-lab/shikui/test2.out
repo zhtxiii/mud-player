@@ -1,0 +1,10 @@
+登录在：饮风客栈（ok）
+走到 淳风武馆大厅：到了（淳风武馆大厅，3 秒）
+第 1 步 walk 淳风武馆大厅：成（2 秒）
+fonxanforce → 2 级：absent
+第 2 步 learn fonxanforce 2 master swordsman：没成（158 秒）
+技能：dodge 3 fonxanforce 0 force 15 parry 2 unarmed 3
+气 100/100  内力 0/0  法力 0/0  经验 22069  潜能 5513
+走到 城隍庙：到了（城隍庙，3 秒）
+> save: 档案储存完毕。 > > 你目前所学过的技能： dodge (dodge) - 初学乍练 3/1 fonxanforce (fonxanforce) - 初学乍练
+记录：/home/user/project/mud_player/mud-migration-20261130/bot/logs/duel-lab/shikui/step-20261223-143810.txt

@@ -1,0 +1,180 @@
+15:53:26 配着：None；咒文配着：None；内力上限 0
+15:53:28 走到 城隍庙：到了（城隍庙，1 秒）
+> inventory
+晚月舞捡起一个牛皮酒袋。 你身上带著下列这些东西(负重 2%)： □布衣(Cloth) > 晚月舞捡起一个牛皮酒袋。 你身上带著下列这些东西(负重 2%)： □布衣(Cloth)
+> get wineskin
+你捡起一个牛皮酒袋。 > 晚月舞捡起一个牛皮酒袋。 茅山道捡起一个牛皮酒袋。 > 你捡起一个牛皮酒袋。 > 晚月舞捡起一个牛皮酒袋。 茅山道捡起一个牛皮酒袋。 庙祝说道：这位小兄弟，捐点香火钱积点阴德吧。
+> get wineskin
+晚月舞捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 > 茅山道捡起一个牛皮酒袋。 晚月舞捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 > 茅山道捡起一个牛皮酒袋。
+> get wineskin
+晚月舞捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 > 茅山道捡起一个牛皮酒袋。 晚月舞捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 > 茅山道捡起一个牛皮酒袋。
+> get wineskin
+晚月舞捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 > 茅山道捡起一个牛皮酒袋。 晚月舞捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 > 茅山道捡起一个牛皮酒袋。
+> get wineskin
+茅山道捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 > 茅山道捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。
+> get wineskin
+你附近没有这样东西。 > > 你附近没有这样东西。
+> inventory
+你身上带著下列这些东西(负重 4%)： 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) > > 你身上带著下列这些东西(负重 4%)： 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth)
+> get dumpling
+你捡起一个包子。 > 茅山道捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 茅山道捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。
+> get dumpling
+晚月舞捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。 晚月舞捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 茅山道捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。
+> get dumpling
+晚月舞捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。 晚月舞捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 茅山道捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。
+> get dumpling
+晚月舞捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。 晚月舞捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 茅山道捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 茅山道捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。
+> get dumpling
+晚月舞捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。 晚月舞捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 茅山道捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。
+> get dumpling
+晚月舞捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。 晚月舞捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 茅山道捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 茅山道捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。
+> get dumpling
+茅山道捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。 你捡起一个包子。
+> get dumpling
+晚月舞捡起一个包子。 茅山道捡起一个包子。 你捡起一个包子。 > > 晚月舞捡起一个包子。 茅山道捡起一个包子。 你捡起一个包子。
+> get dumpling
+茅山道捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。 你捡起一个包子。
+> get dumpling
+茅山道捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 茅山道捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。
+> get dumpling
+晚月舞捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。 晚月舞捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。
+> get dumpling
+茅山道捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。 你捡起一个包子。
+> get dumpling
+茅山道捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。 你捡起一个包子。
+> get dumpling
+茅山道捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。 你捡起一个包子。
+> get dumpling
+晚月舞捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。 > ▼ 【 平 民 】振远镖局第二代弟子 振远镖(Zhenyuan) 精： 51/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 389/ 400 潜能： 500059 饮水： 387/ 400 经验： 2004323 > 晚月舞捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。
+> get dumpling
+茅山道捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。 你捡起一个包子。
+> get dumpling
+茅山道捡起一个包子。 你捡起一个包子。 > > ▼ 【 平 民 】振远镖局第二代弟子 振远镖(Zhenyuan) 精： 61/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 388/ 400 潜能： 500059 饮水： 386/ 400 经验： 2004323 > 晚月舞捡起一个包子。 茅山道捡起一个包子。 你捡起一个包子。
+> get dumpling
+茅山道捡起一个包子。 你捡起一个包子。 > > ▼ 【 平 民 】振远镖局第二代弟子 振远镖(Zhenyuan) 精： 61/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 388/ 400 潜能： 500059 饮水： 386/ 400 经验： 2004323 > 晚月舞捡起一个包子。 茅山道捡起一个包子。 你捡起一个包子。
+> get dumpling
+茅山道捡起一个包子。 你捡起一个包子。 > > ▼ 【 平 民 】振远镖局第二代弟子 振远镖(Zhenyuan) 精： 61/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 388/ 400 潜能： 500059 饮水： 386/ 400 经验： 2004323 > 晚月舞捡起一个包子。 茅山道捡起一个包子。 你捡起一个包子。
+> get dumpling
+茅山道捡起一个包子。 你捡起一个包子。 > > ▼ 【 平 民 】振远镖局第二代弟子 振远镖(Zhenyuan) 精： 61/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 388/ 400 潜能： 500059 饮水： 386/ 400 经验： 2004323 > 晚月舞捡起一个包子。 茅山道捡起一个包子。 你捡起一个包子。
+> get dumpling
+茅山道捡起一个包子。 你捡起一个包子。 > > ▼ 【 平 民 】振远镖局第二代弟子 振远镖(Zhenyuan) 精： 61/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 388/ 400 潜能： 500059 饮水： 386/ 400 经验： 2004323 > 晚月舞捡起一个包子。 茅山道捡起一个包子。 你捡起一个包子。
+> get dumpling
+茅山道捡起一个包子。 你捡起一个包子。 > > ▼ 【 平 民 】振远镖局第二代弟子 振远镖(Zhenyuan) 精： 61/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 388/ 400 潜能： 500059 饮水： 386/ 400 经验： 2004323 > 晚月舞捡起一个包子。 茅山道捡起一个包子。 你捡起一个包子。
+> get dumpling
+你捡起一个包子。 > 茅山道捡起一个包子。 > ▼ 【 平 民 】振远镖局第二代弟子 振远镖(Zhenyuan) 精： 61/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 食物： 388/ 400 潜能： 500059 饮水： 386/ 400 经验： 2004323 > 晚月舞捡起一个包子。 你捡起一个包子。 > 茅山道捡起一个包子。
+> inventory
+你身上带著下列这些东西(负重 6%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) > 你身上带著下列这些东西(负重 6%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(D
+15:54:11 带着 5 个酒袋、32 个包子
+15:54:13 走到 饮风客栈：到了（饮风客栈，2 秒）
+> inventory
+你身上带著下列这些东西(负重 6%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) > > 你身上带著下列这些东西(负重 6%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子
+> inventory
+你身上带著下列这些东西(负重 6%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) > 你身上带著下列这些东西(负重 6%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(D
+15:54:17 走到 广场：到了（广场，1 秒）
+15:54:19 从广场走 north north east：到了（谷物加工厂）
+> inventory
+你身上带著下列这些东西(负重 6%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) > > 你身上带著下列这些东西(负重 6%)： 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子
+> work
+你辛苦的工作终于结束了，可人也累的要死。 老板对你说：这是你的工钱。 > > 你辛苦的工作终于结束了，可人也累的要死。 老板对你说：这是你的工钱。
+> inventory
+你身上带著下列这些东西(负重 6%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) > > 你身上带著下列这些东西(负重 6%)： 一两银子(Silver) 包子(Dumpling) 包子(Dumpling) 包子
+> work
+你辛苦的工作终于结束了，可人也累的要死。 老板对你说：这是你的工钱。 > > 你辛苦的工作终于结束了，可人也累的要死。 老板对你说：这是你的工钱。
+> inventory
+你身上带著下列这些东西(负重 6%)： 二两银子(Silver) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) > > 你身上带著下列这些东西(负重 6%)： 二两银子(Silver) 包子(Dumpling) 包子(Dumpling) 包子
+15:54:27 往回走 west south south：到了（广场）
+15:54:28 从广场走 north west：到了（安记钱庄）
+> inventory
+你身上带著下列这些东西(负重 6%)： 二两银子(Silver) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) > > 你身上带著下列这些东西(负重 6%)： 二两银子(Silver) 包子(Dumpling) 包子(Dumpling) 包子
+> convert 2 silver to coin
+你从身上取出二两银子，换成二百文钱。 > 茅山道往东离开。 晚月舞往东离开。 > 你从身上取出二两银子，换成二百文钱。 > 茅山道往东离开。 晚月舞往东离开。
+> inventory
+你身上带著下列这些东西(负重 6%)： 二百文钱(Coin) 二两银子(Silver) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) □布衣(Cloth) > 你身上带著下列这些东西(负重 6%)： 二百文钱(Coin) 二两银子(Silver) 包子(Dumpl
+15:54:31 换了零钱：2 两银子，200 文钱
+15:54:33 走到 饮风客栈：到了（饮风客栈，2 秒）
+> inventory
+你身上带著下列这些东西(负重 9%)： 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 六十文钱(Coin) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 包子(Dumpling) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒袋(Wineskin) 牛皮酒
+15:54:35 现有 12 个酒袋、32 个包子
+15:54:36 走到 广场：到了（广场，1 秒）
+15:54:40 从广场走 north north north north north east east east：到了（工作站2）
+> fill wineskin
+你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。 > 你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。 > 晚月舞拿起包子咬了几口。
+> fill wineskin
+你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。 > 你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。 > 晚月舞往西离开。 > 你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。 > 晚月舞往西离开。
+> drop wineskin
+你丢下一个牛皮酒袋。 > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的红酒倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> drop wineskin
+你丢下一个牛皮酒袋。 > > 你丢下一个牛皮酒袋。
+> fill wineskin
+你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。 > > 你将牛皮酒袋里剩下的清水倒掉。 你将牛皮酒袋装满清水。
+> get all
+你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 Ok。 > > 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 你捡起一个牛皮酒袋。 Ok。
+> drink wineskin
+你拿起牛皮酒袋咕噜噜地喝了几口清水。 > > 你拿起牛皮酒袋咕噜噜地喝了几口清水。
+> eat dumpling
+你拿起包子咬了几口。 > > 你拿起包子咬了几口。
+15:55:41 备好了（装满了 12 个酒袋）：水 407/400，食物 439/400
+15:55:41 备粮：成
+15:55:52 走到 镖局：到了（镖局，10 秒）
+> score
+▼ 【 平 民 】振远镖局第二代弟子 振远镖(Zhenyuan) 十四岁男性人类，庚戌年十二月二十三日未时三刻生。 你的师父是陈剑秋。 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 攻击力： 20044 (+0) 防御力： 12026 (+1) 总共杀过 0 个人，其中有 0 个是其他玩家。 杀 气： 0 潜 能： 500059 (0%) 实战经验： 2004323 综合评价： 0 > > ▼ 【 平 民 】振远镖局第二代弟子 振远镖(Zhenyuan) 十四岁男性人类，庚戌年十二月二十三日未时三刻生。 你的师父是陈剑秋。 精： 100/ 100 (100%) 灵力： 0/ 0 (+0) 气： 100/ 100 (100%) 内力： 0/ 0 (+0) 神： 100/ 100 (100%) 法力： 0/ 0 (+0) 攻击力： 20044 (+0) 防御力： 12026 (+1) 总共杀过 0 个人，其中有 0 个是其他玩家。 杀 气： 0 潜 能： 500059 (0%) 实战经验： 2004323 综合评价： 0
+16:00:56 5 分：blade 62 级  课 35（7/分）  气 100  内力 0/0  精 5  神 100  法力 0/0  learn 35
+16:01:30 blade → 100 级：stopped
+16:01:30 第 1 步 learn blade 100：没成（348 秒）
+16:01:30 技能：blade 62 unarmed 5
+16:01:30 精 2/100  气 100/100  神 100/100  内力 0/0  法力 0/0  经验 2004323  潜能 500021
+16:01:38 走到 城隍庙：到了（城隍庙，8 秒）
