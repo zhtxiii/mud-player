@@ -54,7 +54,7 @@
 
 ## 四、代码改动说明（未提交部分）
 
-`MUD-ES2` 工作区有 98 个文件的改动，全部是**已授权的关键修复**，已推送到 GitHub（`github.com/zhtxiii/MUD-ES2`，4 个提交 `77f8650`/`533ab3c`/`e748e84`/`9271cfd`；12-23 另加一处，见本节末）：
+`MUD-ES2` 工作区有 98 个文件的改动，全部是**已授权的关键修复**，已推送到 GitHub（`github.com/zhtxiii/MUD-ES2`，4 个提交 `77f8650`/`533ab3c`/`e748e84`/`9271cfd`；12-23 另加两处，见本节末）：
 - `d/waterfog/guildhall.c`：三条 NPC 路径缺斜杠
 - `adm/simul_efun/message.c`：`tell_room` 省略 `exclude` 的运行时错误（断线玩家无法自动退出）
 - `cmds/usr/score.c`：`birthday` 单位错误导致 `score` 崩溃
@@ -65,6 +65,8 @@
 要确认修复生效需要**重启服务器**（FluffOS 不热重载已加载对象）。
 
 **2026-12-23 加的一处**（用户要求“修复去往骆云舟的路”）：`d/choyin/entrance.c` 第 20 行，恢复曼雩台2 往东去桃林的出口（原先被注释掉），步玄派从此拜得成；只改这一行。这一次没有重启服务器：用巫师指令 `update /d/choyin/entrance.c` 重载了这一间房，并用替身角色实走了一遍。这个改动是提交 `42efa6c`（接在 `9271cfd` 后面），**已推送到 `zhtxiii/MUD-ES2` 的 main**（12-23 12:40，用户要求“都同步，全部同步GitHub”）。本地 `MUD-ES2` 的 `main` 仍停在 `de4f3bb`，暂存区和工作区没有动（就是本节说的状态），只是 `origin/main` 跟着到了 `42efa6c`；`MUD-ES2-push/` 快进到了 `42efa6c`。公开副本里的游戏文件从第三次同步起取这一版。
+**2026-12-23 加的第二处**（用户要求“之后允许使用修炼傀儡”）：`d/snow/school2.c` 第 24 行，恢复加载修炼傀儡的那一行（原先被注释掉）；只改这一行。也没有重启服务器：用 `bot/tools/wiz_update_room.py` 重载了淳风武馆教练场。这个改动是提交 `0611796`（接在 `42efa6c` 后面），**2026-12-23 18:53 已推送到 `zhtxiii/MUD-ES2` 的 main**（快进，没有强推），`MUD-ES2-push/` 随后快进到它。经过见第八节的“九个门派各演示一遍功夫”。
+
 【12-23 12:50 按用户“跟到”：本地 `main` 已快进到 `42efa6c`，暂存区同步成 `main` 的内容，工作区文件没动。从这时起，本节开头说的
 “工作区有 98 个文件的改动”不再出现在 `git status` 里（它们都在 main 的历史中了），`git status` 只剩运行期日志。上面几段保留作当时的记录。】
 
@@ -653,7 +655,7 @@ MD5 `4611f981903a24f59287525ba1a4127c`）。`run/start-mud.sh` 会自动导出 `
 用户的要求：“关于正循环的也写一篇攻略，放在攻略文件夹里面。之后允许使用修炼傀儡，各个门派角色都修炼一个到顶级，然后把各个功夫和特殊招式都演示一下，
 最后获得资料添加到攻略里面。”中途改成：“别练等级了，直接把master的skills copy过去设置好就开始”。
 **做了什么：**① `玩家攻略/14-正循环.md`（气和内力怎么互换、内功多少级循环才合得上、合上以后怎么用）。② 游戏文件的第二处改动：
-`d/snow/school2.c` 第 24 行恢复加载修炼傀儡（提交 `0611796`；提交号以后面的同步为准），房间用 `bot/tools/wiz_update_room.py` 重载，没有重启。
+`d/snow/school2.c` 第 24 行恢复加载修炼傀儡（提交 `0611796`，2026-12-23 18:53 已推送到 `zhtxiii/MUD-ES2` 的 main，`MUD-ES2-push/` 也快进到了它），房间用 `bot/tools/wiz_update_room.py` 重载，没有重启。
 ③ 九个舍弃角色（`fengshan huazi maoshan wanyue shanyan tianxie juechen buxuan zhenyuan`，另有一个站着当靶子的 `shikui`），技能照各派师父抄过去
 （`bot/tools/school_set.py`，只改这九个角色的存档，原档备份在 `bot/logs/duel-lab/<id>/`）。④ 每一门运功、招式、法术、画符都对着修炼傀儡真的用了一遍
 （`bot/tools/school_demo.py`，排队的 `school_chain.sh`），记录 20 份在 `evidence/於兰天武/schools/`（`00-文件说明.txt` 是目录）。

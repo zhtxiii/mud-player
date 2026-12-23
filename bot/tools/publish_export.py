@@ -8,7 +8,7 @@ What the copy holds, and what was done to it (the originals in this tree are not
   * the game: MUD-ES2/ is `git archive` of the given commit - the very files the server runs.  Default
     GAME_COMMIT: 0611796 = main of zhtxiii/MUD-ES2, i.e. 9271cfd (the files of both trainings) plus two one-line
     changes of 2026-12-23 asked for by the user: the way to 骆云舟 repaired (mudlib/d/choyin/entrance.c, 42efa6c,
-    pushed 12:40) and the 修炼傀儡 loaded again in 淳风武馆教练场 (mudlib/d/snow/school2.c, pushed 19:10)
+    pushed 12:40) and the 修炼傀儡 loaded again in 淳风武馆教练场 (mudlib/d/snow/school2.c, pushed 18:53)
     (git -C MUD-ES2 diff <commit>: only a run-time log differs);
   * everything else of this tree, minus _downloads/ (third-party downloads: the driver, ICU data), MUD-ES2-push/,
     __pycache__, pid files and the report's intermediates (converted fonts, page pictures, trial builds, digests);
@@ -44,7 +44,7 @@ REPORT_BUILD_SKIP = {
     'report-20261222-copy': re.compile(r'^(fonts|pages|view|summary-cover\.pdf$|summary-body\.pdf$)'),
 }
 TOOLS_SELF = ('publish_export.py', 'publish_scan.py', 'publish_remote_check.py')     # in bot/tools: their text names the hash's shape
-GAME_COMMIT = '0611796f8f80534f4bfbf755e9bce1c07855c877'   # main of zhtxiii/MUD-ES2: 9271cfd + two one-line changes of 2026-12-23 (pushed 12:40 and 19:10)
+GAME_COMMIT = '0611796f8f80534f4bfbf755e9bce1c07855c877'   # main of zhtxiii/MUD-ES2: 9271cfd + two one-line changes of 2026-12-23 (pushed 12:40 and 18:53)
 
 
 def game_commit_files(dest, commit):
