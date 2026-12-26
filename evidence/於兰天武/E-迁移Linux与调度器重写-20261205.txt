@@ -4447,6 +4447,14 @@ ak. 【2026-12-21 04:05 – 05:10】副本顾星尘二：清除一次叛师标�
       MUD-ES2-push/：fetch 以后 merge --ff-only 被拒——config.ES2.in、motd、help.c 在它的工作区里显示为“已修改”（只是换行
       差别，git diff --ignore-cr-at-eol 是空的），git checkout -- 这三个文件以后快进到 0c21b83。发布工具的 GAME_COMMIT 改成
       0c21b83，它写进公开副本 README 的几段（提交号、文件数 3,067、监听地址、攻略 15 章、怎么重新生成帮助）一并改了。
+      同步（13:23–13:25，第八次）：publish_export --refresh 换了 350 个文件、没有删除的，密钥 0 个（读了 7104 个文件，99.7 MB）；
+      zhtxiii/mud-player 的 main 从 071d6e8 快进到 e765796（13:24:32）。350 个文件是：MUD-ES2 取到 0c21b83 带来的 301 个
+      （doc/guide 298、help.c、motd、config.ES2.in）；攻略五个文件（README、01、02、03、12）；bot/tools/help_build.py、help_test.py、
+      help_show.py 和发布工具；evidence/於兰天武/help/ 两个文件、E 记录、INDEX；迁移说明、登录指南；run/ 的四个文件
+      （start-mud.sh、mud-server.service.in、install.sh、config.linux）；今天巫师号和试傀的原始日志 10 个（xz）和一份 look 记录；
+      bot/logs/guide-scratch/ 里改前的备份、测试输出、bindtest/；两份运行期日志和它们的 .old。远端核对（13:24:56）：远端 main
+      的提交和本地相同，树上 7104 项逐一相同，抽查 help.c、doc/guide/index、help_build.py、help 的记录、攻略 README 五个文件
+      的字节和哈希都相同，密钥 0 个。这一条补记和迁移说明里的同一句话还有一次小的提交，提交号不写在这里。
       八、以后照办
       攻略改了就跑 python3 -X utf8 bot/tools/help_build.py（在项目根目录或 bot/ 下都行），生成的文件和游戏程序一起提交；
       文本立刻生效，只有改了 help.c 才要 update /cmds/usr/help.c 或重启。以后重启服务器不再被禁止（两次培养都已结束，地上没有

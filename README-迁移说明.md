@@ -691,6 +691,7 @@ MD5 `4611f981903a24f59287525ba1a4127c`）。`run/start-mud.sh` 会自动导出 `
 - 攻略源文件跟着改：`玩家攻略/README.md` 多了“在游戏里怎么看”和“游戏里的帮助是怎么生成的”两节；01、12 章原先说的“游戏自带的 help 怎么怎么样”改成过去式；02 章更正“人物和东西只能打英文名”；03 章补上漏掉的 `attach`、`to` 两条指令（一共 75 条），`help` 那一行按新的用法写。
 - `MUD-ES2/bin/config.ES2.in`：`mud ip` 由 `127.0.0.1` 改成 `0.0.0.0`。`run/start-mud.sh`、`run/systemd-user/mud-server.service.in`、已装的 `~/.config/systemd/user/mud-server.service`、`install.sh`、本说明和 `evidence/登录指南.md` 里的地址一并改了。
 - 游戏仓库的提交 `0c21b83`（301 个文件：`help.c`、`doc/guide/` 298 个、`motd`、`config.ES2.in`），2026-12-26 13:17 推送到 `zhtxiii/MUD-ES2` 的 main，`MUD-ES2-push/` 跟到了同一个提交。
+- 项目同步到 GitHub（第八次，13:23–13:25）：`zhtxiii/mud-player` 的 main 从 `071d6e8` 到 `e765796`（350 个文件，密钥 0 个）；远端核对：远端提交和本地相同，树上 7104 个文件逐一相同。
 
 **重启：**改监听地址必须重启。2026-12-26 13:15:17 `systemctl --user restart mud-server.service`，两秒后端口就绪（驱动 pid 1937 → 3146977），这是 12-06 15:02 以来的第一次重启。
 重启前查过：`who`、`ulist` 里只有我的巫师号；城隍庙地上只有房间自带的功德箱和两张桃符纸，淳风武馆大厅是空的，剑士留言板没有留言——**没有丢任何东西**。
