@@ -1,0 +1,13 @@
+《玩家攻略》· 新东方故事Ⅱ（天朝帝国）玩家攻略 · 第 6 节
+
+游戏里的帮助是怎么生成的 ─────────────────────────
+游戏里的 help 指令（MUD-ES2/mudlib/cmds/usr/help.c）读的是
+MUD-ES2/mudlib/doc/guide/ 下的文本，这些文本由这一章的 Markdown 生成：
+
+  python3 bot/tools/help_build.py # 从 玩家攻略/*.md 生成 doc/guide/
+  python3 bot/tools/help_build.py --check # 只检查，不写：太宽的行、没转干净
+      的 Markdown
+
+生成的文件要和游戏程序一起提交。文本文件一换，游戏里立刻就是新的；只有改了
+help.c 本身才要让游戏重新加载它（巫师指令 update /cmds/usr/help.c，或者重启
+服务器）。

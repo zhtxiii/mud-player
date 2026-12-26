@@ -1,17 +1,18 @@
 #!/usr/bin/env python3
 """publish_export.py - builds the copy of the project that goes onto GitHub (2026-12-13).
 
-    python3 -X utf8 bot/tools/publish_export.py <new or empty directory> [--game-commit 954db695e7210bc6969b5df445dda49a4f5710c9]
+    python3 -X utf8 bot/tools/publish_export.py <new or empty directory> [--game-commit 0c21b83ac3e0b259cba71d9f648456aef652a6c4]
     python3 -X utf8 bot/tools/publish_export.py <the copy made earlier> --refresh     # once the records changed
 
 What the copy holds, and what was done to it (the originals in this tree are not touched):
   * the game: MUD-ES2/ is `git archive` of the given commit - the very files the server runs.  Default
-    GAME_COMMIT: 954db69 = main of zhtxiii/MUD-ES2, i.e. 9271cfd (the files of both trainings) plus the one-line
-    change of 2026-12-23 that repaired the way to 骆云舟 (mudlib/d/choyin/entrance.c, 42efa6c, pushed 12:40, at the
-    user's request).  The same day the 修炼傀儡 line of mudlib/d/snow/school2.c was opened for the nine schools'
-    demonstrations (0611796) and commented out again when they were done, as the user wants it (954db69, pushed
-    20:12) - the tree of 954db69 equals that of 42efa6c
-    (git -C MUD-ES2 diff <commit>: only a run-time log differs);
+    GAME_COMMIT: 0c21b83 = main of zhtxiii/MUD-ES2: 9271cfd (the files of both trainings), the one-line change of
+    2026-12-23 that repaired the way to 骆云舟 (mudlib/d/choyin/entrance.c, 42efa6c), the 修炼傀儡 line of
+    mudlib/d/snow/school2.c opened for the nine schools' demonstrations and commented out again as the user wants it
+    (954db69, same tree as 42efa6c), and since 2026-12-26 the in-game help (mudlib/cmds/usr/help.c reading the texts of
+    玩家攻略 under mudlib/doc/guide/), a line in mudlib/adm/etc/motd, and mud ip 0.0.0.0 in bin/config.ES2.in (the
+    server listens on the whole LAN) - pushed 12-26 13:17; that is what the server runs
+    (git -C MUD-ES2 diff <commit>: only run-time logs differ);
   * everything else of this tree, minus _downloads/ (third-party downloads: the driver, ICU data), MUD-ES2-push/,
     __pycache__, pid files and the report's intermediates (converted fonts, page pictures, trial builds, digests);
   * every raw session log xz-compressed - byte for byte the same again after bot/tools/unpack_logs.sh;
@@ -46,7 +47,7 @@ REPORT_BUILD_SKIP = {
     'report-20261222-copy': re.compile(r'^(fonts|pages|view|summary-cover\.pdf$|summary-body\.pdf$)'),
 }
 TOOLS_SELF = ('publish_export.py', 'publish_scan.py', 'publish_remote_check.py')     # in bot/tools: their text names the hash's shape
-GAME_COMMIT = '954db695e7210bc6969b5df445dda49a4f5710c9'   # main of zhtxiii/MUD-ES2 (pushed 12-23 20:12): same tree as 42efa6c = 9271cfd + the one-line fix of 2026-12-23; the dummy line is commented out again
+GAME_COMMIT = '0c21b83ac3e0b259cba71d9f648456aef652a6c4'   # main of zhtxiii/MUD-ES2 (pushed 12-26 13:17): 954db69 (= 9271cfd + the one-line fix of 12-23, dummy line commented out) + the in-game help, the motd line and mud ip 0.0.0.0 (12-26)
 
 
 def game_commit_files(dest, commit):
@@ -224,25 +225,26 @@ README = '''# 东方故事Ⅱ（ES2 mudlib）：不作弊打败於兰天武的�
   ——顾星尘二：培养路线、正循环的实测、七场比试、一次死亡、代价与反思（另有同名的 `.md`）。
 - **玩家攻略：[`玩家攻略/README.md`](玩家攻略/README.md)**
   ——新手上路、指令大全、人物与数值、技能、战斗、门派、世界与路线、物品、任务、生存须知，以及对游戏自带帮助的逐条勘误。
+  2026-12-26 起游戏里的 `help` 就是它：在游戏里打 `help`、`help 新手上路`、`help 战斗 5`、`help kill` 都能看。
 
 ## 目录
 
 | 路径 | 是什么 |
 | --- | --- |
-| `MUD-ES2/` | 游戏：FluffOS 驱动的配置、ES2 mudlib（1,816 个 LPC 文件）、网页客户端。是 [zhtxiii/MUD-ES2](https://github.com/zhtxiii/MUD-ES2) 在提交 `954db69`（它的 main）的全部 2,769 个文件：`9271cfd`（两次培养期间的那一份）加上 2026-12-23 按要求改的一行（恢复了曼雩台2 往东去桃林的出口，`mudlib/d/choyin/entrance.c`，步玄派从此拜得成）。同一天为演示各派功夫开过 `mudlib/d/snow/school2.c` 里加载修炼傀儡的那一行，演示完已按用户的要求注释回去（都推送到那个仓库；`954db69` 的文件和 `42efa6c` 的一模一样），也就是现在服务器实际运行的那一份（运行目录与它只差一份运行期日志；仓库里的 `fluffos_src` 只是另一个仓库的子模块引用，不在其中）；其余游戏的提交历史在那个仓库里 |
+| `MUD-ES2/` | 游戏：FluffOS 驱动的配置、ES2 mudlib（1,816 个 LPC 文件）、网页客户端。是 [zhtxiii/MUD-ES2](https://github.com/zhtxiii/MUD-ES2) 在提交 `0c21b83`（它的 main）的全部 3,067 个文件：`9271cfd`（两次培养期间的那一份），2026-12-23 按要求改的一行（恢复了曼雩台2 往东去桃林的出口，`mudlib/d/choyin/entrance.c`，步玄派从此拜得成），以及 2026-12-26 按要求做的两件事：游戏里的 `help` 换成玩家攻略（`mudlib/cmds/usr/help.c` 和 `mudlib/doc/guide/` 下的 298 个文本文件），服务器改为对整个局域网开放（`bin/config.ES2.in` 的 `mud ip` 是 `0.0.0.0`）。为演示各派功夫开过 `mudlib/d/snow/school2.c` 里加载修炼傀儡的那一行，演示完已按用户的要求注释回去（这些都推送到那个仓库），也就是现在服务器实际运行的那一份（运行目录与它只差一份运行期日志；仓库里的 `fluffos_src` 只是另一个仓库的子模块引用，不在其中）；其余游戏的提交历史在那个仓库里 |
 | `bot/` | 机器人：顾星尘的调度器 `tx_run.py`、比武代码 `tx_duel.py`；顾星尘二的训练 `copy_run.py`、守护 `copy_keep.py`、比试 `copy_duel.py`；`tools/` 下是补丁、演练、比试模型 `bout_sim.py`、经验模型 `exp_routes.py`、发布工具等一百多个脚本；`backups/` 是每个补丁之前的备份 |
 | `bot/logs/` | 运行记录：`xingchen/`（顾星尘）和 `xingchener/`（顾星尘二）里每一班会话的原始日志（逐字节，含颜色码）、`long.out`、逐项活动 `run_events.log`；`duel-lab/` 是比武实验室六个替身角色的记录；`guide-scratch/` 是写攻略时的事实表和生成表格的脚本 |
 | `evidence/` | 证据：从 `INDEX.md` 进。`於兰天武/E-迁移Linux与调度器重写-20261205.txt` 是 12-05 起的工作日志（现在 {lines} 行，更正都在原地用【】标出）；`duel/` 是打赢於兰天武那一场的逐字记录与存档副本；`copy-duel/`、`K-副本训练阶段.txt`、`L-副本比试柳淳风.txt` 是顾星尘二的训练与七场比试 |
 | `report-20261213/` | 报告一的 PDF、生成它的脚本、十三张截图及其来源清单 |
 | `report-20261222-copy/` | 报告二的 PDF、Markdown 和生成它的脚本 |
-| `玩家攻略/` | 玩家攻略：README 导读和 13 章 |
+| `玩家攻略/` | 玩家攻略：README 导读和 15 章；游戏里的 `help` 读的是它（`bot/tools/help_build.py` 生成 `MUD-ES2/mudlib/doc/guide/`） |
 | `run/` | 启动与停止脚本、systemd 用户单元（游戏、顾星尘的训练、顾星尘二的训练） |
-| `README-迁移说明.md` | 12-05 迁移到 Linux 的详细说明（环境、调度器、问题清单）；第八节是顾星尘二的培养 |
+| `README-迁移说明.md` | 12-05 迁移到 Linux 的详细说明（环境、调度器、问题清单）；第八节是顾星尘二的培养；第九节是游戏里的帮助和服务器对局域网开放 |
 
 ## 怎么读
 
 1. 先看两份报告。每一句话都能在 `evidence/` 和 `bot/logs/` 里找到出处，报告的附录列了入口。
-2. 想玩这个游戏，看 `玩家攻略/README.md`，从《新手上路》开始。
+2. 想玩这个游戏，看 `玩家攻略/README.md`，从《新手上路》开始。进了游戏打 `help`，看到的就是这套攻略。
 3. 原始会话日志在仓库里是 xz 压缩的（{n} 个文件，压前 {before} MB）。要看时还原，解开后与当时写下的逐字节相同：
 
    ```bash
@@ -254,7 +256,7 @@ README = '''# 东方故事Ⅱ（ES2 mudlib）：不作弊打败於兰天武的�
 
 ## 怎么跑
 
-- **游戏服务器**：`run/start-mud.sh`（监听 127.0.0.1:4000）。驱动和 ICU 数据不在仓库里：把 FluffOS `2026.1101`
+- **游戏服务器**：`run/start-mud.sh`（监听 0.0.0.0:4000，telnet，UTF-8：本机和整个局域网都连得上，2026-12-26 起；只给本机用的话，把 `MUD-ES2/bin/config.ES2.in` 里 `mud ip` 一行改回 `127.0.0.1` 再启动）。游戏没有防密码猜测的机制，只适合放在信得过的网络里。驱动和 ICU 数据不在仓库里：把 FluffOS `2026.1101`
   的 linux-static 版和 ICU 73.2 的 `icudt73l.dat` 放到 `_downloads/fluffos-2026.1101/` 下，位置见脚本开头。
   systemd 用户单元在 `run/systemd-user/`。
 - **机器人**：密码不随仓库发布。复制 `bot/secrets.example.json` 为 `bot/secrets.json` 并填上密码；Bark 推送的
@@ -265,6 +267,7 @@ README = '''# 东方故事Ⅱ（ES2 mudlib）：不作弊打败於兰天武的�
   `python3 -X utf8 -W ignore report-20261222-copy/build/build_summary.py`。
   报告脚本里的项目根目录是写死的本机路径（`report_lib.py` 的 `ROOT`），换机器要改。
 - **重新生成攻略里的任务表和路线**：见 `玩家攻略/README.md` 的末尾，脚本在 `bot/logs/guide-scratch/`。
+  攻略改了以后跑 `python3 -X utf8 bot/tools/help_build.py`，游戏里的 `help` 文本（`MUD-ES2/mudlib/doc/guide/`）跟着变。
 
 ## 这份公开副本和原始目录的差别
 
@@ -276,7 +279,7 @@ README = '''# 东方故事Ⅱ（ES2 mudlib）：不作弊打败於兰天武的�
    它最后会整棵树再查一遍（压缩的日志解开查），确认一个密钥都不剩。
 2. 不带 `_downloads/`（1.2 GB 的第三方下载）和两份报告的中间产物（转换出来的字体、页图、试排文件）。
 3. 原始会话日志逐个 xz 压缩。
-4. `MUD-ES2/` 取的是 zhtxiii/MUD-ES2 的 main（`954db69`：`9271cfd` 加上 2026-12-23 修复去往骆云舟之路的那一行；修炼傀儡那一行演示完已注释回去，文件和 `42efa6c` 的相同；都已推送），运行期日志 `mudlib/log/` 与存档 `mudlib/data/` 不在其中。
+4. `MUD-ES2/` 取的是 zhtxiii/MUD-ES2 的 main（`0c21b83`：`9271cfd`，2026-12-23 修复去往骆云舟之路的那一行，修炼傀儡那一行演示完已注释回去，2026-12-26 游戏里的帮助和监听地址的改动；都已推送），运行期日志 `mudlib/log/` 与存档 `mudlib/data/` 不在其中。
 
 ## 谁做的
 

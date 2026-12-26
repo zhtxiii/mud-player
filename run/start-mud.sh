@@ -4,7 +4,7 @@
 # Generates the FluffOS runtime config from the repo's bin/config.ES2.in (the same
 # substitution start-mud.ps1 does: __ROOT__ -> repository root) and launches the Linux
 # driver (the official FluffOS build of the same version, 2026.1101) as a detached
-# process listening on 127.0.0.1:4000.
+# process listening on 0.0.0.0:4000 (every interface, i.e. the whole LAN; until 2026-12-26: 127.0.0.1).
 #
 # Nothing inside the MUD-ES2 repository is modified by this script.
 #
@@ -90,7 +90,7 @@ echo $! > "$PID_FILE"
 t=0
 while [[ $t -lt 240 ]]; do
     if ss -ltn 2>/dev/null | awk '{print $4}' | grep -qE "[:.]${PORT}\$"; then
-        echo "MUD server is ready on 127.0.0.1:$PORT (pid $(cat "$PID_FILE"), about $((t / 2)) seconds)."
+        echo "MUD server is ready on 0.0.0.0:$PORT (pid $(cat "$PID_FILE"), about $((t / 2)) seconds)."
         echo "Logs: $OUT_LOG, $DEBUG_LOG"
         exit 0
     fi

@@ -1,0 +1,16 @@
+《玩家攻略》· 新东方故事Ⅱ（天朝帝国）玩家攻略 · 第 5 节
+
+任务表和路线表是怎么生成的 ────────────────────────
+任务表（《任务》一章）和各处距离由脚本从源码生成，源码变了重跑即可（都在
+bot/logs/guide-scratch/，只读源码，不改游戏）：
+
+  python3 graph_g.py # 房间图 graph_g.json：全部房间、出口、NPC
+  python3 quest_tables2.py # 任务表 F-任务表.md
+  python3 build_quest2.py # 生成 玩家攻略/11-任务.md
+  python3 routes_g.py route d/snow/temple # 从客栈到某间的最短路
+  python3 layout.py d/snow/ # 某个地区的房间、出口和 NPC
+  python3 world_lists.py # 会主动攻击的 NPC、存盘点、门
+
+graph_g.py 里有一张 ACT 表，列的是写在房间代码里的动作通道（climb chain、
+push shelf、hold vine 等），每一条都是读过那个房间的代码才写进去的。新增这种
+通道要加在这张表里。

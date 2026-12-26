@@ -1,4 +1,4 @@
-# mud-server.service - the ES2 game server (FluffOS driver) on 127.0.0.1:4000 as a unit of the
+# mud-server.service - the ES2 game server (FluffOS driver) on 0.0.0.0:4000 (the whole LAN) as a unit of the
 # user's systemd.  Installed by run/systemd-user/install.sh (which writes @ROOT@ into a copy
 # under ~/.config/systemd/user/); the file here is the template.
 #
@@ -7,7 +7,7 @@
 # the driver itself.  Nothing inside the MUD-ES2 repository is touched.
 
 [Unit]
-Description=ES2 MUD server (FluffOS driver) on 127.0.0.1:4000
+Description=ES2 MUD server (FluffOS driver) on 0.0.0.0:4000 (the whole LAN)
 # Five starts that fail within ten minutes leave the unit "failed" instead of looping for ever
 # (`systemctl --user reset-failed mud-server.service`, then `start`, clears that).
 StartLimitIntervalSec=600

@@ -47,7 +47,7 @@ if [[ "$mode" == status ]]; then
     else
         echo "lingering is off: the units start at the first login (loginctl enable-linger turns it on)"
     fi
-    listening && echo "something listens on 127.0.0.1:$PORT" || echo "nothing listens on 127.0.0.1:$PORT"
+    listening && echo "something listens on 0.0.0.0:$PORT" || echo "nothing listens on 0.0.0.0:$PORT"
     exit 0
 fi
 
@@ -75,7 +75,7 @@ fi
 [[ "$mode" == start ]] || exit 0
 
 if listening; then
-    echo "something listens on 127.0.0.1:$PORT already: the server unit is not started (stop it with run/stop-mud.sh first)"
+    echo "something listens on 0.0.0.0:$PORT already: the server unit is not started (stop it with run/stop-mud.sh first)"
 else
     systemctl --user start mud-server.service
     t=0
@@ -83,8 +83,8 @@ else
         sleep 0.5
         t=$((t + 1))
     done
-    listening && echo "mud-server.service: the game listens on 127.0.0.1:$PORT (pid $(systemctl --user show mud-server.service -p MainPID --value))" \
-        || echo "mud-server.service: nothing listens on 127.0.0.1:$PORT yet - see run/driver.err.log and: systemctl --user status mud-server.service"
+    listening && echo "mud-server.service: the game listens on 0.0.0.0:$PORT (pid $(systemctl --user show mud-server.service -p MainPID --value))" \
+        || echo "mud-server.service: nothing listens on 0.0.0.0:$PORT yet - see run/driver.err.log and: systemctl --user status mud-server.service"
 fi
 if pgrep -f '[t]x_keep\.py' >/dev/null; then
     echo "a supervisor runs already: mud-training.service is not started (stop it with run/stop-long.sh first)"

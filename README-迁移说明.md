@@ -29,7 +29,7 @@
 2. 把本包解压，得到一个 `mud` 文件夹，放到 `C:\Users\project\` 下，最终结构为 `C:\Users\project\mud\{MUD-ES2, bot, evidence, run, _downloads, ...}`。
 3. 启动游戏服务器：双击 `C:\Users\project\mud\start-mud.cmd`。
    （或命令行：`powershell -NoProfile -ExecutionPolicy Bypass -File C:\Users\project\mud\run\start-mud.ps1`。**必须带 `-ExecutionPolicy Bypass`**，否则脚本被策略拒绝。）
-   监听 `127.0.0.1:4000`，约 2 秒可连；日志 `run\driver.out.log`、`run\log\debug.log`；pid 在 `run\mudos.pid`。
+   监听 `0.0.0.0:4000`（整个局域网，2026-12-26 起；以前只听 `127.0.0.1`），约 2 秒可连；日志 `run\driver.out.log`、`run\log\debug.log`；pid 在 `run\mudos.pid`。
 4. （可选）手动进游戏看：双击 `play.cmd`（或运行 `python -X utf8 bot\play.py`）。
 5. （可选）续跑练功/挑战机器人：
    ```
@@ -88,7 +88,7 @@
 
 - **`start-mud.ps1` 报"无法加载文件，未数字签名"**：必须用 `-ExecutionPolicy Bypass`；或直接双击 `start-mud.cmd`。
 - **端口 4000 被占用**：先 `powershell -NoProfile -ExecutionPolicy Bypass -File run\stop-mud.ps1`，确认 `netstat -ano | findstr :4000` 无 ESTABLISHED 后再启动（避免顶掉正在玩的人）。
-- **机器人连不上**：先确认服务器在跑（`netstat -ano | findstr LISTENING` 有 127.0.0.1:4000）。
+- **机器人连不上**：先确认服务器在跑（`netstat -ano | findstr LISTENING` 有 `0.0.0.0:4000`；2026-12-26 以前是 `127.0.0.1:4000`）。
 - **要不要提交 git 改动**：不需要就能运行；想提交请开分支后提交，**不要**把两个非法路径当删除提交（会破坏仓库）。
 
 ---
@@ -114,7 +114,7 @@ MD5 `4611f981903a24f59287525ba1a4127c`）。`run/start-mud.sh` 会自动导出 `
 
 | 命令 | 作用 |
 |---|---|
-| `bash run/start-mud.sh` | 生成 `run/config.linux` 并启动驱动，监听 127.0.0.1:4000；日志 `run/driver.out.log`、`run/log/debug.log`，pid `run/mudos.pid` |
+| `bash run/start-mud.sh` | 生成 `run/config.linux` 并启动驱动，监听 `0.0.0.0:4000`（本机和整个局域网，2026-12-26 起；以前只听 `127.0.0.1`）；日志 `run/driver.out.log`、`run/log/debug.log`，pid `run/mudos.pid` |
 | `bash run/stop-mud.sh` | 停驱动（SIGTERM，10 秒后仍在不退则 SIGKILL） |
 | `bash run/start-long.sh` | 启动守护进程 `bot/tx_keep.py`（脱离终端；装了 systemd 单元时不要用它，见下） |
 | `bash run/stop-long.sh` | 让训练干净地停下并等待其结束（写 `hold` 的 STOP，再手动启动前要先删掉该文件） |
@@ -666,3 +666,42 @@ MD5 `4611f981903a24f59287525ba1a4127c`）。`run/start-mud.sh` 会自动导出 `
 忘忧草在西大街，那间房没有入口）；封山剑法帮助里的「点」字诀不存在；八识神通只有三识。细节都在那一章和 E 记录里。
 **工具上的教训：**`school_demo.py` **不带 `--list` 就是真跑**；游识神通会问一句名字，答错了就一直问、把后面的指令都吃掉；工具把“被拒绝”也算成一步走完，
 记录要回头读。城隍庙地上各次会话剩下的干粮（264 个包子、92 个酒袋）已用 `school_tidy.py` 搬到客栈客房2，等游戏自己清掉。
+
+## 九、游戏里的 help 换成玩家攻略、服务器对局域网开放（2026-12-26，E 记录 (62)）
+
+用户的要求：“让现有mud帮助系统更新为你给出的玩家攻略，要求玩家在mud里面就能获取的。最后mud服务器改成对整个局域网开放。”
+
+**游戏里怎么用：**
+
+| 打什么 | 看到什么 |
+|---|---|
+| `help` | 攻略的目录（15 章各是讲什么的） |
+| `help 新手上路`、`help 6`、`help newbie` | 一整章。超过一页时分页：回车下一页，`q` 离开，`b` 上一页 |
+| `help 战斗 5`、`help combat 7` | 只看那一节 |
+| `help kill`、`help fonxansword`、`help wimpy` | 一条指令、一门技能、一个环境变量的条目；指令自己的旧说明跟在后面，写明以攻略为准 |
+| `help rules`、`help map.es2`、`help call_out()` | 攻略里没有的主题照原来的办法找：`doc/help`、`doc/skill`、`doc/efuns` 的旧说明，巫师指令自己的说明，都和以前一样 |
+
+**怎么连：**局域网里任何一台电脑 `telnet 192.168.1.240 4000`，或者用任何 MUD 客户端，地址 `192.168.1.240`，端口 `4000`，字符集 UTF-8。
+本机仍是 `127.0.0.1`。`192.168.1.240` 是路由器用 DHCP 分给这台机器的有线网卡的，可能会变（`ip -4 addr show enp3s0` 查当前的）。
+
+**做了什么：**
+- `bot/tools/help_build.py`：把 `玩家攻略/*.md` 排成游戏里读的纯文本，写在 `MUD-ES2/mudlib/doc/guide/`（298 个文件：目录 `index`、主题表 `topics`、16 个整章 `00`–`15`、112 个单节 `NN.S`、168 条条目 `cmd/<名字>`；每行不超过 76 列，表格按宽窄排成三种样子）。它自带检查：行太宽、没转干净的 Markdown、缺哪条指令、主题指向不存在的文件都报出来。
+- `MUD-ES2/mudlib/cmds/usr/help.c` 重写（见上表）。主题名不区分 ASCII 大小写（`help KILL` 行），节号只认一到两位数字，带 `/` 的主题不查攻略。
+- `MUD-ES2/mudlib/adm/etc/motd`：登录时多一行“不知道怎么玩：打 help 看《玩家攻略》的目录，新手先打 help 新手上路。”
+- 攻略源文件跟着改：`玩家攻略/README.md` 多了“在游戏里怎么看”和“游戏里的帮助是怎么生成的”两节；01、12 章原先说的“游戏自带的 help 怎么怎么样”改成过去式；02 章更正“人物和东西只能打英文名”；03 章补上漏掉的 `attach`、`to` 两条指令（一共 75 条），`help` 那一行按新的用法写。
+- `MUD-ES2/bin/config.ES2.in`：`mud ip` 由 `127.0.0.1` 改成 `0.0.0.0`。`run/start-mud.sh`、`run/systemd-user/mud-server.service.in`、已装的 `~/.config/systemd/user/mud-server.service`、`install.sh`、本说明和 `evidence/登录指南.md` 里的地址一并改了。
+- 游戏仓库的提交 `0c21b83`（301 个文件：`help.c`、`doc/guide/` 298 个、`motd`、`config.ES2.in`），2026-12-26 13:17 推送到 `zhtxiii/MUD-ES2` 的 main，`MUD-ES2-push/` 跟到了同一个提交。
+
+**重启：**改监听地址必须重启。2026-12-26 13:15:17 `systemctl --user restart mud-server.service`，两秒后端口就绪（驱动 pid 1937 → 3146977），这是 12-06 15:02 以来的第一次重启。
+重启前查过：`who`、`ulist` 里只有我的巫师号；城隍庙地上只有房间自带的功德箱和两张桃符纸，淳风武馆大厅是空的，剑士留言板没有留言——**没有丢任何东西**。
+`mud-training.service`、`mud-copy.service` 重启后仍是 inactive（它们的 STOP 文件还在，没有动）。
+
+**验证：**`ss -ltnp` 显示 `0.0.0.0:4000` 和 `0.0.0.0:4001`；从 `192.168.1.240:4000` 和 `127.0.0.1:4000` 连上都看得到登录画面；
+重启前后各用普通角色试傀把 `bot/tools/help_test.py` 的 23 条跑了一遍，记录在 `evidence/於兰天武/help/`。巫师号另试过 `help goto`（巫师指令自己的说明）、`help a/b`、`help call_out()`。
+正式重启前先用 4100/4101 端口另起了一个驱动试了几秒，确认 `0.0.0.0` 这个写法这个驱动认（记录 `bot/logs/guide-scratch/bindtest/out.log`）。
+
+**要留意：**
+- `0.0.0.0` 是这块机器的所有网卡：除了局域网，也包括本机回环和这台机器上代理软件的虚拟网卡（`198.18.0.1`）。ufw 没有启用，游戏也没有防密码猜测的机制，所以只适合放在信得过的局域网里。只给本机用就把 `mud ip` 改回 `127.0.0.1` 再重启。
+- 别的电脑上的连接没法在这台机器上代测：能证明的是服务器在局域网地址上应答、防火墙没拦，中间的路由器和网线要你自己连一次才算数。
+- 攻略改了以后：`python3 -X utf8 bot/tools/help_build.py`，文本立刻生效；生成的文件要和游戏程序一起提交。只有改了 `help.c` 才要 `update /cmds/usr/help.c`（`cd bot && python3 -X utf8 tools/wiz_say.py "update /cmds/usr/help.c"`）或者重启。
+- 测试时的小坑：分页器里 `q` 是离开，分页器外 `q` 不是指令（“什么？”）；巫师号的原始日志在 `bot/logs/duel-lab/abc/` 下，`logs/*/session-*.raw.log` 找不到它；`MUD-ES2-push/` 跟进时三个被改的文件因为换行符显示成“已修改”，`git diff --ignore-cr-at-eol` 确认只是换行差别后 `git checkout --` 再 `merge --ff-only`。

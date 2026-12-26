@@ -4381,3 +4381,73 @@ ak. 【2026-12-21 04:05 – 05:10】副本顾星尘二：清除一次叛师标�
           两份运行期日志。
         f012e3a（19:00，5 个文件）：E 记录 (60) 第十节的同步补记、迁移说明、发布工具注释里的钟点、索引、副本 README。
       这一条以后还有一次小的同步（把傀儡改成“已注释回去”的攻略、迁移说明、发布工具和本条），提交号不写在这里。
+ (62) 2026-12-26 12:30–13:40 用户：“好 让现有mud帮助系统更新为你给出的玩家攻略，要求玩家在mud里面就能获取的。最后mud服务器
+      改成对整个局域网开放。”——游戏里的 help 现在就是《玩家攻略》；服务器改听所有网卡，13:15 重启了一次（12-06 以来第一次）。
+      一、游戏里现在怎么用
+      help 是攻略的目录；help <章名>（写编号也行，旧帮助的主题名如 newbie、combat 也认）是整章，超过一页时分页（回车下一页、
+      q 离开、b 上一页）；help <章名> <节号> 只看一节（help 战斗 5）；help <指令>、help <英文技能名>、help <环境变量名> 是一条
+      条目，指令自己的旧说明跟在后面并写明以攻略为准。攻略里没有的主题照原来的办法找：help rules、help map.es2、help call_out()
+      还是旧文档，巫师指令（help goto）还是自己的说明，找不到时提示打 help 看目录。登录时的 motd 多了一行指路。
+      局域网里：telnet 192.168.1.240 4000，UTF-8；本机仍是 127.0.0.1。
+      二、攻略怎么进游戏
+      bot/tools/help_build.py 把 玩家攻略/*.md 排成纯文本，写进 MUD-ES2/mudlib/doc/guide/：index（目录）、topics（主题名→章、节，
+      制表符分开，224 行）、00–15（README 和 15 章）、NN.S（112 个单节）、cmd/<名字>（168 条：75 条指令、房间里的动作、环境变量、
+      英文技能名，带“旧帮助里不对的地方”“已知毛病”“还要看”）。每行不超过 76 列（汉字算 2），表格按宽窄排成等宽网格、窄网格、
+      一格一行或一行几格四种样子；文件是 CRLF，和这个 mudlib 的其他文件一样。--check 只查不写。查的是：太宽的行、没转干净的
+      Markdown、超过读取上限（200000 字节）的文件、cmds/std 和 cmds/usr 里哪条指令没有条目、主题表指向的文件在不在、多出来的
+      旧文件。现在 298 个文件、12,766 行，最大 62,232 字节，没有问题。
+      排版上修过的毛病（记下来免得再犯）：空格没算进行宽（行宽到 84 列）；网格的横线按两倍画；折行时的避头尾——原来一整行被
+      一个句号带走，改成：开引号跟着走、闭标点留在前一个字后面、只剩闭标点时多带一个词下来、闭标点前面的空格跟着走（两边都是
+      汉字时去掉）；列表项会把后面的段落吞掉（只认紧挨着的下一行）；改前备份在 bot/logs/guide-scratch/*.before-1226-help.md。
+      三、cmds/usr/help.c（重写）
+      原来只有两条路：指令自己的 help()，和 /doc/help 等目录里同名的文件。现在先查攻略（主题表 → 章、节；cmd/ → 条目），没有
+      再走原来的两条路。细节：主题先去掉全角空格、按空格切开，第二个词只认一到两位数字当节号；带 / 的或超过 60 字节的不查攻略；
+      纯 ASCII 的主题转小写（help KILL 行）；节不存在时提示“这一章没有第 N 节”；指令没有自己的 help()（attach、biwu、chant、
+      selflearn、to）时不再报错（原来会抛“没有这个函数”）；行尾的 \r 会去掉，文件是 LF 还是 CRLF 都能用；字符串比较用 strsrch，
+      不靠 LPC 里单字符和整数相等那种写法。没有用 regexp（这个 mudlib 里没有用过，驱动支持到哪一步不清楚）。
+      四、攻略源文件跟着改的
+      README：开头说 12-26 起游戏里就是它，加“在游戏里怎么看”和“游戏里的帮助是怎么生成的”两节。01、12 章里“游戏自带的 help
+      说……”改成过去式。02 章第 35 行更正：人物和东西只能打英文名，中文名不管用。03 章补上漏掉的 attach、to 两条（数对了：
+      cmds/std 51 + cmds/usr 24 = 75 条），help 那一行按新用法写。生成器的别名表加 weapon、armor（→ 物品与装备 二、三），
+      去掉 topics（help topics 现在直接给目录）；rules 不在表里，所以 help rules 还是原来的游戏规则。
+      五、测试
+      巫师 abc（wiz_say.py）：update /cmds/usr/help.c “成功”以后试了 help kill、help KILL、help help、help goto、help xyzzy、
+      help 战斗 99、help attach、help a/b、help topics、help HELP、help wimpy、help fonxansword、help call_out()、help 战斗
+      （回车、回车、b、q）、help 6 5、help newbie、help rules、help map.es2、help 战斗　5（全角空格）。
+      普通角色试傀（bot/tools/help_test.py，23 条）：上面这些再加上 help goto 应该是“没有这项主题”（玩家没有巫师指令）。
+      重启前（13:09）和重启后（13:15:43）各跑一遍，输出相同。记录：evidence/於兰天武/help/游戏内help-普通角色-shikui-20261226-131543.txt。
+      坑：分页器里的 q 是离开，分页器外的 q 是“什么？”；wiz_say.py 的输出把换行并成空格并截到 1200 字，要看原始日志
+      （bot/logs/duel-lab/abc/session-*.raw.log，不在 logs/*/ 下，ls -t logs/*/session-*.raw.log 找不到它）；bot/tools/help_show.py
+      把原始日志变成可读文本；help_test.py 按原始日志的偏移量切出每条指令的回答，因为客户端自己的读取会把晚到的分页算到下一条
+      指令头上。adm/etc/new_player（“欢迎来到 新东方故事 II！”）这个文件登录时根本没人读（只有 login.h 里的宏），没有改。
+      六、对局域网开放
+      MUD-ES2/bin/config.ES2.in 的 mud ip 由 127.0.0.1 改成 0.0.0.0（run/start-mud.sh 每次启动都由它生成 run/config.linux）。
+      地址跟着改的：run/start-mud.sh 的注释和“ready”一行、run/systemd-user/mud-server.service.in 和已装的单元（说明文字改成
+      “on 0.0.0.0:4000 (the whole LAN)”，daemon-reload）、install.sh 的四处提示、迁移说明的三处、evidence/登录指南.md 的两处
+      （按原字符串替换，没有打印那个文件）。
+      先试后改：13:12 用 4100/4101 端口、mud ip 0.0.0.0 另起了一个驱动，跑 5 秒后 kill -9（bot/logs/guide-scratch/bindtest/）：
+      ss 显示 0.0.0.0:4100、0.0.0.0:4101，正式服务器没受影响。这个版本的驱动里 swap file、binary directory、wombles、warn tab
+      四行配置已经作废（启动时警告），swap file 根本不用，所以两个驱动共用一个 mudlib 目录没有风险。
+      重启前查的（13:13–13:14）：who、ulist 里只有巫师 abc；城隍庙地上只有房间自带的功德箱和两张桃符纸（今天 13:03 第一次
+      进去时就是这些——以前放在那里的竹剑、牛皮盾、酒袋、干粮早被游戏自己清掉了，和这次重启无关）；淳风武馆大厅只有剑士留言板
+      （没有任何留言）和柳淳风；饮风客栈地上是一堆一文钱（房间自带的）。所以重启没有丢任何东西。
+      重启：13:15:17 systemctl --user restart mud-server.service，13:15:19 端口就绪。驱动 pid 1937 → 3146977，NRestarts=0，
+      mud-server active，mud-training、mud-copy 仍是 inactive。ss -ltnp：0.0.0.0:4001、0.0.0.0:4000。driver.err.log 是空的，
+      debug.log 里只有和以前一样的启动信息；mudlib/log/static/CRASHES 多了一行“SIGTERM: Process terminated”（驱动被
+      systemd 停下时每次都写这一行，不是崩溃）。
+      重启后：从 192.168.1.240:4000、127.0.0.1:4000、198.18.0.1:4000（这台机器上代理软件的虚拟网卡）连，都读到登录画面；
+      试傀登录正常，motd 多了那一行，help_test.py 的 23 条和重启前一样。
+      说明白的地方：这台机器上只能证明服务器在局域网地址上应答（enp3s0 是 UP 的，192.168.1.240/24，DHCP 分的，网关
+      192.168.1.1；ufw 没有启用），别的电脑连过来要用户自己试一次才算数。0.0.0.0 是所有网卡；游戏没有防密码猜测的机制，
+      只适合放在信得过的局域网里；只给本机用就把 mud ip 改回 127.0.0.1 再重启。
+      七、游戏仓库
+      提交 0c21b83（13:17）：“游戏里的 help 换成玩家攻略；服务器对整个局域网开放”，301 个文件：mudlib/cmds/usr/help.c、
+      mudlib/doc/guide/ 298 个、mudlib/adm/etc/motd、bin/config.ES2.in。运行期日志 mudlib/log/static/CRASHES 没有加进去。
+      推送：先 ls-remote 确认远端 main 在 954db69（本地提交的父提交），13:17:57 快进到 0c21b83，没有强推。
+      MUD-ES2-push/：fetch 以后 merge --ff-only 被拒——config.ES2.in、motd、help.c 在它的工作区里显示为“已修改”（只是换行
+      差别，git diff --ignore-cr-at-eol 是空的），git checkout -- 这三个文件以后快进到 0c21b83。发布工具的 GAME_COMMIT 改成
+      0c21b83，它写进公开副本 README 的几段（提交号、文件数 3,067、监听地址、攻略 15 章、怎么重新生成帮助）一并改了。
+      八、以后照办
+      攻略改了就跑 python3 -X utf8 bot/tools/help_build.py（在项目根目录或 bot/ 下都行），生成的文件和游戏程序一起提交；
+      文本立刻生效，只有改了 help.c 才要 update /cmds/usr/help.c 或重启。以后重启服务器不再被禁止（两次培养都已结束，地上没有
+      要保护的东西），但重启前照旧先看谁在线、地上有什么。
